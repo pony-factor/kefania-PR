@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readlink, rm, symlink, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readlink, realpath, rm, symlink, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { execFile } from 'node:child_process';
@@ -10,7 +10,7 @@ import { createSweetiebotSetup } from '../src/sweetiebot-setup.js';
 const exec = promisify(execFile);
 
 async function fixture(fn) {
-  const directory = await mkdtemp(join(tmpdir(), 'kefania-sweetiebot-test-'));
+  const directory = await mkdtemp(join(await realpath(tmpdir()), 'kefania-sweetiebot-test-'));
   const owner = join(directory, 'blocktransfer');
   const checkout = join(owner, 'SEC-publications');
   const kefania = join(directory, 'pony-factor', 'kefania');
@@ -19,7 +19,7 @@ async function fixture(fn) {
   await writeFile(join(kefania, 'src', 'local-pr.js'), '// local runner\n');
   await exec('git', ['init', '-q', checkout]);
   await exec('git', ['-C', checkout, 'remote', 'add', 'origin', 'git@github.com:blocktransfer/SEC-publications.git']);
-  try { await fn({ checkout, kefania, sibling: join(owner, 'kefania') }); }
+  try { await fn({ checkout, kefania, sibling: join(owner, '.kefania') }); }
   finally { await rm(directory, { recursive: true, force: true }); }
 }
 

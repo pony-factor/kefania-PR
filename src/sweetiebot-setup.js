@@ -55,7 +55,7 @@ export function createSweetiebotSetup({ kefaniaPath = defaultCheckout, command =
     } catch {
       throw new Error('The path must be the root of a local checkout of ' + input.repository + ' with a matching GitHub origin.');
     }
-    return { repository: input.repository, checkoutPath, siblingPath: join(dirname(checkoutPath), 'kefania') };
+    return { repository: input.repository, checkoutPath, siblingPath: join(dirname(checkoutPath), '.kefania') };
   }
 
   async function inspect(input) {
@@ -74,7 +74,7 @@ export function createSweetiebotSetup({ kefaniaPath = defaultCheckout, command =
   async function apply(input, { update = false } = {}) {
     const current = await inspect(input);
     if (current.linkState === 'conflict')
-      throw new Error('The sibling kefania path is already occupied by a different checkout or symlink. Inspect it manually; nothing was overwritten.');
+      throw new Error('The sibling .kefania path is already occupied by a different checkout or symlink. Inspect it manually; nothing was overwritten.');
     if (!current.runnerReady) throw new Error('This Kefania checkout is missing src/local-pr.js.');
     if (update) {
       const branch = await command('git', ['-C', current.kefaniaPath, 'branch', '--show-current']);
