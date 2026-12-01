@@ -65,12 +65,14 @@ test('a failed write is not retried and authentication is refreshed on the next 
   assert.equal(calls.filter(call => call.endpoint.endsWith('/access_tokens')).length, 2);
 });
 
-test('automatic mode falls back before publishing when the app is unavailable', async () => {
+test('automatic mode falls back before publishing when user and app authorization are unavailable', async () => {
   const { createGithubRequest } = await import('../src/github.js');
   const calls = [];
   const app = () => assert.fail('Unavailable app must not publish');
   app.status = async () => { throw new Error('Missing app setup'); };
-  const request = createGithubRequest({ env: {}, appRequest: app, cliRequest: async (endpoint, options) => {
+  const user = () => assert.fail('Unavailable user must not publish');
+  user.status = async () => { throw new Error('Missing user connection'); };
+  const request = createGithubRequest({ env: {}, userRequest: user, appRequest: app, cliRequest: async (endpoint, options) => {
     calls.push({ endpoint, options });
     return endpoint === 'user' ? { login: 'example-user' } : { number: 42 };
   } });
@@ -78,14 +80,18 @@ test('automatic mode falls back before publishing when the app is unavailable', 
   assert.equal(result.number, 42);
   assert.equal(calls[0].endpoint, 'user');
   assert.equal(calls.filter(call => call.options?.method === 'POST').length, 1);
-  assert.equal((await request.status()).fallbackFrom, 'app');
+  const status = await request.status();
+  assert.equal(status.githubAuth, 'cli');
+  assert.equal(status.fallbackFrom, 'user');
 });
 test('explicit app mode and uncertain app writes never fall back', async () => {
   const { createGithubRequest } = await import('../src/github.js');
   const app = async () => { throw new Error('Write timed out'); };
   app.status = async () => ({ githubAuth: 'app' });
+  const user = () => assert.fail('Unavailable user must not publish');
+  user.status = async () => { throw new Error('Missing user connection'); };
   for (const mode of ['auto', 'app']) {
-    const request = createGithubRequest({ env: { KEFANIA_GITHUB_AUTH: mode }, appRequest: app,
+    const request = createGithubRequest({ env: { KEFANIA_GITHUB_AUTH: mode }, userRequest: user, appRequest: app,
       cliRequest: () => assert.fail('Must not retry a write through gh') });
     await assert.rejects(request('repos/example/demo/pulls', { method: 'POST' }), /Write timed out/);
   }
