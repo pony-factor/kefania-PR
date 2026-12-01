@@ -191,22 +191,21 @@ export function createGithubRequest({ env = process.env, appRequest, userRequest
     if (!selected) {
       selected = (async () => {
         try {
-          // User-to-server tokens attribute new PRs to the user through codex-pony.
-          await userRequest.status();
-          return { request: userRequest, status: userRequest.status, method: 'user' };
-        } catch {
-          // Select an alternative identity before any write, not after a failed write.
-        }
-        try {
           const app = await getApp();
           await app.status();
-          return { request: app, status: async () => ({ ...await app.status(),
-            fallbackFrom: 'user', fallbackReason: 'No authorized GitHub App user connection is available.' }), method: 'app' };
+          return { request: app, status: app.status, method: 'app' };
+        } catch {
+          // Prefer the installation bot, then the explicitly authorized backup account.
+        }
+        try {
+          await userRequest.status();
+          return { request: userRequest, status: async () => ({ ...await userRequest.status(),
+            fallbackFrom: 'app', fallbackReason: 'No authorized GitHub App installation is available.' }), method: 'user' };
         } catch {
           // Never replay a failed write under another identity: it may have succeeded.
           await cliStatus();
           return { request: cliRequest, status: async () => ({ ...await cliStatus(),
-            fallbackFrom: 'user', fallbackReason: 'No authorized GitHub user or App installation is available.' }), method: 'cli' };
+            fallbackFrom: 'app', fallbackReason: 'No authorized GitHub App installation or backup account is available.' }), method: 'cli' };
         }
       })().catch(error => { selected = undefined; throw error; });
     }

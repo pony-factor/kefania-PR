@@ -82,14 +82,14 @@ test('automatic mode falls back before publishing when user and app authorizatio
   assert.equal(calls.filter(call => call.options?.method === 'POST').length, 1);
   const status = await request.status();
   assert.equal(status.githubAuth, 'cli');
-  assert.equal(status.fallbackFrom, 'user');
+  assert.equal(status.fallbackFrom, 'app');
 });
 test('explicit app mode and uncertain app writes never fall back', async () => {
   const { createGithubRequest } = await import('../src/github.js');
   const app = async () => { throw new Error('Write timed out'); };
   app.status = async () => ({ githubAuth: 'app' });
-  const user = () => assert.fail('Unavailable user must not publish');
-  user.status = async () => { throw new Error('Missing user connection'); };
+  const user = () => assert.fail('Must not replay a bot write as the backup account');
+  user.status = async () => ({ githubAuth: 'user', githubLogin: 'starlight-pony' });
   for (const mode of ['auto', 'app']) {
     const request = createGithubRequest({ env: { KEFANIA_GITHUB_AUTH: mode }, userRequest: user, appRequest: app,
       cliRequest: () => assert.fail('Must not retry a write through gh') });
