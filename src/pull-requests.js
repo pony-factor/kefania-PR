@@ -68,9 +68,9 @@ export function createActions({ request = githubRequest,
       throw new Error('headRepository must be a fork of the selected upstream repository.');
     }
   };
-  const comparisonPath = (scope, args) => scope.root + '/compare/'
+  const comparisonPath = (scope, args, forkHeadSha) => scope.root + '/compare/'
     + encodeURIComponent(scope.cross ? args.owner + ':' + args.base : args.base)
-    + '...' + encodeURIComponent(scope.cross ? scope.qualifiedHead : args.head);
+    + '...' + encodeURIComponent(scope.cross ? scope.source.split('/')[0] + ':' + (forkHeadSha ?? args.head) : args.head);
   const readHead = (scope, args) => scope.api('repos/' + scope.source + '/commits/' + encodeURIComponent(args.head));
   // Serializing writes for a head/base avoids duplicates when local clients race.
   const locks = new Map();
@@ -118,7 +118,7 @@ export function createActions({ request = githubRequest,
       if (pulls.length < 100) return historical;
     }
   };
-  const allComparedCommits = async (scope, comparison, args) => {
+  const allComparedCommits = async (scope, comparison, path) => {
     const total = comparison.total_commits;
     const commits = comparison.commits;
     if (!Number.isSafeInteger(total) || total < 1 || !Array.isArray(commits) || !commits.length
@@ -128,7 +128,7 @@ export function createActions({ request = githubRequest,
     // page. Do not accept a partial comparison as evidence of new work.
     for (let page = 2; full.length < total; page++) {
       if (page > 100) throw new Error('Cannot verify all published branch commits.');
-      const next = await scope.api(comparisonPath(scope, args) + '?per_page=100&page=' + page);
+      const next = await scope.api(path + '?per_page=100&page=' + page);
       if (!Array.isArray(next.commits) || !next.commits.length) {
         throw new Error('Cannot verify all published branch commits.');
       }
@@ -141,7 +141,7 @@ export function createActions({ request = githubRequest,
     }
     return full;
   };
-  const newPrEligibility = async (scope, comparison, existing, args) => {
+  const newPrEligibility = async (scope, comparison, existing, path) => {
     const startingBaseSha = comparison.merge_base_commit?.sha;
     if (!startingBaseSha) throw new Error('GitHub did not return the branch starting base; PR eligibility cannot be verified.');
     if (existing) return { allowed: false, reason: 'open-pr', startingBaseSha,
@@ -151,7 +151,7 @@ export function createActions({ request = githubRequest,
     }
     const historical = await closedStartingBasePrs(scope, startingBaseSha);
     if (!historical.length) return { allowed: true, reason: 'new-starting-base', startingBaseSha };
-    const published = await allComparedCommits(scope, comparison, args);
+    const published = await allComparedCommits(scope, comparison, path);
     const previouslySubmitted = new Set(historical.flatMap(({ commits }) => commits.map(commit => commit.sha)));
     if (published.some(commit => !previouslySubmitted.has(commit.sha))) {
       return { allowed: true, reason: 'new-commits', startingBaseSha };
@@ -180,8 +180,7 @@ export function createActions({ request = githubRequest,
     const created = await api(`${root}/issues/${pr.number}/comments`, { method: 'POST', body: { body: comment.body } });
     return { recorded: true, url: created.html_url, existing: false };
   };
-  const regressionReview = async (scope, pr, comparison) => {
-    const headSha = comparison.head_commit?.sha;
+  const regressionReview = async (scope, pr, comparison, headSha = comparison.head_commit?.sha) => {
     const baseSha = comparison.base_commit?.sha;
     const mergeBaseSha = comparison.merge_base_commit?.sha;
     if (!headSha || !baseSha || !mergeBaseSha) return { status: 'unavailable', reason: 'Missing comparison SHAs.' };
@@ -238,10 +237,13 @@ export function createActions({ request = githubRequest,
       if (!scope.cross && args.head === args.base) throw new Error('Choose a head branch other than the base.');
       await verifyFork(scope);
       const head = await readHead(scope, args);
-      const comparison = await scope.api(comparisonPath(scope, args) + '?per_page=100');
+      // GitHub Compare omits head_commit. Compare the published fork SHA so
+      // the diff and every page of commits refer to the same head.
+      const path = comparisonPath(scope, args, scope.cross ? head.sha : undefined);
+      const comparison = await scope.api(path + '?per_page=100');
       const existing = await openPr(scope);
-      const newPullRequest = await newPrEligibility(scope, comparison, existing, args);
-      if (scope.cross && comparison.head_commit?.sha !== head.sha) {
+      const newPullRequest = await newPrEligibility(scope, comparison, existing, path);
+      if (scope.cross && (await readHead(scope, args)).sha !== head.sha) {
         throw new Error('The fork head changed during comparison. Read the comparison again.');
       }
       const files = (comparison.files || []).map(file => secretPath(file.filename) || secretPath(file.previous_filename || '')
@@ -270,8 +272,9 @@ export function createActions({ request = githubRequest,
           const existingBase = pr.base?.ref || args.base;
           let review;
           try {
-            const current = await scope.api(comparisonPath(scope, { ...args, base: existingBase }));
-            review = await regressionReview(scope, pr, current);
+            const forkHeadSha = scope.cross ? pr.head?.sha : undefined;
+            const current = await scope.api(comparisonPath(scope, { ...args, base: existingBase }, forkHeadSha));
+            review = await regressionReview(scope, pr, current, forkHeadSha);
           } catch {
             // A supplementary review must never break source recording for an
             // already-open PR, even when GitHub comparison data is unavailable.
@@ -281,8 +284,10 @@ export function createActions({ request = githubRequest,
             review, source: await provenance(scope.root, pr, args.source, scope.api),
             stack: await stackResult(scope, pr) };
         }
-        const comparison = await scope.api(comparisonPath(scope, args) + '?per_page=100');
-        const eligibility = await newPrEligibility(scope, comparison, undefined, args);
+        const forkHeadSha = scope.cross ? args.expectedHeadSha : undefined;
+        const path = comparisonPath(scope, args, forkHeadSha);
+        const comparison = await scope.api(path + '?per_page=100');
+        const eligibility = await newPrEligibility(scope, comparison, undefined, path);
         if (!eligibility.allowed) {
           if (eligibility.reason === 'same-starting-base') {
             throw new Error('PR #' + eligibility.pullRequest.number
@@ -291,7 +296,7 @@ export function createActions({ request = githubRequest,
           throw new Error('The published head has no committed changes ahead of the base.');
         }
         const currentSha = (await readHead(scope, args)).sha;
-        if (currentSha !== args.expectedHeadSha || (scope.cross && comparison.head_commit?.sha !== currentSha)) {
+        if (currentSha !== args.expectedHeadSha) {
           throw new Error('The head changed since drafting. Read the comparison again before publishing.');
         }
         const finalBody = descriptionBody(args.body);
@@ -310,7 +315,7 @@ export function createActions({ request = githubRequest,
         const description = args.prompt === undefined ? { finalized: true }
           : await finalize(scope.root, pr, finalBody, scope.api);
         return { ...summary(pr, scope), existing: false, description,
-          review: await regressionReview(scope, pr, comparison),
+          review: await regressionReview(scope, pr, comparison, forkHeadSha),
           source: await provenance(scope.root, pr, args.source, scope.api),
           stack: await stackResult(scope, pr) };
       });
