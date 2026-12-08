@@ -152,3 +152,14 @@ test('Bill Neigh uses one canonical profile for current and historical branch sl
   assert.deepEqual(legacy.record, modern.record);
   assert.equal(ponyCacheKey({ ...old, packId: 'g5-stallions' }), 'g5-stallions/professorbill-neigh');
 });
+
+test('Pretzel Twist replaces the previous profile identity without aliases', async () => {
+  const pony = { packId: 'g4-mares', slug: 'pretzel-twist' };
+  const entry = await readPonyCache(pony);
+  assert.equal(entry.hit, true);
+  assert.equal(entry.record.name, 'Pretzel Twist');
+  assert.deepEqual(entry.record.aliases, []);
+  for (const slug of ['pretzel', 'nasal-ponypretzel']) {
+    assert.equal((await readPonyCache({ ...pony, slug })).hit, false);
+  }
+});

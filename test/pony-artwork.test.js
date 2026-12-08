@@ -30,3 +30,11 @@ test('only HTTPS links are recorded and URL identity is canonical', () => sandbo
   assert.equal(entry.url, 'https://example.org/image.png');
   assert.equal((await listPonyArtwork(pony, { directory })).length, 1);
 }));
+
+test('Pretzel Twist retains the canonical artwork references', async () => {
+  const pony = { packId: 'g4-mares', slug: 'pretzel-twist' };
+  const entries = await listPonyArtwork(pony);
+  assert(entries.length >= 3);
+  assert(entries.every(entry => entry.path.startsWith('artwork-cache/g4-mares/pretzel-twist/')));
+  assert.deepEqual(await listPonyArtwork({ ...pony, slug: 'pretzel' }), []);
+});
