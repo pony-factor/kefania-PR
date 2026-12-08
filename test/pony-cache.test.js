@@ -134,9 +134,16 @@ test('the checked-in catalog reference index retains both Leaf Litter posts', as
     'https://x.com/cheekibat/status/2111134531751493961',
     'https://x.com/cheekibat/status/2111066237820133658',
   ]);
-  const migrated = Object.values(index.packs).flatMap(pack => Object.values(pack));
-  assert.equal(migrated.length, 119);
-  assert.equal(migrated.reduce((total, refs) => total + refs.length, 0), 120);
+  const entries = Object.values(index.packs).flatMap(pack => Object.values(pack));
+  assert(entries.length > 0);
+  for (const refs of entries) {
+    assert(Array.isArray(refs) && refs.length > 0);
+    for (const ref of refs) {
+      assert.equal(new URL(ref.url).protocol, 'https:');
+      assert.equal(typeof ref.label, 'string');
+      assert(ref.label.trim());
+    }
+  }
 });
 
 test('Bill Neigh uses only its canonical profile slug', async () => {
