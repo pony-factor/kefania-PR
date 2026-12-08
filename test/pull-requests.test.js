@@ -201,12 +201,13 @@ test('source recorder reports pending PR for Sweetiebot polling', async () => {
 });
 
 
-test('compares verified merge output against newer main changes and flags feature loss', async () => {
+test('retries a pending test merge and checks the verified result for feature loss', async () => {
   const base = 'b'.repeat(40), older = 'c'.repeat(40), head = 'a'.repeat(40), merged = 'd'.repeat(40);
   const example = '    const actionId = \'sweetiebot-compact-window-action\';';
+  let prReads = 0;
   const request = async endpoint => {
     if (endpoint.endsWith('/pulls/42')) return {
-      base: { sha: base }, head: { sha: head }, merge_commit_sha: merged };
+      base: { sha: base }, head: { sha: head }, merge_commit_sha: ++prReads === 1 ? null : merged };
     if (endpoint.endsWith('/commits/' + merged)) return {
       parents: [{ sha: base }, { sha: head }] };
     if (endpoint.endsWith('/compare/' + older + '...' + base)) return {
@@ -217,6 +218,7 @@ test('compares verified merge output against newer main changes and flags featur
   };
   const review = await inspectPublishedMerge({ request, root: 'repos/pony-factor/sweetiebot-SCM',
     pr: { number: 42 }, headSha: head, baseSha: base, mergeBaseSha: older });
+  assert.equal(prReads, 2);
   assert.equal(review.status, 'risks');
   assert.equal(review.findings[0].lost, 1);
   const body = formatRegressionReview(review, { headSha: head, baseSha: base, mergeBaseSha: older,

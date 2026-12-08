@@ -1,6 +1,7 @@
 import { secretPath } from './safe-paths.js';
 
 const MAX_REPORTED = 12;
+const TEST_MERGE_RETRY_DELAYS_MS = [0, 1_000, 2_000, 4_000];
 const meaningful = value => value.trim().length >= 12;
 
 // Match actual removed/added lines, never just file-level overlap. Deliberately
@@ -64,11 +65,16 @@ export function detectRegressions(newerMain, mergeResult) {
 export async function inspectPublishedMerge({ request, root, pr, headSha, baseSha, mergeBaseSha }) {
   if (mergeBaseSha === baseSha) return { status: 'clear', findings: [], omitted: 0 };
   try {
-    const details = await request(root + '/pulls/' + pr.number);
-    if (details.head?.sha !== headSha || details.base?.sha !== baseSha) {
-      return { status: 'unavailable', reason: 'The PR head or base moved during review.' };
+    let mergeSha;
+    for (const delay of TEST_MERGE_RETRY_DELAYS_MS) {
+      if (delay) await new Promise(resolve => setTimeout(resolve, delay));
+      const details = await request(root + '/pulls/' + pr.number);
+      if (details.head?.sha !== headSha || details.base?.sha !== baseSha) {
+        return { status: 'unavailable', reason: 'The PR head or base moved during review.' };
+      }
+      mergeSha = details.merge_commit_sha;
+      if (/^[a-f0-9]{40}$/i.test(mergeSha || '') || details.mergeable === false) break;
     }
-    const mergeSha = details.merge_commit_sha;
     if (!/^[a-f0-9]{40}$/i.test(mergeSha || '')) {
       return { status: 'unavailable', reason: 'GitHub has not supplied a test-merge commit.' };
     }
