@@ -164,12 +164,13 @@ test('Pretzel Twist replaces the previous profile identity without aliases', asy
   }
 });
 
-test('Nasal Pony has independent research references and no Pretzel Twist alias', async () => {
-  const nasal = { packId: 'g4-mares', slug: 'nasal-pony' };
-  assert.equal(ponyCacheKey(nasal), 'g4-mares/nasal-pony');
-  const entry = await readPonyCache(nasal);
+test('Frazzle Rock has independent research references and no Pretzel Twist alias', async () => {
+  const frazzle = { packId: 'g4-mares', slug: 'frazzle-rock' };
+  assert.equal(ponyCacheKey(frazzle), 'g4-mares/frazzle-rock');
+  const entry = await readPonyCache(frazzle);
   assert(entry.sources.some(source => source.url === 'https://www.equestriadaily.com/2015/09/the-new-canterlot-boutique-ponies-need.html'));
-  const pretzel = await readPonyCache({ ...nasal, slug: 'pretzel-twist' });
+  assert.deepEqual(await readPonyCache({ ...frazzle, slug: 'nasal-pony' }), { hit: false });
+  const pretzel = await readPonyCache({ ...frazzle, slug: 'pretzel-twist' });
   assert.equal(pretzel.record.name, 'Pretzel Twist');
-  assert(!pretzel.record.aliases.includes('Nasal Pony'));
+  assert.deepEqual(pretzel.record.aliases, []);
 });
