@@ -163,3 +163,13 @@ test('Pretzel Twist replaces the previous profile identity without aliases', asy
     assert.equal((await readPonyCache({ ...pony, slug })).hit, false);
   }
 });
+
+test('Nasal Pony has independent research references and no Pretzel Twist alias', async () => {
+  const nasal = { packId: 'g4-mares', slug: 'nasal-pony' };
+  assert.equal(ponyCacheKey(nasal), 'g4-mares/nasal-pony');
+  const entry = await readPonyCache(nasal);
+  assert(entry.sources.some(source => source.url === 'https://www.equestriadaily.com/2015/09/the-new-canterlot-boutique-ponies-need.html'));
+  const pretzel = await readPonyCache({ ...nasal, slug: 'pretzel-twist' });
+  assert.equal(pretzel.record.name, 'Pretzel Twist');
+  assert(!pretzel.record.aliases.includes('Nasal Pony'));
+});
