@@ -16,12 +16,9 @@ export function ponyCacheDirectory(env = process.env) {
 }
 export function ponyCacheKey(pony) {
   const pack = String(pony?.packId || '').trim().toLowerCase();
-  const slug = String(pony?.canonicalSlug || pony?.slug || '').trim().toLowerCase();
+  const slug = String(pony?.slug || pony?.canonicalSlug || '').trim().toLowerCase();
   if (!allowed.test(pack) || !allowed.test(slug)) throw new Error('Invalid pony identity.');
-  // Historical Sweetiebot branch slugs share the canonical profile.
-  const aliases = { hoofar: 'hoo-far', 'professorbill-neigh': 'bill-neigh' };
-  const canonical = pack === 'g4-stallions' && Object.hasOwn(aliases, slug) ? aliases[slug] : slug;
-  return pack + '/' + canonical;
+  return pack + '/' + slug;
 }
 const filePath = (pony, directory) => join(directory, ponyCacheKey(pony) + '.json');
 function validateLinks(values, artwork = false) {

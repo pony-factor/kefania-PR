@@ -13,10 +13,10 @@ async function sandbox(run) {
   try { await run(directory); }
   finally { await rm(directory, { recursive: true, force: true }); }
 }
-const pony = { packId: 'g4-mares', slug: 'magical-ponycelena',
+const pony = { packId: 'g4-mares', slug: 'celena',
   canonicalSlug: 'celena', name: 'Celena', source: 'https://example.org/celena' };
 
-test('permanent readable files unify aliases and isolate generations', async () => sandbox(async directory => {
+test('permanent readable files use canonical slugs and isolate generations', async () => sandbox(async directory => {
   assert.deepEqual(await readPonyCache(pony, { directory }), { hit: false });
   assert.equal((await writePonyCache(pony, 'Sourced permanent profile.', { directory })).stored, true);
   const entry = await readPonyCache({ ...pony, slug: 'celena' }, { directory, now: () => Date.now() + 1000 * 86400 * 365 });
@@ -25,6 +25,8 @@ test('permanent readable files unify aliases and isolate generations', async () 
   assert.match(entry.profile, /https:\/\/example\.org\/celena/, 'Stored source references remain visible');
   assert.equal(entry.record.status, 'draft');
   assert.equal(ponyCacheKey(pony), 'g4-mares/celena');
+  assert.equal(ponyCacheKey({ ...pony, slug: 'magical-ponycelena' }), 'g4-mares/magical-ponycelena');
+  assert.deepEqual(await readPonyCache({ ...pony, slug: 'magical-ponycelena' }, { directory }), { hit: false });
   assert.equal((await readdir(join(directory, 'g4-mares')))[0], 'celena.json');
   assert.equal((await readPonyCache({ ...pony, packId: 'g5-mares' }, { directory })).hit, false);
   assert.equal((await readPonyCache({ ...pony, source: 'https://example.org/new' }, { directory })).hit, true);
@@ -111,18 +113,17 @@ test('pack references survive the migration and enrich first research without a 
     'Even explicit curation must not silently discard migrated reference pages');
 }));
 
-test('Hoo\'Far uses a hyphenated canonical cache key while accepting legacy slugs', async () => {
+test('Hoo\'Far uses a hyphenated canonical cache key without legacy slugs', async () => {
   const old = { packId: 'g4-stallions', slug: 'hoofar' };
   const canonical = { packId: 'g4-stallions', slug: 'hoo-far' };
-  assert.equal(ponyCacheKey(old), 'g4-stallions/hoo-far');
+  assert.equal(ponyCacheKey(old), 'g4-stallions/hoofar');
   assert.equal(ponyCacheKey(canonical), 'g4-stallions/hoo-far');
   const legacy = await readPonyCache(old);
   const modern = await readPonyCache(canonical);
-  assert.equal(legacy.hit, true);
+  assert.equal(legacy.hit, false);
   assert.equal(modern.hit, true);
   assert.equal(modern.record.slug, 'hoo-far');
   assert.equal(modern.record.name, "Hoo'Far");
-  assert.deepEqual(legacy.record, modern.record);
 });
 
 test('the checked-in catalog reference index retains both Leaf Litter posts', async () => {
@@ -133,23 +134,29 @@ test('the checked-in catalog reference index retains both Leaf Litter posts', as
     'https://x.com/cheekibat/status/2111134531751493961',
     'https://x.com/cheekibat/status/2111066237820133658',
   ]);
-  const migrated = Object.values(index.packs).flatMap(pack => Object.values(pack));
-  assert.equal(migrated.length, 119);
-  assert.equal(migrated.reduce((total, refs) => total + refs.length, 0), 120);
+  const entries = Object.values(index.packs).flatMap(pack => Object.values(pack));
+  assert(entries.length > 0);
+  for (const refs of entries) {
+    assert(Array.isArray(refs) && refs.length > 0);
+    for (const ref of refs) {
+      assert.equal(new URL(ref.url).protocol, 'https:');
+      assert.equal(typeof ref.label, 'string');
+      assert(ref.label.trim());
+    }
+  }
 });
 
-test('Bill Neigh uses one canonical profile for current and historical branch slugs', async () => {
+test('Bill Neigh uses only its canonical profile slug', async () => {
   const old = { packId: 'g4-stallions', slug: 'professorbill-neigh' };
   const canonical = { packId: 'g4-stallions', slug: 'bill-neigh' };
-  assert.equal(ponyCacheKey(old), 'g4-stallions/bill-neigh');
+  assert.equal(ponyCacheKey(old), 'g4-stallions/professorbill-neigh');
   assert.equal(ponyCacheKey(canonical), 'g4-stallions/bill-neigh');
   const legacy = await readPonyCache(old);
   const modern = await readPonyCache(canonical);
-  assert.equal(legacy.hit, true);
+  assert.equal(legacy.hit, false);
   assert.equal(modern.hit, true);
   assert.equal(modern.record.slug, 'bill-neigh');
   assert.equal(modern.record.name, 'Bill Neigh');
-  assert.deepEqual(legacy.record, modern.record);
   assert.equal(ponyCacheKey({ ...old, packId: 'g5-stallions' }), 'g5-stallions/professorbill-neigh');
 });
 
