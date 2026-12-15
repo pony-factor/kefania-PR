@@ -21,7 +21,8 @@ const { privateKey } = generateKeyPairSync('rsa', { modulusLength: 2048 });
 async function fixture(t) {
   let time = Date.now();
   const state = { userId: 123, revoked: false, push: true, currentSha: sha, posts: 0,
-    failWrite: false, pr: null, sentBody: null, botCalls: 0, userRepoCalls: 0 };
+    failWrite: false, failFirstWrite: false, loseFirstResponse: false, failReconciliation: false,
+    pr: null, sentBody: null, botCalls: 0, userRepoCalls: 0 };
   const fetchImpl = async (url, options = {}) => {
     if (url === 'https://github.com/login/oauth/access_token') {
       const body = JSON.parse(options.body);
@@ -55,14 +56,22 @@ async function fixture(t) {
         { filename: '.env', patch: 'must be withheld' }, { filename: 'src/feature.js', patch: '+change' }] });
     if (path.startsWith('repos/owner/repo/pulls?')) {
       const query = new URLSearchParams(path.split('?')[1]);
+      if (query.get('state') === 'open' && state.posts && state.failReconciliation) {
+        return Response.json({ detail: 'upstream-private-detail' }, { status: 503 });
+      }
       return Response.json(query.get('state') === 'closed' ? [] : state.pr ? [state.pr] : []);
     }
     if (path === 'repos/owner/repo/pulls' && options.method === 'POST') {
       state.posts++;
-      if (state.failWrite) return Response.json({ detail: 'upstream-private-detail' }, { status: 503 });
+      if (state.failWrite || (state.failFirstWrite && state.posts === 1)) {
+        return Response.json({ detail: 'upstream-private-detail' }, { status: 503 });
+      }
       state.sentBody = JSON.parse(options.body);
       state.pr = { number: 7, html_url: 'https://github.com/owner/repo/pull/7',
         base: { ref: 'main' }, head: { ref: 'topic', label: 'owner:topic' } };
+      if (state.loseFirstResponse && state.posts === 1) {
+        return Response.json({ detail: 'upstream-private-detail' }, { status: 503 });
+      }
       return Response.json(state.pr);
     }
     assert.fail(`Unexpected bot endpoint: ${path}`);
@@ -221,9 +230,38 @@ test('scope, repository membership, write permission, changed heads, and browser
   assert.equal(f.state.posts, 0);
 });
 
-test('uncertain bot write is not retried and never exposes upstream details', async t => {
+test('confirmed absent bot write retries once and never exposes upstream details', async t => {
   const f = await fixture(t), auth = await f.login();
   f.state.failWrite = true;
+  const response = await f.json('/api/pull-requests', draft, auth.access_token);
+  assert.equal(response.status, 400);
+  assert.doesNotMatch(await response.text(), /upstream-private-detail|test-installation-token|test-user-token/);
+  assert.equal(f.state.posts, 2);
+});
+
+test('hosted publication recovers a transient rejection under the same bot identity', async t => {
+  const f = await fixture(t), auth = await f.login();
+  f.state.failFirstWrite = true;
+  const response = await f.json('/api/pull-requests', draft, auth.access_token);
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).number, 7);
+  assert.equal(f.state.posts, 2);
+  assert.equal(f.state.sentBody.body, draft.body);
+});
+
+test('hosted publication reconciles a lost successful response without another write', async t => {
+  const f = await fixture(t), auth = await f.login();
+  f.state.loseFirstResponse = true;
+  const response = await f.json('/api/pull-requests', draft, auth.access_token);
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).existing, true);
+  assert.equal(f.state.posts, 1);
+});
+
+test('uncertain bot write is not retried when reconciliation fails', async t => {
+  const f = await fixture(t), auth = await f.login();
+  f.state.failWrite = true;
+  f.state.failReconciliation = true;
   const response = await f.json('/api/pull-requests', draft, auth.access_token);
   assert.equal(response.status, 400);
   assert.doesNotMatch(await response.text(), /upstream-private-detail|test-installation-token|test-user-token/);
