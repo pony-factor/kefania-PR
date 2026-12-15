@@ -312,8 +312,7 @@ export function createActions({ request = githubRequest,
           catch {
             // A failed lookup is not evidence of absence. Preserve the
             // original diagnostic and leave the saved draft available.
-            failure.message += ' Could not verify whether a PR already exists; automatic retry stopped.';
-            throw failure;
+            throw new Error(failure.message + ' Could not verify whether a PR already exists; automatic retry stopped.', { cause: failure });
           }
         };
         const publish = retry => scope.api(scope.root + '/pulls',
@@ -325,11 +324,18 @@ export function createActions({ request = githubRequest,
           if (!retryablePublicationError(error)) throw error;
           // Revalidate the reviewed branch and its eligibility before the
           // single retry. A changed head or base requires a new review.
-          await verifyFork(scope);
-          const current = await scope.api(path + '?per_page=100');
-          const eligible = await newPrEligibility(scope, current, undefined, path);
-          if (!eligible.allowed || current.base_commit?.sha !== comparison.base_commit?.sha ||
-              (await readHead(scope, args)).sha !== args.expectedHeadSha) {
+          let unchanged;
+          try {
+            await verifyFork(scope);
+            const current = await scope.api(path + '?per_page=100');
+            const eligible = await newPrEligibility(scope, current, undefined, path);
+            unchanged = eligible.allowed && current.base_commit?.sha === comparison.base_commit?.sha &&
+              (await readHead(scope, args)).sha === args.expectedHeadSha;
+          } catch (verificationError) {
+            throw new Error(error.message + ' Could not revalidate the reviewed comparison: ' + verificationError.message,
+              { cause: error });
+          }
+          if (!unchanged) {
             throw new Error(error.message + ' The reviewed branch comparison changed; automatic retry stopped.');
           }
           const raced = await confirmAbsent(error);
@@ -338,8 +344,9 @@ export function createActions({ request = githubRequest,
           catch (retryError) {
             const recovered = await confirmAbsent(retryError);
             if (recovered) return recoverExisting(recovered);
-            retryError.message = error.message + ' Automatic retry failed: ' + retryError.message;
-            throw retryError;
+            // Do not allow an outer access-fallback handler to start a third
+            // publication attempt under a different identity.
+            throw new Error(error.message + ' Automatic retry failed: ' + retryError.message, { cause: retryError });
           }
         }
         const description = args.prompt === undefined ? { finalized: true }
