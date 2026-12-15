@@ -10,8 +10,9 @@ const source = { kind: 'chatgpt', uuid: '11111111-2222-4333-8444-555555555555', 
 function fixture({ existing = false, changed = false, noChanges = false, commentFailure = false, regression = false,
   editFailure = false, existingBase = 'main', closed = false, historicalBase = 'b'.repeat(40),
   currentBase = 'b'.repeat(40), currentCommits = [sha], historicalCommits = [sha], emptyDiff = false,
-  comparisonTruncated = false } = {}) {
+  comparisonTruncated = false, publicationFailures = [], reconciliationFailure = false, changeAfterFailure = false } = {}) {
   const calls = [], comments = [];
+  let publicationAttempts = 0;
   const request = async (endpoint, options = {}) => {
     calls.push({ endpoint, ...options });
     const baseSha = 'b'.repeat(40), mergeSha = 'e'.repeat(40);
@@ -34,17 +35,25 @@ function fixture({ existing = false, changed = false, noChanges = false, comment
         { filename: 'ordinary.txt', previous_filename: '.env.production', patch: 'PRIVATE_RENAME' },
         { filename: 'src/app.js', patch: '+fixed', additions: 1, deletions: 0, status: 'modified' },
       ] };
-    if (endpoint.includes('/commits/')) return { sha: changed ? 'c'.repeat(40) : sha };
+    if (endpoint.includes('/commits/')) return { sha: changed || (changeAfterFailure && publicationAttempts) ? 'c'.repeat(40) : sha };
     if (endpoint.includes('/pulls?')) {
       const state = new URLSearchParams(endpoint.split('?')[1]).get('state');
       if (state === 'closed') return closed ? [{ ...pr, number: 41, state: 'closed' }] : [];
+      if (reconciliationFailure && publicationAttempts) throw new Error('lookup unavailable');
       return existing ? [{ ...pr, base: { ref: existingBase },
         head: { ...pr.head, repo: { full_name: selection.owner + '/' + selection.repo } } }] : [];
     }
     if (endpoint.endsWith('/pulls/41/commits?per_page=100&page=1')) return historicalCommits.map((sha, index) =>
       ({ sha, parents: index === 0 ? (historicalBase ? [{ sha: historicalBase }] : [])
         : [{ sha: historicalCommits[index - 1] }] }));
-    if (options.method === 'POST' && endpoint.endsWith('/pulls')) { existing = true; return pr; }
+    if (options.method === 'POST' && endpoint.endsWith('/pulls')) {
+      const failure = publicationFailures[publicationAttempts++];
+      if (failure) {
+        if (failure.created) existing = true;
+        throw Object.assign(new Error('publication failed'), failure);
+      }
+      existing = true; return pr;
+    }
     if (options.method === 'PATCH') {
       if (editFailure) throw new Error('edit failed');
       return pr;
@@ -283,4 +292,40 @@ test('publishing flags verified newer-main reversions in an idempotent human-rev
   assert.equal(repeated.existing, true);
   assert.equal(repeated.review.status, 'risks');
   assert.equal(calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/comments')).length, 2);
+});
+
+test('confirmed absent PR retries the identical payload only once', async () => {
+  const { actions, calls } = fixture({ publicationFailures: [{ retryable: true }] });
+  assert.equal((await actions.create(create)).number, 42);
+  const posts = calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/pulls'));
+  assert.equal(posts.length, 2);
+  assert.deepEqual(posts[0].body, posts[1].body);
+  assert.equal(posts[1].retry, true);
+  assert(calls.slice(calls.indexOf(posts[0]) + 1, calls.indexOf(posts[1])).some(call => call.endpoint.includes('state=open')));
+});
+
+test('lost successful response is reconciled without retrying creation', async () => {
+  const { actions, calls } = fixture({ publicationFailures: [{ retryable: true, created: true }] });
+  assert.equal((await actions.create(create)).existing, true);
+  assert.equal(calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/pulls')).length, 1);
+});
+
+test('unknown existence, moved head, and permanent errors stop automatic retry', async () => {
+  for (const options of [
+    { publicationFailures: [{ retryable: true }], reconciliationFailure: true },
+    { publicationFailures: [{ retryable: true }], changeAfterFailure: true },
+    { publicationFailures: [{ status: 422 }] },
+    { publicationFailures: [{ status: 403 }] },
+    { publicationFailures: [{ status: 429 }] },
+  ]) {
+    const { actions, calls } = fixture(options);
+    await assert.rejects(actions.create(create));
+    assert.equal(calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/pulls')).length, 1);
+  }
+});
+
+test('a failed retry is reconciled but never creates a third time', async () => {
+  const { actions, calls } = fixture({ publicationFailures: [{ status: 503 }, { status: 502 }] });
+  await assert.rejects(actions.create(create), /Automatic retry failed/);
+  assert.equal(calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/pulls')).length, 2);
 });
