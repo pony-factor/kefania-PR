@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
-import { githubRequest, githubCliRequest } from './github.js';
+import { githubRequest, githubCliRequest, retryablePublicationError } from './github.js';
 import { loadPreferences, writingInstructions } from './preferences.js';
 import { inspectPublishedMerge, formatRegressionReview } from './regression-review.js';
 import { secretPath } from './safe-paths.js';
@@ -304,13 +304,43 @@ export function createActions({ request = githubRequest,
           head: scope.cross ? scope.qualifiedHead : args.head, base: args.base,
           draft: args.draft ?? false, maintainer_can_modify: args.maintainerCanModify ?? true,
           ...(scope.cross ? { head_repo: scope.source.split('/')[1] } : {}) };
-        try { pr = await scope.api(scope.root + '/pulls', { method: 'POST', body: payload }); }
+        const recoverExisting = async existing => ({ ...summary(existing, scope), existing: true,
+          source: await provenance(scope.root, existing, args.source, scope.api),
+          stack: await stackResult(scope, existing) });
+        const confirmAbsent = async failure => {
+          try { return await openPr(scope); }
+          catch {
+            // A failed lookup is not evidence of absence. Preserve the
+            // original diagnostic and leave the saved draft available.
+            failure.message += ' Could not verify whether a PR already exists; automatic retry stopped.';
+            throw failure;
+          }
+        };
+        const publish = retry => scope.api(scope.root + '/pulls',
+          { method: 'POST', body: payload, ...(retry ? { retry: true } : {}) });
+        try { pr = await publish(false); }
         catch (error) {
-          const existing = await openPr(scope).catch(() => undefined);
-          if (existing) return { ...summary(existing, scope), existing: true,
-            source: await provenance(scope.root, existing, args.source, scope.api),
-            stack: await stackResult(scope, existing) };
-          throw error;
+          const existing = await confirmAbsent(error);
+          if (existing) return recoverExisting(existing);
+          if (!retryablePublicationError(error)) throw error;
+          // Revalidate the reviewed branch and its eligibility before the
+          // single retry. A changed head or base requires a new review.
+          await verifyFork(scope);
+          const current = await scope.api(path + '?per_page=100');
+          const eligible = await newPrEligibility(scope, current, undefined, path);
+          if (!eligible.allowed || current.base_commit?.sha !== comparison.base_commit?.sha ||
+              (await readHead(scope, args)).sha !== args.expectedHeadSha) {
+            throw new Error(error.message + ' The reviewed branch comparison changed; automatic retry stopped.');
+          }
+          const raced = await confirmAbsent(error);
+          if (raced) return recoverExisting(raced);
+          try { pr = await publish(true); }
+          catch (retryError) {
+            const recovered = await confirmAbsent(retryError);
+            if (recovered) return recoverExisting(recovered);
+            retryError.message = error.message + ' Automatic retry failed: ' + retryError.message;
+            throw retryError;
+          }
         }
         const description = args.prompt === undefined ? { finalized: true }
           : await finalize(scope.root, pr, finalBody, scope.api);
