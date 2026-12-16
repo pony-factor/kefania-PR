@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "queen-novo",
+  "name": "Queen Novo",
+  "status": "draft",
+  "profile": "### Queen Novo\n\nQueen Novo rules the hippogriffs in My Little Pony: The Movie. The hippogriffs take refuge in Seaquestria from the Storm King. Novo uses the Pearl of Transformation to make them seaponies for protection. She also transforms the visiting ponies so they can join her underwater.",
+  "aliases": [],
+  "appearance": "A hippogriff queen with an aquatic seapony form.",
+  "speakingStatus": "Speaking role voiced by Uzo Aduba.",
+  "appearances": [
+    "My Little Pony: The Movie (2017), Seaquestria"
+  ],
+  "namingHistory": "The cited work identifies the character as Queen Novo.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-the-movie/umc.cmc.2kb6sutunaa2rlrloah6wh67r",
+      "label": "Licensed film and cast credits"
+    },
+    {
+      "url": "https://www.hasbro.com/common/assets/image/Printables/f0c7980050569047f5de28496ca8092b/9931DD8F50569047F5B4473ABC214AFD/9933D6A350569047F536C7D172155838.pdf#page=3",
+      "label": "Hasbro’s illustrated Seaquestria guide"
+    },
+    {
+      "url": "https://instructions.hasbro.com/en-gb/instruction/my-little-pony-the-movie-canterlot-seaquestria-castle",
+      "label": "Hasbro’s official Seaquestria castle materials"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Queen_Novo",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:54:35.761Z",
+  "updatedAt": "2026-12-16T23:54:35.761Z"
+}

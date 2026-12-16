@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "capper-dapperpaws",
+  "name": "Capper Dapperpaws",
+  "status": "draft",
+  "profile": "### Capper Dapperpaws\n\nCapper is a cat the ponies meet in Klugetown in My Little Pony: The Movie. He offers to guide them, although his intentions are not as friendly as they seem at first. Taye Diggs voices him. The film credits use Capper; licensed comics and Hasbro figure packaging use Capper Dapperpaws.",
+  "aliases": [
+    "Capper"
+  ],
+  "appearance": "An upright cat with orange-brown fur, green eyes, and a red coat.",
+  "speakingStatus": "Speaking role voiced by Taye Diggs in the film.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)",
+    "IDW Friendship Is Magic #96"
+  ],
+  "namingHistory": "The film credits use Capper; Hasbro packaging and licensed comics use Capper Dapperpaws.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-the-movie/umc.cmc.2kb6sutunaa2rlrloah6wh67r",
+      "label": "Licensed film and cast credits"
+    },
+    {
+      "url": "https://www.g-mart.com/static/f198515.html",
+      "label": "Licensed IDW #96 issue listing"
+    },
+    {
+      "url": "https://toywiz.com/my-little-pony-the-movie-rarity-capper-dapperpaws-styling-friends-figure-set/",
+      "label": "Hasbro Capper Dapperpaws figure packaging"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Capper",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:54:35.754Z",
+  "updatedAt": "2026-12-16T23:54:35.754Z"
+}
