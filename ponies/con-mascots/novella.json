@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "novella",
+  "name": "Novella",
+  "status": "draft",
+  "profile": "### Novella\n\nNovella is Front Page’s teenage daughter in Everfree Northwest’s convention fiction. She loves reading and wants to write stories of her own. The convention imagines her someday writing for the Everfree Press.",
+  "aliases": [],
+  "appearance": "Her cutie mark is an open book with a heart. Her biography describes her floating books with magic.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Everfree Northwest 2016 and 2021 mascot pages",
+    "Everfree Northwest 2026: Novella’s Writing Room"
+  ],
+  "namingHistory": "The convention uses Novella; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://2021.everfreenw.com/about/characters/",
+      "label": "Everfree Northwest’s illustrated mascot biographies"
+    },
+    {
+      "url": "https://everfreenw.com/archive/2016/about/characters/index.html",
+      "label": "Everfree Northwest’s 2016 mascot archive"
+    },
+    {
+      "url": "https://2018.everfreenw.com/2018/02/24/art-contest-open.html",
+      "label": "Everfree Northwest’s mascot art contest"
+    },
+    {
+      "url": "https://2026.everfreenw.com/docs/conbook2026.pdf#page=18",
+      "label": "Official 2026 program"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.732Z",
+  "updatedAt": "2026-12-16T23:51:55.732Z"
+}

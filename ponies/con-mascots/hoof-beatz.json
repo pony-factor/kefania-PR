@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "hoof-beatz",
+  "name": "Hoof Beatz",
+  "status": "draft",
+  "profile": "### Hoof Beatz\n\nBronyCon chose Hoof Beatz, Mane Event, and Blank Canvas from SophieCabra’s winning mascot entry in 2012. Hoof Beatz later appeared in convention merchandise and was portrayed in costume at the event.",
+  "aliases": [],
+  "appearance": "An earth pony, per BronyCon’s contest notice.",
+  "speakingStatus": "Costumed portrayals verified; no speaking credit independently verified.",
+  "appearances": [
+    "BronyCon 2012 mascot announcement",
+    "BronyCon 2015 mascot plush",
+    "PonyFest Online 3.0: retrospective with costumed performers"
+  ],
+  "namingHistory": "Hoof Beatz is the name in BronyCon’s original announcement.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2012/09/convention-compilation-september-28th.html",
+      "label": "BronyCon’s 2012 mascot announcement"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/03/convention-compilation-march-5th.html",
+      "label": "BronyCon’s mascot contest notice"
+    },
+    {
+      "url": "https://archive.bronycon.org/2015/registration.html",
+      "label": "Official BronyCon 2015 registration and plushes"
+    },
+    {
+      "url": "https://ponyfest.horse/3.0/guests/",
+      "label": "PonyFest Online’s BronyCon mascot performers"
+    },
+    {
+      "url": "https://ponysfm.com/bronycon-mascot",
+      "label": "BeardedDoomGuy’s BronyCon mascot 3D models and previews"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.737Z",
+  "updatedAt": "2026-12-16T23:51:55.737Z"
+}

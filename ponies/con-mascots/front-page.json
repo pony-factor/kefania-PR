@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "front-page",
+  "name": "Front Page",
+  "status": "draft",
+  "profile": "### Front Page\n\nFront Page reports for the Everfree Press in Everfree Northwest’s convention fiction. Her biography dates her reporting career to 2013, when she covered the second Everfree Northwest. She is the mother of Novella and Sharp Focus. Away from the paper, she plays guitar, hikes, and spends time with her family.",
+  "aliases": [],
+  "appearance": "Her cutie mark is a newspaper page.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Everfree Northwest 2016 and 2021 mascot pages",
+    "2018 Everfree Northwest mascot art contest"
+  ],
+  "namingHistory": "The convention uses Front Page; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://2021.everfreenw.com/about/characters/",
+      "label": "Everfree Northwest’s illustrated mascot biographies"
+    },
+    {
+      "url": "https://everfreenw.com/archive/2016/about/characters/index.html",
+      "label": "Everfree Northwest’s 2016 mascot archive"
+    },
+    {
+      "url": "https://2018.everfreenw.com/2018/02/24/art-contest-open.html",
+      "label": "Everfree Northwest’s mascot art contest"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.726Z",
+  "updatedAt": "2026-12-16T23:51:55.726Z"
+}
