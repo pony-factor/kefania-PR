@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "sunkissed",
+  "name": "Sunkissed",
+  "status": "draft",
+  "profile": "### Sunkissed\n\nSunkissed is a Pone Voyage mascot alongside Clipper Ship and Treasure Trove. The organizer presents her as a talkative, experienced traveler who likes sharing practical advice. Mouseu’s production notes credit spoonie with her design and PixThePony with her voice in the 2026 opening animation.",
+  "aliases": [],
+  "appearance": "An illustrated Pone Voyage mascot; the organizer’s gallery shows the character design.",
+  "speakingStatus": "Voiced by PixThePony in the official 2026 Pone Voyage opening animation.",
+  "appearances": [
+    "Pone Voyage official mascot guide",
+    "Pone Voyage 2026 opening animation"
+  ],
+  "namingHistory": "Pone Voyage writes Sunkissed as one word.",
+  "sources": [
+    {
+      "url": "https://mascots.pone.voyage/",
+      "label": "Pone Voyage’s illustrated mascot guide"
+    },
+    {
+      "url": "https://www.patreon.com/Mouseu/posts/pone-voyage-2026-151664343",
+      "label": "Animator Mouseu’s original production and cast credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.444Z",
+  "updatedAt": "2026-12-16T23:52:43.444Z"
+}

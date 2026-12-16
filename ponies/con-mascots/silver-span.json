@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "silver-span",
+  "name": "Silver Span",
+  "status": "draft",
+  "profile": "### Silver Span\n\nSilver Span is one of BABSCon’s mascots and the sibling of Golden Gates and Copper Chip. In the convention’s stories, he likes wordplay and cheering up the others. The convention credits Chocolate Pony, also known as SouthParkTaoist, with designing him. Dreamcatcher voices him in the official animation New Technology, Ancient Awakening.",
+  "aliases": [],
+  "appearance": "The official BABSCon casting notes describe a trans colt.",
+  "speakingStatus": "Voiced by Dreamcatcher in New Technology, Ancient Awakening.",
+  "appearances": [
+    "New Technology, Ancient Awakening (BABSCon animation)",
+    "BABSCon 2024 convention book",
+    "BABSCon 2025 casting call"
+  ],
+  "namingHistory": "BABSCon calls the character Silver Span.",
+  "sources": [
+    {
+      "url": "https://www.babscon.com/2025/get-involved/casting-call/",
+      "label": "Official casting notes and portrait"
+    },
+    {
+      "url": "https://2024.babscon.com/people-to-see/community-guests/",
+      "label": "Official designer credit"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3OprLW_ohHU",
+      "label": "Official BABSCon animation and cast credits"
+    },
+    {
+      "url": "https://archive.babscon.com/2024/data/uploads/babs-2024-conbook-web.pdf#page=4",
+      "label": "2024 convention story recap"
+    },
+    {
+      "url": "https://www.deviantart.com/midnightpremiere/art/BABSCon-2024-Conbook-Cover-1076444151",
+      "label": "MidnightPremiere’s original convention cover"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.440Z",
+  "updatedAt": "2026-12-16T23:52:43.440Z"
+}

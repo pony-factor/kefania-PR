@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "treasure-trove",
+  "name": "Treasure Trove",
+  "status": "draft",
+  "profile": "### Treasure Trove\n\nTreasure Trove is a Pone Voyage mascot. The organizers describe her as drawn to pirates and nautical adventure, and apt to get into trouble when she acts on impulse. Mouseu’s credits identify TrashMare as Treasure Trove’s designer and ThatsLovely as her voice in the official 2026 opening animation.",
+  "aliases": [
+    "Treasure"
+  ],
+  "appearance": "Nootaz illustrated her in Pone Voyage’s official mascot guide.",
+  "speakingStatus": "Voiced by ThatsLovely in the official 2026 Pone Voyage opening animation.",
+  "appearances": [
+    "Pone Voyage official mascot guide",
+    "Pone Voyage 2026 opening animation"
+  ],
+  "namingHistory": "The mascot guide uses Treasure Trove and the short form Treasure.",
+  "sources": [
+    {
+      "url": "https://mascots.pone.voyage/",
+      "label": "Organizer’s official biography and Nootaz illustration"
+    },
+    {
+      "url": "https://pone.voyage/",
+      "label": "Official event overview"
+    },
+    {
+      "url": "https://www.patreon.com/Mouseu/posts/pone-voyage-2026-151664343",
+      "label": "Animator Mouseu’s original production and cast credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.448Z",
+  "updatedAt": "2026-12-16T23:52:43.448Z"
+}

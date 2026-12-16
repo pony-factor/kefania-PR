@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "sharp-focus",
+  "name": "Sharp Focus",
+  "status": "draft",
+  "profile": "### Sharp Focus\n\nSharp Focus is Front Page’s son and Novella’s brother in Everfree Northwest’s convention fiction. He likes capturing memories with friends and family. The organizers’ biography suggests he might grow up to work in photography or comics.",
+  "aliases": [
+    "Sharpie"
+  ],
+  "appearance": "A young pegasus colt with a camera cutie mark.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Everfree Northwest 2016 and 2021 mascot biographies",
+    "Everfree Northwest 2025 cosplay gallery promotion"
+  ],
+  "namingHistory": "The convention’s mascot biography explicitly gives Sharpie as his nickname.",
+  "sources": [
+    {
+      "url": "https://2021.everfreenw.com/about/characters/",
+      "label": "Official illustrated mascot biographies"
+    },
+    {
+      "url": "https://everfreenw.com/archive/2016/about/characters/index.html",
+      "label": "Official 2016 mascot biographies"
+    },
+    {
+      "url": "https://2025.everfreenw.com/events/cosplay/",
+      "label": "Everfree Northwest official cosplay photo gallery"
+    },
+    {
+      "url": "https://www.twibooru.org/3029525",
+      "label": "Jesslmc16’s Everfree Northwest mascot group illustration"
+    },
+    {
+      "url": "https://twibooru.org/3029530",
+      "label": "Jesslmc16’s Everfree Northwest convention ensemble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.436Z",
+  "updatedAt": "2026-12-16T23:52:43.436Z"
+}
