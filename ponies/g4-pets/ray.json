@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "ray",
+  "name": "Ray",
+  "status": "draft",
+  "profile": "### Ray\n\nSunset Shimmer meets and adopts Ray in the Equestria Girls short Pet Project. Fluttershy helps Sunset look for a pet, and Ray joins the other animals for a photo.",
+  "aliases": [],
+  "appearance": "A small yellow gecko.",
+  "speakingStatus": "No credited speech verified.",
+  "appearances": [
+    "Equestria Girls: Pet Project (2017)"
+  ],
+  "namingHistory": "Sunset Shimmer names him Ray in Pet Project.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/09/pet-project-equestria-girls-short.html",
+      "label": "Contemporary announcement carrying Hasbro’s original video"
+    },
+    {
+      "url": "https://www.thetvdb.com/series/my-little-pony-equestria-girls-summertime-shorts/episodes/7219806",
+      "label": "Pet Project episode listing"
+    },
+    {
+      "url": "https://twibooru.org/3913336",
+      "label": "EliCookie’s Sunset and Ray illustration, credited gallery listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Relationships",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.383Z",
+  "updatedAt": "2026-12-16T23:53:51.383Z"
+}

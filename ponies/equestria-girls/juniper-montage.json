@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "juniper-montage",
+  "name": "Juniper Montage",
+  "status": "draft",
+  "profile": "### Juniper Montage\n\nJuniper Montage works on her uncle Canter Zoom’s Daring Do film in Movie Magic. She disrupts filming in hopes of playing the lead. In Mirror Magic, she finds an enchanted mirror that shows her the celebrity she wants to become.",
+  "aliases": [],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Movie Magic (2017)",
+    "Mirror Magic (2017)"
+  ],
+  "namingHistory": "The special uses Juniper Montage.",
+  "sources": [
+    {
+      "url": "https://www.primevideo.com/detail/0M9JKG1XT8JF4OEM1J9HEQZC0G",
+      "label": "Licensed Movie Magic listing"
+    },
+    {
+      "url": "https://www.primevideo.com/detail/0R71MDY5SLYZO49IS0WJP6JCBI",
+      "label": "Licensed Mirror Magic listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Juniper_Montage",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.394Z",
+  "updatedAt": "2026-12-16T23:53:51.394Z"
+}

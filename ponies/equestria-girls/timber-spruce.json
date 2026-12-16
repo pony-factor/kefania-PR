@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "timber-spruce",
+  "name": "Timber Spruce",
+  "status": "draft",
+  "profile": "### Timber Spruce\n\nTimber Spruce helps his sister Gloriosa Daisy run Camp Everfree. He tells the campers about Gaia Everfree as strange events begin around camp and grows close to Twilight Sparkle during her visit.",
+  "aliases": [],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Legend of Everfree (2016)"
+  ],
+  "namingHistory": "The special uses Timber Spruce.",
+  "sources": [
+    {
+      "url": "https://www.hasbro.com/common/documents/F0C7980050569047F5DE28496CA8092B/D6106880A8C4438EA0869CE1DE3F9275.pdf#page=31",
+      "label": "Hasbro-hosted licensed Legend of Everfree novelization"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Timber_Spruce",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.398Z",
+  "updatedAt": "2026-12-16T23:53:51.398Z"
+}

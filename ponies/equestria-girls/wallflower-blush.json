@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "wallflower-blush",
+  "name": "Wallflower Blush",
+  "status": "draft",
+  "profile": "### Wallflower Blush\n\nWallflower Blush is a Canterlot High student and initially the Gardening Club’s only member. Feeling overlooked, she uses the Memory Stone to make Sunset Shimmer’s friends forget their friendship with Sunset. She sings about feeling invisible, and by the end more students join her club.",
+  "aliases": [],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Forgotten Friendship (2018)"
+  ],
+  "namingHistory": "The special uses Wallflower Blush.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/en-gb/movies/100032492/my-little-pony-equestria-girls-forgotten-friendship",
+      "label": "Licensed Forgotten Friendship film"
+    },
+    {
+      "url": "https://newsroom.hasbro.com/node/33236/pdf#page=2",
+      "label": "Hasbro’s special release listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Wallflower_Blush",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.399Z",
+  "updatedAt": "2026-12-16T23:53:51.399Z"
+}
