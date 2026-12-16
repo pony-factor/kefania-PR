@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "blank-canvas",
+  "name": "Blank Canvas",
+  "status": "draft",
+  "profile": "### Blank Canvas\n\nBlank Canvas is a fan-created pegasus and one of BronyCon’s three convention mascots alongside Mane Event and Hoof Beatz. The trio was selected by a fan vote, and BronyCon credited SophieCabra for the winning entry in September 2012. BronyCon’s 2015 sponsor packages listed a Blank Canvas plush. PonyFest Online 3.0 records that performers portrayed the mascots in person at BronyCon and appeared together for a retrospective panel.\n\n[BronyCon mascot model gallery](https://ponysfm.com/bronycon-mascot) shows a fandom 3D adaptation.",
+  "aliases": [],
+  "appearance": "Pegasus; no additional design details were verified from the original art.",
+  "speakingStatus": "Portrayed as a live convention mascot; no character dialogue verified.",
+  "appearances": [
+    "BronyCon live mascot appearances, documented by PonyFest Online 3.0",
+    "BronyCon 2015 sponsor plush merchandise"
+  ],
+  "namingHistory": "BronyCon announced SophieCabra’s winning mascot trio, including Blank Canvas, in September 2012.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2012/09/convention-compilation-september-28th.html",
+      "label": "BronyCon’s winning mascot announcement"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/03/convention-compilation-march-5th.html",
+      "label": "BronyCon identifies Blank Canvas as a pegasus"
+    },
+    {
+      "url": "https://archive.bronycon.org/2015/registration.html",
+      "label": "2015 sponsor plush listing"
+    },
+    {
+      "url": "https://ponyfest.horse/3.0/guests/",
+      "label": "PonyFest mascot performer retrospective"
+    },
+    {
+      "url": "https://ponysfm.com/bronycon-mascot",
+      "label": "Contextual fandom model gallery"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.517Z",
+  "updatedAt": "2026-12-16T23:50:58.517Z"
+}
