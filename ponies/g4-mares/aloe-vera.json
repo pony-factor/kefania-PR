@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "aloe-vera",
+  "name": "Aloe Vera",
+  "status": "draft",
+  "profile": "### Aloe Vera\n\nAloe Vera works at the Ponyville Day Spa alongside Lotus Blossom. In Applejack’s “Day” Off, she speaks when Rarity tries to take Applejack to the spa.",
+  "aliases": [
+    "Aloe"
+  ],
+  "appearance": "Pink earth pony with a light-blue mane.",
+  "speakingStatus": "Speaking role in Applejack’s “Day” Off.",
+  "appearances": [
+    "Applejack’s “Day” Off (S6E10)"
+  ],
+  "namingHistory": "Aloe also appears in character documentation; the episode credit is documented as Aloe Vera.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Spa_ponies",
+      "label": "Visual identification and documented episode credit"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Credits/Season_nine#Deep_Tissue_Memories",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.677Z",
+  "updatedAt": "2026-12-17T00:59:00.677Z"
+}

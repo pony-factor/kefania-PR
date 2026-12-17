@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cheese-sandwich",
+  "name": "Cheese Sandwich",
+  "status": "draft",
+  "profile": "### Cheese Sandwich\n\nCheese Sandwich is a traveling party planner. In Pinkie Pride he offers to organize Rainbow Dash’s party, challenging Pinkie Pie. Later, Pinkie visits him when she is looking for her own purpose.",
+  "aliases": [],
+  "appearance": "An orange-yellow earth pony with a curly brown mane and an accordion-like sandwich cutie mark.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Pinkie Pride (S4E12); That’s a Laugh (S9E14)"
+  ],
+  "namingHistory": "The cited media documents Cheese Sandwich.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/thats-a-laugh/umc.cmc.2eq30p362i3mm8zxmkytuj282",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Af1Tghavrqk",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.052Z",
+  "updatedAt": "2026-12-17T04:19:41.052Z"
+}

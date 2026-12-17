@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "moon-dancer",
+  "name": "Moon Dancer",
+  "status": "draft",
+  "profile": "### Moon Dancer\n\nMoon Dancer is one of Twilight’s old friends in Canterlot. In Amending Fences she is initially reluctant to talk when Twilight returns, but the visit helps her reconnect with others.",
+  "aliases": [],
+  "appearance": "A cream unicorn with round glasses and a red mane with purple streaks.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Amending Fences"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/amending-fences/umc.cmc.1n5d108b9ea1pp21jdv3y5huu",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Amending_Fences",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.535Z",
+  "updatedAt": "2026-12-17T03:53:53.535Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "star-tracker",
+  "name": "Star Tracker",
+  "status": "draft",
+  "profile": "### Star Tracker\n\nIn Once Upon a Zeppelin, Star Tracker wins a contest to join Princess Twilight Sparkle’s family on their airship trip. He admires Twilight and wants to spend time with her, but eventually helps her recognize she needs room to enjoy the trip with her family.",
+  "aliases": [],
+  "appearance": "A pale yellow unicorn with a dark mane.",
+  "speakingStatus": "Speaks in Once Upon a Zeppelin.",
+  "appearances": [
+    "Once Upon a Zeppelin (S7E22)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=edBwg26uwSY",
+      "label": "Licensed Once Upon a Zeppelin (S7E22) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.365Z",
+  "updatedAt": "2026-12-17T05:49:45.365Z"
+}

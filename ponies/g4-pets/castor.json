@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "castor",
+  "name": "Castor",
+  "status": "draft",
+  "profile": "### Castor\n\nCastor is one of Princess Luna’s two owls in Princess Luna and the Festival of the Winter Moon. Luna asks Castor and Pollux to keep watch over Canterlot. The owls coo and move to opposite windows, but the book does not identify which window Castor takes.",
+  "aliases": [],
+  "appearance": "A snowy-white owl with yellow eyes; no distinguishing markings verified.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Princess Luna and the Festival of the Winter Moon"
+  ],
+  "namingHistory": "The cited work identifies the character as Castor.",
+  "sources": [
+    {
+      "url": "https://books.google.com/books?id=1wxMCgAAQBAJ",
+      "label": "Licensed edition of the novel"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Avians",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.818Z",
+  "updatedAt": "2026-12-17T00:57:59.818Z"
+}

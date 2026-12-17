@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "charcoal",
+  "name": "Charcoal",
+  "status": "draft",
+  "profile": "### Charcoal\n\nCharcoal is the gray dragon seen arm-wrestling Smolder in Uprooted. Licensed game material identifies him as Charcoal Dragon.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue unverified.",
+  "appearances": [
+    "Uprooted"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Dragons",
+      "label": "Uprooted appearance and licensed character name"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.920Z",
+  "updatedAt": "2026-12-17T12:52:27.920Z"
+}

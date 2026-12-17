@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "fume",
+  "name": "Fume",
+  "status": "draft",
+  "profile": "### Fume\n\nFume is the purple teen dragon with a mane over his eyes in Garble's group. Licensed game material also identifies him as Purple Dragon.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sweet and Smoky"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-smoky/umc.cmc.32ca3da1vqeofhc8du81pl951",
+      "label": "Sweet and Smoky — episode listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Dragons",
+      "label": "Dragon appearances and licensed names"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.916Z",
+  "updatedAt": "2026-12-17T12:52:27.916Z"
+}

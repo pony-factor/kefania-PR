@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "greta",
+  "name": "Greta",
+  "status": "draft",
+  "profile": "### Greta\n\nGreta is a griffon in Griffonstone. Gilda offers her freshly made scones as a gesture of friendship.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "speaking",
+  "appearances": [
+    "The Lost Treasure of Griffonstone"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=G2ZBRERCGDU",
+      "label": "The Lost Treasure of Griffonstone — official episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64434",
+      "label": "Episode dialogue transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T11:53:05.949Z",
+  "updatedAt": "2026-12-17T11:53:05.949Z"
+}

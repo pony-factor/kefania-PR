@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "apple-strudel",
+  "name": "Apple Strudel",
+  "status": "draft",
+  "profile": "### Apple Strudel\n\nApple Strudel is an Apple family relative. Applejack names him as she introduces the family to Twilight Sparkle at Sweet Apple Acres in Friendship Is Magic, Part 1.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Friendship Is Magic, Part 1"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=aELzFYbd7eo",
+      "label": "Episode footage: Friendship Is Magic, Part 1"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.766Z",
+  "updatedAt": "2026-12-17T08:51:40.766Z"
+}

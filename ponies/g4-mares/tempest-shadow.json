@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tempest-shadow",
+  "name": "Tempest Shadow",
+  "status": "draft",
+  "profile": "### Tempest Shadow\n\nTempest Shadow is the Storm King’s unicorn commander in My Little Pony: The Movie. She pursues Twilight after helping seize Canterlot, hoping the Storm King will restore her broken horn. In Open Up Your Eyes, she recounts the injury and explains why she stopped trusting others. The film reveals Fizzlepop Berrytwist as her original name.",
+  "aliases": [
+    "Fizzlepop Berrytwist"
+  ],
+  "appearance": "Unicorn mare with a broken horn, a swept-up mane, and dark military armor in the film.",
+  "speakingStatus": "Speaking and singing role performed by Emily Blunt.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)",
+    "The Stormy Road to Canterlot (licensed prequel)"
+  ],
+  "namingHistory": "The film reveals Fizzlepop Berrytwist as her original name and credits both names to Emily Blunt.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-the-movie/umc.cmc.2kb6sutunaa2rlrloah6wh67r",
+      "label": "Licensed film credits explicitly pairing both names"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tZiCo7bqKfA",
+      "label": "Open Up Your Eyes film clip"
+    },
+    {
+      "url": "https://www.hasbro.com/common/assets/image/Printables/f0c7980050569047f5de28496ca8092b/99141fe650569047f5a192596fd00d7b/991A025850569047F5CFEE3FE09E84AD.pdf#page=4",
+      "label": "Hasbro-hosted prequel excerpt"
+    },
+    {
+      "url": "https://www.acparadise.com/acp/display.php?c=96477",
+      "label": "Lady Ava’s Tempest Shadow cosplay gallery"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Tempest_Shadow",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:54:35.764Z",
+  "updatedAt": "2026-12-16T23:54:35.764Z"
+}

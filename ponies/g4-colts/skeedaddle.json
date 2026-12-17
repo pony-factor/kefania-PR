@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "skeedaddle",
+  "name": "Skeedaddle",
+  "status": "draft",
+  "profile": "### Skeedaddle\n\nSkeedaddle tells the Cutie Mark Crusaders that he earned his mark after tying a broken oar with fishing line. He credits their camp with helping him discover his talent for knots.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Last Crusade"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-crusade/umc.cmc.52jwqv5auwq257njn8jz1r6oc",
+      "label": "The Last Crusade — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/The_Last_Crusade",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.324Z",
+  "updatedAt": "2026-12-17T13:49:53.324Z"
+}

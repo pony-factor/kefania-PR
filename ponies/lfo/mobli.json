@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "lfo",
+  "slug": "mobli",
+  "name": "Mobli",
+  "status": "draft",
+  "profile": "### Mobli\n\nMobli is a Protogen in the independent Flower’s Journey pilot. LFØ identifies him by name and design type in a public production note. His precise role and voice credit remain unverified.",
+  "aliases": [],
+  "appearance": "Identified by the creator as a Protogen.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Flower’s Journey pilot"
+  ],
+  "namingHistory": "The cited work identifies the character as Mobli.",
+  "sources": [
+    {
+      "url": "https://www.patreon.com/the1lfo/posts/flowers-journey-151724312",
+      "label": "LFØ’s original production note naming Mobli"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DkUEHMfQw-I",
+      "label": "Original Flower’s Journey pilot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.827Z",
+  "updatedAt": "2026-12-17T00:57:59.827Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-rose",
+  "name": "Apple Rose",
+  "status": "draft",
+  "profile": "### Apple Rose\n\nApple Rose is an older Apple relative. She reminisces with Granny Smith and Auntie Applesauce at the quilting station in Apple Family Reunion.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs",
+      "label": "Licensed episode: Apple Family Reunion"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pE60FW0pLqg",
+      "label": "Episode footage: Apple Family Reunion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.755Z",
+  "updatedAt": "2026-12-17T08:51:40.755Z"
+}

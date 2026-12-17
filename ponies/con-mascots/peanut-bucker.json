@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "peanut-bucker",
+  "name": "Peanut Bucker",
+  "status": "draft",
+  "profile": "### Peanut Bucker\n\nPeanut Bucker is TrotCon’s main mascot. The official plush campaign dates her creation by Robyn/Darkly to August 11, 2011, for the Ohio Bronies meetup that became TrotCon. Her cutie mark references Ohio’s Buckeye State nickname. Her companion Larson Cat was inspired by a real kitten that an attendee found outside the 2014 convention venue.",
+  "aliases": [],
+  "appearance": "An orange mare with a cutie mark depicting chocolate-and-peanut-butter buckeyes.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "TrotCon mascot FAQ",
+    "TrotCon Online: Peanut Bucker Stage",
+    "Peanut Bucker & Friends plush campaign (2024)"
+  ],
+  "namingHistory": "The convention uses Peanut Bucker; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://trotcon.net/faq",
+      "label": "TrotCon’s illustrated mascot FAQ"
+    },
+    {
+      "url": "https://www.backerkit.com/c/projects/otherworld-menagerie/peanut-bucker-friends-plush",
+      "label": "Wyldefell Woods campaign history and LittleSofts plush gallery"
+    },
+    {
+      "url": "https://trotcon.net/trotcononline",
+      "label": "TrotCon Online stage listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.747Z",
+  "updatedAt": "2026-12-16T23:51:55.747Z"
+}

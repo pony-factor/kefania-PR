@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "protege",
+  "name": "Protégé",
+  "status": "draft",
+  "profile": "### Protégé\n\nProtégé is named early in Murky Number Seven. In The Great Game, Murky recognizes that getting out from under Shackles’s authority has not made him free: he remains under Protégé.",
+  "aliases": [],
+  "appearance": "A figure of authority in Fillydelphia’s system of enslavement.",
+  "speakingStatus": "Named in the cited prose; speech not independently verified for this draft.",
+  "appearances": [
+    "Murky Number Seven: Chapters 2 and 20"
+  ],
+  "namingHistory": "The name is used in FuzzyVeeVee’s story.",
+  "sources": [
+    {
+      "url": "https://books.djazz.se/murky-number-seven/",
+      "label": "Publisher’s author-approved edition: Chapters 2 and 20"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.565Z",
+  "updatedAt": "2026-12-17T03:53:53.565Z"
+}

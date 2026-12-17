@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "shady-daze",
+  "name": "Shady Daze",
+  "status": "draft",
+  "profile": "### Shady Daze\n\nShady Daze is the catalog name for a blue earth pony colt shown with a camera in the school newspaper story.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Ponyville Confidential"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/ponyville-confidential/umc.cmc.6xb0tlst4szj4r8g1hmjwz8nl",
+      "label": "Ponyville Confidential — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Shady_Daze",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.341Z",
+  "updatedAt": "2026-12-17T13:49:53.341Z"
+}

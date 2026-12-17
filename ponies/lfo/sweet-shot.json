@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "lfo",
+  "slug": "sweet-shot",
+  "name": "Sweet Shot",
+  "status": "draft",
+  "profile": "### Sweet Shot\n\nSweet Shot appears in the independently produced 3D animation Flower’s Journey. The pilot credits Kiss V for the English voice. A separate casting notice is for an unofficial German fandub and does not identify the original performer.",
+  "aliases": [],
+  "appearance": "The unofficial German fandub casting notice describes an AI unicorn.",
+  "speakingStatus": "English-language speaking role credited to Kiss V.",
+  "appearances": [
+    "Flower’s Journey pilot (2025)"
+  ],
+  "namingHistory": "The pilot and German fandub casting both use Sweet Shot.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=DkUEHMfQw-I",
+      "label": "Original Flower’s Journey pilot"
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCeJzMZdb5FROXjYHDxqS4WA",
+      "label": "Producer’s channel and pilot credits"
+    },
+    {
+      "url": "https://www.castingcall.club/projects/flowers-journey",
+      "label": "Unofficial German fandub casting context"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.825Z",
+  "updatedAt": "2026-12-17T00:57:59.825Z"
+}

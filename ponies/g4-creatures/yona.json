@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "yona",
+  "name": "Yona",
+  "status": "draft",
+  "profile": "### Yona\n\nYona attends the School of Friendship. When Sandbar invites her to a dance, she asks Rarity and her friends to help her fit in. At the Amity Ball she asks Sandbar to dance.",
+  "aliases": [],
+  "appearance": "A yak.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "She’s All Yak (S9E7)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165158/s09-e07-she-s-all-yak",
+      "label": "Licensed She’s All Yak"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Sf9vFc9a6OE",
+      "label": "Official Amity Ball clip"
+    },
+    {
+      "url": "https://www.deviantart.com/doodle-mark/art/Dance-797802844",
+      "label": "Fan art: Doodle-Mark"
+    },
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/Incoming-Yak-830434888",
+      "label": "Fan art: harwicks-art"
+    },
+    {
+      "url": "https://www.deviantart.com/inuhoshi-to-darkpen/art/Yak-of-My-Eye-797561066",
+      "label": "Fan art: InuHoshi-to-DarkPen"
+    },
+    {
+      "url": "https://www.deviantart.com/bobthedalek/art/Big-Yak-You-Are-Beautiful-797908223",
+      "label": "Fan art: bobthedalek"
+    },
+    {
+      "url": "https://www.deviantart.com/symbianl/art/Yona-Attempt-849329513",
+      "label": "Fan art: SymbianL"
+    },
+    {
+      "url": "https://www.deviantart.com/buttersprinkle/art/Yona-843029167",
+      "label": "Fan art: ButterSprinkle"
+    },
+    {
+      "url": "https://www.deviantart.com/shadowreindeer/art/Yona-with-socks-953166394",
+      "label": "Fan art: ShadowReindeer"
+    },
+    {
+      "url": "https://www.deviantart.com/marbola/art/Yona-the-Yak-805133690",
+      "label": "Fan art: Marbola"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.188Z",
+  "updatedAt": "2026-12-17T02:50:57.188Z"
+}

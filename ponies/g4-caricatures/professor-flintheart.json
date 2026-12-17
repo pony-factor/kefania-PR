@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "professor-flintheart",
+  "name": "Professor Flintheart",
+  "status": "draft",
+  "profile": "### Professor Flintheart\n\nProfessor Flintheart is young Snowfall Frost’s stern teacher in the Spirit of the Past’s vision. He discourages her from spending time celebrating Hearth’s Warming.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Hearth’s Warming Tail"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=8Oc3kPx5d4s",
+      "label": "Episode source: A Hearth’s Warming Tail"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.202Z",
+  "updatedAt": "2026-12-17T09:51:06.202Z"
+}

@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "thorax",
+  "name": "Thorax",
+  "status": "draft",
+  "profile": "### Thorax\n\nThorax is Pharynx’s brother. Starlight Glimmer and Trixie visit him at the changeling hive in To Change a Changeling. Earlier, Spike accidentally invites Thorax and the dragon Ember to Ponyville on the same day.",
+  "aliases": [],
+  "appearance": "A changeling.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "To Change a Changeling (S7E17)",
+    "Triple Threat (S7E15)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=uM9-UAK8Z4c",
+      "label": "Official To Change a Changeling"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/triple-threat/umc.cmc.637yabgfiq99ddok41gclpjzc",
+      "label": "Licensed Triple Threat"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.153Z",
+  "updatedAt": "2026-12-17T02:50:57.153Z"
+}

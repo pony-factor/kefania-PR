@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "grogar",
+  "name": "Grogar",
+  "status": "draft",
+  "profile": "### Grogar\n\nIn Friendship Is Magic’s ninth season, the apparent Grogar brings together Queen Chrysalis, Tirek, and Cozy Glow. The Ending of the End reveals that Discord has been impersonating Grogar. The series also refers to a legendary Grogar, but this catalog entry covers the disguise rather than the historical figure or the G1 character.",
+  "aliases": [],
+  "appearance": "Discord’s guise is a blue, horned, goat-like figure.",
+  "speakingStatus": "The disguised character speaks. That dialogue is not evidence of the legendary Grogar speaking.",
+  "appearances": [
+    "The Ending of the End, Part I (S9E24), reveal of the guise"
+  ],
+  "namingHistory": "Grogar is the identity Discord claims while disguised.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-ending-of-the-end-part-i/umc.cmc.33uphvi34f66lptbmw67s48g8",
+      "label": "Licensed season-nine finale"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Grogar",
+      "label": "Character history and disguise distinction"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.693Z",
+  "updatedAt": "2026-12-17T00:59:00.693Z"
+}

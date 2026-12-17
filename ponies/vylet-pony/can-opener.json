@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "vylet-pony",
+  "slug": "can-opener",
+  "name": "Can Opener",
+  "status": "draft",
+  "profile": "### Can Opener\n\nCan Opener is an original character created by Vylet Pony with input from AstroEden. She is central to Can Opener’s Notebook: Fish Whisperer. Vylet describes the story as following Can Opener’s interests in music and marine biology. The creator’s reference gallery credits Vylet, AstroEden and Larvaecandy.",
+  "aliases": [
+    "Canni"
+  ],
+  "appearance": "A unicorn in the creator’s reference art.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Can Opener’s Notebook: Fish Whisperer",
+    "Vylet Pony’s character reference gallery"
+  ],
+  "namingHistory": "Vylet uses Canni as a short form; Vy Scratch was an earlier prototype, not a separate canon credit for this character.",
+  "sources": [
+    {
+      "url": "https://www.vyletpony.com/can-opener",
+      "label": "Creator’s character page and credited reference art"
+    },
+    {
+      "url": "https://www.ringtonemag.com/articles/paging-through-can-openers-notebook-with-vylet-pony",
+      "label": "Direct interview with Vylet Pony"
+    },
+    {
+      "url": "https://vyletpony.bandcamp.com/album/can-openers-notebook-fish-whisperer",
+      "label": "Vylet Pony’s original album release"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.821Z",
+  "updatedAt": "2026-12-17T00:57:59.821Z"
+}

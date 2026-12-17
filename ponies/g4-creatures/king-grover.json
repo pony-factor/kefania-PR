@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "king-grover",
+  "name": "King Grover",
+  "status": "draft",
+  "profile": "### King Grover\n\nKing Grover is described as the first king of the griffons in Twilight's account of Griffonstone. His reign is associated with the Idol of Boreas.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No dialogue in Twilight's historical retelling.",
+  "appearances": [
+    "The Lost Treasure of Griffonstone"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=G2ZBRERCGDU",
+      "label": "The Lost Treasure of Griffonstone — episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64434",
+      "label": "Episode dialogue transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.910Z",
+  "updatedAt": "2026-12-17T12:52:27.910Z"
+}

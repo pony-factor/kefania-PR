@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "barley-tender",
+  "name": "Barley Tender",
+  "status": "draft",
+  "profile": "### Barley Tender\n\nBarley Tender is a Ponyville Ciderfest mascot documented in the convention’s 2014 program. In its fiction, he tends bar at Trotters in Marewaukee, listens to patrons, and gets drawn into his coworker Caramel Malt’s schemes. In the 2020 Fizzy Glitch story, Barley and Caramel look for help bringing Ciderfest online.\n\nSee the [mascot gallery](https://2025.ponyvilleciderfest.com/about/) and the [convention’s art-contest reference page](https://ponyvilleciderfest.com/2017/kids-art-contest/) for character artwork in context.",
+  "aliases": [],
+  "appearance": "The 2014 convention illustration depicts a green pony with an orange mane holding a mug.",
+  "speakingStatus": "Convention character; no TV role or voice credit verified.",
+  "appearances": [
+    "Ponyville Ciderfest 2014 program: mascot bio and illustration",
+    "Ponyville Ciderfest 2020: Introducing Fizzy Glitch!",
+    "Ponyville Ciderfest 2023 interactive-storytelling schedule"
+  ],
+  "namingHistory": "The 2014 program uses Barley Tender and identifies him as a bartender; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://2025.ponyvilleciderfest.com/about/",
+      "label": "2025 official mascot gallery"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/wp-content/uploads/2022/09/PVCF14-Con-Book.pdf#page=4",
+      "label": "2014 official profiles and art"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/2020/introducing-fizzy-glitch/",
+      "label": "2020 convention story"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/2017/kids-art-contest/",
+      "label": "2017 art-contest references"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/wp-content/uploads/2024/08/PVCF23-Con-Book-Final_Optimized.pdf#page=19",
+      "label": "2023 interactive-storytelling schedule"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.516Z",
+  "updatedAt": "2026-12-16T23:50:58.516Z"
+}

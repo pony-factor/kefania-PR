@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "harry-bear",
+  "name": "Harry Bear",
+  "status": "draft",
+  "profile": "### Harry Bear\n\nHarry is one of Fluttershy’s animal friends. In Lesson Zero, Twilight sees Fluttershy wrestling with a large bear and mistakes it for a fight. Fluttershy is actually working on a knot in his shoulder.",
+  "aliases": [
+    "Harry"
+  ],
+  "appearance": "A large brown bear.",
+  "speakingStatus": "No spoken dialogue verified in the featured episode.",
+  "appearances": [
+    "Lesson Zero (S2E3)"
+  ],
+  "namingHistory": "The bear is unnamed in Lesson Zero; Harry is the name used in later appearances.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Kcn69R1xcww",
+      "label": "Official Lesson Zero episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Harry",
+      "label": "Character and naming reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

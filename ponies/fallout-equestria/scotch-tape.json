@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "scotch-tape",
+  "name": "Scotch Tape",
+  "status": "draft",
+  "profile": "### Scotch Tape\n\nScotch Tape reads about plumbing and repair in Somber’s Project Horizons. When the group encounters the Collegiate’s machinery, she initially draws back, then asks a question with support from Virgo.",
+  "aliases": [],
+  "appearance": "An olive filly who wears goggles.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria – Project Horizons, Chapters 25 and 28"
+  ],
+  "namingHistory": "The original prose uses this name.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/25",
+      "label": "Somber’s primary prose, archived: repair reading"
+    },
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/28",
+      "label": "Somber’s primary prose, archived: Collegiate scene"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.102Z",
+  "updatedAt": "2026-12-17T02:50:57.102Z"
+}

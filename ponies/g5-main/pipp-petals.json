@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "packId": "g5-main",
+  "slug": "pipp-petals",
+  "name": "Pipp Petals",
+  "status": "draft",
+  "profile": "### Pipp Petals\n\nPipp Petals is a pegasus princess and a pop star in Zephyr Heights. Her performances and interactions with fans are part of her public life. Hasbro’s later Make Your Mark toy packaging calls her Princess Pipp Petals.",
+  "aliases": [
+    "Pipp",
+    "Princess Pipp Petals"
+  ],
+  "appearance": "A pink pegasus in Hasbro’s character art and merchandise.",
+  "speakingStatus": "Movie speaking and singing role performed by Sofia Carson.",
+  "appearances": [
+    "My Little Pony: A New Generation (2021); Make Your Mark"
+  ],
+  "namingHistory": "The cited production or published materials use Pipp Petals.",
+  "sources": [
+    {
+      "url": "https://newsroom.hasbro.com/news-releases/news-release-details/my-little-pony-new-generation-cast-revealed",
+      "label": "Hasbro’s film and cast announcement"
+    },
+    {
+      "url": "https://media.netflix.com/en/only-on-netflix/81424207",
+      "label": "Netflix’s official film page"
+    },
+    {
+      "url": "https://mlp-quiz-main.digital.hasbro.com/results/pipp",
+      "label": "Hasbro’s illustrated Pipp profile"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AbezDGdcyEY",
+      "label": "Official My Little Pony clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.293Z",
+  "updatedAt": "2026-12-17T01:50:35.293Z"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "scootaloo",
+  "name": "Scootaloo",
+  "status": "draft",
+  "profile": "### Scootaloo\n\nScootaloo tries to impress Rainbow Dash on a camping trip in Sleepless in Ponyville. When she admits she is afraid after having nightmares, Rainbow Dash offers to take her under her wing.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sleepless in Ponyville"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sleepless-in-ponyville/umc.cmc.227kq20o8z9tvioiz7i8azno",
+      "label": "Episode source: Sleepless in Ponyville"
+    },
+    {
+      "url": "https://www.deviantart.com/hollulu/art/Rainbow-Road-Double-Dash-618341072",
+      "label": "Hollulu’s Rainbow Dash and Scootaloo Mario Kart crossover"
+    },
+    {
+      "url": "https://www.deviantart.com/chrisorange56/art/Amusement-park-Scootaloo-1417288761",
+      "label": "Chrisorange56’s amusement-park Scootaloo"
+    },
+    {
+      "url": "https://www.deviantart.com/myimagiverse/art/A-New-Kind-of-Spark-1384025673",
+      "label": "MyImagiverse’s Scootaloo and Spike at a fan-universe royal wedding"
+    },
+    {
+      "url": "https://www.deviantart.com/creedyboy124/art/CMC-Adult-Scootaloo-1148135982",
+      "label": "CreedyBoy124’s adult Scootaloo reimagining; base credited in post"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.205Z",
+  "updatedAt": "2026-12-17T09:51:06.205Z"
+}

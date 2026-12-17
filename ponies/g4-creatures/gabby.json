@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "gabby",
+  "name": "Gabby",
+  "status": "draft",
+  "profile": "### Gabby\n\nGabby asks the Cutie Mark Crusaders to help her get a cutie mark in The Fault in Our Cutie Marks. She later befriends Spike, whose time with her strains his usual routine with Rarity in Dragon Dropped.",
+  "aliases": [],
+  "appearance": "A griffon.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Fault in Our Cutie Marks (S6E19)",
+    "Dragon Dropped (S9E19)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-fault-in-our-cutie-marks/umc.cmc.3y4hy9dsgw6oij6cprhmaxn7g",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Vz9b6Ky37Qk",
+      "label": "Official Dragon Dropped"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZjloUCjohL8",
+      "label": "Official character clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.180Z",
+  "updatedAt": "2026-12-17T02:50:57.180Z"
+}

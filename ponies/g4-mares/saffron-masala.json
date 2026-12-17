@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "saffron-masala",
+  "name": "Saffron Masala",
+  "status": "draft",
+  "profile": "### Saffron Masala\n\nSaffron Masala cooks at the Tasty Treat in Canterlot with her father, Coriander Cumin. They serve food that falls outside a fashionable critic’s expectations.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Spice Up Your Life"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ie/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h",
+      "label": "Episode source: Spice Up Your Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.312Z",
+  "updatedAt": "2026-12-17T10:58:38.312Z"
+}

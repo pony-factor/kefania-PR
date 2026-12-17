@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "quincy",
+  "name": "Quincy",
+  "status": "draft",
+  "profile": "### Quincy\n\nQuincy is Discord’s pet clownfish in G. M. Berrow’s Discord and the Ponyville Players Dramarama. In chapter 15, Discord recognizes the fish, calls him Q, and is delighted to see him again. This Quincy is not the sea turtle from Equestria Girls.",
+  "aliases": [
+    "Q"
+  ],
+  "appearance": "A clownfish.",
+  "speakingStatus": "No credited speech verified.",
+  "appearances": [
+    "Discord and the Ponyville Players Dramarama, chapter 15"
+  ],
+  "namingHistory": "Discord uses Quincy and Q in the book.",
+  "sources": [
+    {
+      "url": "https://books.google.com/books?id=aP6_BQAAQBAJ",
+      "label": "Licensed edition of G. M. Berrow’s book"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Relationships",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.381Z",
+  "updatedAt": "2026-12-16T23:53:51.381Z"
+}

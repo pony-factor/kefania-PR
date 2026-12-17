@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "spike",
+  "name": "Spike",
+  "status": "draft",
+  "profile": "### Spike\n\nSpike is Twilight Sparkle’s assistant. He sends and receives letters with dragon fire and accompanies Twilight to Ponyville in the series premiere.",
+  "aliases": [],
+  "appearance": "A small purple dragon with green spines.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Friendship Is Magic, Part 1 (S1E1)"
+  ],
+  "namingHistory": "The cited media documents Spike.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=YKGVFimIl7E",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.033Z",
+  "updatedAt": "2026-12-17T04:19:41.033Z"
+}

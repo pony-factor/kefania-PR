@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "boulder",
+  "name": "Boulder",
+  "status": "draft",
+  "profile": "### Boulder\n\nMaud Pie treats Boulder as her pet. She introduces the rock in Maud Pie, and Boulder’s carrying pouch becomes part of Pinkie and Maud’s gift exchange in The Gift of the Maud Pie.",
+  "aliases": [],
+  "appearance": "A small gray stone.",
+  "speakingStatus": "An inanimate stone; no speaking role.",
+  "appearances": [
+    "Maud Pie (S4E18)",
+    "The Gift of the Maud Pie (S6E3)"
+  ],
+  "namingHistory": "Maud calls the rock Boulder.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=hPGDXJWB33M",
+      "label": "Official Maud Pie episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=FvnhONrbSrA",
+      "label": "Official The Gift of the Maud Pie episode"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/Mlp-Maud-Pie-with-boulder-plush-861066325",
+      "label": "GalkaCrafts’s Maud and Boulder plush"
+    },
+    {
+      "url": "https://www.deviantart.com/malte279/art/Ytong-Maud-Pie-and-Boulder-1101733814",
+      "label": "malte279’s Maud and Boulder sculpture"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Boulder",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.377Z",
+  "updatedAt": "2026-12-16T23:53:51.377Z"
+}

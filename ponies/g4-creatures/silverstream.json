@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "silverstream",
+  "name": "Silverstream",
+  "status": "draft",
+  "profile": "### Silverstream\n\nSilverstream attends the School of Friendship. In What Lies Beneath she confronts frightening shadows with encouragement from Gallus and later asks where Yona and Sandbar are.",
+  "aliases": [],
+  "appearance": "A hippogriff.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "What Lies Beneath (S8E22); The Hearth’s Warming Club (S8E15)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XCiMHfPP5PA",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hearths-warming-club/umc.cmc.1e56698ftszhj7q7r8l4ei1uw",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/aleximusprime/art/The-Place-Where-We-Belong-799776182",
+      "label": "AleximusPrime’s original Young Six group illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/symbianl/art/Silverstream-Mlem-879675801",
+      "label": "Fan art: SymbianL"
+    },
+    {
+      "url": "https://www.deviantart.com/anorizem/art/NATG-2021-D8-Smol-Stairlover-Fishbirb-882188807",
+      "label": "Fan art: anorizem"
+    },
+    {
+      "url": "https://www.deviantart.com/darkgred/art/More-Silverstream-899930006",
+      "label": "Fan art: DarkGred"
+    },
+    {
+      "url": "https://www.deviantart.com/mysticalpha/art/Silverstream-Seapony-979414088",
+      "label": "Fan art: mysticalpha"
+    },
+    {
+      "url": "https://www.deviantart.com/nnaly/art/Silverstream-869526863",
+      "label": "Fan art: Nnaly"
+    },
+    {
+      "url": "https://www.deviantart.com/ventimon/art/Silverstream-and-Gallus-760517834",
+      "label": "Fan art: Ventimon"
+    },
+    {
+      "url": "https://www.deviantart.com/n0kkun/art/Silverstream---Vector-Ink-1-794194353",
+      "label": "Fan art: N0KKUN"
+    },
+    {
+      "url": "https://twibooru.org/1444100",
+      "label": "Fan art: momo-malt-gern (credited archive post, humanized ensemble)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.511Z",
+  "updatedAt": "2026-12-17T03:53:53.511Z"
+}

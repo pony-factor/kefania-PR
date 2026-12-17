@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "caramel-malt",
+  "name": "Caramel Malt",
+  "status": "draft",
+  "profile": "### Caramel Malt\n\nCaramel Malt is a Ponyville Ciderfest mascot documented in the convention’s 2014 program. In its fiction, she works at Trotters in Marewaukee, where she entertains customers and draws her more cautious coworker Barley Tender into her escapades. In the 2020 Fizzy Glitch story, Caramel and Barley look for help bringing Ciderfest online, and Fizzy joins them.\n\n### Fandom artwork\n\n[Caramel Malt](https://www.deviantart.com/confetticakez/art/Caramel-Malt-860262822), 2020 promotional art posted by ConfettiCakez.",
+  "aliases": [],
+  "appearance": "The 2014 program depicts a pink pony with a mug. ConfettiCakez’s 2020 promo art depicts her as a unicorn in a witch costume, a themed look.",
+  "speakingStatus": "Convention character; no TV role or voice credit verified.",
+  "appearances": [
+    "Ponyville Ciderfest 2014 program: mascot bio and illustration",
+    "Ponyville Ciderfest 2020: Introducing Fizzy Glitch!",
+    "Ponyville Ciderfest 2020 promotional artwork by ConfettiCakez"
+  ],
+  "namingHistory": "The 2014 event program uses Caramel Malt. No earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://2025.ponyvilleciderfest.com/about/",
+      "label": "2025 official mascot gallery"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/wp-content/uploads/2022/09/PVCF14-Con-Book.pdf#page=4",
+      "label": "2014 official profiles and art"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/2020/introducing-fizzy-glitch/",
+      "label": "2020 convention story"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/2017/kids-art-contest/",
+      "label": "2017 art-contest references"
+    },
+    {
+      "url": "https://www.deviantart.com/confetticakez/art/Caramel-Malt-860262822",
+      "label": "ConfettiCakez’s original Caramel Malt art"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.520Z",
+  "updatedAt": "2026-12-16T23:50:58.520Z"
+}

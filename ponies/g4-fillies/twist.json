@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "twist",
+  "name": "Twist",
+  "status": "draft",
+  "profile": "### Twist\n\nTwist is Apple Bloom’s schoolfriend and makes candy. She shows Apple Bloom her candy-cane cutie mark before Diamond Tiara’s party in Call of the Cutie.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Call of the Cutie"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk",
+      "label": "Episode source: Call of the Cutie"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.209Z",
+  "updatedAt": "2026-12-17T09:51:06.209Z"
+}

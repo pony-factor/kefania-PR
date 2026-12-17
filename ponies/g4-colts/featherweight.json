@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "featherweight",
+  "name": "Featherweight",
+  "status": "draft",
+  "profile": "### Featherweight\n\nFeatherweight works as a photographer for the school newspaper in Ponyville Confidential. His photographs accompany the Cutie Mark Crusaders’ gossip column, which becomes popular before the fillies see how much it has hurt the ponies they wrote about.",
+  "aliases": [],
+  "appearance": "A small light-brown pegasus colt.",
+  "speakingStatus": "No spoken dialogue verified for this appearance.",
+  "appearances": [
+    "Ponyville Confidential (S2E23)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198954/s02-e23-ponyville-confidential",
+      "label": "Licensed Ponyville Confidential (S2E23) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.336Z",
+  "updatedAt": "2026-12-17T05:49:45.336Z"
+}

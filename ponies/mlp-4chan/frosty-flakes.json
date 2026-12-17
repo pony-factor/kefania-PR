@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "mlp-4chan",
+  "slug": "frosty-flakes",
+  "name": "Frosty Flakes",
+  "status": "draft",
+  "profile": "### Frosty Flakes\n\nFrosty Flakes is depicted cooking in an illustration credited to Kovoranu and near a stream in art credited to Maretian. Those scenes document how fans have drawn the character, not an established occupation or biography.",
+  "aliases": [],
+  "appearance": "Depicted as a taiga pony in credited illustrations.",
+  "speakingStatus": "No credited speaking role verified.",
+  "appearances": [
+    "Kovoranu’s cooking scene; Maretian’s stream scene"
+  ],
+  "namingHistory": "The cited fan artwork or character index uses this name; origin unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/3403216",
+      "label": "Kovoranu’s credited cooking illustration"
+    },
+    {
+      "url": "https://twibooru.org/3877646?q=taiga+pony",
+      "label": "Maretian’s credited stream-side illustration"
+    },
+    {
+      "url": "https://twibooru.org/3273731",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.352Z",
+  "updatedAt": "2026-12-17T01:50:35.352Z"
+}

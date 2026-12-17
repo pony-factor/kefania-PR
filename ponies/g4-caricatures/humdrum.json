@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "humdrum",
+  "name": "Humdrum",
+  "status": "draft",
+  "profile": "### Humdrum\n\nSpike becomes Humdrum, the Power Ponies’ sidekick. He helps rescue the team from the Mane-iac.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Power Ponies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lojX9zanpsE",
+      "label": "Episode source: Power Ponies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.180Z",
+  "updatedAt": "2026-12-17T09:51:06.180Z"
+}

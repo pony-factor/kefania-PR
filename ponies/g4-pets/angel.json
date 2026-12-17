@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "angel",
+  "name": "Angel",
+  "status": "draft",
+  "profile": "### Angel\n\nAngel is Fluttershy’s pet rabbit. He normally communicates without words. In She Talks to Angel, Zecora’s potion switches their bodies and Angel speaks while in Fluttershy’s body. In Putting Your Hoof Down, he refuses the food Fluttershy first offers him.",
+  "aliases": [
+    "Angel Bunny"
+  ],
+  "appearance": "A small white rabbit.",
+  "speakingStatus": "Speaks while occupying Fluttershy’s body; his normal rabbit behavior is nonverbal.",
+  "appearances": [
+    "She Talks to Angel (S9E18)",
+    "Putting Your Hoof Down (S2E19)"
+  ],
+  "namingHistory": "Official distribution also calls him Angel Bunny.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=K5DFK51qgGY",
+      "label": "Official character scene"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165146/s09-e18-she-talks-to-angel",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=y4yVh2EXR40",
+      "label": "Official Putting Your Hoof Down episode"
+    },
+    {
+      "url": "https://www.deviantart.com/eternal-pony/art/Fluttershy-and-Angel-Bunny-573644171",
+      "label": "eternal-pony’s original Angel fan art"
+    },
+    {
+      "url": "https://www.deviantart.com/renegadecow/art/Fluttershy-and-Angel-Bunny-343460870",
+      "label": "renegadecow’s original Angel fan work"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Category:Pets",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.373Z",
+  "updatedAt": "2026-12-16T23:53:51.373Z"
+}

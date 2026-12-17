@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "dishwater-slog",
+  "name": "Dishwater Slog",
+  "status": "draft",
+  "profile": "### Dishwater Slog\n\nDishwater Slog is Rainbow Dash’s rival in a race with an unusual premise: the competitor who does worse wins. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Best of the Worst"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.primevideo.com/detail/0RJOFHR87KVGCB14077CR2T5MW",
+      "label": "The Best of the Worst — episode source"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.311Z",
+  "updatedAt": "2026-12-17T13:49:53.311Z"
+}

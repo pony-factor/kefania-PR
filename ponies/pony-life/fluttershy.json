@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "fluttershy",
+  "name": "Fluttershy",
+  "status": "draft",
+  "profile": "### Fluttershy\n\nFluttershy befriends Bubbles, then has to protect her friends when her adorable new companion reveals a darker side. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Cute-Pocalypse Meow"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/cute-pocalypse-meow/umc.cmc.4sx4vntfk47x6xafwzczt05l2",
+      "label": "Cute-Pocalypse Meow — episode source"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.303Z",
+  "updatedAt": "2026-12-17T13:49:53.303Z"
+}

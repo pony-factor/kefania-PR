@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "matinee",
+  "name": "Matinée",
+  "status": "draft",
+  "profile": "### Matinée\n\nMatinée is a Mare Fair mascot and Soirée’s twin sister. She loves cosplay and performing and helps her friend Fair Flyer put on events. In a 2025 convention letter written in her voice, Matinée recruits extra help for the fair with Morning Mimosa’s help.",
+  "aliases": [
+    "Matinee"
+  ],
+  "appearance": "A pegasus mare depicted in various cosplay outfits.",
+  "speakingStatus": "An in-character letter is documented; spoken performance unverified.",
+  "appearances": [
+    "Mare Fair 2025: A Message From Matinée",
+    "Mare Fair 2026 mascot biographies and scrapbook"
+  ],
+  "namingHistory": "Mare Fair spells the name Matinée; Matinee is the unaccented catalog spelling.",
+  "sources": [
+    {
+      "url": "https://marefair.org/mascots/",
+      "label": "Official illustrated mascot biographies"
+    },
+    {
+      "url": "https://2025.marefair.org/news/matinee-letter/",
+      "label": "Matinée’s 2025 convention letter"
+    },
+    {
+      "url": "https://marefair.org/news/fair-flyers-photo-album-sweepstakes/",
+      "label": "Mare Fair’s planned mascot photo album"
+    },
+    {
+      "url": "https://marefair.org/scrapbook/",
+      "label": "TheBatFang’s credited mascot illustrations"
+    },
+    {
+      "url": "https://www.newgrounds.com/art/view/nami955/bigger-and-better",
+      "label": "Nami955’s original group illustration"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.745Z",
+  "updatedAt": "2026-12-16T23:51:55.745Z"
+}

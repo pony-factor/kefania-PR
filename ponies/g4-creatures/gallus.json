@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "gallus",
+  "name": "Gallus",
+  "status": "draft",
+  "profile": "### Gallus\n\nGallus attends the School of Friendship. In What Lies Beneath, he encourages Silverstream to stand up to the frightening shadows beneath the school.",
+  "aliases": [],
+  "appearance": "A griffon.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "What Lies Beneath (S8E22); The Hearth’s Warming Club (S8E15)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XCiMHfPP5PA",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hearths-warming-club/umc.cmc.1e56698ftszhj7q7r8l4ei1uw",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/aleximusprime/art/The-Place-Where-We-Belong-799776182",
+      "label": "AleximusPrime’s original Young Six group illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/tsitra360/art/Gallus-Study-Break-866128748",
+      "label": "Fan art: Tsitra360"
+    },
+    {
+      "url": "https://www.deviantart.com/doodle-mark/art/Gallus-885330761",
+      "label": "Fan art: Doodle-Mark"
+    },
+    {
+      "url": "https://www.deviantart.com/renhorse/art/gallus-873459466",
+      "label": "Fan art: renhorse"
+    },
+    {
+      "url": "https://www.deviantart.com/ventimon/art/Silverstream-and-Gallus-760517834",
+      "label": "Fan art: Ventimon"
+    },
+    {
+      "url": "https://www.deviantart.com/eothnoguy-art/art/%5BMLP-speedpaint%5D-Gallus-1135166820",
+      "label": "Fan art: Eothnoguy-Art"
+    },
+    {
+      "url": "https://www.deviantart.com/little-broy-peep/art/MLP-Gallus-Plush-%28commission%29-768362448",
+      "label": "Fan art: Little-Broy-Peep (plush)"
+    },
+    {
+      "url": "https://twibooru.org/3617192",
+      "label": "Fan art: Ouranos98 (credited archive post, ensemble)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.501Z",
+  "updatedAt": "2026-12-17T03:53:53.501Z"
+}

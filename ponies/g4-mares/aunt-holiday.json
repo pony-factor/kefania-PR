@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "aunt-holiday",
+  "name": "Aunt Holiday",
+  "status": "draft",
+  "profile": "### Aunt Holiday\n\nAunt Holiday is one of Scootaloo’s aunts. In The Last Crusade, she and Lofty help Scootaloo stay in Ponyville after her parents plan to move her away.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in The Last Crusade.",
+  "appearances": [
+    "The Last Crusade"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-crusade/umc.cmc.52jwqv5auwq257njn8jz1r6oc",
+      "label": "Licensed episode: The Last Crusade"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=H2uqkufAzsc",
+      "label": "Episode footage: The Last Crusade"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.852Z",
+  "updatedAt": "2026-12-17T06:56:06.852Z"
+}

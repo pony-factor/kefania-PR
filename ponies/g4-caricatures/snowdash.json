@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "snowdash",
+  "name": "Snowdash",
+  "status": "draft",
+  "profile": "### Snowdash\n\nRainbow Dash portrays Snowdash in the story told in A Hearth’s Warming Tail. Snowfall Frost dismisses her invitation to celebrate Hearth’s Warming.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Hearth’s Warming Tail"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=8Oc3kPx5d4s",
+      "label": "Episode source: A Hearth’s Warming Tail"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.200Z",
+  "updatedAt": "2026-12-17T09:51:06.200Z"
+}

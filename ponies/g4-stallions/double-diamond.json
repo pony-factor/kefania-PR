@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "double-diamond",
+  "name": "Double Diamond",
+  "status": "draft",
+  "profile": "### Double Diamond\n\nDouble Diamond is a resident of Starlight Glimmer’s village. In The Cutie Map, Part 2, he retrieves his lost talent and uses his skis to pursue Starlight.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Cutie Map, Part 2"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-2/umc.cmc.5xdhby5x9bao11qybfdlchotu",
+      "label": "Episode source: The Cutie Map, Part 2"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.213Z",
+  "updatedAt": "2026-12-17T09:51:06.213Z"
+}

@@ -4,7 +4,57 @@ import { loadAppEnvironment } from './app-credentials.js';
 import { githubUserRequest } from './user-auth.js';
 
 // gh uses its existing login; credentials never enter tool arguments or logs.
-export function githubCliRequest(endpoint, { method = 'GET', body } = {}) {
+export function retryablePublicationError(error) {
+  if (error?.status) return error.status === 408 || (error.status >= 500 && error.status <= 599);
+  return error?.retryable === true;
+}
+
+// Report bounded, classified diagnostics, never arbitrary stderr or response
+// bodies: GitHub and gh may echo private repository data or credentials.
+function cliFailure(message, { status, exitCode, retryable = false } = {}) {
+  const failure = new Error(message + (exitCode == null ? '' : ' (gh exit ' + exitCode + ')'));
+  failure.status = status;
+  failure.exitCode = exitCode;
+  failure.retryable = retryable;
+  return failure;
+}
+
+async function tokenRequest(endpoint, { method, body }, token) {
+  let response;
+  try {
+    response = await fetch('https://api.github.com/' + endpoint, {
+      method, redirect: 'error', signal: AbortSignal.timeout(60000),
+      headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json',
+        'User-Agent': 'kefania', 'X-GitHub-Api-Version': '2026-03-10',
+        ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) },
+      ...(body === undefined ? {} : { body: JSON.stringify(body) })
+    });
+  } catch {
+    throw cliFailure('GitHub REST fallback failed or timed out.', { retryable: true });
+  }
+  if (!response.ok) throw cliFailure('GitHub REST fallback failed (HTTP ' + response.status + ').',
+    { status: response.status });
+  try { return await response.json(); }
+  catch { throw cliFailure('GitHub REST fallback returned invalid JSON.', { retryable: true }); }
+}
+
+export async function githubCliRequest(endpoint, { method = 'GET', body, retry = false } = {}) {
+  // Use exactly the token gh would select for github.com. Never switch
+  // accounts or use a different credential to replay an ambiguous write.
+  const token = process.env.GH_TOKEN || process.env.GITHUB_TOKEN;
+  if (retry && token) return tokenRequest(endpoint, { method, body }, token);
+  try { return await runGithubCli(endpoint, { method, body }); }
+  catch (error) {
+    if (method !== 'GET' || !token || !retryablePublicationError(error)) throw error;
+    try { return await tokenRequest(endpoint, { method, body }, token); }
+    catch (fallback) {
+      fallback.message = error.message + ' ' + fallback.message;
+      throw fallback;
+    }
+  }
+}
+
+function runGithubCli(endpoint, { method, body }) {
   return new Promise((resolve, reject) => {
     const args = ['api', '--hostname', 'github.com', '--method', method, endpoint];
     if (body !== undefined) args.push('--input', '-');
@@ -20,7 +70,7 @@ export function githubCliRequest(endpoint, { method = 'GET', body } = {}) {
     };
     const timer = setTimeout(() => {
       child.kill();
-      finish(new Error('GitHub request timed out. Check whether the PR exists before retrying a write.'));
+      finish(cliFailure('GitHub CLI request timed out.', { retryable: true }));
     }, 60000);
     child.stdout.on('data', chunk => {
       size += chunk.length;
@@ -29,17 +79,25 @@ export function githubCliRequest(endpoint, { method = 'GET', body } = {}) {
         finish(new Error('GitHub response exceeded the size limit. Narrow the branch changes.'));
       } else output += chunk;
     });
-    child.stderr.on('data', chunk => { error += chunk; });
-    child.on('error', () => finish(new Error('GitHub CLI is unavailable. Install gh and sign in before starting Kefania.')));
+    child.stderr.on('data', chunk => { error = (error + chunk).slice(-16384); });
+    child.on('error', () => finish(cliFailure('GitHub CLI is unavailable.', { retryable: true })));
     child.on('close', code => {
       if (code !== 0) {
         const status = error.match(/HTTP (\d{3})/)?.[1];
-        const failure = new Error(`GitHub request failed${status ? ` (HTTP ${status})` : ''}. Check repository access and gh authentication.`);
-        failure.status = Number(status) || undefined;
-        return finish(failure);
+        const http = Number(status) || undefined;
+        const rateLimited = /rate limit|secondary rate|abuse detection/i.test(error);
+        const auth = /not logged in|authentication required|bad credentials|gh auth login|permission denied/i.test(error);
+        const reason = rateLimited || http === 429 ? 'rate limit'
+          : auth || http === 401 || http === 403 ? 'authentication or access'
+          : http === 404 ? 'repository or resource unavailable'
+          : http === 422 ? 'validation rejected'
+          : http && http >= 500 ? 'server failure' : 'CLI failure';
+        return finish(cliFailure('GitHub request failed' + (http ? ' (HTTP ' + http + ')' : '')
+          + ': ' + reason + '.', { status: http, exitCode: code,
+          retryable: !http && !rateLimited && !auth }));
       }
       try { finish(null, JSON.parse(output)); }
-      catch { finish(new Error('GitHub returned an invalid response.')); }
+      catch { finish(cliFailure('GitHub CLI returned an invalid response.', { retryable: true })); }
     });
     child.stdin.on('error', () => {});
     child.stdin.end(body === undefined ? undefined : JSON.stringify(body));
@@ -72,7 +130,7 @@ export function createAppRequest({ env = process.env, fetchImpl = fetch, now = D
           ...(body === undefined ? {} : { 'Content-Type': 'application/json' }) },
         ...(body === undefined ? {} : { body: JSON.stringify(body) }), signal: AbortSignal.timeout(60000),
       });
-    } catch { throw new Error('GitHub App request failed or timed out. Check whether the write succeeded before retrying.'); }
+    } catch { throw cliFailure('GitHub App request failed or timed out.', { retryable: true }); }
     if (!response.ok) {
       const operation = appOperation(endpoint);
       const rejectedToken = response.status === 422 && operation === 'issuing an installation token';
@@ -90,7 +148,7 @@ export function createAppRequest({ env = process.env, fetchImpl = fetch, now = D
       throw error;
     }
     try { return await response.json(); }
-    catch { throw new Error('GitHub App returned an invalid response.'); }
+    catch { throw cliFailure('GitHub App returned an invalid response.', { retryable: true }); }
   };
   const jwt = () => {
     if (!env.KEFANIA_GITHUB_APP_ID || !env.KEFANIA_GITHUB_PRIVATE_KEY) {

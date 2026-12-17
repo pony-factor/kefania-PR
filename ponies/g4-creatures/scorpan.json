@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "scorpan",
+  "name": "Scorpan",
+  "status": "draft",
+  "profile": "### Scorpan\n\nScorpan is Tirek’s brother in Friendship Is Magic. In a story told by the princesses, both travel to Equestria to steal magic. Scorpan befriends ponies, abandons the plan, and warns the princesses when Tirek refuses to stop. The episode depicts him in a storybook flashback.",
+  "aliases": [],
+  "appearance": "A gargoyle-like figure in the episode’s storybook flashback.",
+  "speakingStatus": "No G4 TV dialogue verified; the princesses narrate his flashback.",
+  "appearances": [
+    "Twilight’s Kingdom – Part 1 (S4E25), storybook flashback"
+  ],
+  "namingHistory": "The cited work identifies the character as Scorpan.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3",
+      "label": "Licensed Twilight’s Kingdom episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Twilight%27s_Kingdom_-_Part_1",
+      "label": "Episode transcript reference"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Scorpan",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:54:35.763Z",
+  "updatedAt": "2026-12-16T23:54:35.763Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "crackle-pop",
+  "name": "Crackle Pop",
+  "status": "draft",
+  "profile": "### Crackle Pop\n\nCrackle Pop is the catalog name for a pale lavender pegasus colt seen racing in the Applewood Derby with Derpy as his assistant.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No dialogue verified in the race.",
+  "appearances": [
+    "The Cart Before the Ponies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/show/my-little-pony-friendship-is-magic/umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Cart Before the Ponies — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/The_Cart_Before_the_Ponies",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.345Z",
+  "updatedAt": "2026-12-17T13:49:53.345Z"
+}

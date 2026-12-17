@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "pinkie-pie",
+  "name": "Pinkie Pie",
+  "status": "draft",
+  "profile": "### Pinkie Pie\n\nPinkie Pie grows up on a rock farm. In The Cutie Mark Chronicles, a rainbow inspires her to throw her first party for her family.\n\n### Backstory and growth\n\nPinkie grows up working on her family’s rock farm. The rainbow from Rainbow Dash’s first sonic rainboom fills her with a joy she isn’t used to, and she throws her first party for her family. That is how she earns her cutie mark. [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3)\n\nPinkie’s life in Ponyville is very different from the rock farm, but she still shares its traditions with her parents, Igneous Rock and Cloudy Quartz, and her sisters, Maud, Limestone and Marble. [Hearthbreakers](https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05)\n\nPinkie wants her friends to love Maud as much as she does. Maud’s quiet manner throws the group at first, but when she rushes to help Pinkie, the friends see how close the sisters are. [Maud Pie](https://tv.apple.com/us/episode/maud-pie/umc.cmc.1itavqkfqo5fypos15n9mp0ao)\n\nCheese Sandwich shakes Pinkie’s confidence as a party planner. She calls off their rivalry when it stops being fun for Rainbow Dash, then learns that a party Pinkie threw years earlier inspired Cheese to become a party planner himself. [Pinkie Pride](https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431)\n",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Cutie Mark Chronicles",
+    "Hearthbreakers",
+    "Maud Pie",
+    "Pinkie Pride"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=JHUzbrxbzv4",
+      "label": "Episode footage: The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://www.deviantart.com/doodlethespacecat/art/Pinkie-Pie-Fanart-%28My-Style%29-1348980660",
+      "label": "DoodleTheSpaceCat’s Pinkie Pie fan art"
+    },
+    {
+      "url": "https://www.deviantart.com/onicemoon/art/Unpublished-drawings-from-sketchbook-4%2C-Some-old-Pinkie-doodles.-MLP-fanart.-1391653322",
+      "label": "OniceMoon’s Pinkie Pie sketchbook"
+    },
+    {
+      "url": "https://www.deviantart.com/julius-b/art/Pinkie-Pie-1322742928",
+      "label": "Julius-B’s Pinkie Pie illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/chanel887/art/MLP-fan-art-pinkie-pie-1296179668",
+      "label": "Chanel887’s Pinkie Pie fan art"
+    },
+    {
+      "url": "https://www.deviantart.com/zerowinger-mlp/art/Pinkie-Portrait-1417502054",
+      "label": "Zerowinger-MLP’s Pinkie Pie portrait"
+    },
+    {
+      "url": "https://www.deviantart.com/digital-cybunny-love/art/Pinkie-Pie-Ponytail-1173643198",
+      "label": "Digital-Cybunny-Love’s Pinkie Pie with a ponytail"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Hearthbreakers"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/maud-pie/umc.cmc.1itavqkfqo5fypos15n9mp0ao",
+      "label": "Maud Pie"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431",
+      "label": "Pinkie Pride"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.772Z",
+  "updatedAt": "2026-12-17T13:05:59.490Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "echo",
+  "name": "Echo",
+  "status": "draft",
+  "profile": "### Echo\n\nEcho is a bat who appears among the Wild Siders in Salad Bowl Junction when they meet the Mane Six. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Back to the Present"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/planet-of-the-apps--back-to-the-present/umc.cmc.4jb14icu6o6yz5mhcaopbv15d",
+      "label": "Back to the Present — episode source"
+    },
+    {
+      "url": "https://ponylife.fandom.com/wiki/Back_to_the_Present",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.318Z",
+  "updatedAt": "2026-12-17T13:49:53.318Z"
+}

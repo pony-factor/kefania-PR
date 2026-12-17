@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "breezette",
+  "name": "Breezette",
+  "status": "draft",
+  "profile": "### Breezette\n\nBreezette is a Breezie with a mushroom-shaped hat in It Ain’t Easy Being Breezies. The name appears in licensed merchandise rather than spoken identification in the episode.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "It Ain’t Easy Being Breezies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/it-aint-easy-being-breezies/umc.cmc.1wotksjmk2t4i5id8oqbd7xt2",
+      "label": "Episode listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters",
+      "label": "Appearance and voice reference"
+    },
+    {
+      "url": "https://mlp-gameloft.fandom.com/wiki/Characters/A_-_C",
+      "label": "Licensed game cast index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.922Z",
+  "updatedAt": "2026-12-17T12:52:27.922Z"
+}

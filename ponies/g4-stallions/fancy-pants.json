@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fancy-pants",
+  "name": "Fancy Pants",
+  "status": "draft",
+  "profile": "### Fancy Pants\n\nFancy Pants is a well-connected Canterlot pony. In Sweet and Elite, he invites Rarity to the Wonderbolts Derby and later praises the dress she made for Twilight Sparkle.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sweet and Elite"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-elite/umc.cmc.31hu3eghp95ap9zjfrwq5qa77",
+      "label": "Episode source: Sweet and Elite"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.305Z",
+  "updatedAt": "2026-12-17T10:58:38.305Z"
+}

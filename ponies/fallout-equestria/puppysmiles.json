@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "puppysmiles",
+  "name": "Puppysmiles",
+  "status": "draft",
+  "profile": "### Puppysmiles\n\nPuppysmiles is the young protagonist of mimezinga’s Pink Eyes. She searches for her mother in a devastated Equestria. In the first chapter, in Canterlot’s suburbs, she turns the suit’s warnings into a song.",
+  "aliases": [],
+  "appearance": "A young pony depicted in a suit that issues audible warnings.",
+  "speakingStatus": "Speaks and sings in the original prose.",
+  "appearances": [
+    "Fallout: Equestria – Pink Eyes, Chapter 1"
+  ],
+  "namingHistory": "The original prose uses Puppysmiles.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/931/fallout-equestria-pink-eyes",
+      "label": "Author’s story page"
+    },
+    {
+      "url": "https://fimfetch.net/story/931/fallout-equestria-pink-eyes/1",
+      "label": "Primary opening chapter, archived"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.130Z",
+  "updatedAt": "2026-12-17T02:50:57.130Z"
+}

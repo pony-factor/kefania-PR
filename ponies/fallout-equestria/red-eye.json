@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "red-eye",
+  "name": "Red Eye",
+  "status": "draft",
+  "profile": "### Red Eye\n\nRed Eye leads the Fillydelphia operation in Kkat’s Fallout: Equestria. Its work relies on forced labor. He speaks directly with Littlepip when she comes to Fillydelphia and tries to present his ambitions on his own terms.",
+  "aliases": [],
+  "appearance": "A pony with cybernetic augmentation, including an eye that emits red light.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria, Chapters 25 and 26"
+  ],
+  "namingHistory": "The original prose uses this name.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/27",
+      "label": "Chapter Twenty-Five"
+    },
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/28",
+      "label": "Chapter Twenty-Six: Xenith"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.076Z",
+  "updatedAt": "2026-12-17T02:50:57.076Z"
+}

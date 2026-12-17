@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "dragon-lord-torch",
+  "name": "Dragon Lord Torch",
+  "status": "draft",
+  "profile": "### Dragon Lord Torch\n\nTorch is Ember’s father. He oversees the contest to choose his successor and initially refuses to let Ember compete.",
+  "aliases": [
+    "Torch"
+  ],
+  "appearance": "An enormous winged dragon with horns.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Gauntlet of Fire (S6E5)"
+  ],
+  "namingHistory": "The cited media documents Dragon Lord Torch.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=7e7946t0qic",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.042Z",
+  "updatedAt": "2026-12-17T04:19:41.042Z"
+}

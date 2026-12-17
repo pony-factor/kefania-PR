@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "lil-cheese",
+  "name": "Lil Cheese",
+  "status": "draft",
+  "profile": "### Lil Cheese\n\nLil Cheese appears with Pinkie Pie and Cheese Sandwich in the future shown in the series finale. The name comes from ancillary material rather than dialogue in that scene.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No dialogue identified in that scene.",
+  "appearances": [
+    "The Last Problem"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=3Y8YRe9VknM",
+      "label": "The Last Problem — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Cheese_Sandwich",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.346Z",
+  "updatedAt": "2026-12-17T13:49:53.346Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "gilda",
+  "name": "Gilda",
+  "status": "draft",
+  "profile": "### Gilda\n\nGilda is an old friend of Rainbow Dash. When she visits Ponyville in Griffon the Brush-Off, Rainbow spends time with her and Pinkie Pie feels left out.",
+  "aliases": [],
+  "appearance": "A griffon.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Griffon the Brush-Off (S1E5)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://iview.abc.net.au/show/my-little-pony-friendship-is-magic/series/1/video/ZW4149A005S00",
+      "label": "Licensed ABC episode"
+    },
+    {
+      "url": "https://www.hasbro.com/common/assets/Image/Printables/dad2af6e1c4311ddbd0b0800200c9a66/510E69D35056900B10564AF14F1BC9FE/510F2AC45056900B10F870E80CDAC524.pdf#page=1",
+      "label": "Hasbro’s viewing guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.173Z",
+  "updatedAt": "2026-12-17T02:50:57.173Z"
+}

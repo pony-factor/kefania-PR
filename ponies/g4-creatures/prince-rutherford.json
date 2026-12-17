@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "prince-rutherford",
+  "name": "Prince Rutherford",
+  "status": "draft",
+  "profile": "### Prince Rutherford\n\nPrince Rutherford leads the visiting delegation from Yakyakistan. Pinkie Pie wins the yaks over by welcoming them to Ponyville instead of trying to recreate their home.",
+  "aliases": [
+    "Rutherford"
+  ],
+  "appearance": "A shaggy brown yak with broad horns and a long fringe.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Party Pooped (S5E11)"
+  ],
+  "namingHistory": "The cited media documents Prince Rutherford.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=2TQZx4VFWPo",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.046Z",
+  "updatedAt": "2026-12-17T04:19:41.046Z"
+}

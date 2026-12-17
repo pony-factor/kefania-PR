@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "morning-mimosa",
+  "name": "Morning Mimosa",
+  "status": "draft",
+  "profile": "### Morning Mimosa\n\nMorning Mimosa is a Florida earth pony who helps host Mare Fair. She can seem reserved at first, but the convention describes her as ready for an adventure. She helps circulate recruiting flyers in Matinée’s 2025 letter; a 2026 announcement also lists her among the characters in a planned mascot photo album.",
+  "aliases": [],
+  "appearance": "An earth pony mare. The convention’s illustrated scrapbook depicts her with and without glasses.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Mare Fair 2025: A Message From Matinée",
+    "Mare Fair 2026 mascot biographies and scrapbook"
+  ],
+  "namingHistory": "The convention uses Morning Mimosa; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://marefair.org/mascots/",
+      "label": "Official illustrated mascot biographies"
+    },
+    {
+      "url": "https://2025.marefair.org/news/matinee-letter/",
+      "label": "Matinée’s 2025 convention letter"
+    },
+    {
+      "url": "https://marefair.org/news/fair-flyers-photo-album-sweepstakes/",
+      "label": "Mare Fair’s planned mascot photo album"
+    },
+    {
+      "url": "https://marefair.org/scrapbook/",
+      "label": "TheBatFang’s credited mascot illustrations"
+    },
+    {
+      "url": "https://www.newgrounds.com/art/view/nami955/bigger-and-better",
+      "label": "Nami955’s original group illustration"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.746Z",
+  "updatedAt": "2026-12-16T23:51:55.746Z"
+}

@@ -2,16 +2,29 @@
   "version": 2,
   "packId": "g4-mares",
   "slug": "daring-do",
-  "name": "daring-do",
+  "name": "Daring Do",
   "status": "draft",
-  "profile": "# Daring Do (A.K. Yearling)\n\nEquestria's answer to Indiana Jones! Daring Do is a courageous, fiercely independent Pegasus adventurer who publishes novels about her own expeditions under the identity **A.K. Yearling**. Initially introduced as Rainbow Dash's favorite fictional heroine, she turns out to be a real pony whose adventures inspire her books. She gradually learns to accept help and reconsider the consequences of her treasure hunting.\n\n- **Appearance:** Golden-yellow coat, grayscale striped mane and tail, magenta eyes, and a compass-rose cutie mark. She typically wears an olive-green explorer's shirt and a pith helmet. As Yearling, she disguises herself with glasses, a purple cloak, and a hat.\n- **Naming:** Daring Do is her official television name, playing on the expression *derring-do*. A.K. Yearling is her canonical author identity and a reference to J.K. Rowling. Hasbro also marketed her under the name [Daring Do Dazzle](https://toywiz.com/my-little-pony-friendship-is-magic-daring-do-dazzle-exclusive-figure/), which is a merchandise name rather than an established television surname.\n- **Speaking status:** A recurring speaking character voiced in English by Chiara Zanni, as confirmed by the [episode cast credits](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/7/episode/18).\n- **Continuity:** Canonical to G4's *Friendship Is Magic*. Her first appearance is within Rainbow Dash's imagination in Season 2, followed by her physical debut in Season 4.\n- **Additional appearances:** Returns in [Stranger Than Fan Fiction](https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl), S6E13, when a fan convention becomes a genuine adventure involving Rainbow Dash and Quibble Pants. She also stars in the officially licensed *Daring Do Adventure Collection*, written by G.M. Berrow and originally published in 2014, including [The Marked Thief of Marapore](https://books.google.com/books?id=RI2ADwAAQBAJ), *The Eternal Flower*, and *The Forbidden City of Clouds*.\n\n## Artwork\n\n[![PixelKitties — A Daring Discovery, a Stargate crossover](https://derpicdn.net/img/2019/3/25/1994630/full.png)](https://www.deviantart.com/pixelkitties/art/A-Daring-Discovery-791077323)\n\n[![Kenisu-of-Dragons — Yearling contemplating her manuscript](https://derpicdn.net/img/2019/8/16/2119273/medium.jpg)](https://derpibooru.org/images/2119273)\n\n[![Empyu — Daring Do recreating the Staff of Ra scene from Indiana Jones](https://derpicdn.net/img/view/2018/1/14/1631738.png)](https://derpibooru.org/images/1631738)\n\n[![ChainChomp2 — Swinging Daring Do, a fan-made vector based on her television debut](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b022aad5-dbd8-42f9-b1d1-33de6b507897/d63t2rx-5051bdad-9527-4527-b68f-2efac5e28047.png/v1/fill/w_813%2Ch_983/swinging_daring_do_by_chainchomp2_d63t2rx-pre.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTA4OCIsInBhdGgiOiJcL2ZcL2IwMjJhYWQ1LWRiZDgtNDJmOS1iMWQxLTMzZGU2YjUwNzg5N1wvZDYzdDJyeC01MDUxYmRhZC05NTI3LTQ1MjctYjY4Zi0yZWZhYzVlMjgwNDcucG5nIiwid2lkdGgiOiI8PTkwMCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.ljJdSukmHVfwy229GpDDNoOaeug07VkdxJpYwtQQKEs)](https://www.deviantart.com/chainchomp2/art/Swinging-Daring-Do-369192525)\n\n## Important moments\n\n- **The adventure that makes Rainbow Dash a reader — [Read It and Weep](https://www.youtube.com/watch?v=pZi9UPfCL1U), S2E16.** Daring Do's determination to recover the Sapphire Statue despite an injured wing captivates Rainbow Dash and helps her overcome her prejudice against reading. Full-episode timestamp unavailable.\n- **The heroine is real — [Daring Don't](https://mlp.fandom.com/wiki/Daring_Don%27t), S4E4.** Yearling's secret identity is exposed, and Daring eventually accepts Rainbow Dash's assistance in thwarting Ahuizotl, overcoming her insistence on working alone. Timestamp unavailable.\n- **Rediscovering hope — [Daring Done?](https://mlp.fandom.com/wiki/Daring_Done%3F), S7E18.** After nearly abandoning her career over the damage her adventures have caused, Daring rescues Rainbow Dash with Pinkie's help, clears her reputation, and helps restore Somnambula's village. Timestamp unavailable.\n- **Questioning her own heroism — [Daring Doubt](https://mlp.fandom.com/wiki/Daring_Doubt), S9E21.** Daring discovers that Ahuizotl has been protecting ancient artifacts and ultimately reconciles with her longtime adversaries, challenging the simplistic distinction between heroes and villains in her earlier adventures. Timestamp unavailable.\n\n*Verification notes:* The artwork depicts four distinct compositions: archaeological exploration, writing, puzzle-solving, and vine-swinging. The two Derpibooru illustrations were visually verified through indexed image results and attributed using their artist metadata, although direct retrieval of their post pages was unavailable. Exact episode playback timestamps could not be independently confirmed.",
-  "aliases": [],
-  "appearance": "",
-  "speakingStatus": "",
-  "appearances": [],
-  "namingHistory": "",
-  "sources": [],
+  "profile": "### Daring Do\n\nDaring Do is the adventurer in the books Rainbow Dash reads. In Daring Don’t, Rainbow tries to help their author and discovers that the adventures are real. A. K. Yearling is Daring Do’s pen name.",
+  "aliases": [
+    "A. K. Yearling"
+  ],
+  "appearance": "A tan pegasus with a grayscale mane and an adventurer’s hat.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Daring Don’t; Daring Doubt"
+  ],
+  "namingHistory": "Documented names: Daring Do; A. K. Yearling.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-dont/umc.cmc.ebh4f6bpj9s84awp5p8ehkbt",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/daring-doubt/umc.cmc.68srvi3mqfdensiu6p79i4h8p",
+      "label": "Licensed episode listing"
+    }
+  ],
   "artwork": [],
-  "createdAt": "2026-12-14T16:21:46.148Z",
-  "updatedAt": "2026-12-14T16:21:46.148Z"
+  "createdAt": "2026-12-17T03:53:53.550Z",
+  "updatedAt": "2026-12-17T03:53:53.550Z"
 }

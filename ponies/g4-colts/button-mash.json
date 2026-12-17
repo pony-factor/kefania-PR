@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "button-mash",
+  "name": "Button Mash",
+  "status": "draft",
+  "profile": "### Button Mash\n\nButton Mash is the fan name for the young colt seen at a game during The Perfect Stallion in Hearts and Hooves Day. Sweetie Belle rejects him as too young to be Cheerilee’s date. JanAnimations turned the unnamed cameo into the protagonist of the unofficial Button’s Adventures, which premiered at GalaCon in 2013.",
+  "aliases": [
+    "Game-Playin' Schoolpony"
+  ],
+  "appearance": "Earth pony colt with warm brown coloring and an orange two-tone mane; fan animations depict him in a propeller beanie.",
+  "speakingStatus": "No spoken dialogue in the television cameo. Blake “ShadyVox” Swift voices him in the fan animation.",
+  "appearances": [
+    "Hearts and Hooves Day (S2E17); Button’s Adventures (2013 fan animation); Game Over (2018 fan music video)"
+  ],
+  "namingHistory": "The television cameo is unnamed. Button Mash comes from the fan animation; Game-Playin’ Schoolpony is a later game label.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=mJ98IZ4nJhE",
+      "label": "Official The Perfect Stallion scene"
+    },
+    {
+      "url": "https://www.patreon.com/JanAnimations/posts/tribute-to-our-20541523",
+      "label": "Creator’s retrospective and performance credits"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=eV2LjonGVIE",
+      "label": "JanAnimations’s original Game Over music video"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Button_Mash",
+      "label": "Fandom documentation of the licensed mobile-game names"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.686Z",
+  "updatedAt": "2026-12-17T00:59:00.686Z"
+}

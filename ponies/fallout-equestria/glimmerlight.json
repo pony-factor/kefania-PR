@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "glimmerlight",
+  "name": "Glimmerlight",
+  "status": "draft",
+  "profile": "### Glimmerlight\n\nGlimmerlight introduces herself to Murky when she is exhausted and shivering. Murky comes to regard her as a sister. In the epilogue, she says she believed he would find them and has built him a home.",
+  "aliases": [
+    "Glimmer"
+  ],
+  "appearance": "A unicorn.",
+  "speakingStatus": "Speaking role in the original prose.",
+  "appearances": [
+    "Murky Number Seven: Chapter 4: The Sinner; epilogue"
+  ],
+  "namingHistory": "The name is used in FuzzyVeeVee’s story.",
+  "sources": [
+    {
+      "url": "https://books.djazz.se/murky-number-seven/",
+      "label": "Publisher’s author-approved edition: Chapter 4: The Sinner; epilogue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.563Z",
+  "updatedAt": "2026-12-17T03:53:53.563Z"
+}

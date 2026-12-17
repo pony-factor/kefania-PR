@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunset-shimmer",
+  "name": "Sunset Shimmer",
+  "status": "draft",
+  "profile": "### Sunset Shimmer\n\nSunset Shimmer is a former Equestrian unicorn who takes Twilight Sparkle’s crown through a mirror to Canterlot High. In Rainbow Rocks, she helps the Rainbooms oppose the Dazzlings.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls",
+    "Rainbow Rocks"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-equestria-girls/umc.cmc.r98jp7fbd85omxl1w5jw528a",
+      "label": "Publisher or licensed listing: Equestria Girls"
+    },
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-equestria-girls---rainbow-rocks-animated/umc.cmc.23ejrpm8e5bzd5wbdhqabw3xp",
+      "label": "Publisher or licensed listing: Rainbow Rocks"
+    },
+    {
+      "url": "https://www.deviantart.com/jack-pie/art/Sunset-Shimmer-1330840766",
+      "label": "Jack-Pie’s Sunset Shimmer fan art"
+    },
+    {
+      "url": "https://www.deviantart.com/kakrosuv/art/Sunset-Shimmer-1401218594",
+      "label": "KakRosUV’s Sunset Shimmer illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/octosquish7260/art/Sunset-Shimmer-with-New-Shoes-1085599509",
+      "label": "OctoSquish7260’s Sunset Shimmer with new shoes"
+    },
+    {
+      "url": "https://www.deviantart.com/kakrosuv/art/Sunset-Shimmer-And-Pinkie-Pie-1414265174",
+      "label": "KakRosUV’s Sunset Shimmer and Pinkie Pie"
+    },
+    {
+      "url": "https://www.deviantart.com/furkindom2090/art/Sunset-Shimmer-at-sunset-on-the-beach-2-1411484273",
+      "label": "FurKindom2090’s Sunset Shimmer at the beach"
+    },
+    {
+      "url": "https://www.deviantart.com/alandssparkle/art/Her-past-is-not-today-1180351588",
+      "label": "AlanDSSparkle’s Sunset Shimmer illustration, Her past is not today"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T07:51:32.263Z",
+  "updatedAt": "2026-12-17T07:51:32.263Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "snips",
+  "name": "Snips",
+  "status": "draft",
+  "profile": "### Snips\n\nIn Boast Busters, Snips and Snails take Trixie’s boast about defeating an Ursa Major literally. They bring an Ursa into Ponyville expecting to see her defeat it; Twilight must calm the creature and return it to its cave.",
+  "aliases": [],
+  "appearance": "A short light-blue unicorn colt with an orange mane.",
+  "speakingStatus": "Speaks in Boast Busters.",
+  "appearances": [
+    "Boast Busters (S1E6)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=4r2yKpeYXi0",
+      "label": "Licensed Boast Busters (S1E6) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.279Z",
+  "updatedAt": "2026-12-17T05:49:45.279Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "hoof-work",
+  "name": "Hoof Work",
+  "status": "draft",
+  "profile": "### Hoof Work\n\nHoof Work works in construction in Whinny City Pony Con’s setting. The 2016 convention guide portrays him as mellow and soft-spoken, with a love of local music that he shares with his younger brother Mustard Mark. He meets his best friend Deedee while working outside her office. The convention also named a programming room after him.",
+  "aliases": [],
+  "appearance": "The 2016 guide depicts a tan-brown pony with a blond mane, green eyes, and orange construction gear.",
+  "speakingStatus": "Described as soft-spoken in his biography; no credited voice performance verified.",
+  "appearances": [
+    "Whinny City Pony Con 2016 convention book",
+    "Whinny City Pony Con 2024: Hoof Work Room"
+  ],
+  "namingHistory": "The 2016 convention guide uses Hoof Work and informally shortens it to Hoof.",
+  "sources": [
+    {
+      "url": "https://whinnycity.com/wp-content/uploads/2023/02/WCPC16-Con-Book-Optimized.pdf#page=26",
+      "label": "Official character profile and illustrations"
+    },
+    {
+      "url": "https://whinnycity.com/wp-content/uploads/2025/12/WCPC24-Conbook-Optimized.pdf#page=18",
+      "label": "Official program naming the Hoof Work Room"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/725417/whinny-city-pony-con-ill-be-there",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.743Z",
+  "updatedAt": "2026-12-16T23:51:55.743Z"
+}

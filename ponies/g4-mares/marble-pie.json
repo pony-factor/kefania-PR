@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "marble-pie",
+  "name": "Marble Pie",
+  "status": "draft",
+  "profile": "### Marble Pie\n\nMarble Pie is Pinkie Pie’s soft-spoken sister and lives on the Pie family’s rock farm. Her replies in Hearthbreakers are mostly quiet murmurs.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Quiet vocal replies in Hearthbreakers.",
+  "appearances": [
+    "Hearthbreakers"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Licensed episode: Hearthbreakers"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IFwD0drRJys",
+      "label": "Episode footage: Hearthbreakers"
+    },
+    {
+      "url": "https://www.deviantart.com/shikogo/art/Marble-Pie-1036664037",
+      "label": "Shikogo’s Marble Pie drawing"
+    },
+    {
+      "url": "https://www.deviantart.com/fastcoolswag/art/Baby-Marble-Pie-1176604062",
+      "label": "Fastcoolswag’s baby Marble Pie illustration, base by Rainbowartdash"
+    },
+    {
+      "url": "https://twibooru.org/784140",
+      "label": "Warskunk’s Marble Pie illustration, archived at Twibooru"
+    },
+    {
+      "url": "https://twibooru.org/3119800",
+      "label": "CraftyVampire7’s Pie sisters busts, archived at Twibooru"
+    },
+    {
+      "url": "https://www.twibooru.org/3692998",
+      "label": "Ewoudcponies’ Marble Pie in a Starfleet uniform, archived at Twibooru"
+    },
+    {
+      "url": "https://twibooru.org/1222",
+      "label": "Saturnspace’s Marble Pie Star Wars crossover, archived at Twibooru"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.770Z",
+  "updatedAt": "2026-12-17T08:51:40.770Z"
+}

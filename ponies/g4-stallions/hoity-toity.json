@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hoity-toity",
+  "name": "Hoity Toity",
+  "status": "draft",
+  "profile": "### Hoity Toity\n\nHoity Toity attends Rarity’s first fashion show in Suited for Success. He is unimpressed with the outfits on display there, but praises her original designs at a second showing.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Suited for Success.",
+  "appearances": [
+    "Suited for Success"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/suited-for-success/umc.cmc.41kg5o0dzct21d3xofgp2fsby",
+      "label": "Licensed episode: Suited for Success"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.865Z",
+  "updatedAt": "2026-12-17T06:56:06.865Z"
+}

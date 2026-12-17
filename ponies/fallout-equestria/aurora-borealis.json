@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "aurora-borealis",
+  "name": "Aurora Borealis",
+  "status": "draft",
+  "profile": "### Aurora Borealis\n\nAurora Borealis is the protagonist of Ilushia’s New Beginnings. With little memory of her past, she meets a junkyard resident named Scrap Heap, who offers to repair her PipBuck.",
+  "aliases": [],
+  "appearance": "An alicorn.",
+  "speakingStatus": "Has dialogue in the author’s prose.",
+  "appearances": [
+    "New Beginnings"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/6077/fallout-equestria-new-beginnings",
+      "label": "Author’s original story or chapter"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/6077/1/fallout-equestria-new-beginnings/prologue-waking-up",
+      "label": "Author’s original story or chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.483Z",
+  "updatedAt": "2026-12-17T03:53:53.483Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "luster-dawn",
+  "name": "Luster Dawn",
+  "status": "draft",
+  "profile": "### Luster Dawn\n\nLuster Dawn is a unicorn student of Princess Twilight. Her questions about the value of friendship prompt Twilight to tell her about the period around Twilight's coronation.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "speaking",
+  "appearances": [
+    "The Last Problem"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-problem/umc.cmc.21jqmcqnrnbjqbilxxymh1gb9",
+      "label": "The Last Problem — episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T11:53:05.955Z",
+  "updatedAt": "2026-12-17T11:53:05.955Z"
+}

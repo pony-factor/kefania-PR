@@ -10,7 +10,32 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3908987",
+      "label": "Fan art: Discord 2026 by MickeyMonster"
+    },
+    {
+      "url": "https://twibooru.org/3867054",
+      "label": "Fan art: Chibi Discord by anoraknr"
+    },
+    {
+      "url": "https://www.twibooru.org/3132",
+      "label": "Fan art: Laughing Discord by glancojusticar"
+    },
+    {
+      "url": "https://twibooru.org/2811",
+      "label": "Fan art: Discord with an umbrella by WhiteDiamonds"
+    },
+    {
+      "url": "https://twibooru.org/1128",
+      "label": "Fan art: Discord in the rain by gun1grave and miradge"
+    },
+    {
+      "url": "https://www.deviantart.com/delfinaluther/art/Discord-Draconequus-My-Little-Pony-G4-893038080",
+      "label": "Fan art: Discord Draconequus by DelfinaLuther"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T10:27:54.740Z",
   "updatedAt": "2026-10-18T10:27:54.740Z"

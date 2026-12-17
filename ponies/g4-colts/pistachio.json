@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "pistachio",
+  "name": "Pistachio",
+  "status": "draft",
+  "profile": "### Pistachio\n\nPistachio is a colt from an orchard family who admires Rarity’s hat. She gives him the hat and invites him to Fashion Week.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Best Gift Ever"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-best-gift-ever/umc.cmc.7ivpk19mge6w11908o4td4nte",
+      "label": "Best Gift Ever — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/My_Little_Pony_Best_Gift_Ever",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.326Z",
+  "updatedAt": "2026-12-17T13:49:53.326Z"
+}

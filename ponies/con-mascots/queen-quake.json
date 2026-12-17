@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "queen-quake",
+  "name": "Queen Quake",
+  "status": "draft",
+  "profile": "### Queen Quake\n\nQueen Quake is a recurring antagonist in BABSCon’s convention fiction. She seeks to recover her power in New Technology, Ancient Awakening. The 2025 casting notes describe her return and continuing feud with Foreshock.",
+  "aliases": [],
+  "appearance": "An earth elemental in the convention’s lore.",
+  "speakingStatus": "Speaking role credited to Fiaura the Tank Girl.",
+  "appearances": [
+    "New Technology, Ancient Awakening (BABSCon animation)",
+    "2019 BABSCon retrospective",
+    "BABSCon 2025 casting call"
+  ],
+  "namingHistory": "BABSCon uses Queen Quake. Fiaura is the performer, not an alias.",
+  "sources": [
+    {
+      "url": "https://www.babscon.com/2025/get-involved/casting-call/",
+      "label": "Official casting notes and portrait"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3OprLW_ohHU",
+      "label": "Official BABSCon animation and cast credits"
+    },
+    {
+      "url": "https://2020.babscon.com/people-to-see/community-guests/",
+      "label": "Organizer’s performer biography"
+    },
+    {
+      "url": "https://www.babscon.com/2019/news/",
+      "label": "Organizer’s 2019 retrospective"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.443Z",
+  "updatedAt": "2026-12-16T23:52:43.443Z"
+}

@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "gwen",
+  "name": "Gwen",
+  "status": "draft",
+  "profile": "### Gwen\n\nGwen was introduced as the third MLP-MSP mascot, after Prairie Heart and Snow Drift. The organizers described her as spirited and sarcastic, with a taste for local art and music. They later wrote her into an announcement about Gilda’s voice actor, but Gwen is a separate convention character.",
+  "aliases": [
+    "Gwen the Griffon"
+  ],
+  "appearance": "A griffon who collects accessories such as scarves and satchels.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "MLP-MSP 3 organizer announcement (December 2015)",
+    "MLP-MSP 2016 guest promotion"
+  ],
+  "namingHistory": "The organizers introduced her as Gwen the Griffon for MLP-MSP 3.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2015/12/mlp-msp-3-mega-update.html",
+      "label": "Original organizer announcement, including its Gwen illustration"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/04/mlp-msp-general-updates-including-hotel.html",
+      "label": "Later organizer guest announcement"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.736Z",
+  "updatedAt": "2026-12-16T23:51:55.736Z"
+}

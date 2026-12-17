@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "marina",
+  "name": "Marina",
+  "status": "draft",
+  "profile": "### Marina\n\nMarina is an orca sea pony in Everfree Northwest’s convention fiction. She lives in Puget Sound and collects things land ponies have lost in the water. The convention imagines her breaching near passing ferries to look at the passengers.",
+  "aliases": [],
+  "appearance": "An orca sea pony.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Everfree Northwest 2016 and 2021 mascot pages",
+    "2018 Everfree Northwest mascot art contest"
+  ],
+  "namingHistory": "The convention uses Marina; no earlier name was verified.",
+  "sources": [
+    {
+      "url": "https://2021.everfreenw.com/about/characters/",
+      "label": "Everfree Northwest’s illustrated mascot biographies"
+    },
+    {
+      "url": "https://everfreenw.com/archive/2016/about/characters/index.html",
+      "label": "Everfree Northwest’s 2016 mascot archive"
+    },
+    {
+      "url": "https://2018.everfreenw.com/2018/02/24/art-contest-open.html",
+      "label": "Everfree Northwest’s mascot art contest"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.730Z",
+  "updatedAt": "2026-12-16T23:51:55.730Z"
+}

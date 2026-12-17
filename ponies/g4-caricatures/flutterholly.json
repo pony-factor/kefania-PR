@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "flutterholly",
+  "name": "Flutterholly",
+  "status": "draft",
+  "profile": "### Flutterholly\n\nFluttershy portrays Flutterholly, a guest at the Hearth’s Warming gathering Snowfall sees in the Spirit of Presents sequence.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Hearth’s Warming Tail"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=8Oc3kPx5d4s",
+      "label": "Episode source: A Hearth’s Warming Tail"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.201Z",
+  "updatedAt": "2026-12-17T09:51:06.201Z"
+}

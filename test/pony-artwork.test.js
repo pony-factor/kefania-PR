@@ -38,3 +38,21 @@ test('Pretzel Twist retains the canonical artwork references', async () => {
   assert(entries.every(entry => entry.path.startsWith('artwork-cache/g4-mares/pretzel-twist/')));
   assert.deepEqual(await listPonyArtwork({ ...pony, slug: 'pretzel' }), []);
 });
+
+test('lists up to fifty distinct backups and rejects one more', () => sandbox(async directory => {
+  const options = { directory };
+  const entries = [];
+  for (let index = 0; index < 50; index++) {
+    const entry = await cachePonyArtwork(pony, {
+      ...art,
+      url: `https://example.org/pony-${index}.png`,
+    }, options);
+    assert.ok(entry);
+    entries.push(entry);
+  }
+  const listed = await listPonyArtwork(pony, options);
+  assert.equal(listed.length, 50);
+  assert.deepEqual(new Set(listed.map(entry => entry.key)), new Set(entries.map(entry => entry.key)));
+  assert.equal(await cachePonyArtwork(pony, { ...art, url: 'https://example.org/extra.png' }, options), null);
+  assert.deepEqual(await cachePonyArtwork(pony, { ...art, url: entries[0].url }, options), entries[0]);
+}));

@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "doctor-whooves",
+  "name": "Doctor Whooves",
+  "status": "draft",
+  "profile": "### Doctor Whooves\n\nDoctor Whooves is an eccentric inventor who speaks in Slice of Life. Voice actor Peter New described drawing on David Tennant’s performance in Doctor Who. The allusion informs his portrayal, but does not make him the same character as the BBC’s Doctor.\n\n### Fandom photography\n\n[J.D. Hancock’s Dr. Whooves Spotlight](https://www.flickr.com/photos/jdhancock/16128187709) shows a Doctor Whooves figurine. [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), unmodified.",
+  "aliases": [
+    "Dr. Hooves",
+    "Time Turner"
+  ],
+  "appearance": "Brown earth pony with an hourglass cutie mark.",
+  "speakingStatus": "Speaks in Slice of Life, voiced by Peter New.",
+  "appearances": [
+    "Slice of Life (S5E9)"
+  ],
+  "namingHistory": "Doctor Whooves reflects the fandom’s Doctor Who allusion; Dr. Hooves and Time Turner are other documented labels for the same pony.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/slice-of-life/umc.cmc.2h2dvz0h82a2nkwv70lefix78",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/01/pony-spotlight-4-dr-hooves-with-peter.html",
+      "label": "Firsthand interview with Peter New"
+    },
+    {
+      "url": "https://fanlore.org/wiki/Doctor_Whooves",
+      "label": "Fandom naming history"
+    },
+    {
+      "url": "https://www.flickr.com/photos/jdhancock/16128187709",
+      "label": "JD Hancock’s original licensed figure photograph"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Dr._Hooves",
+      "label": "Sweetiebot catalog reference"
+    },
+    {
+      "url": "https://www.deviantart.com/animeamy/art/Doctor-Whooves-243793912",
+      "label": "Fan art: AnimeAmy"
+    },
+    {
+      "url": "https://www.deviantart.com/edowaado/art/Doctor-Whooves-This-is-where-it-gets-complicated-7-295948353",
+      "label": "Fan art: Edowaado (fan comic)"
+    },
+    {
+      "url": "https://www.deviantart.com/theairevolution/art/Background-Mane-6-581759179",
+      "label": "Fan art: theairevolution"
+    },
+    {
+      "url": "https://www.deviantart.com/thiscrispykat/art/The-1st-Doctor-Whooves-674709711",
+      "label": "Fan art: ThisCrispyKat (alternate interpretation)"
+    },
+    {
+      "url": "https://www.deviantart.com/sirius-writer/art/Disney-Prince-Doctor-Whooves-487035940",
+      "label": "Fan art: sirius-writer (crossover)"
+    },
+    {
+      "url": "https://www.deviantart.com/thecheeseburger/art/Background-Six-Mane-Switch-383187824",
+      "label": "Fan art: TheCheeseburger (redesign)"
+    }
+  ],
+  "artwork": [
+    {
+      "url": "https://live.staticflickr.com/7526/16128187709_cfc0219e5f.jpg",
+      "alt": "Doctor Whooves figurine in a spotlight",
+      "credit": "JD Hancock, CC BY 2.0, unmodified",
+      "source": "https://www.flickr.com/photos/jdhancock/16128187709"
+    }
+  ],
+  "createdAt": "2026-12-17T00:59:00.691Z",
+  "updatedAt": "2026-12-17T00:59:00.691Z"
+}

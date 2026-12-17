@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "mare-do-well",
+  "name": "Mare Do Well",
+  "status": "draft",
+  "profile": "### Mare Do Well\n\nMare Do Well is a masked identity shared by Rainbow Dash’s friends. They take turns rescuing ponies to remind Rainbow Dash that helping matters more than applause.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Mysterious Mare Do Well"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lZMf0sB5Hnk",
+      "label": "Episode source: The Mysterious Mare Do Well"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.195Z",
+  "updatedAt": "2026-12-17T09:51:06.195Z"
+}

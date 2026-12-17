@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-fritter",
+  "name": "Apple Fritter",
+  "status": "draft",
+  "profile": "### Apple Fritter\n\nApple Fritter is among the Apple relatives Applejack introduces to Twilight Sparkle at Sweet Apple Acres in Friendship Is Magic, Part 1.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Friendship Is Magic, Part 1"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=aELzFYbd7eo",
+      "label": "Episode footage: Friendship Is Magic, Part 1"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.768Z",
+  "updatedAt": "2026-12-17T08:51:40.768Z"
+}

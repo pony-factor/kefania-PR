@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "henrita",
+  "name": "Henrita",
+  "status": "draft",
+  "profile": "### Henrita\n\nHenrita is one of the chickens in Fluttershy’s care in G. M. Berrow’s Fluttershy and the Fine Furry Friends Fair. Pinkie Pie mentions her by name while reassuring Fluttershy about the chickens. No corresponding named television appearance was verified.",
+  "aliases": [],
+  "appearance": "A chicken. No individual animated design verified.",
+  "speakingStatus": "No credited speech verified.",
+  "appearances": [
+    "Fluttershy and the Fine Furry Friends Fair"
+  ],
+  "namingHistory": "Pinkie Pie calls the chicken Henrita in Berrow’s book.",
+  "sources": [
+    {
+      "url": "https://jclc.overdrive.com/jclc-pinson/content/media/1940213",
+      "label": "Licensed OverDrive edition of G. M. Berrow’s book"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Avians",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.380Z",
+  "updatedAt": "2026-12-16T23:53:51.380Z"
+}

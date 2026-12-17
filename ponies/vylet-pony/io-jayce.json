@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "vylet-pony",
+  "slug": "io-jayce",
+  "name": "Io Jayce",
+  "status": "draft",
+  "profile": "### Io Jayce\n\nIo Jayce is an original character co-created by Vylet Pony and FizzleSoda. Vylet’s character catalog links to a dedicated reference gallery with work credited to AstroEden, Anyamania, Tenderfern, Larvaecandy and Dearmary. A narrative or dialogue role was not independently verified.",
+  "aliases": [],
+  "appearance": "The creator’s gallery documents the design; no additional traits asserted.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Vylet Pony’s character catalog and reference gallery"
+  ],
+  "namingHistory": "The cited work identifies the character as Io Jayce.",
+  "sources": [
+    {
+      "url": "https://www.vyletpony.com/io-jayce",
+      "label": "Creator’s credited reference gallery"
+    },
+    {
+      "url": "https://www.vyletpony.com/characters",
+      "label": "Vylet Pony’s character catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.824Z",
+  "updatedAt": "2026-12-17T00:57:59.824Z"
+}

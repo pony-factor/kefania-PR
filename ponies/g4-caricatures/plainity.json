@@ -2,21 +2,31 @@
   "version": 2,
   "packId": "g4-caricatures",
   "slug": "plainity",
-  "name": "plainity",
+  "name": "Plainity",
   "status": "draft",
-  "profile": "## Plainity\n\nPlainity is Rarity's undercover identity in the G4 television series, not a separate pony. Imagine Equestria's fashionista trying very hard to look unfashionable: a white unicorn with blue eyes, straightened purple hair, a backward cyan baseball cap, pink and yellow layered clothes, and blue accessories.\n\nRarity coins the name herself, inspired by her Shadow Spade detective novels, claiming to enjoy ordinary things. It is a canonical spoken alias, not a fandom invention (see the [episode dialogue](https://www.tv-quotes.com/shows/my-little-pony-friendship-is-magic/episode_37898.html)). She speaks with an affected voice; her actress is [Tabitha St. Germain](https://archive.bronycon.org/2016/guests/tabitha-st-germain.html).\n\nThe disguise appears in [Friendship University (S8E16, August 11, 2018)](https://tv.apple.com/us/episode/friendship-university/umc.cmc.5umis5rkqit7s5a9pdj6kgu), where Rarity and Twilight investigate Flim and Flam's school in Las Pegasus. Twilight adopts the alias Eyepatch. No further appearance of Plainity as such was verified.\n\n## Important moments\n\nAll three scenes are from Friendship University (S8E16); exact video timestamps are unavailable. See the [episode's illustrated followup](https://www.equestriadaily.com/2018/08/episode-followup-friendship-university.html).\n\n- _Going undercover:_ Rarity invents Plainity and outfits Twilight with an eyepatch, allowing them to investigate as students.\n- _Star pupil:_ Her genuine generosity impresses Flam, ironically making the supposedly ordinary undercover student excel at friendship.\n- _Unmasking the scam:_ Rarity drops her disguise as she and Twilight expose the brothers' scheme to charge students for worksheets based on Twilight's stolen curriculum.\n\n## Fan artwork\n\n[![Paleheart-arts — painted skeptical portrait](https://cdn.twibooru.org/img/2020/7/19/1472501/medium.jpeg)](https://twibooru.org/1472501)\n\n[![xxparadoxponyxx — cheerful full-body illustration](https://cdn.twibooru.org/img/2020/7/19/1440519/medium.png)](https://twibooru.org/1440519)\n\n[![CaptainQuack64 — chillaxin', retro reclining pose](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eb400a58-933e-4177-b93a-9a567df45100/dkfn9x5-70552d50-2238-4234-98cb-10120bbe8801.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9lYjQwMGE1OC05MzNlLTQxNzctYjkzYS05YTU2N2RmNDUxMDAvZGtmbjl4NS03MDU1MmQ1MC0yMjM4LTQyMzQtOThjYi0xMDEyMGJiZTg4MDEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.Ht6T8GrFZsWcseqQYP8JrRnyC8EmLu7SJA5Di-KFY5E)](https://www.deviantart.com/captainquack64/art/chillaxin%27-1235603705)\n\n[![Arcane-Thunder — bubblegum portrait](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cc451515-012b-4d2c-bdde-2ba07a2b5128/dclase8-7e3c50f7-a5ea-4998-bc59-81c1ee690c41.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jYzQ1MTUxNS0wMTJiLTRkMmMtYmRkZS0yYmEwN2EyYjUxMjgvZGNsYXNlOC03ZTNjNTBmNy1hNWVhLTQ5OTgtYmM1OS04MWMxZWU2OTBjNDEucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.do66rMhx1e3RAZfZeyOp0_wo8TbKVmo8VUw4zAVUIvE)](https://www.deviantart.com/arcane-thunder/art/Plainity-761369408)\n\n## Show appearance\n\n[![Hasbro Studios / DHX Media — Plainity in Friendship University](https://cdn.twibooru.org/img/2024/2/1/3151550/medium.jpeg)](https://twibooru.org/3151550)\n",
+  "profile": "### Plainity\n\nPlainity is the name Rarity uses while going undercover in Friendship University. She attends Flim and Flam’s class and gets their attention while Twilight investigates. Plainity is a persona, not a separate pony.",
   "aliases": [],
-  "appearance": "",
-  "speakingStatus": "",
-  "appearances": [],
-  "namingHistory": "",
+  "appearance": "Rarity’s deliberately nondescript disguise.",
+  "speakingStatus": "Rarity speaks in character as Plainity.",
+  "appearances": [
+    "Friendship University (S8E16)"
+  ],
+  "namingHistory": "Rarity introduces herself as Plainity while undercover.",
   "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/friendship-university/umc.cmc.5umis5rkqit7s5a9pdj6kgu",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Friendship_University",
+      "label": "Episode transcript identifying the disguise"
+    },
     {
       "url": "https://mlp.fandom.com/wiki/Friendship_University",
       "label": "Sweetiebot catalog reference"
     }
   ],
   "artwork": [],
-  "createdAt": "2026-12-12T23:55:41.033Z",
-  "updatedAt": "2026-12-12T23:55:41.033Z"
+  "createdAt": "2026-12-17T00:59:00.695Z",
+  "updatedAt": "2026-12-17T00:59:00.695Z"
 }

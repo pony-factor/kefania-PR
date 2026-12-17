@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "grand-pear",
+  "name": "Grand Pear",
+  "status": "draft",
+  "profile": "### Grand Pear\n\nGrand Pear is Pear Butter’s father. He opposes her relationship with Bright Mac in the flashback in The Perfect Pear, then reconnects with the Apples years later.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Perfect Pear"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/the-perfect-pear/umc.cmc.36avaxlle2m3re2euahgv12rb",
+      "label": "Licensed episode: The Perfect Pear"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.765Z",
+  "updatedAt": "2026-12-17T08:51:40.765Z"
+}
