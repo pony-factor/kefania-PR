@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fluttershy",
+  "name": "Fluttershy",
+  "status": "draft",
+  "profile": "### Fluttershy\n\nFluttershy is a soft-spoken pegasus who cares for animals. In Dragonshy, she confronts a dragon after it threatens her friends.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Dragonshy"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=9dZQ57PHmQ0",
+      "label": "Episode source: Dragonshy"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.298Z",
+  "updatedAt": "2026-12-17T10:58:38.298Z"
+}

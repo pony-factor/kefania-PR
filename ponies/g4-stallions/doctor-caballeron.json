@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "doctor-caballeron",
+  "name": "Doctor Caballeron",
+  "status": "draft",
+  "profile": "### Doctor Caballeron\n\nDoctor Caballeron is Daring Do’s rival. In Daring Doubt, he enlists Fluttershy by telling her his side of their dispute.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Daring Doubt"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-doubt/umc.cmc.68srvi3mqfdensiu6p79i4h8p",
+      "label": "Episode source: Daring Doubt"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.313Z",
+  "updatedAt": "2026-12-17T10:58:38.313Z"
+}

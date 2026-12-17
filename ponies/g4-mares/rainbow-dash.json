@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rainbow-dash",
+  "name": "Rainbow Dash",
+  "status": "draft",
+  "profile": "### Rainbow Dash\n\nRainbow Dash is a pegasus who dreams of joining the Wonderbolts. In Sonic Rainboom, she performs a sonic rainboom while diving to save Rarity and three Wonderbolts.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=l82yvb2_gqk",
+      "label": "Episode source: Sonic Rainboom"
+    },
+    {
+      "url": "https://www.deviantart.com/radioactivephantom/art/Fly-826799368",
+      "label": "RadioactivePhantom’s Rainbow Dash illustration, Fly!"
+    },
+    {
+      "url": "https://www.deviantart.com/emeraldgalaxy/art/Sleepy-Rainbow-851356042",
+      "label": "EmeraldGalaxy’s Sleepy Rainbow"
+    },
+    {
+      "url": "https://www.deviantart.com/nowisee17/art/Rainbow-Dash-952270610",
+      "label": "NowISee17’s cel-shaded Rainbow Dash"
+    },
+    {
+      "url": "https://www.deviantart.com/liaaqila/art/Upside-Down-982450941",
+      "label": "LiaAqila’s upside-down Rainbow Dash"
+    },
+    {
+      "url": "https://www.deviantart.com/leafywind/art/Its-a-slam-dunk-851429008",
+      "label": "Leafywind’s Rainbow Dash basketball illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/lailyren/art/Element-of-Loyalty-967273292",
+      "label": "Lailyren’s Element of Loyalty badge"
+    },
+    {
+      "url": "https://www.deviantart.com/hollulu/art/Rainbow-Road-Double-Dash-618341072",
+      "label": "Hollulu’s Rainbow Dash and Scootaloo Mario Kart crossover"
+    },
+    {
+      "url": "https://www.deviantart.com/midnightpremiere/art/Man-I-love-Cheez-Its-950749728",
+      "label": "Midnightpremiere’s Rainbow Dash Cheez-Its illustration"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.295Z",
+  "updatedAt": "2026-12-17T10:58:38.295Z"
+}

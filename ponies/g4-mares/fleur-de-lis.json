@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fleur-de-lis",
+  "name": "Fleur de Lis",
+  "status": "draft",
+  "profile": "### Fleur de Lis\n\nFleur de Lis is the tall unicorn who accompanies Fancy Pants when he meets Rarity in Canterlot.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sweet and Elite"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-elite/umc.cmc.31hu3eghp95ap9zjfrwq5qa77",
+      "label": "Episode source: Sweet and Elite"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.306Z",
+  "updatedAt": "2026-12-17T10:58:38.306Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "twilight-sparkle",
+  "name": "Twilight Sparkle",
+  "status": "draft",
+  "profile": "### Twilight Sparkle\n\nTwilight Sparkle begins the series as Princess Celestia’s unicorn pupil. Celestia sends her to Ponyville to oversee preparations for the Summer Sun Celebration and make friends.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Friendship Is Magic, Part 1"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=YKGVFimIl7E",
+      "label": "Episode source: Friendship Is Magic, Part 1"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.296Z",
+  "updatedAt": "2026-12-17T10:58:38.296Z"
+}

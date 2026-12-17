@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "suri-polomare",
+  "name": "Suri Polomare",
+  "status": "draft",
+  "profile": "### Suri Polomare\n\nSuri Polomare takes Rarity’s fabric and uses it in a rival Fashion Week collection. Coco Pommel works as her assistant.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Rarity Takes Manehattan"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo",
+      "label": "Episode source: Rarity Takes Manehattan"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.309Z",
+  "updatedAt": "2026-12-17T10:58:38.309Z"
+}
