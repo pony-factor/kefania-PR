@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cranky-doodle-donkey",
+  "name": "Cranky Doodle Donkey",
+  "status": "draft",
+  "profile": "### Cranky Doodle Donkey\n\nCranky Doodle Donkey moves to Ponyville and wants to be left alone. Pinkie Pie keeps trying to befriend him, then learns he has been looking for Matilda and helps reunite them.",
+  "aliases": [],
+  "appearance": "Donkey.",
+  "speakingStatus": "Speaking role in “A Friend in Deed.”",
+  "appearances": [
+    "A Friend in Deed"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk",
+      "label": "A Friend in Deed · Hasbro episode listing on Apple TV"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T21:50:49.466Z",
+  "updatedAt": "2026-12-17T21:50:49.466Z"
+}
