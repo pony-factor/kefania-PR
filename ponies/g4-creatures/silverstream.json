@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "silverstream",
+  "name": "Silverstream",
+  "status": "draft",
+  "profile": "### Silverstream\n\nSilverstream attends the School of Friendship. In What Lies Beneath she confronts frightening shadows with encouragement from Gallus and later asks where Yona and Sandbar are.",
+  "aliases": [],
+  "appearance": "A hippogriff.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "What Lies Beneath (S8E22); The Hearth’s Warming Club (S8E15)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XCiMHfPP5PA",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hearths-warming-club/umc.cmc.1e56698ftszhj7q7r8l4ei1uw",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/aleximusprime/art/The-Place-Where-We-Belong-799776182",
+      "label": "AleximusPrime’s original Young Six group illustration"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.511Z",
+  "updatedAt": "2026-12-17T03:53:53.511Z"
+}

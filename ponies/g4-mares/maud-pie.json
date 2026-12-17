@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "maud-pie",
+  "name": "Maud Pie",
+  "status": "draft",
+  "profile": "### Maud Pie\n\nMaud Pie is Pinkie Pie’s sister. When Maud visits Ponyville, Pinkie hopes Maud and her friends will get along. In Rock Solid Friendship, Pinkie tries to show her that Ponyville offers more than rocks.",
+  "aliases": [
+    "Maud"
+  ],
+  "appearance": "A gray earth pony with a purple mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Maud Pie; Rock Solid Friendship"
+  ],
+  "namingHistory": "Documented names: Maud Pie; Maud.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/maud-pie/umc.cmc.1itavqkfqo5fypos15n9mp0ao",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/rock-solid-friendship/umc.cmc.6sm5j4rmx8su4qftpb9v346tv",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/Mlp-Maud-Pie-with-boulder-plush-861066325",
+      "label": "GalkaCrafts’s original Maud and Boulder plush"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/MLP-Maud-Pie-%28for-sale%29-663679613",
+      "label": "GalkaCrafts’s second Maud plush"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.532Z",
+  "updatedAt": "2026-12-17T03:53:53.532Z"
+}

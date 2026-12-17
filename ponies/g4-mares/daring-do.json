@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "daring-do",
+  "name": "Daring Do",
+  "status": "draft",
+  "profile": "### Daring Do\n\nDaring Do is the adventurer in the books Rainbow Dash reads. In Daring Don’t, Rainbow tries to help their author and discovers that the adventures are real. A. K. Yearling is Daring Do’s pen name.",
+  "aliases": [
+    "A. K. Yearling"
+  ],
+  "appearance": "A tan pegasus with a grayscale mane and an adventurer’s hat.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Daring Don’t; Daring Doubt"
+  ],
+  "namingHistory": "Documented names: Daring Do; A. K. Yearling.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-dont/umc.cmc.ebh4f6bpj9s84awp5p8ehkbt",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/daring-doubt/umc.cmc.68srvi3mqfdensiu6p79i4h8p",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.550Z",
+  "updatedAt": "2026-12-17T03:53:53.550Z"
+}

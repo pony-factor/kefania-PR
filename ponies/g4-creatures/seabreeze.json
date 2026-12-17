@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "seabreeze",
+  "name": "Seabreeze",
+  "status": "draft",
+  "profile": "### Seabreeze\n\nSeabreeze urges the other breezies to resume their journey before the portal home closes. Fluttershy decides to help them leave rather than extend their stay.",
+  "aliases": [],
+  "appearance": "A breezie.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "It Ain’t Easy Being Breezies (S4E16)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=pETJvZjbvOg",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/it-aint-easy-being-breezies/umc.cmc.1wotksjmk2t4i5id8oqbd7xt2",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.526Z",
+  "updatedAt": "2026-12-17T03:53:53.526Z"
+}

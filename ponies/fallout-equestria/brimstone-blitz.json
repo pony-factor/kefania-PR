@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "brimstone-blitz",
+  "name": "Brimstone Blitz",
+  "status": "draft",
+  "profile": "### Brimstone Blitz\n\nIn FuzzyVeeVee’s Murky Number Seven, Brimstone Blitz introduces himself as Brim, then gives his full name. Murky thanks him for saving him. In the epilogue Brimstone rests a reassuring hoof on Murky’s shoulder.",
+  "aliases": [
+    "Brim"
+  ],
+  "appearance": "An imposing pony.",
+  "speakingStatus": "Speaking role in the original prose.",
+  "appearances": [
+    "Murky Number Seven: Chapter 4: The Sinner; epilogue"
+  ],
+  "namingHistory": "The name is used in FuzzyVeeVee’s story.",
+  "sources": [
+    {
+      "url": "https://books.djazz.se/murky-number-seven/",
+      "label": "Publisher’s author-approved edition: Chapter 4: The Sinner; epilogue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.559Z",
+  "updatedAt": "2026-12-17T03:53:53.559Z"
+}

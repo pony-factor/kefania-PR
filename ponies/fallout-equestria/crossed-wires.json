@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "crossed-wires",
+  "name": "Crossed Wires",
+  "status": "draft",
+  "profile": "### Crossed Wires\n\nIn Fallingsnow’s Guise of Chaos, Badeye meets Crossed Wires after the wall is breached. Badeye remembers him betraying the group and suspects his involvement in the breach, but his suspicion is not independent confirmation.",
+  "aliases": [
+    "Wires"
+  ],
+  "appearance": "A tan pony wearing cracked goggles.",
+  "speakingStatus": "Has dialogue in the author’s prose.",
+  "appearances": [
+    "Guise of Chaos, Chapters 13–14"
+  ],
+  "namingHistory": "Documented names: Crossed Wires; Wires.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/7812/13/fallout-equestria-guise-of-chaos/chapter-13-mask",
+      "label": "Author’s original story or chapter"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/7812/14/fallout-equestria-guise-of-chaos/chapter-14-failures",
+      "label": "Author’s original story or chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.493Z",
+  "updatedAt": "2026-12-17T03:53:53.493Z"
+}

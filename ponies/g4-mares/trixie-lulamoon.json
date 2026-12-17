@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "trixie-lulamoon",
+  "name": "Trixie Lulamoon",
+  "status": "draft",
+  "profile": "### Trixie Lulamoon\n\nTrixie is a traveling stage magician who becomes friends with Starlight Glimmer. In All Bottled Up, the two accidentally make the Cutie Map disappear. Hasbro’s Cutie Mark Crew sheet uses her full name.",
+  "aliases": [
+    "Trixie",
+    "The Great and Powerful Trixie"
+  ],
+  "appearance": "A blue unicorn with a pale blue and white mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "All Bottled Up; Cutie Mark Crew"
+  ],
+  "namingHistory": "Documented names: Trixie Lulamoon; Trixie; The Great and Powerful Trixie.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/all-bottled-up/umc.cmc.2qsqaj6pbe7z5gs5wb8ofmy16",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.hasbro.com/common/documents/F0C7980050569047F5DE28496CA8092B/C82559F61E2644249D12948708401D58.pdf#page=1",
+      "label": "Official Hasbro characterization"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/Trixie-plush-584345923",
+      "label": "GalkaCrafts’s original Trixie plush"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/Mlp-Trixie-Lulamoon-plush-1311333001",
+      "label": "GalkaCrafts’s newer Trixie Lulamoon plush"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.543Z",
+  "updatedAt": "2026-12-17T03:53:53.543Z"
+}

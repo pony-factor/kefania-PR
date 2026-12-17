@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "rain-shine",
+  "name": "Rain Shine",
+  "status": "draft",
+  "profile": "### Rain Shine\n\nRain Shine leads the kirin in Sounds of Silence. Autumn Blaze explains that Rain Shine led them into the Stream of Silence after an argument destroyed their old village. When the kirin recover their voices, Rain Shine welcomes Autumn back.",
+  "aliases": [],
+  "appearance": "A kirin.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sounds of Silence (S8E23)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=vVMKrqaLUrY",
+      "label": "Official episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.522Z",
+  "updatedAt": "2026-12-17T03:53:53.522Z"
+}

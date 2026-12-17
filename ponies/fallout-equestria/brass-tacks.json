@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "brass-tacks",
+  "name": "Brass Tacks",
+  "status": "draft",
+  "profile": "### Brass Tacks\n\nBrass Tacks travels with Star Mane and Celly in JustMoth’s Souls and helps look for clues to Celly’s history. He also works on a project prompted by the radiation risks faced by Pony Express couriers.",
+  "aliases": [],
+  "appearance": "A bald, brass-colored pony.",
+  "speakingStatus": "Has dialogue in the author’s prose.",
+  "appearances": [
+    "Souls, Act 1 Parts 7–8"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/38117/8/fallout-equestria-souls/act-1-part-7-you-shouldnt-behir",
+      "label": "Author’s original story or chapter"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/38117/9/fallout-equestria-souls/act-1-part-8-the-past-rings-true",
+      "label": "Author’s original story or chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.488Z",
+  "updatedAt": "2026-12-17T03:53:53.488Z"
+}
