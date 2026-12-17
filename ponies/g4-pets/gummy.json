@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "gummy",
+  "name": "Gummy",
+  "status": "draft",
+  "profile": "### Gummy\n\nPinkie Pie throws a first-birthday party for Gummy, her pet alligator, in Party of One. When the other ponies turn down a second party the next day, she mistakes their secrecy about her own surprise party for a rejection of her and Gummy.",
+  "aliases": [
+    "Gummy Snap"
+  ],
+  "appearance": "A small green, toothless alligator with purple eyes.",
+  "speakingStatus": "Usually nonverbal; a voiced inner monologue is heard in Slice of Life.",
+  "appearances": [
+    "Party of One (S1E25)",
+    "Slice of Life (S5E9)"
+  ],
+  "namingHistory": "Pinkie Pie calls him Gummy in Party of One. A licensed plush also uses the name Gummy Snap.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198862/s01-e25-party-of-one",
+      "label": "Licensed Party of One episode"
+    },
+    {
+      "url": "https://www.hasbro.com/common/assets/Image/Printables/dad2af6e1c4311ddbd0b0800200c9a66/80C5704450569047F53747F05E815C9F/80C7BBE950569047F5F1FB19EAF3BA27.pdf#page=4",
+      "label": "Hasbro printable featuring Gummy"
+    },
+    {
+      "url": "https://www.symbiotestudios.com/products/my-little-pony-pinkie-pie-with-gummy-snap-deluxe-plush",
+      "label": "Officially licensed Gummy Snap plush"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Gummy",
+      "label": "Character reference for Slice of Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

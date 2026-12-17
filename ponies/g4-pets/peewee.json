@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "peewee",
+  "name": "Peewee",
+  "status": "draft",
+  "profile": "### Peewee\n\nIn Dragon Quest, the teenage dragons raid a phoenix nest and Spike rescues an unhatched egg. The egg hatches, and Spike calls the chick Peewee. A series of photos in Just for Sidekicks shows Spike returning him to the other phoenixes.",
+  "aliases": [],
+  "appearance": "A young phoenix with orange and yellow plumage.",
+  "speakingStatus": "No spoken dialogue verified.",
+  "appearances": [
+    "Dragon Quest (S2E21)",
+    "Just for Sidekicks (S3E8)"
+  ],
+  "namingHistory": "Spike names the chick Peewee in Dragon Quest.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=pvvt2QN7iAQ",
+      "label": "Official Dragon Quest episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165292/s03-e08-just-for-sidekicks",
+      "label": "Licensed Just for Sidekicks episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}
