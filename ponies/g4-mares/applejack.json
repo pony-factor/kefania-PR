@@ -4,12 +4,15 @@
   "slug": "applejack",
   "name": "Applejack",
   "status": "draft",
-  "profile": "### Applejack\n\nApplejack works at Sweet Apple Acres with her family. In Over a Barrel, she brings an apple tree to her relatives in Appleloosa and gets caught up in a dispute over their orchard.",
+  "profile": "### Applejack\n\nApplejack works at Sweet Apple Acres with her family. In Over a Barrel, she brings an apple tree to her relatives in Appleloosa and gets caught up in a dispute over their orchard.\n\n### Backstory and growth\n\nAs a filly, Applejack tries city life with Aunt and Uncle Orange in Manehattan, but misses Sweet Apple Acres. The rainbow from Rainbow Dash’s rainboom points her toward home. She returns to the farm and earns her apple cutie mark. [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3)\n\nApplejack works at Sweet Apple Acres with Granny Smith, Big McIntosh and Apple Bloom. The three siblings learn how their parents, Bright Mac and Pear Butter, fell in love despite the Apple–Pear feud. They find the two trees their parents planted growing together. [The Perfect Pear](https://tv.apple.com/us/episode/the-perfect-pear/umc.cmc.36avaxlle2m3re2euahgv12rb)\n\nApplejack’s determination becomes a liability when she insists on bringing in the harvest without help. Exhaustion makes it harder to keep her other promises, and she eventually accepts help from her friends. [Applebuck Season](https://tv.apple.com/us/episode/applebuck-season/umc.cmc.4v5drmbcd0jiaykx2mk0poex2)\n",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Over a Barrel"
+    "Over a Barrel",
+    "The Cutie Mark Chronicles",
+    "The Perfect Pear",
+    "Applebuck Season"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +51,21 @@
     {
       "url": "https://www.deviantart.com/woonborg/art/Applejack-1330379475",
       "label": "Woonborg’s Applejack fan art"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-perfect-pear/umc.cmc.36avaxlle2m3re2euahgv12rb",
+      "label": "The Perfect Pear"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/applebuck-season/umc.cmc.4v5drmbcd0jiaykx2mk0poex2",
+      "label": "Applebuck Season"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.288Z",
-  "updatedAt": "2026-12-17T10:58:38.288Z"
+  "updatedAt": "2026-12-17T13:05:59.481Z"
 }

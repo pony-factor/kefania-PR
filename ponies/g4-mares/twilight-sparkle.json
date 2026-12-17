@@ -4,12 +4,16 @@
   "slug": "twilight-sparkle",
   "name": "Twilight Sparkle",
   "status": "draft",
-  "profile": "### Twilight Sparkle\n\nTwilight Sparkle begins the series as Princess Celestia’s unicorn pupil. Celestia sends her to Ponyville to oversee preparations for the Summer Sun Celebration and make friends.",
+  "profile": "### Twilight Sparkle\n\nTwilight Sparkle begins the series as Princess Celestia’s unicorn pupil. Celestia sends her to Ponyville to oversee preparations for the Summer Sun Celebration and make friends.\n\n### Backstory and growth\n\nAs a filly, Twilight struggles at the entrance exam for Celestia’s School for Gifted Unicorns. Rainbow Dash’s sonic rainboom startles her into a surge of magic that hatches Spike’s egg. Princess Celestia takes Twilight on as her personal student. [The Cutie Mark Chronicles](https://www.youtube.com/watch?v=JHUzbrxbzv4)\n\nTwilight begins the series preferring books to company. Years later, it is her knowledge of her friends that helps her restore their cutie marks and complete Star Swirl’s unfinished spell. She becomes an alicorn princess. [Magical Mystery Cure](https://www.youtube.com/watch?v=cHeGH3UygaM)\n\nTwilight opens the School of Friendship so ponies and other creatures can learn together. [School Daze, Part 1](https://www.youtube.com/watch?v=-QWkwc2JED4)\n\nTwilight eventually succeeds Celestia and Luna as ruler of Equestria. When her student Luster Dawn questions the value of friendship, Twilight can answer from experience: leaving Ponyville for Canterlot once made her worry about losing touch with her own friends. [The Last Problem](https://www.youtube.com/watch?v=3Y8YRe9VknM)\n",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Friendship Is Magic, Part 1"
+    "Friendship Is Magic, Part 1",
+    "The Cutie Mark Chronicles",
+    "Magical Mystery Cure",
+    "School Daze, Part 1",
+    "The Last Problem"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +52,25 @@
     {
       "url": "https://www.deviantart.com/leonkay/art/Twilight-Sparkle-and-Sunny-Starscout-887367307",
       "label": "LeonKay — Twilight Sparkle and Sunny Starscout"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=JHUzbrxbzv4",
+      "label": "The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=cHeGH3UygaM",
+      "label": "Magical Mystery Cure"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-QWkwc2JED4",
+      "label": "School Daze, Part 1"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=3Y8YRe9VknM",
+      "label": "The Last Problem"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.296Z",
-  "updatedAt": "2026-12-17T10:58:38.296Z"
+  "updatedAt": "2026-12-17T13:05:59.462Z"
 }

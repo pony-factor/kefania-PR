@@ -4,12 +4,16 @@
   "slug": "fluttershy",
   "name": "Fluttershy",
   "status": "draft",
-  "profile": "### Fluttershy\n\nFluttershy is a soft-spoken pegasus who cares for animals. In Dragonshy, she confronts a dragon after it threatens her friends.",
+  "profile": "### Fluttershy\n\nFluttershy is a soft-spoken pegasus who cares for animals. In Dragonshy, she confronts a dragon after it threatens her friends.\n\n### Backstory and growth\n\nFluttershy is teased at Cloudsdale flight camp. After falling from the clouds, she is caught by butterflies and discovers life on the ground. When Rainbow Dash’s rainboom startles the animals, Fluttershy calms them and earns her cutie mark. [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3)\n\nA fear of being laughed at makes Fluttershy reluctant to join the pegasi’s water-lifting tornado. She helps anyway when the team needs her. [Hurricane Fluttershy](https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7)\n\nFluttershy befriends Discord rather than fighting him. That does not mean accepting his behavior: when he realizes his tricks could cost him her friendship, he chooses to undo the harm. [Keep Calm and Flutter On](https://tv.apple.com/us/episode/keep-calm-and-flutter-on/umc.cmc.nzu1z8muhdl1ba569mig5k2a)\n\nContractors ignore what the animals need at Sweet Feather Sanctuary. Fluttershy insists that her design guide the project, putting the same care she shows individual animals into a home built around them. [Fluttershy Leans In](https://tv.apple.com/us/episode/fluttershy-leans-in/umc.cmc.2zk5t97tpegc64jq175kpug03)\n",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Dragonshy"
+    "Dragonshy",
+    "The Cutie Mark Chronicles",
+    "Hurricane Fluttershy",
+    "Keep Calm and Flutter On",
+    "Fluttershy Leans In"
   ],
   "namingHistory": "",
   "sources": [
@@ -56,9 +60,25 @@
     {
       "url": "https://www.deviantart.com/birdoffnorth/art/Fluttershy-912851247",
       "label": "birdoffnorth — Fluttershy"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7",
+      "label": "Hurricane Fluttershy"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/keep-calm-and-flutter-on/umc.cmc.nzu1z8muhdl1ba569mig5k2a",
+      "label": "Keep Calm and Flutter On"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/fluttershy-leans-in/umc.cmc.2zk5t97tpegc64jq175kpug03",
+      "label": "Fluttershy Leans In"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.298Z",
-  "updatedAt": "2026-12-17T10:58:38.298Z"
+  "updatedAt": "2026-12-17T13:05:59.493Z"
 }

@@ -4,12 +4,16 @@
   "slug": "rainbow-dash",
   "name": "Rainbow Dash",
   "status": "draft",
-  "profile": "### Rainbow Dash\n\nRainbow Dash is a pegasus who dreams of joining the Wonderbolts. In Sonic Rainboom, she performs a sonic rainboom while diving to save Rarity and three Wonderbolts.",
+  "profile": "### Rainbow Dash\n\nRainbow Dash is a pegasus who dreams of joining the Wonderbolts. In Sonic Rainboom, she performs a sonic rainboom while diving to save Rarity and three Wonderbolts.\n\n### Backstory and growth\n\nAt flight camp, Rainbow Dash stands up for Fluttershy by challenging the other flyers to a race. She breaks the sound barrier, earning her cutie mark. Her first sonic rainboom also sets the other five ponies’ cutie-mark stories in motion. [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3)\n\nRainbow grows up wanting to join the Wonderbolts. At their academy, Lightning Dust’s recklessness forces Rainbow to choose between winning and keeping other ponies safe. [Wonderbolts Academy](https://tv.apple.com/ie/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y)\n\nShe earns a place on the Wonderbolts, but a bad first impression leaves her struggling to fit in with the team she has admired for years. [Newbie Dash](https://tv.apple.com/ca/episode/newbie-dash/umc.cmc.4ooms5cpugpcow4d4n00prlda)\n\nScootaloo looks up to Rainbow Dash as a mentor. When Rainbow snaps at her exuberant parents, Bow Hothoof and Windy Whistles, Scootaloo helps her see how much their support has meant. [Parental Glideance](https://www.youtube.com/watch?v=W0JTIe6eYgA)\n",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Sonic Rainboom"
+    "Sonic Rainboom",
+    "The Cutie Mark Chronicles",
+    "Wonderbolts Academy",
+    "Newbie Dash",
+    "Parental Glideance"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +52,25 @@
     {
       "url": "https://www.deviantart.com/midnightpremiere/art/Man-I-love-Cheez-Its-950749728",
       "label": "Midnightpremiere’s Rainbow Dash Cheez-Its illustration"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tv.apple.com/ie/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y",
+      "label": "Wonderbolts Academy"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/newbie-dash/umc.cmc.4ooms5cpugpcow4d4n00prlda",
+      "label": "Newbie Dash"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=W0JTIe6eYgA",
+      "label": "Parental Glideance"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.295Z",
-  "updatedAt": "2026-12-17T10:58:38.295Z"
+  "updatedAt": "2026-12-17T13:05:59.487Z"
 }
