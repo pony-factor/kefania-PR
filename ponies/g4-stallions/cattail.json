@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cattail",
+  "name": "Cattail",
+  "status": "draft",
+  "profile": "### Cattail\n\nCattail looks after Mage Meadowbrook’s old home. When Fluttershy and Twilight arrive looking for a cure, he takes them to the library where Meadowbrook kept her journals. Twilight realizes he is one of the healer’s descendants.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "A Health of Information (S7E20)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "label": "A Health of Information (S7E20) — licensed episode",
+      "url": "https://tv.apple.com/us/episode/a-health-of-information/umc.cmc.3jqy2mmjyx584metjmv078ls1"
+    },
+    {
+      "label": "Secondary character or dialogue reference",
+      "url": "https://mlp.fandom.com/wiki/Transcripts/A_Health_of_Information"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:54:44.793Z",
+  "updatedAt": "2026-12-17T18:54:44.793Z"
+}
