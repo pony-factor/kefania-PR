@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mayor-baltimare",
+  "name": "Mayor of Baltimare",
+  "status": "draft",
+  "profile": "### Mayor of Baltimare\n\nThe mayor of Baltimare argues with the mayor of Fillydelphia in A Royal Problem. The performance is credited by his office, not by a personal name, and the character is distinct from Ponyville’s Mayor Mare.",
+  "aliases": [],
+  "appearance": "Earth pony stallion with a gray bird cutie mark.",
+  "speakingStatus": "Speaking role attributed to Scott Underwood.",
+  "appearances": [
+    "A Royal Problem (S7E10)"
+  ],
+  "namingHistory": "Mayor of Baltimare is a role or office, not a personal name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-royal-problem/umc.cmc.73oymnmhxftpkrhndzqxqhff4",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://pro.imdb.com/title/tt6240446/",
+      "label": "Episode cast listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/A_Royal_Problem/Gallery",
+      "label": "Contextual episode scene gallery"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies/Stallions",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.689Z",
+  "updatedAt": "2026-12-17T00:59:00.689Z"
+}

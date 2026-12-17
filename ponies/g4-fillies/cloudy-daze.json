@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "cloudy-daze",
+  "name": "Cloudy Daze",
+  "status": "draft",
+  "profile": "### Cloudy Daze\n\nCloudy Daze is the fan name for a filly in the audience of the neighborhood play in Made in Manehattan. As the performance begins, she asks Blueberry Curls what it is and wants to stay and watch.",
+  "aliases": [],
+  "appearance": "A pegasus filly with pale blue-gray coloring and a pale yellow mane in the character catalog.",
+  "speakingStatus": "Speaks to Blueberry Curls.",
+  "appearances": [
+    "Made in Manehattan (S5E16)"
+  ],
+  "namingHistory": "Cloudy Daze is the fandom label; no name is heard in the scene.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/made-in-manehattan/umc.cmc.5ibiby5876oaxd68lonxw6nz0",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Made_in_Manehattan",
+      "label": "Dialogue and scene transcript"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Category:Made_in_Manehattan_images",
+      "label": "Contextual episode image gallery"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Foals",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.685Z",
+  "updatedAt": "2026-12-17T00:59:00.685Z"
+}

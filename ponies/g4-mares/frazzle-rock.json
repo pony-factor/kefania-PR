@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "frazzle-rock",
+  "name": "Frazzle Rock",
+  "status": "draft",
+  "profile": "### Frazzle Rock\n\nFrazzle Rock is the fandom name for a delegate at the Grand Equestria Pony Summit in Princess Spike. She tries to speak with Princess Twilight while Spike is managing access to her. She is distinct from Pretzel Twist.",
+  "aliases": [
+    "Nerdy Delegate"
+  ],
+  "appearance": "Earth pony mare with glasses, a muted purple coat, an orange mane, and blue eyes in the fan catalog.",
+  "speakingStatus": "Speaks in Princess Spike.",
+  "appearances": [
+    "Princess Spike (S5E10)"
+  ],
+  "namingHistory": "Frazzle Rock is a fandom name. Nerdy Delegate is the reported role credit.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Princess_Spike",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies/Mares",
+      "label": "Fandom design and naming reference"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/09/the-new-canterlot-boutique-ponies-need.html",
+      "label": "Equestria Daily — Canterlot Boutique pony naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.681Z",
+  "updatedAt": "2026-12-17T00:59:00.681Z"
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "clean-sweep",
+  "name": "Clean Sweep",
+  "status": "draft",
+  "profile": "### Clean Sweep\n\nClean Sweep is the catalog name for a stallion seen in Sweetie Belle’s dream in Bloom & Gloom. Fan documentation records a corresponding Janitor Pony label in the Gameloft game.",
+  "aliases": [
+    "Janitor Pony"
+  ],
+  "appearance": "A pale teal earth pony with a blue mane in the fan catalog.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Bloom & Gloom (S5E4), Sweetie Belle’s dream"
+  ],
+  "namingHistory": "Clean Sweep is the fandom catalog name; Janitor Pony is a reported game label.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/bloom-and-gloom/umc.cmc.3ofdy9c0rbp9su1dl1qwfl2o6",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies/Stallions",
+      "label": "Indexed character and game label"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.688Z",
+  "updatedAt": "2026-12-17T00:59:00.688Z"
+}

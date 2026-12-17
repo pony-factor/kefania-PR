@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "plainity",
+  "name": "Plainity",
+  "status": "draft",
+  "profile": "### Plainity\n\nPlainity is the name Rarity uses while going undercover in Friendship University. She attends Flim and Flam’s class and gets their attention while Twilight investigates. Plainity is a persona, not a separate pony.",
+  "aliases": [],
+  "appearance": "Rarity’s deliberately nondescript disguise.",
+  "speakingStatus": "Rarity speaks in character as Plainity.",
+  "appearances": [
+    "Friendship University (S8E16)"
+  ],
+  "namingHistory": "Rarity introduces herself as Plainity while undercover.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/friendship-university/umc.cmc.5umis5rkqit7s5a9pdj6kgu",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Friendship_University",
+      "label": "Episode transcript identifying the disguise"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Friendship_University",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.695Z",
+  "updatedAt": "2026-12-17T00:59:00.695Z"
+}
