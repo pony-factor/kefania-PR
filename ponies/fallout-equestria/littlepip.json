@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "littlepip",
+  "name": "Littlepip",
+  "status": "draft",
+  "profile": "### Littlepip\n\nLittlepip is the first-person protagonist of Kkat’s Fallout: Equestria. She trains as a PipBuck technician in Stable Two and leaves the shelter in the first chapter. Kkat describes her as sheltered at the start of the story.",
+  "aliases": [],
+  "appearance": "A small unicorn mare. Kkat did not initially specify most colors.",
+  "speakingStatus": "Narrates and speaks in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria, chapter 1"
+  ],
+  "namingHistory": "The name appears in Kkat’s original prose.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/group/197295/authors-helping-authors/thread/11895/author-interview-kkat-of-fallout-equestria-yes-its-her-its-awesome-read-it",
+      "label": "Firsthand interview with creator Kkat"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/119190/3/fallout-equestria/chapter-one-out-of-the-stable",
+      "label": "Original Fimfiction chapter"
+    },
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/3",
+      "label": "Archival text of the chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.438Z",
+  "updatedAt": "2026-12-17T01:50:35.438Z"
+}

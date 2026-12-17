@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "mlp-4chan",
+  "slug": "heavy-halbard",
+  "name": "Heavy Halbard",
+  "status": "draft",
+  "profile": "### Heavy Halbard\n\nHeavy Halbard appears on fan-made pony cards. One names her and depicts her as a guard; another identifies her as a unicorn. The cards do not establish the original character creator or an official story.",
+  "aliases": [],
+  "appearance": "Depicted as a guardsmare in fan-made trading cards.",
+  "speakingStatus": "No credited speaking role verified.",
+  "appearances": [
+    "Two anonymous fan-made card illustrations"
+  ],
+  "namingHistory": "The cited fan artwork or character index uses this name; origin unverified.",
+  "sources": [
+    {
+      "url": "https://www.twibooru.org/3139177",
+      "label": "Named guardsmare card in an attributed-as-anonymous archive listing"
+    },
+    {
+      "url": "https://twibooru.org/3139175",
+      "label": "Companion fan card"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.368Z",
+  "updatedAt": "2026-12-17T01:50:35.368Z"
+}

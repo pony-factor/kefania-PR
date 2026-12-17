@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g5-main",
+  "slug": "zipp-storm",
+  "name": "Zipp Storm",
+  "status": "draft",
+  "profile": "### Zipp Storm\n\nZipp Storm is an athletic pegasus princess of Zephyr Heights. She is more willing to challenge her kingdom’s conventions than to perform the public-facing role expected of its princesses.",
+  "aliases": [
+    "Zipp"
+  ],
+  "appearance": "A white pegasus with a lightning-bolt cutie mark in Hasbro’s merchandise.",
+  "speakingStatus": "Movie speaking role voiced by Liza Koshy.",
+  "appearances": [
+    "My Little Pony: A New Generation (2021)"
+  ],
+  "namingHistory": "The cited production or published materials use Zipp Storm.",
+  "sources": [
+    {
+      "url": "https://newsroom.hasbro.com/news-releases/news-release-details/my-little-pony-new-generation-cast-revealed",
+      "label": "Hasbro’s film and cast announcement"
+    },
+    {
+      "url": "https://media.netflix.com/en/only-on-netflix/81424207",
+      "label": "Netflix’s official film page"
+    },
+    {
+      "url": "https://consumercare.hasbro.com/en-us/product/my-little-pony-a-new-generation-movie-crystal-adventure-zipp-storm-3-inch-white-pony-toy-with-surprise-accessories/71393726-95B2-4FC1-9589-636E85E3BC63",
+      "label": "Hasbro’s illustrated Zipp figure"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.305Z",
+  "updatedAt": "2026-12-17T01:50:35.305Z"
+}

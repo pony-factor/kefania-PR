@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g5-main",
+  "slug": "sunny-starscout",
+  "name": "Sunny Starscout",
+  "status": "draft",
+  "profile": "### Sunny Starscout\n\nSunny Starscout is an earth pony from Maretime Bay. In A New Generation, she teams up with the unicorn Izzy to find out why magic disappeared and reunite the earth ponies, unicorns, and pegasi.",
+  "aliases": [
+    "Sunny"
+  ],
+  "appearance": "An orange earth pony in Hasbro’s film-era character art and merchandise.",
+  "speakingStatus": "Movie speaking role voiced by Vanessa Hudgens.",
+  "appearances": [
+    "My Little Pony: A New Generation (2021)"
+  ],
+  "namingHistory": "The cited production or published materials use Sunny Starscout.",
+  "sources": [
+    {
+      "url": "https://newsroom.hasbro.com/news-releases/news-release-details/my-little-pony-new-generation-cast-revealed",
+      "label": "Hasbro’s film and cast announcement"
+    },
+    {
+      "url": "https://media.netflix.com/en/only-on-netflix/81424207",
+      "label": "Netflix’s official film page"
+    },
+    {
+      "url": "https://mlp-quiz-main.digital.hasbro.com/results/sunny",
+      "label": "Hasbro’s illustrated Sunny profile"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.281Z",
+  "updatedAt": "2026-12-17T01:50:35.281Z"
+}

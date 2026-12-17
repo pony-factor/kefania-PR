@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "mlp-4chan",
+  "slug": "tracy-cage",
+  "name": "Tracy Cage",
+  "status": "draft",
+  "profile": "### Tracy Cage\n\nTracy Cage appears in fan art connected with /mlp/ and the 4chan Cup. Ashtoneer’s solo drawing documents the football depiction, not an official story or a confirmed creator of the original character.",
+  "aliases": [],
+  "appearance": "A pony drawn in football gear in Ashtoneer’s illustration.",
+  "speakingStatus": "No credited speaking role verified.",
+  "appearances": [
+    "Ashtoneer’s 4chan Cup illustration"
+  ],
+  "namingHistory": "The cited fan artwork or character index uses this name; origin unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/961815",
+      "label": "Ashtoneer’s credited football drawing"
+    },
+    {
+      "url": "https://derpibooru.org/images/244955",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.342Z",
+  "updatedAt": "2026-12-17T01:50:35.342Z"
+}

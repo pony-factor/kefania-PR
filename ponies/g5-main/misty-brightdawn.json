@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g5-main",
+  "slug": "misty-brightdawn",
+  "name": "Misty Brightdawn",
+  "status": "draft",
+  "profile": "### Misty Brightdawn\n\nMisty Brightdawn appears with Opaline in Make Your Mark. In an official clip, she brings Opaline Dragonfire. She also appears as a playable character in A Zephyr Heights Mystery.",
+  "aliases": [
+    "Misty"
+  ],
+  "appearance": "A blue unicorn; Hasbro’s Make Your Mark toy gives her multicolored curly hair and a butterfly cutie mark.",
+  "speakingStatus": "Speaking character in Make Your Mark.",
+  "appearances": [
+    "My Little Pony: Make Your Mark; My Little Pony: A Zephyr Heights Mystery"
+  ],
+  "namingHistory": "The cited production or published materials use Misty Brightdawn.",
+  "sources": [
+    {
+      "url": "https://consumercare.hasbro.com/en-us/product/my-little-pony-toys-misty-brightdawn-cutie-mark-magic-doll-toy-for-girls-and-boys/86132777-47DF-4437-A3B0-2E27BDD2843E",
+      "label": "Hasbro’s illustrated Make Your Mark figure"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9c_forjTQQY",
+      "label": "Official Make Your Mark clip"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AbezDGdcyEY",
+      "label": "Official My Little Pony clip"
+    },
+    {
+      "url": "https://newsroom.hasbro.com/news-releases/news-release-details/my-little-pony-zephyr-heights-mystery-out-now-pc-and-consoles",
+      "label": "Hasbro’s game release announcement"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.328Z",
+  "updatedAt": "2026-12-17T01:50:35.328Z"
+}
