@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "sunset-breezie",
+  "name": "Sunset Breezie",
+  "status": "draft",
+  "profile": "### Sunset Breezie\n\nSunset Breezie is an individually named G4 Breezie collectible in Hasbro's blind-bag toy line. The shared Breezie mold alone does not identify a character from the television series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No on-screen speaking role verified.",
+  "appearances": [
+    "Hasbro G4 blind-bag merchandise"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/breezie/",
+      "label": "Scans of Hasbro Breezie collector cards"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/body/breezie/",
+      "label": "Hasbro Breezie figure index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.930Z",
+  "updatedAt": "2026-12-17T12:52:27.930Z"
+}
