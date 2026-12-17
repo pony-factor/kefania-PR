@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "snips",
+  "name": "Snips",
+  "status": "draft",
+  "profile": "### Snips\n\nSnips and Snails ask the Superb Six for help. The group, made up of the Mane Six, shares lifestyle and beauty tips with the pair. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Superb Six"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.nowtv.com/watch/my-little-pony-pony-life/iYEQYZ6ymh22UAQMFGibdq/seasons/1/episodes/pie-vs-pie--superb-six-episode-23/A5EK3JYiLcaCh9gqDvEsL",
+      "label": "Pie Vs Pie / Superb Six — NOW episode listing"
+    },
+    {
+      "url": "https://play.google.com/store/tv/show/My_Little_Pony_Pony_Life?cdid=tvseason-VpjiY-lMu9g.P&hl=en_US&id=Wf1pX26PkD8.P",
+      "label": "Pie vs Pie / Superb Six — Google Play episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T23:57:22.341Z",
+  "updatedAt": "2026-12-17T23:57:22.341Z"
+}
