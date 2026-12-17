@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "scootaloo",
+  "name": "Scootaloo",
+  "status": "draft",
+  "profile": "### Scootaloo\n\nScootaloo tries to impress Rainbow Dash on a camping trip in Sleepless in Ponyville. When she admits she is afraid after having nightmares, Rainbow Dash offers to take her under her wing.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sleepless in Ponyville"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sleepless-in-ponyville/umc.cmc.227kq20o8z9tvioiz7i8azno",
+      "label": "Episode source: Sleepless in Ponyville"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.205Z",
+  "updatedAt": "2026-12-17T09:51:06.205Z"
+}

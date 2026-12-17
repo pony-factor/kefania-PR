@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "sweetie-belle",
+  "name": "Sweetie Belle",
+  "status": "draft",
+  "profile": "### Sweetie Belle\n\nSweetie Belle is Rarity’s younger sister. In For Whom the Sweetie Belle Toils, she sabotages a costume piece when she thinks Rarity has overshadowed her, then fixes the damage.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "For Whom the Sweetie Belle Toils"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/for-whom-the-sweetie-belle-toils/umc.cmc.5hberbgcq81o386cong7j2n9x",
+      "label": "Episode source: For Whom the Sweetie Belle Toils"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.207Z",
+  "updatedAt": "2026-12-17T09:51:06.207Z"
+}

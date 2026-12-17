@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "snowfall-frost",
+  "name": "Snowfall Frost",
+  "status": "draft",
+  "profile": "### Snowfall Frost\n\nTwilight Sparkle portrays Snowfall Frost in the story told in A Hearth’s Warming Tail. Snowfall plans to erase the holiday before three spirits visit her.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Hearth’s Warming Tail"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-hearths-warming-tail/umc.cmc.39fljtizssz92g5mnopgcx63o",
+      "label": "Episode source: A Hearth’s Warming Tail"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.198Z",
+  "updatedAt": "2026-12-17T09:51:06.198Z"
+}

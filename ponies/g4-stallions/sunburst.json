@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sunburst",
+  "name": "Sunburst",
+  "status": "draft",
+  "profile": "### Sunburst\n\nSunburst is Starlight Glimmer’s childhood friend. When they reunite in The Crystalling, he admits that he did not become the successful wizard she expected.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Crystalling"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4",
+      "label": "Episode source: The Crystalling"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.212Z",
+  "updatedAt": "2026-12-17T09:51:06.212Z"
+}
