@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "smiley-star",
+  "name": "smiley-star",
+  "status": "draft",
+  "profile": "### smiley-star\n\nSmiley Star is the fandom name for a background unicorn with an injured horn, seen in Ponyville Hospital during Applejack’s flashback.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Where the Apple Lies (S6E23)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Where the Apple Lies (S6E23) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T23:22:33.475Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

@@ -4,12 +4,13 @@
   "slug": "dumb-bell",
   "name": "Dumb-Bell",
   "status": "draft",
-  "profile": "### Dumb-Bell\n\nDumb-Bell is a Cloudsdale pegasus who mocks Rainbow Dash’s aim to perform a sonic rainboom.",
+  "profile": "### Dumb-Bell\n\nDumb-Bell is a Cloudsdale pegasus who mocks Rainbow Dash’s aim to perform a sonic rainboom.\n\nIn the childhood flashback in The Cutie Mark Chronicles, he is one of the colts involved in the race after Rainbow Dash stands up for Fluttershy.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Sonic Rainboom"
+    "Sonic Rainboom",
+    "The Cutie Mark Chronicles (S1E23)"
   ],
   "namingHistory": "",
   "sources": [
@@ -20,9 +21,13 @@
     {
       "url": "https://mlp.fandom.com/wiki/Transcripts/Sonic_Rainboom",
       "label": "Character and scene reference"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles — licensed episode"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T13:49:53.328Z",
-  "updatedAt": "2026-12-17T13:49:53.328Z"
+  "updatedAt": "2026-12-17T15:30:11.827Z"
 }

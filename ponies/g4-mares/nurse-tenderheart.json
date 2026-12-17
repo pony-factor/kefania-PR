@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nurse-tenderheart",
+  "name": "nurse-tenderheart",
+  "status": "draft",
+  "profile": "### nurse-tenderheart\n\nNurse Tenderheart is the fandom name for a mint-haired background nurse seen among Ponyville Hospital staff. This G4 profile is separate from the G1 toy of the same name and from Nurse Redheart.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Where the Apple Lies (S6E23)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Where the Apple Lies (S6E23) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Nurse_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T17:58:05.651Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

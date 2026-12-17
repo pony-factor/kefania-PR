@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ambrosia",
+  "name": "ambrosia",
+  "status": "draft",
+  "profile": "### ambrosia\n\nThe fan character index identifies the hard-hatted construction worker as Ambrosia, also known in fandom as Cindy Block. She is seen with the construction crew associated with Fluttershy’s animal sanctuary.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Fluttershy Leans In (S7E5)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165207/s07-e05-fluttershy-leans-in",
+      "label": "Fluttershy Leans In (S7E5) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies/Mares",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T18:01:57.510Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

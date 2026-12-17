@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "sweet-pop",
+  "name": "sweet-pop",
+  "status": "draft",
+  "profile": "### sweet-pop\n\nSweet Pop is the name used in fandom reference material for a background Pegasus filly associated with the Cloudsdale childhood scenes. Shared background designs do not establish that every cameo depicts the same individual.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "The Cutie Mark Chronicles (S1E23)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "The Cutie Mark Chronicles (S1E23) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Sweet_Pop",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-13T16:55:05.057Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

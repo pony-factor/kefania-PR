@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "gorgeous-glamour",
+  "name": "gorgeous-glamour",
+  "status": "draft",
+  "profile": "### gorgeous-glamour\n\nGorgeous Glamour is the fan catalog name for a background mare associated with the Manehattan fashion show. In the episode Rarity presents a replacement collection after her earlier designs are copied.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Rarity Takes Manehattan (S4E8)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo",
+      "label": "Rarity Takes Manehattan (S4E8) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T21:10:46.059Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

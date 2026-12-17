@@ -4,14 +4,15 @@
   "slug": "daring-do",
   "name": "Daring Do",
   "status": "draft",
-  "profile": "### Daring Do\n\nDaring Do is the adventurer in the books Rainbow Dash reads. In Daring Don’t, Rainbow tries to help their author and discovers that the adventures are real. A. K. Yearling is Daring Do’s pen name.",
+  "profile": "### Daring Do\n\nDaring Do is the adventurer in the books Rainbow Dash reads. In Daring Don’t, Rainbow tries to help their author and discovers that the adventures are real. A. K. Yearling is Daring Do’s pen name.\n\nIn Stranger Than Fan Fiction, she appears during a Daring Do convention where Rainbow Dash and Quibble Pants disagree about the books.",
   "aliases": [
     "A. K. Yearling"
   ],
   "appearance": "A tan pegasus with a grayscale mane and an adventurer’s hat.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Daring Don’t; Daring Doubt"
+    "Daring Don’t; Daring Doubt",
+    "Stranger Than Fan Fiction (S6E13)"
   ],
   "namingHistory": "Documented names: Daring Do; A. K. Yearling.",
   "sources": [
@@ -22,9 +23,13 @@
     {
       "url": "https://tv.apple.com/us/episode/daring-doubt/umc.cmc.68srvi3mqfdensiu6p79i4h8p",
       "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Stranger Than Fan Fiction — licensed episode"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.550Z",
-  "updatedAt": "2026-12-17T03:53:53.550Z"
+  "updatedAt": "2026-12-17T15:30:11.827Z"
 }

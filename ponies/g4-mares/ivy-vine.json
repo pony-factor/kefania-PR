@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ivy-vine",
+  "name": "ivy-vine",
+  "status": "draft",
+  "profile": "### ivy-vine\n\nThe fan character index identifies Ivy Vine as a unicorn in Starlight Glimmer’s village. She appears among the villagers who welcome the Mane Six.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "The Cutie Map, Part 1 (S5E1)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map, Part 1 (S5E1) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T17:05:42.618Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}
