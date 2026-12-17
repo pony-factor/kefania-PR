@@ -1,0 +1,1461 @@
+{
+  "schemaVersion": 1,
+  "commit": "06e934e6b537538d8ecb0ea3641266f26f074a02",
+  "sourceParent": "6acca896877f6651a70f3d0032628e4caf6bf205",
+  "policy": "Historical metadata only. Do not fetch, load, preview, embed, or count these as available artwork. Source, attribution, safety, character identity and reuse have not been reverified for display.",
+  "records": [
+    {
+      "originalPath": "artwork-cache/fallout-equestria/better-days/6b83f7ad89d76b8b2d67543041b182c547a28a43c71af92a37728a0d00d3fdca.json",
+      "diffAnchor": "901acf5a40b3f5dfa4332b0dc18b570d4c1b9e19181acda41acc4dc497886c20",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "fallout-equestria",
+        "slug": "better-days",
+        "key": "6b83f7ad89d76b8b2d67543041b182c547a28a43c71af92a37728a0d00d3fdca",
+        "url": "https://static.manebooru.art/img/2020/10/17/2178141/full.png",
+        "source": "https://manebooru.art/images/2178141",
+        "alt": "Puppysmiles by Cazra",
+        "credit": "Puppysmiles by Cazra"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/0549a7584d5600ba1bcab3e3a9f560e953383649d86c9d9d72f9b51642ef78d4.json",
+      "diffAnchor": "876dd37a9c9e27dec5a01dc2d8f25a458680b29cdf129621f3594984bba89b70",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "0549a7584d5600ba1bcab3e3a9f560e953383649d86c9d9d72f9b51642ef78d4",
+        "url": "https://cdn.twibooru.org/img/2024/9/9/3330796/medium.png",
+        "source": "https://twibooru.org/3330796",
+        "alt": "Neonishe",
+        "credit": "Neonishe"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/0f572ba52772ff45b2ac3661e9835b706f53d15a811cf78b9d3fb6a9db56f179.json",
+      "diffAnchor": "3804de658d9f76edc54114421aa2d6671f73fb7dfebee4fed9652907e084f3bf",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "0f572ba52772ff45b2ac3661e9835b706f53d15a811cf78b9d3fb6a9db56f179",
+        "url": "https://cdn.twibooru.org/img/2023/5/22/2979761/medium.jpeg",
+        "source": "https://www.twibooru.org/2979761",
+        "alt": "Rhythm-is-best-pony",
+        "credit": "Rhythm-is-best-pony"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/5f162cb65968124baad9a29cc24d2995888dfc0266ed3009d108f1ac69dfe88e.json",
+      "diffAnchor": "b19a600eb0e90d175ae43df1d1ec25fb687b4730b8eb6fd18bf672bfb9335c10",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "5f162cb65968124baad9a29cc24d2995888dfc0266ed3009d108f1ac69dfe88e",
+        "url": "https://cdn.twibooru.org/img/2023/5/22/2979886/medium.png",
+        "source": "https://www.deviantart.com/pika-robo/art/Powerless-951050496",
+        "alt": "Pika-Robo",
+        "credit": "Pika-Robo"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/99621c7d5885a270cf3fab157e4e1da3762d60749ad1aa5cc16567bf61087922.json",
+      "diffAnchor": "642374b17a20765ac4ce5b38b5284efaa947b46db23b5e1873cccfb53fa55ee3",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "99621c7d5885a270cf3fab157e4e1da3762d60749ad1aa5cc16567bf61087922",
+        "url": "https://4.bp.blogspot.com/-AXB0ulj1wBU/W2j1I2pe5bI/AAAAAAAAAWk/P9sVXaQ9yFUMg_zhcU7QrClbZfiKRsqOQCLcBGAs/s1600/Twilight_Sparkle_as_Masked_Matter-Horn_S4E06.png",
+        "source": "https://www.equestriadaily.com/2018/08/top-ten-twilight-sparkles.html",
+        "alt": "Hasbro Studios show still",
+        "credit": "Hasbro Studios show still"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/c1b45a6e67f482e8661efbc6050739dd93adebf5fc1da12c05ba36dad43608b5.json",
+      "diffAnchor": "9629e3f22dbff564b9fc2232a0d3c3a2df595ebc490987aa33e82ee73f24e71b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "c1b45a6e67f482e8661efbc6050739dd93adebf5fc1da12c05ba36dad43608b5",
+        "url": "https://cdn.twibooru.org/img/2020/7/23/2119390/full.png",
+        "source": "https://twibooru.org/2119390",
+        "alt": "DoctorSpectrum fan art",
+        "credit": "DoctorSpectrum fan art"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/c62b4b542e7b87ef20ec5e58d2296882845862121f2a51742569418be2101e91.json",
+      "diffAnchor": "d62d290d0f6ab6be4059c0b59b9f11afcc0a4ef59957e65f151ddeda088bd447",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "c62b4b542e7b87ef20ec5e58d2296882845862121f2a51742569418be2101e91",
+        "url": "https://cdn.twibooru.org/img/2020/7/23/2045255/medium.jpeg",
+        "source": "https://twibooru.org/2045255",
+        "alt": "Harwick",
+        "credit": "Harwick"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/masked-matter-horn/e5aa33958b20065b9bc911836c404707689e04959a986ce18df8f344652ac041.json",
+      "diffAnchor": "5adf163827cf255a772d03c0b13c9405d3cf015c22b5a5d61945e037fcf2e535",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "masked-matter-horn",
+        "key": "e5aa33958b20065b9bc911836c404707689e04959a986ce18df8f344652ac041",
+        "url": "https://i.kym-cdn.com/photos/images/original/000/836/056/be1.png",
+        "source": "https://knowyourmeme.com/photos/836056-my-little-pony-friendship-is-magic",
+        "alt": "Ben Bates and Heather Breckel comic art",
+        "credit": "Ben Bates and Heather Breckel comic art"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/mistress-mare-velous/279a071f1f7d0c10414f96c820301f4033248f40145e8cc1d200fea00e1f0844.json",
+      "diffAnchor": "3d4c0cba3bfe77012203bcb3ae3068e8bf89c88df1741cc6fb19e85b3cca49ae",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "mistress-mare-velous",
+        "key": "279a071f1f7d0c10414f96c820301f4033248f40145e8cc1d200fea00e1f0844",
+        "url": "https://cdn.twibooru.org/img/2020/7/19/1434101/medium.png",
+        "source": "https://twibooru.org/1434101",
+        "alt": "Jedayskayvoker — glowing golden lasso",
+        "credit": "Jedayskayvoker — glowing golden lasso"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/mistress-mare-velous/7805d9b3547e3ecf72c5cb7688096199012cc55d94be4993516a3940dfb5ba97.json",
+      "diffAnchor": "bbf2bf6a0dab877472f86d3628dfafd4632046ccc14b945a6a0bc6e743e843f0",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "mistress-mare-velous",
+        "key": "7805d9b3547e3ecf72c5cb7688096199012cc55d94be4993516a3940dfb5ba97",
+        "url": "https://static.manebooru.art/img/2020/10/7/1010805/medium.png",
+        "source": "https://manebooru.art/images/1010805",
+        "alt": "Sugar-loop — lasso-swinging Applejack vector",
+        "credit": "Sugar-loop — lasso-swinging Applejack vector"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/mistress-mare-velous/e5aa33958b20065b9bc911836c404707689e04959a986ce18df8f344652ac041.json",
+      "diffAnchor": "1da9872cc66d603924222d620d424dedeb6327d3f207ff90f7e08195d22d572b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "mistress-mare-velous",
+        "key": "e5aa33958b20065b9bc911836c404707689e04959a986ce18df8f344652ac041",
+        "url": "https://i.kym-cdn.com/photos/images/original/000/836/056/be1.png",
+        "source": "https://knowyourmeme.com/photos/836056-my-little-pony-friendship-is-magic",
+        "alt": "Ben Bates and IDW — the original comic-book Power Ponies",
+        "credit": "Ben Bates and IDW — the original comic-book Power Ponies"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/plainity/249afdadda522df8453325e6dcfd89b78cb3d45d6533a1bd49480ccce897ca49.json",
+      "diffAnchor": "4f2c34725ac7a1e40365ef51b1ebd72111160cc7cde76a1c4589bdd86b710b2c",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "plainity",
+        "key": "249afdadda522df8453325e6dcfd89b78cb3d45d6533a1bd49480ccce897ca49",
+        "url": "https://cdn.twibooru.org/img/2024/2/1/3151550/medium.jpeg",
+        "source": "https://twibooru.org/3151550",
+        "alt": "Hasbro Studios / DHX Media — Plainity in Friendship University",
+        "credit": "Hasbro Studios / DHX Media — Plainity in Friendship University"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/plainity/5042b0f6e39687a1acae8681c9fdf2170e7b16409f5d9e98d33777cd228a9375.json",
+      "diffAnchor": "0adee8cfd146953de0c864f9e295d97664c0c69fccf1465fc882882182f8e860",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "plainity",
+        "key": "5042b0f6e39687a1acae8681c9fdf2170e7b16409f5d9e98d33777cd228a9375",
+        "url": "https://cdn.twibooru.org/img/2020/7/19/1440519/medium.png",
+        "source": "https://twibooru.org/1440519",
+        "alt": "xxparadoxponyxx — cheerful full-body illustration",
+        "credit": "xxparadoxponyxx — cheerful full-body illustration"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/plainity/8f116b2e9e1d8c4fd84d6abbf682458e3cc551c6d27d3c5112035b815ca43fd5.json",
+      "diffAnchor": "f63d87c4fb4c39cd41a265590b8478faf9c35bcaaeb26ff3900ca4d825b4947e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "plainity",
+        "key": "8f116b2e9e1d8c4fd84d6abbf682458e3cc551c6d27d3c5112035b815ca43fd5",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cc451515-012b-4d2c-bdde-2ba07a2b5128/dclase8-7e3c50f7-a5ea-4998-bc59-81c1ee690c41.png",
+        "source": "https://www.deviantart.com/arcane-thunder/art/Plainity-761369408",
+        "alt": "Arcane-Thunder — bubblegum portrait",
+        "credit": "Arcane-Thunder — bubblegum portrait"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/plainity/8f82f59ed86db1d61419f71d2b1c618b00daccaee4795052322e04cf9b4405c2.json",
+      "diffAnchor": "fc9813d6481d341bf5c30a114c37aef8c31f758a0b15b5f95ec81b4a9529760b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "plainity",
+        "key": "8f82f59ed86db1d61419f71d2b1c618b00daccaee4795052322e04cf9b4405c2",
+        "url": "https://cdn.twibooru.org/img/2020/7/19/1472501/medium.jpeg",
+        "source": "https://twibooru.org/1472501",
+        "alt": "Paleheart-arts — painted skeptical portrait",
+        "credit": "Paleheart-arts — painted skeptical portrait"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/plainity/b9ded511b01081473d489fb6e824aab548849095e70923c8ee7df7bbc4fd2351.json",
+      "diffAnchor": "eb527fcf3ea226dfe7fdae685039b4c09bf9e73f4e0e9a9cf7f1b14050fef67e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "plainity",
+        "key": "b9ded511b01081473d489fb6e824aab548849095e70923c8ee7df7bbc4fd2351",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/eb400a58-933e-4177-b93a-9a567df45100/dkfn9x5-70552d50-2238-4234-98cb-10120bbe8801.png",
+        "source": "https://www.deviantart.com/captainquack64/art/chillaxin%27-1235603705",
+        "alt": "CaptainQuack64 — chillaxin', retro reclining pose",
+        "credit": "CaptainQuack64 — chillaxin', retro reclining pose"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/smart-cookie/1be9a4adc24e50ca74169711fc463494186f260875071af0cac7dfb47f1ba4d9.json",
+      "diffAnchor": "d5e558549963af0c97d212a01dda2d67e1085589ad8d2641463c81eed4bac5c4",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "smart-cookie",
+        "key": "1be9a4adc24e50ca74169711fc463494186f260875071af0cac7dfb47f1ba4d9",
+        "url": "https://imagehosting.equestriadaily.com/images/2022/10/20/deviantart-aJVL-549053438.jpg",
+        "source": "https://www.deviantart.com/ajvl/art/Land-of-Earth-Pony-549053438",
+        "alt": "Land of Earth Pony by aJVL",
+        "credit": "Land of Earth Pony by aJVL"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/smart-cookie/b7ab1fd86ea9a94fbba8b9d41efc9616c0746af7e7434fbf0d02915dd05745ba.json",
+      "diffAnchor": "0fe784b5d0e7bdd9c22fb67d2b944bfc6b17933eab0411c3c0d9afb0d9dc910e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "smart-cookie",
+        "key": "b7ab1fd86ea9a94fbba8b9d41efc9616c0746af7e7434fbf0d02915dd05745ba",
+        "url": "https://cdn.twibooru.org/img/2020/7/11/85573/medium.png",
+        "source": "https://twibooru.org/85573",
+        "alt": "Founders character designs by sakuyamon",
+        "credit": "Founders character designs by sakuyamon"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/smart-cookie/ea262b2c58c71f986844eb46480d10195357f2a14e574cba29461d423e7eaf22.json",
+      "diffAnchor": "1b97964dbc1289894b6fd1609971dc79bc09bf21583cc6273e6dacef082194f1",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "smart-cookie",
+        "key": "ea262b2c58c71f986844eb46480d10195357f2a14e574cba29461d423e7eaf22",
+        "url": "https://cdn.twibooru.org/img/2025/12/23/3674637/medium.png",
+        "source": "https://www.twibooru.org/3674637",
+        "alt": "My Little Pony Friendship is Magic production costume turnaround — Hasbro and DHX Media",
+        "credit": "My Little Pony Friendship is Magic production costume turnaround — Hasbro and DHX Media"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/smart-cookie/f94f5d6c3a2f47c0bc4f1fef518399c3e4717f58dfd5c13b128976c4477976be.json",
+      "diffAnchor": "ca74e703031df824d7deb830a5a2e92659a5d7ca25883e7eb51fccb3afaefc97",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "smart-cookie",
+        "key": "f94f5d6c3a2f47c0bc4f1fef518399c3e4717f58dfd5c13b128976c4477976be",
+        "url": "https://cdn.twibooru.org/img/2023/9/7/3048038/medium.png",
+        "source": "https://twibooru.org/3048038",
+        "alt": "Fire of Friendship parody by julunis14",
+        "credit": "Fire of Friendship parody by julunis14"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-caricatures/smart-cookie/ff45828e22d3536030c4d339ed98ea46d5d14da3845515f511abeff5f992149f.json",
+      "diffAnchor": "8d3ccf292b0043476f5d05b851fd337e5d033c356be4031a9e8716236631945a",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-caricatures",
+        "slug": "smart-cookie",
+        "key": "ff45828e22d3536030c4d339ed98ea46d5d14da3845515f511abeff5f992149f",
+        "url": "https://cdn.twibooru.org/img/2020/7/9/4329/medium.png",
+        "source": "https://twibooru.org/4329",
+        "alt": "Winter ensemble illustration by mylittlearts",
+        "credit": "Winter ensemble illustration by mylittlearts"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-colts/dumb-bell/6362cebf0ff2fcfecf7e6bde1bf48a95d0f70fee01f13b5b8e9d176efca52cd4.json",
+      "diffAnchor": "44538f6822a50fa18616505792201c5de72e72a68e9bb153df5352cbf73379b7",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-colts",
+        "slug": "dumb-bell",
+        "key": "6362cebf0ff2fcfecf7e6bde1bf48a95d0f70fee01f13b5b8e9d176efca52cd4",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/9/5654__safe_artist-colon-sorcerushorserus_derpibooru%2Bimport_dumbbell_gilda_hoops_quarterback_rainbow%2Bdash_gryphon_pegasus_pony_comic-colon-dash%2Bacademy_.png",
+        "source": "https://twibooru.org/5654",
+        "alt": "Dash Academy page 9 — SorcerusHorserus",
+        "credit": "Dash Academy page 9 — SorcerusHorserus"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-colts/dumb-bell/a9d45774f54eafbb29a18290854a487a0365f39cb42fa706459819881803c05b.json",
+      "diffAnchor": "3558732fb0d3e34f19cf4ba698f266bca401af5a2bea15a09e1da6ada75bd686",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-colts",
+        "slug": "dumb-bell",
+        "key": "a9d45774f54eafbb29a18290854a487a0365f39cb42fa706459819881803c05b",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/a9d2a79d-18be-4d91-9661-2e7aa78f390c/dcx08zm-ae294ccb-22b4-4ecd-9574-fe926343f177.png",
+        "source": "https://www.deviantart.com/h-umhallelujah/art/Rainbow-Dash-and-Dumbbell-781033090",
+        "alt": "Rainbow Dash and Dumbbell — h-umhallelujah",
+        "credit": "Rainbow Dash and Dumbbell — h-umhallelujah"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-colts/dumb-bell/cc3b24557afccf2e3ae70ccfe3f197e31cf237f4f75ec8c4f6af5309ef0d4096.json",
+      "diffAnchor": "ee9ed294722932b9ee92141a54a5ec4307cc928b1620f1f28082562c00394c7b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-colts",
+        "slug": "dumb-bell",
+        "key": "cc3b24557afccf2e3ae70ccfe3f197e31cf237f4f75ec8c4f6af5309ef0d4096",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/3d84d327-a7dc-48cb-ba92-1de273529652/d7v6cl4-2bbd5dd4-78ad-4b59-bdf6-d4c39be9543f.png",
+        "source": "https://www.deviantart.com/putterpen/art/I-dare-you-475627576",
+        "alt": "I dare you — PutterPen",
+        "credit": "I dare you — PutterPen"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-fillies/bee-bop/63250a4d3d9da887493a97b6ef20dfd3edf666fb6c103da08e16dcda44cb6636.json",
+      "diffAnchor": "27db018ea57bfb40397bfcc2f4ac131ca8b8ccc1f8efeeed84e1866ac73f5523",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-fillies",
+        "slug": "bee-bop",
+        "key": "63250a4d3d9da887493a97b6ef20dfd3edf666fb6c103da08e16dcda44cb6636",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/18/1265588__safe_artist-colon-starryoak_derpibooru%2Bimport_bee%2Bbop_cornetta_lyra%2Bheartstrings_silver%2Bstrings_skyra_sun%2Bglimmer_earth%2Bpony_pegasus_pony_unic.png",
+        "source": "https://twibooru.org/1265588",
+        "alt": "Starryoak — Heartstrings Family, featuring Bee Bop in the foreground",
+        "credit": "Starryoak — Heartstrings Family, featuring Bee Bop in the foreground"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-fillies/sweet-pop/6f24f07ee64d83953094d51c33a1b7db0b9b3edb590d99af5d63937d9a17f0ad.json",
+      "diffAnchor": "b8b72f53df907ed49415dfdb3bff6fa464f7799b3b130bc9014203b550790b16",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-fillies",
+        "slug": "sweet-pop",
+        "key": "6f24f07ee64d83953094d51c33a1b7db0b9b3edb590d99af5d63937d9a17f0ad",
+        "url": "https://cdn.twibooru.org/img/view/2022/1/12/2629182__safe_derpibooru%2Bimport_screencap_berry%2Bpunch_bon%2Bbon_cherry%2Bfizzy_dizzy%2Btwister_goldengrape_lyra%2Bheartstrings_octavia%2Bmelody_orange%2Bswirl_pink.png",
+        "source": "https://twibooru.org/2629182",
+        "alt": "On Your Marks — My Little Pony: Friendship is Magic production still; Sweet Pop is near the bottom center",
+        "credit": "On Your Marks — My Little Pony: Friendship is Magic production still; Sweet Pop is near the bottom center"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-fillies/sweet-pop/eb886e29a0fb5ebf2e0a7c83c01a96620cd863cbe7367d6d5487b06623678735.json",
+      "diffAnchor": "2b1b7deb1af79c3c592c517fb1dfca07e934ef5821483532e7ee17d037cc0a1e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-fillies",
+        "slug": "sweet-pop",
+        "key": "eb886e29a0fb5ebf2e0a7c83c01a96620cd863cbe7367d6d5487b06623678735",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/23/2063533__safe_artist-colon-punzil504_artist-colon-topsangtheman_derpibooru%2Bimport_alula_apple%2Bbloom_apple%2Bsquash_applecore_aquamarine_archer%2B%28charact.jpeg",
+        "source": "https://twibooru.org/2063533",
+        "alt": "Fan ensemble illustration — punzil504 and topsangtheman; Sweet Pop is near the front, just left of center",
+        "credit": "Fan ensemble illustration — punzil504 and topsangtheman; Sweet Pop is near the front, just left of center"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/ambrosia/2d20506b582a4e952d867c7d3b2b2feb239b8877b581cbcd146291adeb42a478.json",
+      "diffAnchor": "4bf93416f9f62d2c6e7e29672757dccf2d80e3b521fdd1f817f9b906ac88d1f8",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "ambrosia",
+        "key": "2d20506b582a4e952d867c7d3b2b2feb239b8877b581cbcd146291adeb42a478",
+        "url": "https://cdn.twibooru.org/img/2023/7/7/3008513/medium.png",
+        "source": "https://twibooru.org/3008513",
+        "alt": "Builder Pony's colorful mobile-game portrait with a humorous caption — Gameloft artwork, fan-edited",
+        "credit": "Builder Pony's colorful mobile-game portrait with a humorous caption — Gameloft artwork, fan-edited"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/ambrosia/b47ba178a46adb9db81d4afd979344ae6551afe148b45abe761125dfe2065c8e.json",
+      "diffAnchor": "6ebe0939e66f92fc5a78805bef82ddb00a07e44946e3df1a69b218cf33d147c3",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "ambrosia",
+        "key": "b47ba178a46adb9db81d4afd979344ae6551afe148b45abe761125dfe2065c8e",
+        "url": "https://derpicdn.net/img/2017/5/8/1431757/large.png",
+        "source": "https://derpibooru.org/images/1431757",
+        "alt": "Ambrosia holding a wooden support alongside her fellow workers — My Little Pony: Friendship Is Magic, Hasbro/DHX Media",
+        "credit": "Ambrosia holding a wooden support alongside her fellow workers — My Little Pony: Friendship Is Magic, Hasbro/DHX Media"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/ambrosia/d9f948d983becb145a0f19cbe29dc0ad284255ce2f9691e4f8f0a753b3433736.json",
+      "diffAnchor": "d0c006f1c666e7f14c393f3f6719c532030021718f79bc508d627588b4839ab0",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "ambrosia",
+        "key": "d9f948d983becb145a0f19cbe29dc0ad284255ce2f9691e4f8f0a753b3433736",
+        "url": "https://derpicdn.net/img/download/2015/12/19/1048194.png",
+        "source": "https://derpibooru.org/images/1048194",
+        "alt": "Ambrosia in her construction uniform — Brony-Works, signed FreddieBox",
+        "credit": "Ambrosia in her construction uniform — Brony-Works, signed FreddieBox"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/daring-do/1d78eb6114b25f84c1f0baf27b05fd7a03ce7f71c273cff6c37521cf9ed7da88.json",
+      "diffAnchor": "327c88d8d08a0efc594628ae76515e1749b91e13895263c7d4c3b9792788b7a5",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "daring-do",
+        "key": "1d78eb6114b25f84c1f0baf27b05fd7a03ce7f71c273cff6c37521cf9ed7da88",
+        "url": "https://derpicdn.net/img/2019/8/16/2119273/medium.jpg",
+        "source": "https://derpibooru.org/images/2119273",
+        "alt": "Kenisu-of-Dragons — Yearling contemplating her manuscript",
+        "credit": "Kenisu-of-Dragons — Yearling contemplating her manuscript"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/daring-do/40c5053d4c0571e42ba0a6e0e2c53a751a86937f4b0b73281964d1241294710d.json",
+      "diffAnchor": "546325eb9011fe0902b3c4336ef240c6f583301ce5ac7bd63d6f6841e751e680",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "daring-do",
+        "key": "40c5053d4c0571e42ba0a6e0e2c53a751a86937f4b0b73281964d1241294710d",
+        "url": "https://derpicdn.net/img/view/2018/1/14/1631738.png",
+        "source": "https://derpibooru.org/images/1631738",
+        "alt": "Empyu — Daring Do recreating the Staff of Ra scene from Indiana Jones",
+        "credit": "Empyu — Daring Do recreating the Staff of Ra scene from Indiana Jones"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/daring-do/416e0ac58c63f52855f8fd3b747e7870cab4ea0207aa9b5c6d5d6c654daf29b8.json",
+      "diffAnchor": "f5194251dd161c73a6058248019c1311e9f529fce4eb408e523c15c4406bae74",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "daring-do",
+        "key": "416e0ac58c63f52855f8fd3b747e7870cab4ea0207aa9b5c6d5d6c654daf29b8",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/b022aad5-dbd8-42f9-b1d1-33de6b507897/d63t2rx-5051bdad-9527-4527-b68f-2efac5e28047.png/v1/fill/w_813%2Ch_983/swinging_daring_do_by_chainchomp2_d63t2rx-pre.png",
+        "source": "https://www.deviantart.com/chainchomp2/art/Swinging-Daring-Do-369192525",
+        "alt": "ChainChomp2 — Swinging Daring Do, a fan-made vector based on her television debut",
+        "credit": "ChainChomp2 — Swinging Daring Do, a fan-made vector based on her television debut"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/daring-do/bf56aa290c177e2acd9dbd9705ba66b2aa61efbe6bf8b7e864cdb058d0a757cc.json",
+      "diffAnchor": "14aadb0ab05112499a1fb6534e765070675483684167004248e05ca81462821d",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "daring-do",
+        "key": "bf56aa290c177e2acd9dbd9705ba66b2aa61efbe6bf8b7e864cdb058d0a757cc",
+        "url": "https://derpicdn.net/img/2019/3/25/1994630/full.png",
+        "source": "https://www.deviantart.com/pixelkitties/art/A-Daring-Discovery-791077323",
+        "alt": "PixelKitties — A Daring Discovery, a Stargate crossover",
+        "credit": "PixelKitties — A Daring Discovery, a Stargate crossover"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/ivy-vine/9b621d870edaf25a6dea03660a2b773e548e1aa0e5a97dcffc038102154e351e.json",
+      "diffAnchor": "667fb94e08e78185b8039db7344e0d0553b31bc334c4bc6a11b0edc471300e44",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "ivy-vine",
+        "key": "9b621d870edaf25a6dea03660a2b773e548e1aa0e5a97dcffc038102154e351e",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/18/1146258__safe_derpibooru%2Bimport_screencap_amethyst%2Bskim_cool%2Bbeans_double%2Bdiamond_ivy%2Bvine_night%2Bglider_party%2Bfavor_sugar%2Bbelle_unnamed%2Bpony_earth%2Bpony.png",
+        "source": "https://twibooru.org/1146258",
+        "alt": "Hasbro and DHX Media — Ivy Vine, lower left, during Starlight's return to Our Town",
+        "credit": "Hasbro and DHX Media — Ivy Vine, lower left, during Starlight's return to Our Town"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/joan-pommelway/74b4980da6dc829ff07a6362f6eeb27597e6e831f4ef0695e56ba99555accfb7.json",
+      "diffAnchor": "4fd6860d9e073365028e21e6b808edbe957bb47369caa1a183883bd7c0700998",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "joan-pommelway",
+        "key": "74b4980da6dc829ff07a6362f6eeb27597e6e831f4ef0695e56ba99555accfb7",
+        "url": "https://i.ebayimg.com/images/g/9dkAAOSwHBJj0Dnu/s-l400.jpg",
+        "source": "https://www.ebay.com/itm/205816600805",
+        "alt": "Joan Pommelway Hasbro Wave 20 figure, photographed for a seller's listing",
+        "credit": "Joan Pommelway Hasbro Wave 20 figure, photographed for a seller's listing"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/joan-pommelway/ee022cde8603ed33aa86b37ca90f081d8a148771781cb5491d17a6f40f846577.json",
+      "diffAnchor": "7fc9ebe874105338658a590de13a84ef6ad3aeba3724b0df88bcb71d0d057ed3",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "joan-pommelway",
+        "key": "ee022cde8603ed33aa86b37ca90f081d8a148771781cb5491d17a6f40f846577",
+        "url": "https://cdn.twibooru.org/img/2020/7/15/868823/full.gif",
+        "source": "https://twibooru.org/868823",
+        "alt": "Show capture with Joan Pommelway among the background ponies in The Gift of the Maud Pie",
+        "credit": "Show capture with Joan Pommelway among the background ponies in The Gift of the Maud Pie"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/lily-lace/bfd9c3c887919f7182f6f567aa5460cb342840fc4f85e3f01975d79ec3efa05e.json",
+      "diffAnchor": "b28a2490cfc1eaadf3bb7a77a4dd1f3dd35c13076d8acb3e0ce791cf2334a55e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "lily-lace",
+        "key": "bfd9c3c887919f7182f6f567aa5460cb342840fc4f85e3f01975d79ec3efa05e",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/8763e4c3-219c-4530-9dcc-3aaaf36be08d/dkn0wrt-a8b213e3-b44f-4c21-a52a-526ce72f81a2.png",
+        "source": "https://www.deviantart.com/primrosepaper/art/please-tell-me-not-to-go-%5Btiaverse%5D-1247997161",
+        "alt": "primrosepaper — Lily Lace and Inky Rose in the artist's alternate-universe romantic storyline",
+        "credit": "primrosepaper — Lily Lace and Inky Rose in the artist's alternate-universe romantic storyline"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/lily-lace/d6e210689ab2559916127612f5affafabb215d192137b287b8ac642f1d2e52bf.json",
+      "diffAnchor": "2badc1b0bb29e8b398e060e8b6beecbdcf5d30a432bb07e3416621effbb88b5f",
+      "existsAtBase": true,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "lily-lace",
+        "key": "d6e210689ab2559916127612f5affafabb215d192137b287b8ac642f1d2e52bf",
+        "url": "https://cdn.twibooru.org/img/2026/11/22/3900031/medium.png",
+        "source": "https://twibooru.org/3900031?q=honest+apple",
+        "alt": "Lumineko — Mangy Varmints, a humorous sunset illustration of Applejack pursuing the three designers",
+        "credit": "Lumineko — Mangy Varmints, a humorous sunset illustration of Applejack pursuing the three designers"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/lily-lace/e5b9d169e9029c0efecfe42d878e3ae6da75688a523f4d69d6ba0f9dd4b78b2b.json",
+      "diffAnchor": "72a5279d5fdd6673802dfabea4a44668bdd763f6a39006f75361f7e65fe36d7d",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "lily-lace",
+        "key": "e5b9d169e9029c0efecfe42d878e3ae6da75688a523f4d69d6ba0f9dd4b78b2b",
+        "url": "https://cdn.twibooru.org/img/2020/7/18/1131889/full.jpeg",
+        "source": "https://www.twibooru.org/1131889",
+        "alt": "Hasbro and DHX Media — Lily Lace presenting her elaborate fashion design in Honest Apple",
+        "credit": "Hasbro and DHX Media — Lily Lace presenting her elaborate fashion design in Honest Apple"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/1c0117d00300aecc27e1beddc9957f8efdea32118d7efed5cb7ed074ed44f394.json",
+      "diffAnchor": "fc44c7e2e646cbd4c18f87889dbe154e85243df21a8d1932a6d9650bba072e53",
+      "existsAtBase": true,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "1c0117d00300aecc27e1beddc9957f8efdea32118d7efed5cb7ed074ed44f394",
+        "url": "https://cdn.twibooru.org/img/2020/7/13/469454/medium.jpeg",
+        "source": "https://twibooru.org/469454",
+        "alt": "noah-nyan",
+        "credit": "noah-nyan"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/1da0a8923189706b9769252ac468e4b4d97540150a0425485e031022da64c79d.json",
+      "diffAnchor": "245ae7dfbcd9a4302a2582f61169fafa7862961974ea267096b31b48772c1bf9",
+      "existsAtBase": true,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "1da0a8923189706b9769252ac468e4b4d97540150a0425485e031022da64c79d",
+        "url": "https://cdn.twibooru.org/img/2020/7/9/3943/medium.png",
+        "source": "https://twibooru.org/3943",
+        "alt": "hewhoerasesmost",
+        "credit": "hewhoerasesmost"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/357c96ccc122ef0c7e1b0c7b76af4609d1e2788310b2a4e9b09b8182e52b0c95.json",
+      "diffAnchor": "a0fc4780ced473d28f926bfce7ccb2fe785683462e957ec7da4f9dbc56fd2b0b",
+      "existsAtBase": true,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "357c96ccc122ef0c7e1b0c7b76af4609d1e2788310b2a4e9b09b8182e52b0c95",
+        "url": "https://cdn.twibooru.org/img/2024/3/12/3181009/medium.png",
+        "source": "https://twibooru.org/3181009",
+        "alt": "reterica",
+        "credit": "reterica"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/3a5e89dadf9b96e842d06eb146e45dd9170b13a27035ec80e651b30659f171ff.json",
+      "diffAnchor": "a2a6d6cc08fc4cc87fc23b385f4da715fabd86127085122681c7f1e710dbd666",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "3a5e89dadf9b96e842d06eb146e45dd9170b13a27035ec80e651b30659f171ff",
+        "url": "https://cdn.twibooru.org/img/2021/2/18/2273924/medium.png",
+        "source": "https://twibooru.org/2273924",
+        "alt": "Minuette (left) with Twinkleshine and Lemon Hearts",
+        "credit": "Minuette (left) with Twinkleshine and Lemon Hearts"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/50ccfa01dc39f213da3e33ea1448323ea5311f97b88ad33c0d07490ab6532195.json",
+      "diffAnchor": "9e5eb5f8d838c972fafd7bd33ac89e75a7d05db3a67d24c85fb9f20e060c96b3",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "50ccfa01dc39f213da3e33ea1448323ea5311f97b88ad33c0d07490ab6532195",
+        "url": "https://cdn.twibooru.org/img/2020/7/9/125/medium.png",
+        "source": "https://twibooru.org/125",
+        "alt": "colgatefim",
+        "credit": "colgatefim"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/712a0ca62f1eb2b4e1edb1ea7ffd7a238b8dbf63f4143bf3031bf4dec0a9f7b3.json",
+      "diffAnchor": "70bc39a3bc821e38cdc8cd21038967f22bb096aeae01e28a20a551e3447ea7c7",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "712a0ca62f1eb2b4e1edb1ea7ffd7a238b8dbf63f4143bf3031bf4dec0a9f7b3",
+        "url": "https://cdn.twibooru.org/img/2024/5/21/3232906/medium.png",
+        "source": "https://twibooru.org/3232906",
+        "alt": "gosha305",
+        "credit": "gosha305"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/7c08156f9a6c7ae28e75875c959c6caa99f1107ef82f04675afaa8450f8179c6.json",
+      "diffAnchor": "02e001dbd1baf72049d4d7b332a050f22c913be0f870c201d85c7c8d4c71ba15",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "7c08156f9a6c7ae28e75875c959c6caa99f1107ef82f04675afaa8450f8179c6",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9b3ee237-c9bd-4c6d-b86c-3d2bb18358eb/d80yx2j-0fb19eeb-fa81-414b-b15c-457a0623662d.png",
+        "source": "https://www.deviantart.com/yakovlev-vad/art/Patreon-reward-1-485358571",
+        "alt": "Yakovlev-vad",
+        "credit": "Yakovlev-vad"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/minuette/b9b170a889135faccb2449a61c831738fa72bf0ef386264413feb2dd63e827be.json",
+      "diffAnchor": "246cad5a577bef5c4427379c19e7032996af68c89afa8f4e571277bae2ceb5d5",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "minuette",
+        "key": "b9b170a889135faccb2449a61c831738fa72bf0ef386264413feb2dd63e827be",
+        "url": "https://cdn.twibooru.org/img/2023/8/2/3025235/medium.png",
+        "source": "https://www.twibooru.org/3025235",
+        "alt": "Minuette vector artwork by andoanimalia",
+        "credit": "Minuette vector artwork by andoanimalia"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/nurse-tenderheart/066661e45c573f4c7430b17bcaecfa554a228bfba1b62b251496087a37bcf14e.json",
+      "diffAnchor": "d68199103619a78ebb56b307e7a9a5d4c91e1456d687d53bf2004d979405c0be",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "nurse-tenderheart",
+        "key": "066661e45c573f4c7430b17bcaecfa554a228bfba1b62b251496087a37bcf14e",
+        "url": "https://cdn.twibooru.org/img/download/2020/7/14/715958.jpeg",
+        "source": "https://twibooru.org/715958",
+        "alt": "Four nurse ponies — artist unverified",
+        "credit": "Four nurse ponies — artist unverified"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/nurse-tenderheart/97b12c377599b8f107f0a8594b3da3dbeddbbe3f18e3b03e1c119b329318b39d.json",
+      "diffAnchor": "1797cfd01f34e16ff12ae80d187c5ca4b8bdc37699d3705dbcf07b012c20fb80",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "nurse-tenderheart",
+        "key": "97b12c377599b8f107f0a8594b3da3dbeddbbe3f18e3b03e1c119b329318b39d",
+        "url": "https://cdn.twibooru.org/img/download/2020/7/14/614888.png",
+        "source": "https://twibooru.org/614888",
+        "alt": "RedLionxDarkHeart — Equestrian Red Cross",
+        "credit": "RedLionxDarkHeart — Equestrian Red Cross"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/nurse-tenderheart/cbf5edaef86815599f33f7a67d143013781dc0660a017a2ad02979f333aa92a8.json",
+      "diffAnchor": "98c991c7a70f54c6a6680a831196d0b12faa63f1f9863305bf77b20c5e986504",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "nurse-tenderheart",
+        "key": "cbf5edaef86815599f33f7a67d143013781dc0660a017a2ad02979f333aa92a8",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/d51a2724-fe5f-4ad7-becd-43ac5a56fab4/dfbpavi-7f28044d-c44e-4e4c-bd80-4282808ecc6f.png/v1/fill/w_1024%2Ch_576%2Cq_80%2Cstrp/nurse_redheart_and_nurse_tenderheart_by_robsa990_dfbpavi-fullview.jpg",
+        "source": "https://www.deviantart.com/robsa990/art/Nurse-Redheart-and-Nurse-Tenderheart-926648910",
+        "alt": "Robsa990 — Nurse Redheart and Nurse Tenderheart",
+        "credit": "Robsa990 — Nurse Redheart and Nurse Tenderheart"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/soaring-virtue/52aa0d40766925886c14292483ec12363f6e06f25b518bad1e05a2905d6ddc7c.json",
+      "diffAnchor": "a6a86943082f9f64b0c9007262da8d0027f38e458e14ae1f3db808f227291904",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "soaring-virtue",
+        "key": "52aa0d40766925886c14292483ec12363f6e06f25b518bad1e05a2905d6ddc7c",
+        "url": "https://cdn.twibooru.org/img/2021/4/21/2413491/medium.png",
+        "source": "https://twibooru.org/2413491",
+        "alt": "Gameloft and Hasbro — Confident Friendship Student",
+        "credit": "Gameloft and Hasbro — Confident Friendship Student"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/soaring-virtue/a109fe9ed7447d974e38d22b64a0e8da8148953d30baea67efb014ae8bf8bb57.json",
+      "diffAnchor": "bc226c69edecad2a10a7f6209e131e08e34a036b2a5408b01b70ad7fbb00c62d",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "soaring-virtue",
+        "key": "a109fe9ed7447d974e38d22b64a0e8da8148953d30baea67efb014ae8bf8bb57",
+        "url": "https://cdn.twibooru.org/img/2020/7/20/1918033/medium.png",
+        "source": "https://www.twibooru.org/1918033",
+        "alt": "Hasbro and DHX Media — Soaring Virtue attending Trixie's lesson in A Horse Shoe-In, seated on the left",
+        "credit": "Hasbro and DHX Media — Soaring Virtue attending Trixie's lesson in A Horse Shoe-In, seated on the left"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/soaring-virtue/eef1ae8248d75450768a3d7693eb9d091487ecc2b61234419450904919e27555.json",
+      "diffAnchor": "c6c9f843dfb0286f1fde570b24a270b14dc74b4e166719710a93c5cf4b8956b8",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "soaring-virtue",
+        "key": "eef1ae8248d75450768a3d7693eb9d091487ecc2b61234419450904919e27555",
+        "url": "https://static.manebooru.art/img/2020/10/6/1750560/medium.png",
+        "source": "https://manebooru.art/images/1750560",
+        "alt": "dragonchaser123 — smiling Soaring Virtue, fan-made vector",
+        "credit": "dragonchaser123 — smiling Soaring Virtue, fan-made vector"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/sunset-bliss/277af67102c804a625a2d2ff55ca21254e673ae7736dca64f0bacd7ec17689ab.json",
+      "diffAnchor": "a028be2e3d5d9d6e2d6314231c7a7598c53001fbdf13638b885cb608343dfcc2",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "sunset-bliss",
+        "key": "277af67102c804a625a2d2ff55ca21254e673ae7736dca64f0bacd7ec17689ab",
+        "url": "https://derpicdn.net/img/2013/5/2/313995/full.gif",
+        "source": "https://derpibooru.org/images/313995",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-mares/sunset-bliss/47de7696de1a5a112d375c437e4d117873295785956da2c91d7c53a30226ffb8.json",
+      "diffAnchor": "308960967074cc8622a573cb1f375d7229cb3ca0d62f71e22b143ffe8df26f76",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-mares",
+        "slug": "sunset-bliss",
+        "key": "47de7696de1a5a112d375c437e4d117873295785956da2c91d7c53a30226ffb8",
+        "url": "https://derpicdn.net/img/2019/4/12/2009447/full.jpg",
+        "source": "https://derpibooru.org/images/2009447",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/earl-grey/de5b86a7f131a1988f6abde38224576222614142f8b6b43354424ab5016c9595.json",
+      "diffAnchor": "80bb67501fe33fca75bc6e4f09c5e5ce0e02998121208ce3cea8e810cb5e4298",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "earl-grey",
+        "key": "de5b86a7f131a1988f6abde38224576222614142f8b6b43354424ab5016c9595",
+        "url": "https://cdn.twibooru.org/img/view/2021/4/20/2367828__safe_derpibooru%2Bimport_screencap_applejack_ballista_bon%2Bbon_cotton%2Bsky_earl%2Bgrey_gabby_gilda_grampa%2Bgruff_lyra%2Bheartstrings_pinkie%2Bpie_promine.png",
+        "source": "https://twibooru.org/2367828",
+        "alt": "Hasbro and DHX Media — Earl Grey magically serving refreshments during The Last Problem",
+        "credit": "Hasbro and DHX Media — Earl Grey magically serving refreshments during The Last Problem"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/emerald-beacon/272b0b2a5a1c660dd8395c165f0bff5a6d840e10707fa0a12d94c1c6c893660b.json",
+      "diffAnchor": "71cbb2107d4d332f012c1dd438e0c5ef2aa75d7428bb818f7a317db6a3734c93",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "emerald-beacon",
+        "key": "272b0b2a5a1c660dd8395c165f0bff5a6d840e10707fa0a12d94c1c6c893660b",
+        "url": "https://derpicdn.net/img/2023/10/20/3222965/large.png",
+        "source": "https://derpibooru.org/images/3222965",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/emerald-beacon/7146d003c29c72cab7f8471629d687d5fbb1e0fd7634445d13b363ba86558d86.json",
+      "diffAnchor": "3c36666cca31fad3869f7ed27b6b73215f46498b47907b800ea4b27435d76b76",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "emerald-beacon",
+        "key": "7146d003c29c72cab7f8471629d687d5fbb1e0fd7634445d13b363ba86558d86",
+        "url": "https://derpicdn.net/img/2015/11/28/1031551/full.png",
+        "source": "https://derpibooru.org/images/1031551",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/emerald-beacon/73d0d5d07f910dda1d5acf2d500e7d0f1c129e6ecdfc70fc7e0ef3712223e2b2.json",
+      "diffAnchor": "c3623fa4c4799447b51fb38100db13a4b4477eb51e183da9ae4faa97a54fd06e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "emerald-beacon",
+        "key": "73d0d5d07f910dda1d5acf2d500e7d0f1c129e6ecdfc70fc7e0ef3712223e2b2",
+        "url": "https://derpicdn.net/img/2013/2/25/255306/large.png",
+        "source": "https://derpibooru.org/images/255306",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/lightning-riff/1620c21bd9d650b2fdd6b5db741ab1b1e647a00835b548fcfd6a81cfe75cd257.json",
+      "diffAnchor": "cf809100e71694401374a2aeac13b833f33ad1b38fb877960218601c31b16ce8",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "lightning-riff",
+        "key": "1620c21bd9d650b2fdd6b5db741ab1b1e647a00835b548fcfd6a81cfe75cd257",
+        "url": "https://cdn.twibooru.org/img/view/2023/3/6/2904153__safe_derpibooru%2Bimport_screencap_apple%2Brose_auntie%2Bapplesauce_granny%2Bsmith_horseshoe%2Bcomet_lightning%2Briff_power%2Bchord_rainbow%2Bdash_raspberry%2Bs.png",
+        "source": "https://twibooru.org/2904153",
+        "alt": "Hasbro and DHX Media — Grannies Gone Wild arcade screenshot",
+        "credit": "Hasbro and DHX Media — Grannies Gone Wild arcade screenshot"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/lightning-riff/768511cb7bd61825cd0755cdd5038051bf0e6f5596ffe23b5221be3c7b0dd4a6.json",
+      "diffAnchor": "1cc5c25da966224583f1b3c601f5595a9de3321a12cd09fe5b07129196e3f382",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "lightning-riff",
+        "key": "768511cb7bd61825cd0755cdd5038051bf0e6f5596ffe23b5221be3c7b0dd4a6",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/23/2024360__safe_derpibooru%2Bimport_screencap_final%2Bcountdown_flowerescent_frying%2Bpan%2B%28character%29_gladmane_lightning%2Briff_lock%2Bheart_sweet%2Bbuzz_earth%2Bp.png",
+        "source": "https://twibooru.org/2024360",
+        "alt": "Hasbro and DHX Media — Viva Las Pegasus resort screenshot",
+        "credit": "Hasbro and DHX Media — Viva Las Pegasus resort screenshot"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/lightning-riff/c63a0ff9dada5bab4a4d8ecde6d9bac1508567eb478afbe3350ea8e66eccb224.json",
+      "diffAnchor": "d73afeabe7cd1bb6c58268df7e0e7f9332b80e509468b63eb3d7520d083b7415",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "lightning-riff",
+        "key": "c63a0ff9dada5bab4a4d8ecde6d9bac1508567eb478afbe3350ea8e66eccb224",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/23/2002393__safe_derpibooru%2Bimport_screencap_bon%2Bbon_butterscotch%2Bsweets_country%2Bmile_dusty%2Bswift_fast%2Bbreak_fat%2Bstacks_fiery%2Bfricket_frying%2Bpan%2B%28charac.png",
+        "source": "https://www.twibooru.org/2002393",
+        "alt": "Hasbro and DHX Media — Grannies Gone Wild audience screenshot",
+        "credit": "Hasbro and DHX Media — Grannies Gone Wild audience screenshot"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/moon-dust/55c72810304074f703c2b41a115fe97447aff06bc2dc4cda127255c6fc17c5af.json",
+      "diffAnchor": "95cbb42f0ca3372bb4dba61788aaaeb4df7763ad6a98ecc59d4aefe181470127",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "moon-dust",
+        "key": "55c72810304074f703c2b41a115fe97447aff06bc2dc4cda127255c6fc17c5af",
+        "url": "https://derpicdn.net/img/2015/12/3/1036036/full.gif",
+        "source": "https://derpibooru.org/images/1036036",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/moon-dust/5c288b74917840ad6ec45f47da16dc1ee43b0ee57fad514b82d91cf6ccdfcc84.json",
+      "diffAnchor": "ee6591f6401126a6a22bb1e4544d55443c1ef18f23760e38211f1436dc4accb4",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "moon-dust",
+        "key": "5c288b74917840ad6ec45f47da16dc1ee43b0ee57fad514b82d91cf6ccdfcc84",
+        "url": "https://derpicdn.net/img/2015/4/10/870354/full.gif",
+        "source": "https://derpibooru.org/images/870354",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/moon-dust/d74e853751f8aeaca4271ff77b438fba273ae2c6ec65049a30d218186a2ce047.json",
+      "diffAnchor": "2da9678222c9c63f1288dfe2c924ce4f57cdd7928fd4fad2454287b1f35f0da7",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "moon-dust",
+        "key": "d74e853751f8aeaca4271ff77b438fba273ae2c6ec65049a30d218186a2ce047",
+        "url": "https://derpicdn.net/img/2016/8/21/1230367/full.gif",
+        "source": "https://derpibooru.org/images/1230367",
+        "alt": "Show capture · Hasbro (via Derpibooru)",
+        "credit": "Show capture · Hasbro (via Derpibooru)"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/oregon-trail/46e4e5edac40ef83f4dfa248330eaea48228da4df33e363af6c7870b78c06204.json",
+      "diffAnchor": "4111dee372fb9bca66824bce7ec173bbdd25d3e3e37c1d58d1660d4a099d5ca5",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "oregon-trail",
+        "key": "46e4e5edac40ef83f4dfa248330eaea48228da4df33e363af6c7870b78c06204",
+        "url": "https://cdn.twibooru.org/img/2024/9/9/3330344/medium.png",
+        "source": "https://twibooru.org/3330344",
+        "alt": "Dazzle — fan-made Apple family chart featuring Oregon Trail",
+        "credit": "Dazzle — fan-made Apple family chart featuring Oregon Trail"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/roar-horn/1de5f5a67510ca7734093a9dec7c80c617f5d6bbffd18c404e49d419228aa1b0.json",
+      "diffAnchor": "b3e46242f2486d29731d1c5847b6125d79c457ecf8732093f579f445f0edd17e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "roar-horn",
+        "key": "1de5f5a67510ca7734093a9dec7c80c617f5d6bbffd18c404e49d419228aa1b0",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjU2OJ_ergjGQNkhqc3QRxEtQsTHLV-0SiJtWsPoQEvYTylujN8n9N5sW1lHF1M6cs-iInHRL5cgKSOSRrBmMRiNNcBlB6SMx7IhjdRgXvzv0LNTl2KpcV-lHjIgWAslzJHS00HImpI6VQg/s400/mlps6e20fluttershyprairiedogs.jpg",
+        "source": "https://louderyay.blogspot.com/2016/09/episode-review-s6e20-viva-las-pegasus.html",
+        "alt": "Hasbro and DHX Media — Roar Horn, Sprigfield, and Fluttershy with the Flying Prairinos",
+        "credit": "Hasbro and DHX Media — Roar Horn, Sprigfield, and Fluttershy with the Flying Prairinos"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/roar-horn/41d591ca953b195d333fdfa32cb4bab18c716088a5c73f57ea2cb72b6185c9b6.json",
+      "diffAnchor": "66911c63d3f5cf9eb967584f3478bb0b5415102f04536425a80da2551716d75b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "roar-horn",
+        "key": "41d591ca953b195d333fdfa32cb4bab18c716088a5c73f57ea2cb72b6185c9b6",
+        "url": "https://lh5.googleusercontent.com/4p3FTKsE8Q4ftc8_CpQ2PU4dyh8om52TwODmedALXKZOpW5ihyevvHE0xJXIqE3C983nFPkwYuxsHyxlxav00ntNF-LSO1qWw6BMyS9sNlKTR889l-bFFQUPE4v06kHJqCBpa5X5",
+        "source": "https://www.equestriadaily.com/2016/09/viva-las-pegasus-episode-followup.html?variant=3181225977953",
+        "alt": "Hasbro and DHX Media — Roar Horn dramatically arguing with Sprigfield, showing his white tiger cutie mark",
+        "credit": "Hasbro and DHX Media — Roar Horn dramatically arguing with Sprigfield, showing his white tiger cutie mark"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/rococo-froufrou/34a94a0e51210c67509d4b96ff04dee9b3c73017ebef5fb772671a2bbd827e86.json",
+      "diffAnchor": "967e2d6ed088fe8b78e865410c6e2737190959adf80a04e3b2a3d85105031835",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "rococo-froufrou",
+        "key": "34a94a0e51210c67509d4b96ff04dee9b3c73017ebef5fb772671a2bbd827e86",
+        "url": "https://cdn.twibooru.org/img/2021/2/18/2284689/full.png",
+        "source": "https://twibooru.org/2284689",
+        "alt": "Rarity and friends in What About Discord?",
+        "credit": "Rarity and friends in What About Discord?"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/rusty-bucket/51a2fc1cf0c772ed7d36a478acd9d617fa61849c197d77cb669851bb491f0e1d.json",
+      "diffAnchor": "299f59629c2b2eb34bfa0f9ead1407d667d5775788f993c0f3e790d9c051353c",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "rusty-bucket",
+        "key": "51a2fc1cf0c772ed7d36a478acd9d617fa61849c197d77cb669851bb491f0e1d",
+        "url": "https://cdn.twibooru.org/img/2020/7/23/2036401/medium.png",
+        "source": "https://twibooru.org/2036401",
+        "alt": "Rusty Bucket at his cabin — Hasbro, Friendship is Magic",
+        "credit": "Rusty Bucket at his cabin — Hasbro, Friendship is Magic"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/rusty-bucket/9e2211713af6f737f354727e04c22b17de4d7f7bea0cd9cd048609dcc86542cf.json",
+      "diffAnchor": "99785ef35991f4acc5d90aa388ce75fd63529699a78cfc65d189e11523884b43",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "rusty-bucket",
+        "key": "9e2211713af6f737f354727e04c22b17de4d7f7bea0cd9cd048609dcc86542cf",
+        "url": "https://cdn.twibooru.org/img/2020/7/23/2036421/medium.png",
+        "source": "https://twibooru.org/2036421",
+        "alt": "Rusty encounters the three villains — Hasbro, Friendship is Magic",
+        "credit": "Rusty encounters the three villains — Hasbro, Friendship is Magic"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/rusty-bucket/e53af276c3945fe8505d400faf63662215a9914828e7a347806e7b9430ad5627.json",
+      "diffAnchor": "b03fc32240989d2401829a2b117be261fcd6486e7b2646b357a98570f97e47f4",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "rusty-bucket",
+        "key": "e53af276c3945fe8505d400faf63662215a9914828e7a347806e7b9430ad5627",
+        "url": "https://cdn.twibooru.org/img/2020/7/23/2044755/medium.png",
+        "source": "https://twibooru.org/2044755",
+        "alt": "The avalanche at Rusty's cabin — Hasbro, Friendship is Magic",
+        "credit": "The avalanche at Rusty's cabin — Hasbro, Friendship is Magic"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/smiley-star/cdef9a63fd685d9830e04b79a1b609ab056fa063419ea873866581a25f605f55.json",
+      "diffAnchor": "c2657016bba39536ef720ccfd84c6a12e84530ea8701d58d935558ec638786f4",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "smiley-star",
+        "key": "cdef9a63fd685d9830e04b79a1b609ab056fa063419ea873866581a25f605f55",
+        "url": "https://i.kym-cdn.com/photos/images/newsfeed/001/178/494/12c.png",
+        "source": "https://knowyourmeme.com/photos/1178494-my-little-pony-friendship-is-magic",
+        "alt": "Smiley Star receiving hospital treatment — Hasbro Studios and DHX Media, 2016",
+        "credit": "Smiley Star receiving hospital treatment — Hasbro Studios and DHX Media, 2016"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/08f10c989e1628326e2157713d0ab9a667c92808f021bcd5eb8679df40139563.json",
+      "diffAnchor": "0aae6e0b69edbbd4584888016951bfe61eb2e4e38b555250ebb32f3b0532fc8b",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "08f10c989e1628326e2157713d0ab9a667c92808f021bcd5eb8679df40139563",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/23/1969127__safe_artist-colon-dinkyuniverse_derpibooru%2Bimport_carrot%2Bcrunch_carrot%2Btop_golden%2Bharvest_noi_written%2Bscript_carrot_carrot%2Bfarm_carrot%2Btop%27s.png",
+        "source": "https://twibooru.org/posts/1969127",
+        "alt": "DinkyUniverse",
+        "credit": "DinkyUniverse"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/17d3a2fd2f973617edd6c574fb47aeefd895c95bfe0586f76325f1088f418d9d.json",
+      "diffAnchor": "f5bf6db2afca634c7198e130a106e015b2aa8286471d105222b79b54a0910ff1",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "17d3a2fd2f973617edd6c574fb47aeefd895c95bfe0586f76325f1088f418d9d",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9839929e-86ee-479e-b9af-971cd84cb686/d4okhig-eb878644-b176-4aaf-943a-4e44bab01672.png",
+        "source": "https://www.deviantart.com/taco-bandit/art/Writer-of-love-283131304",
+        "alt": "Taco-Bandit — Writer of love, a fan comic",
+        "credit": "Taco-Bandit — Writer of love, a fan comic"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/5981383c0c310e548ed0cf8bd84c23b03141654c674625cc809562231a8ab2f4.json",
+      "diffAnchor": "30e63996c56b05b8dd2a6865aa0719241865f55cef5c1ec3ef3074b894256ef9",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "5981383c0c310e548ed0cf8bd84c23b03141654c674625cc809562231a8ab2f4",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/ff59b4df-e638-4030-ac6b-34c8df56bc91/d5c13hb-e240c76b-da90-4e49-9031-04b35914dc7b.png/v1/fill/w_600%2Ch_356%2Cq_80%2Cstrp/_cm_written_script_sweet_dreams_by_tinuleaf_d5c13hb-fullview.jpg",
+        "source": "https://www.deviantart.com/tinuleaf/art/%5BCM%5D-Written-Script-Sweet-dreams-322537439",
+        "alt": "tinuleaf",
+        "credit": "tinuleaf"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/68ce074afffb0452a183ddfb63f3e45ddc579ee3c5ef4df42b99be74637f73b1.json",
+      "diffAnchor": "a4211ba8e779aaa3a2eec3674499bc12cbe3518ac5dc19ea485928b6273f331f",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "68ce074afffb0452a183ddfb63f3e45ddc579ee3c5ef4df42b99be74637f73b1",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/524cfe3c-c70a-486b-9d85-181782afe76a/d5frt4i-1fc982a8-2d9d-4b7f-b2dc-2e7bd19c11db.png",
+        "source": "https://www.deviantart.com/bibliodragon/art/At-The-Gala-328822578",
+        "alt": "bibliodragon",
+        "credit": "bibliodragon"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/850b97ffb6bbe76076a4ed26844fe9d1614d9e55fd02e6d7af0ce128b423aee8.json",
+      "diffAnchor": "1e196ef535f2f5e8f88a71e310511345199d850152c84ba72de0b5546ce4c9ee",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "850b97ffb6bbe76076a4ed26844fe9d1614d9e55fd02e6d7af0ce128b423aee8",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/12/396042__safe_derpibooru%2Bimport_screencap_alula_bon%2Bbon_noi_rainbow%2Bdash_scootaloo_snails_snips_written%2Bscript_the%2Bmysterious%2Bmare%2Bdo%2Bwell_rainbow%2Bdash%2B.png",
+        "source": "https://twibooru.org/396042",
+        "alt": "Hasbro / Studio B — Written Script at far left of the Rainbow Dash fan club",
+        "credit": "Hasbro / Studio B — Written Script at far left of the Rainbow Dash fan club"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/88b39bf94a7625eda662c7ac42c0ca2933feb4efe43a52f7c346f771c9fc7611.json",
+      "diffAnchor": "56143da8dea530a16ca87d76d21af0502823f3181c77fab1f2fde334e22c43e9",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "88b39bf94a7625eda662c7ac42c0ca2933feb4efe43a52f7c346f771c9fc7611",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/9/1866__dead%2Bsource_safe_artist-colon-pluckyninja_derpibooru%2Bimport_rainbow%2Bdash_written%2Bscript_pegasus_pony_unicorn_blushing_faic_female_flower_flower%2Bi.jpeg",
+        "source": "https://twibooru.org/1866",
+        "alt": "Pluckyninja — offering Rainbow Dash a rose",
+        "credit": "Pluckyninja — offering Rainbow Dash a rose"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/ac8ad37aeb00eb6a1717dcdefd14ea0383f0a9152eeb58e006f83f705ce6c336.json",
+      "diffAnchor": "92091d3dd364fee4a7bc5a157461e857196403cf85e67a6c160aa113ff3e2ac0",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "ac8ad37aeb00eb6a1717dcdefd14ea0383f0a9152eeb58e006f83f705ce6c336",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/23fa7eed-c302-46f3-918b-af20f6024d79/d4q7i5u-a8def1c7-bead-4ae0-8891-29e60dd918e1.jpg",
+        "source": "https://www.deviantart.com/medicmarshmallow/art/Written-Script-285884850",
+        "alt": "MedicMarshmallow — pencil portrait",
+        "credit": "MedicMarshmallow — pencil portrait"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/d2c095e2786323e2759f1e9a440de863170f8b616c13fd533ef4e7c6e9c37138.json",
+      "diffAnchor": "9e95af9dd371e147c8d2d30bb9bfbfda7927276e1cd32898872192251e81c4ef",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "d2c095e2786323e2759f1e9a440de863170f8b616c13fd533ef4e7c6e9c37138",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/224c96f2-b279-4081-a2a1-0362ac6dc150/d52l5r4-3cde1bc7-807b-4a20-b3d2-74a02e6ddfb9.png/v1/fill/w_900%2Ch_741/realistic_written_by_canisaries_d52l5r4-fullview.png",
+        "source": "https://www.deviantart.com/canisaries/art/Realistic-Written-306677344",
+        "alt": "canisaries",
+        "credit": "canisaries"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/e0e06a8bdbbc5942dad2eca2cb59f18b67d0a7997620503a610a524d4db0aa01.json",
+      "diffAnchor": "26cab0c3113abb4a9863dfc57253816680c0843f16b71cb73655942cb4dfd72f",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "e0e06a8bdbbc5942dad2eca2cb59f18b67d0a7997620503a610a524d4db0aa01",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5a1a1724-3c1d-4472-8ea1-f2676a16f0a7/ddwe585-d1419fab-5dbf-4787-b0ba-fa26737cc4ab.jpg/v1/fill/w_1280%2Ch_2026%2Cq_75%2Cstrp/reading_time_by_thunderrainbowshadow_ddwe585-fullview.jpg",
+        "source": "https://www.deviantart.com/thunderrainbowshadow/art/Reading-time-840467957",
+        "alt": "ThunderRainbowShadow",
+        "credit": "ThunderRainbowShadow"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/g4-stallions/written-script/eaee409e71ccfcfcf355990f5d860c535d6ccf8435e54cc2097d183dd86ff8ba.json",
+      "diffAnchor": "7afe66d33c63dfb352abee98b12fc85cab22a8508811a4393c8637a1aee251a7",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "g4-stallions",
+        "slug": "written-script",
+        "key": "eaee409e71ccfcfcf355990f5d860c535d6ccf8435e54cc2097d183dd86ff8ba",
+        "url": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/9839929e-86ee-479e-b9af-971cd84cb686/d4i05q4-d03581a4-b045-4db0-8e30-6158445c0e21.png",
+        "source": "https://www.deviantart.com/taco-bandit/art/Dash%27s-fanboy-272105212",
+        "alt": "Taco-Bandit — Dash's fanboy, December 3, 2011",
+        "credit": "Taco-Bandit — Dash's fanboy, December 3, 2011"
+      },
+      "redactedFields": [
+        "metadata.url query token"
+      ]
+    },
+    {
+      "originalPath": "artwork-cache/mlp-4chan/nasapone/973013117451520625379f6124eb8525e27347ac0387017f380becaac4983f49.json",
+      "diffAnchor": "7ab5e669a9e71dfe30190ca08324e21046e83c297f883bfde86c4ef8f41d2b35",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "mlp-4chan",
+        "slug": "nasapone",
+        "key": "973013117451520625379f6124eb8525e27347ac0387017f380becaac4983f49",
+        "url": "https://cdn.twibooru.org/img/view/2024/10/3/3351087__safe_derpibooru%2Bimport_oc_oc-colon-anonfilly_oc-colon-nasapone_pony%2Boc_earth%2Bpony_pony_5g_chair_conspiracy%2Btheory_duo_duo%2Bfemale_earth%2Bpony%2Boc.jpeg",
+        "source": "https://twibooru.org/3351087",
+        "alt": "Nasapone and Anonfilly plushies — photographer unconfirmed",
+        "credit": "Nasapone and Anonfilly plushies — photographer unconfirmed"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/mlp-4chan/nasapone/c6569241d890731d13d4ac391962b2485fcea34df62c4d00edf51123167ee021.json",
+      "diffAnchor": "0a9936079de0ff2cded0e4b38baf4463e394fb13a9e3e4f55a90f2cdde3b2ebf",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "mlp-4chan",
+        "slug": "nasapone",
+        "key": "c6569241d890731d13d4ac391962b2485fcea34df62c4d00edf51123167ee021",
+        "url": "https://cdn.twibooru.org/img/view/2020/7/20/1823948__safe_alternate%2Bversion_artist-colon-poniidesu_derpibooru%2Bimport_oc_oc-colon-apogee_oc-colon-nasapone_oc-colon-nyx_ponified_unofficial%2Bcharacte.png",
+        "source": "https://twibooru.org/1823948",
+        "alt": "Poniidesu — Nasapone and Nyx on the Moon",
+        "credit": "Poniidesu — Nasapone and Nyx on the Moon"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/mlp-4chan/nasapone/d8395b2d31db4f8136c34ec3a925b7755623de6d8cdd6e8751cf255297e0a480.json",
+      "diffAnchor": "4c3af377730ba7b5a04b1f0495879bd95df8f81a7173df9a93e8a4bbbaacad9e",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "mlp-4chan",
+        "slug": "nasapone",
+        "key": "d8395b2d31db4f8136c34ec3a925b7755623de6d8cdd6e8751cf255297e0a480",
+        "url": "https://derpicdn.net/img/view/2023/1/28/3035443__safe_artist-colon-seafooddinner_oc_oc%2Bonly_oc-colon-nasapone_earth%2Bpony_pony_bust_earth_earth%2Bpony%2Boc_equestria_eyes%2Bclosed_female_mare_moon_planet_pos.jpg",
+        "source": "https://derpibooru.org/images/3035443",
+        "alt": "Seafooddinner — minimalist lunar portrait of Nasapone",
+        "credit": "Seafooddinner — minimalist lunar portrait of Nasapone"
+      }
+    },
+    {
+      "originalPath": "artwork-cache/princewhateverer/act-normal/7c7025008d1a705d971ed79838b565a0b1d2183816b707a8cf069c6aa0215b8d.json",
+      "diffAnchor": "095263bc5aa49ff5c40c60d1d181f080fdcdcac681ed724c9bb7093013b96ee5",
+      "existsAtBase": false,
+      "displayEligible": false,
+      "metadata": {
+        "version": 1,
+        "packId": "princewhateverer",
+        "slug": "act-normal",
+        "key": "7c7025008d1a705d971ed79838b565a0b1d2183816b707a8cf069c6aa0215b8d",
+        "url": "https://f4.bcbits.com/img/a2754919423_10.jpg",
+        "source": "https://princewhateverer.bandcamp.com/album/wanna-be-a-vampire-batpony-love-song",
+        "alt": "Fef (Flixanoa) — Wanna be a Vampire release artwork featuring Normal OC and Bad OC",
+        "credit": "Fef (Flixanoa) — Wanna be a Vampire release artwork featuring Normal OC and Bad OC"
+      }
+    }
+  ]
+}
