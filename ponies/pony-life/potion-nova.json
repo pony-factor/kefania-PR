@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "potion-nova",
+  "name": "Potion Nova",
+  "status": "draft",
+  "profile": "### Potion Nova\n\nPotion Nova is a potion maker in *My Little Pony: Pony Life*. In [Meet Potion Nova!](https://tv.apple.com/au/episode/meet-potion-nova-pony-surfin-safari/umc.cmc.853fnqv4w6c7hwse51fmfdtl), Twilight Sparkle and her friends meet the mysterious newcomer, who takes them on a magical quest.\n\n### Backstory and role\n\nIn [All Bottled Up](https://tv.apple.com/gb/episode/all-bottled-up--all-that-jitters/umc.cmc.7g46j0w4ih6bl1wzlb6n6poil), Twilight learns from Potion Nova that brewing potions is harder than it looks. Hasbro also included Potion Nova in the [Pony Life Potion Ponies toy line](https://www.hasbro.com/common/documents/430E4F3F6BFD10148A8EF35124427085/2B41EEF9A8D84278A8053B521738501D.pdf). This profile follows the *Pony Life* series; it does not treat its events as part of *Friendship Is Magic*.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Meet Potion Nova!",
+    "All Bottled Up"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/au/episode/meet-potion-nova-pony-surfin-safari/umc.cmc.853fnqv4w6c7hwse51fmfdtl",
+      "label": "Meet Potion Nova! — licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/all-bottled-up--all-that-jitters/umc.cmc.7g46j0w4ih6bl1wzlb6n6poil",
+      "label": "All Bottled Up — licensed episode listing"
+    },
+    {
+      "url": "https://www.hasbro.com/common/documents/430E4F3F6BFD10148A8EF35124427085/2B41EEF9A8D84278A8053B521738501D.pdf",
+      "label": "Hasbro — Pony Life product descriptions"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:08:31.859Z",
+  "updatedAt": "2026-12-17T13:08:31.859Z"
+}
