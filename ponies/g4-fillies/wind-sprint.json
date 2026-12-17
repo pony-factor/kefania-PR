@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "wind-sprint",
+  "name": "Wind Sprint",
+  "status": "draft",
+  "profile": "### Wind Sprint\n\nWind Sprint is a sports-loving pegasus filly and Clear Sky's daughter. She is initially skeptical of Quibble Pants, who tries to connect with her through buckball.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "speaking",
+  "appearances": [
+    "Common Ground"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/common-ground/umc.cmc.12kppblfghqf2ytao7atsrt40",
+      "label": "Common Ground — episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T11:53:05.954Z",
+  "updatedAt": "2026-12-17T11:53:05.954Z"
+}

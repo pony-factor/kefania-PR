@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "mulia-mild",
+  "name": "Mulia Mild",
+  "status": "draft",
+  "profile": "### Mulia Mild\n\nMulia Mild is a mule pastry chef who enters a chocolate mousse shaped like a moose in a dessert contest.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "speaking",
+  "appearances": [
+    "MMMystery on the Friendship Express"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/mmmystery-on-the-friendship-express/umc.cmc.ocadtc5plz22gjcw6p0xj25",
+      "label": "MMMystery on the Friendship Express — episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T11:53:05.952Z",
+  "updatedAt": "2026-12-17T11:53:05.952Z"
+}
