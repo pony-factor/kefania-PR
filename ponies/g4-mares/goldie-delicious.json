@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "goldie-delicious",
+  "name": "Goldie Delicious",
+  "status": "draft",
+  "profile": "### Goldie Delicious\n\nGoldie Delicious keeps Apple family records. In Pinkie Apple Pie, she consults them to help Pinkie and the Apples investigate whether they are related, but the answer remains uncertain.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Pinkie Apple Pie"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-apple-pie/umc.cmc.28kwr27t4ogc7nu7q5asdh4kp",
+      "label": "Licensed episode: Pinkie Apple Pie"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tPJp1vNIss0",
+      "label": "Episode footage: Pinkie Apple Pie"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.763Z",
+  "updatedAt": "2026-12-17T08:51:40.763Z"
+}

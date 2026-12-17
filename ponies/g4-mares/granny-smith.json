@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "granny-smith",
+  "name": "Granny Smith",
+  "status": "draft",
+  "profile": "### Granny Smith\n\nGranny Smith is Applejack’s grandmother. In Apple Family Reunion, she lets Applejack plan the family gathering and helps her see why spending time together matters.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs",
+      "label": "Licensed episode: Apple Family Reunion"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pE60FW0pLqg",
+      "label": "Episode footage: Apple Family Reunion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.773Z",
+  "updatedAt": "2026-12-17T08:51:40.773Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "pinkie-pie",
+  "name": "Pinkie Pie",
+  "status": "draft",
+  "profile": "### Pinkie Pie\n\nPinkie Pie grows up on a rock farm. In The Cutie Mark Chronicles, a rainbow inspires her to throw her first party for her family.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Cutie Mark Chronicles"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=JHUzbrxbzv4",
+      "label": "Episode footage: The Cutie Mark Chronicles"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.772Z",
+  "updatedAt": "2026-12-17T08:51:40.772Z"
+}

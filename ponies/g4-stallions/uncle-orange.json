@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "uncle-orange",
+  "name": "Uncle Orange",
+  "status": "draft",
+  "profile": "### Uncle Orange\n\nUncle Orange hosts young Applejack alongside Aunt Orange. Their formal dinner in The Cutie Mark Chronicles contrasts with the farm life Applejack misses.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Cutie Mark Chronicles"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=JHUzbrxbzv4",
+      "label": "Episode footage: The Cutie Mark Chronicles"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.776Z",
+  "updatedAt": "2026-12-17T08:51:40.776Z"
+}

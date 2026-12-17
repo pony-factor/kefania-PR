@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "marble-pie",
+  "name": "Marble Pie",
+  "status": "draft",
+  "profile": "### Marble Pie\n\nMarble Pie is Pinkie Pie’s soft-spoken sister and lives on the Pie family’s rock farm. Her replies in Hearthbreakers are mostly quiet murmurs.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Quiet vocal replies in Hearthbreakers.",
+  "appearances": [
+    "Hearthbreakers"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Licensed episode: Hearthbreakers"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IFwD0drRJys",
+      "label": "Episode footage: Hearthbreakers"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.770Z",
+  "updatedAt": "2026-12-17T08:51:40.770Z"
+}
