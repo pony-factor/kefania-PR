@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "roar-horn",
+  "name": "roar-horn",
+  "status": "draft",
+  "createdAt": "2026-12-14T22:21:44.340Z",
+  "updatedAt": "2026-12-14T22:21:44.340Z",
+  "profile": "### roar-horn\n\nRoar Horn trains performing prairie dogs with Sprigfield at Gladmane’s resort in Las Pegasus. The trainers quarrel until they learn that Gladmane has been keeping them at odds.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Viva Las Pegasus (S6E20) — licensed episode"
+    }
+  ],
+  "artwork": []
+}

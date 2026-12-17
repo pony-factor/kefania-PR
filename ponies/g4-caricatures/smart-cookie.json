@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "smart-cookie",
+  "name": "smart-cookie",
+  "status": "draft",
+  "createdAt": "2026-12-14T16:17:21.385Z",
+  "updatedAt": "2026-12-14T16:17:21.385Z",
+  "profile": "### smart-cookie\n\nSmart Cookie is Chancellor Puddinghead’s adviser in the Hearth’s Warming pageant. Applejack plays her. When the leaders quarrel in the cave, Smart Cookie joins the other two advisers in making peace.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Hearth’s Warming Eve (S2E11)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh",
+      "label": "Hearth’s Warming Eve (S2E11) — licensed episode"
+    }
+  ],
+  "artwork": []
+}

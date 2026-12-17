@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rusty-bucket",
+  "name": "rusty-bucket",
+  "status": "draft",
+  "createdAt": "2026-12-13T17:00:32.608Z",
+  "updatedAt": "2026-12-13T17:00:32.608Z",
+  "profile": "### rusty-bucket\n\nRusty Bucket cares for the cabin on Mount Everhoof. He encounters Cozy Glow, Tirek, and Chrysalis during their climb to retrieve Grogar’s bell.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Frenemies (S9E8)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/frenemies/umc.cmc.fahjitlx06hm68a11tufwqbl",
+      "label": "Frenemies (S9E8) — licensed episode"
+    }
+  ],
+  "artwork": []
+}
