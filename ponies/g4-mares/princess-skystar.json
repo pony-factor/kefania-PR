@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "princess-skystar",
+  "name": "Princess Skystar",
+  "status": "draft",
+  "profile": "### Princess Skystar\n\nPrincess Skystar is Queen Novo’s daughter, a hippogriff living as a seapony in Seaquestria. She helps Twilight Sparkle and her friends after they leave Seaquestria.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.lionsgate.com/movies/my-little-pony-the-movie",
+      "label": "Publisher or licensed listing: My Little Pony: The Movie (2017)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T07:51:32.270Z",
+  "updatedAt": "2026-12-17T07:51:32.270Z"
+}

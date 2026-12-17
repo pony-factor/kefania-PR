@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "songbird-serenade",
+  "name": "Songbird Serenade",
+  "status": "draft",
+  "profile": "### Songbird Serenade\n\nSongbird Serenade is a pop performer scheduled to sing at the Friendship Festival in Canterlot. She performs “Rainbow” after the city is restored.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.lionsgate.com/movies/my-little-pony-the-movie",
+      "label": "Publisher or licensed listing: My Little Pony: The Movie (2017)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T07:51:32.272Z",
+  "updatedAt": "2026-12-17T07:51:32.272Z"
+}

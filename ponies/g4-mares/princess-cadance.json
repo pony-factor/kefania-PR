@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "princess-cadance",
+  "name": "Princess Cadance",
+  "status": "draft",
+  "profile": "### Princess Cadance\n\nPrincess Cadance and Shining Armor welcome their daughter Flurry Heart in the Crystal Empire. In The Crystalling, Part 1, the newborn’s uncontrolled magic shatters the Crystal Heart.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Crystalling, Part 1"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4",
+      "label": "Publisher or licensed listing: The Crystalling, Part 1"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T07:51:32.275Z",
+  "updatedAt": "2026-12-17T07:51:32.275Z"
+}
