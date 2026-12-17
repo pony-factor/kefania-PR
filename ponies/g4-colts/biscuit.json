@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "biscuit",
+  "name": "Biscuit",
+  "status": "draft",
+  "profile": "### Biscuit\n\nIn “Growing Up Is Hard to Do,” Biscuit wants to take Bloofy to the Appleloosa County Fair even though Spur thinks the pet should stay home. He signs Bloofy up for the animal showcase, where the excited Whirling Mungtooth becomes hard to control.",
+  "aliases": [],
+  "appearance": "Young pony.",
+  "speakingStatus": "Speaking role in “Growing Up Is Hard to Do.”",
+  "appearances": [
+    "Growing Up Is Hard to Do"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=33zZ46Tp28A",
+      "label": "Growing Up Is Hard to Do · Hasbro official full episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/growing-up-is-hard-to-do/umc.cmc.5tmxq5zrb8u7rby5yynkerqp9",
+      "label": "Growing Up Is Hard to Do · Apple TV listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T20:56:14.140Z",
+  "updatedAt": "2026-12-17T20:56:14.140Z"
+}

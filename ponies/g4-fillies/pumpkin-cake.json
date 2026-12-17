@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "pumpkin-cake",
+  "name": "Pumpkin Cake",
+  "status": "draft",
+  "profile": "### Pumpkin Cake\n\nPumpkin Cake is a unicorn foal and the daughter of Mr. and Mrs. Cake. In “Baby Cakes,” Pinkie Pie volunteers to watch Pumpkin and her twin brother, Pound Cake, and learns how much work caring for two foals can be.",
+  "aliases": [],
+  "appearance": "Unicorn foal.",
+  "speakingStatus": "Infant vocalizations in “Baby Cakes”; no spoken dialogue claimed.",
+  "appearances": [
+    "Baby Cakes"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz",
+      "label": "Baby Cakes · Hasbro synopsis via Apple TV"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iehGXjojuvM",
+      "label": "Baby Cakes · Hasbro official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T20:56:14.140Z",
+  "updatedAt": "2026-12-17T20:56:14.140Z"
+}
