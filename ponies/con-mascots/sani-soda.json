@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "sani-soda",
+  "name": "Sani Soda",
+  "status": "draft",
+  "profile": "### Sani Soda\n\nSani Soda is GalaCon’s doctor and ambulance pony. The organizers’ 2012 convention-book call introduced her as Canni Soda’s sister and Wachmann’s wife. She also appears in the GalaCon mascot relationship chart by Lights Art.",
+  "aliases": [],
+  "appearance": "A pony shown in Lights Art’s official GalaCon mascot chart.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "GalaCon 2012 convention-book call",
+    "GalaCon current mascot relationship chart"
+  ],
+  "namingHistory": "The convention uses Sani Soda; no earlier name verified.",
+  "sources": [
+    {
+      "url": "https://galacon.eu/team/",
+      "label": "GalaCon’s mascot relationship chart, illustrated by Lights Art"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2012/06/convention-compilation-june-22nd.html",
+      "label": "GalaCon’s original convention-book call"
+    },
+    {
+      "url": "https://twibooru.org/1423982",
+      "label": "Attributed gallery listing: malte279’s GalaCon ensemble art"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:52:43.446Z",
+  "updatedAt": "2026-12-16T23:52:43.446Z"
+}

@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "clipper-ship",
+  "name": "Clipper Ship",
+  "status": "draft",
+  "profile": "### Clipper Ship\n\nClipper Ship is the fictional captain of Pone Voyage, a My Little Pony fan meetup aboard a cruise ship. The organizers portray her as a poised, experienced sailor who guides the group. In the [2026 opening animation](https://www.patreon.com/Mouseu/posts/pone-voyage-2026-151664343), animator Mouseu credits LightsArt as Clipper’s voice and fannytastical for her design.\n\nThe [organizer’s mascot gallery](https://mascots.pone.voyage/) has a character portrait, with mascot art credited on the page to Nootaz.",
+  "aliases": [
+    "Clipper"
+  ],
+  "appearance": "The organizer describes her as a seafaring mare and shows her in its mascot gallery; the portrait is distinct from the opening-animation character design.",
+  "speakingStatus": "Voiced by LightsArt in Mouseu’s official Pone Voyage 2026 opening animation; no television role verified.",
+  "appearances": [
+    "Official Pone Voyage mascot gallery",
+    "Pone Voyage 2026 opening animation by Mouseu"
+  ],
+  "namingHistory": "Pone Voyage uses Clipper Ship as the full name and Clipper in its mascot biography; no naming origin verified.",
+  "sources": [
+    {
+      "url": "https://mascots.pone.voyage/",
+      "label": "Official mascot biography and Nootaz’s portraits"
+    },
+    {
+      "url": "https://pone.voyage/",
+      "label": "Organizer description of the fan meetup"
+    },
+    {
+      "url": "https://www.patreon.com/Mouseu/posts/pone-voyage-2026-151664343",
+      "label": "Mouseu’s original animation and cast/design credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.523Z",
+  "updatedAt": "2026-12-16T23:50:58.523Z"
+}

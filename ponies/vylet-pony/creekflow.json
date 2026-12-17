@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "vylet-pony",
+  "slug": "creekflow",
+  "name": "Creekflow",
+  "status": "draft",
+  "profile": "### Creekflow\n\nCreekflow is an original character in Vylet Pony’s catalog and the namesake of Carousel (An Examination of the Shadow, Creekflow, and Its Life as an Afterthought). Vylet also released the separate parody EP I’m Creekflow! with artwork by ThatPonyJules.",
+  "aliases": [],
+  "appearance": "Vylet Pony’s gallery shows the design; no further design details verified.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Carousel (2023)",
+    "I’m Creekflow! (2024)"
+  ],
+  "namingHistory": "The cited work identifies the character as Creekflow.",
+  "sources": [
+    {
+      "url": "https://www.vyletpony.com/creekflow",
+      "label": "Creator’s character gallery, with banner art by dexter dayrbeaker"
+    },
+    {
+      "url": "https://www.vyletpony.com/carousel",
+      "label": "Artist’s Carousel release with cover by Stereo Flier"
+    },
+    {
+      "url": "https://www.vyletpony.com/im-creekflow",
+      "label": "Artist’s parody EP page with art by ThatPonyJules"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.823Z",
+  "updatedAt": "2026-12-17T00:57:59.823Z"
+}

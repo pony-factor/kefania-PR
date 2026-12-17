@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "forward-thinking-friendship-student",
+  "name": "Forward-Thinking Friendship Student",
+  "status": "draft",
+  "profile": "### Forward-Thinking Friendship Student\n\nFans identify this earth pony among the future School of Friendship students in The Last Problem. Documentation for the licensed Gameloft game records her under a descriptive label, distinct from its similarly named Future-Looking Friendship Student.",
+  "aliases": [],
+  "appearance": "Earth pony with a muted coat and dark-pink mane in the fan character catalog.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "The Last Problem (S9E26), future School of Friendship; Gameloft: Prank to the Future"
+  ],
+  "namingHistory": "Reported as the Gameloft label, not a personal name spoken on television.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-problem/umc.cmc.21jqmcqnrnbjqbilxxymh1gb9",
+      "label": "Licensed finale"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies/Mares",
+      "label": "Fan character identification"
+    },
+    {
+      "url": "https://mlp-gameloft.fandom.com/wiki/List_of_Collections/Collection_Promotions",
+      "label": "Secondary reference for the game label"
+    },
+    {
+      "url": "https://mlp-gameloft.fandom.com/wiki/Prank_to_the_Future",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.684Z",
+  "updatedAt": "2026-12-17T00:59:00.684Z"
+}

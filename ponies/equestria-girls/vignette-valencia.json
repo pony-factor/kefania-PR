@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "vignette-valencia",
+  "name": "Vignette Valencia",
+  "status": "draft",
+  "profile": "### Vignette Valencia\n\nVignette Valencia is a designer and social-media personality working on a theme-park parade. She hires Rarity to design costumes and uses an enchanted smartphone that makes things and people disappear.",
+  "aliases": [],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Rollercoaster of Friendship (2018)"
+  ],
+  "namingHistory": "The special uses Vignette Valencia.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/movies/100032496/my-little-pony-equestria-girls-rollercoaster-of-friendship",
+      "label": "Licensed Rollercoaster of Friendship film"
+    },
+    {
+      "url": "https://newsroom.hasbro.com/node/33236/pdf#page=2",
+      "label": "Hasbro’s special release listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Vignette_Valencia",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.400Z",
+  "updatedAt": "2026-12-16T23:53:51.400Z"
+}

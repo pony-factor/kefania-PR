@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "gloriosa-daisy",
+  "name": "Gloriosa Daisy",
+  "status": "draft",
+  "profile": "### Gloriosa Daisy\n\nGloriosa Daisy directs Camp Everfree and welcomes visiting Canterlot High students alongside her brother, Timber Spruce. She tries to save the camp, which has long been in their family, by using magic.",
+  "aliases": [],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Legend of Everfree (2016)"
+  ],
+  "namingHistory": "The special uses Gloriosa Daisy.",
+  "sources": [
+    {
+      "url": "https://www.hasbro.com/common/documents/F0C7980050569047F5DE28496CA8092B/D6106880A8C4438EA0869CE1DE3F9275.pdf#page=31",
+      "label": "Hasbro-hosted licensed Legend of Everfree novelization"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Gloriosa_Daisy",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.395Z",
+  "updatedAt": "2026-12-16T23:53:51.395Z"
+}

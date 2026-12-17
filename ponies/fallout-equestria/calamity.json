@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "calamity",
+  "name": "Calamity",
+  "status": "draft",
+  "profile": "### Calamity\n\nCalamity is one of Littlepip’s early companions in Kkat’s Fallout: Equestria. His introduction has its own chapter. Kkat drew on selected traits of Applejack and Rainbow Dash when creating him, but Calamity is a separate character.",
+  "aliases": [],
+  "appearance": "A rust-coated pegasus stallion.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria, chapter 5"
+  ],
+  "namingHistory": "The name appears in Kkat’s original prose.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/group/197295/authors-helping-authors/thread/11895/author-interview-kkat-of-fallout-equestria-yes-its-her-its-awesome-read-it",
+      "label": "Firsthand interview with creator Kkat"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/119190/7/fallout-equestria/chapter-five-calamity",
+      "label": "Original Fimfiction chapter"
+    },
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/7",
+      "label": "Archival text of the chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.443Z",
+  "updatedAt": "2026-12-17T01:50:35.443Z"
+}

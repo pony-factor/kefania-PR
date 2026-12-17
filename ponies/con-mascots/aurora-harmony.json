@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "aurora-harmony",
+  "name": "Aurora Harmony",
+  "status": "draft",
+  "profile": "### Aurora Harmony\n\nAurora Harmony is the mascot of the fan music festival Everfree Encore. The festival’s 2018 announcement, reproduced by Equestria Daily, signs off in Aurora’s name. The festival’s own site identifies Aurora as its mascot and distinguishes her from performer Lavender Harmony.\n\nGalaCon includes Aurora in its [mascot relationship illustration](https://galacon.eu/team/), credited to Lights Art. The 2018 announcement is an in-character written appearance, not evidence of spoken dialogue.",
+  "aliases": [],
+  "appearance": "An organizer-published relationship illustration depicts Aurora with Canni Soda, Sani Soda, and Wachmann. A standalone design sheet was not verified.",
+  "speakingStatus": "In-character written announcement verified; spoken performance and actor not verified.",
+  "appearances": [
+    "Everfree Encore’s 2018 festival announcement, reproduced by Equestria Daily",
+    "GalaCon mascot relationship illustration by Lights Art"
+  ],
+  "namingHistory": "The 2018 announcement uses Aurora Harmony. Everfree Encore explicitly distinguishes Aurora from the musician Lavender Harmony.",
+  "sources": [
+    {
+      "url": "https://everfree-encore.eu/en/lavender-harmony/",
+      "label": "Everfree Encore mascot identification"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/05/music-festival-everfree-encore-2018.html?m=0",
+      "label": "2018 festival announcement reproduced by Equestria Daily"
+    },
+    {
+      "url": "https://galacon.eu/team/",
+      "label": "GalaCon relationship artwork by Lights Art"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.515Z",
+  "updatedAt": "2026-12-16T23:50:58.515Z"
+}

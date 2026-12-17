@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "sunny-flare",
+  "name": "Sunny Flare",
+  "status": "draft",
+  "profile": "### Sunny Flare\n\nSunny Flare competes for Crystal Prep’s Shadowbolts in the Friendship Games. She and Lemon Zest handle speed skating in the Tri-Cross Relay. Hasbro’s promotional biography singles out her interest in enforcing the rules.",
+  "aliases": [],
+  "appearance": "Hasbro’s Sporty Style doll depicts her in skating gear.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Friendship Games (2015), Tri-Cross Relay"
+  ],
+  "namingHistory": "Hasbro’s 2015 Shadowbolts School Spirit merchandise calls her Sunny Flare.",
+  "sources": [
+    {
+      "url": "https://corp.hasbro.com/static-files/ac35cfa5-4a47-4f27-9f29-f5dc90db8dfb#page=2",
+      "label": "Official Hasbro character and sports merchandise descriptions"
+    },
+    {
+      "url": "https://tv.apple.com/us/movie/my-little-pony-equestria-girls---friendship-games/umc.cmc.4vnla5qmolkcd1o5kjguz6ssz",
+      "label": "Licensed film and credited cast"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2015/07/equestria-girls-website-get-friendship-games-update.html",
+      "label": "Contemporary gallery of Hasbro’s character art, with promotional bios"
+    },
+    {
+      "url": "https://equestriagirls.fandom.com/wiki/My_Little_Pony_Equestria_Girls:_Friendship_Games/Gallery",
+      "label": "Contextual film-frame gallery"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Shadowbolts",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.388Z",
+  "updatedAt": "2026-12-16T23:53:51.388Z"
+}

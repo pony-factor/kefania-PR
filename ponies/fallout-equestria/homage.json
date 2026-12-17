@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "homage",
+  "name": "Homage",
+  "status": "draft",
+  "profile": "### Homage\n\nHomage broadcasts under the name DJ Pon3 from Tenpony Tower. When Littlepip meets her, Homage tends the antenna and speaks in her own voice rather than her radio persona. The two grow closer later in the story.",
+  "aliases": [
+    "DJ Pon3"
+  ],
+  "appearance": "The broadcaster behind the DJ Pon3 persona in Kkat’s story.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria, Chapters 16 and 25"
+  ],
+  "namingHistory": "Homage is her personal name; DJ Pon3 is her on-air persona.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/18",
+      "label": "Chapter Sixteen: Towers"
+    },
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/27",
+      "label": "Chapter Twenty-Five"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.065Z",
+  "updatedAt": "2026-12-17T02:50:57.065Z"
+}

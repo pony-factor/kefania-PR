@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "kiwi-lollipop",
+  "name": "Kiwi Lollipop",
+  "status": "draft",
+  "profile": "### Kiwi Lollipop\n\nKiwi Lollipop, or K-Lo, sings and plays guitar in PostCrush with drummer Supernova Zap. Their reunion draws Sunset Shimmer and Pinkie Pie to the Starswirled Music Festival, where Sunset gets stuck repeating the same day.",
+  "aliases": [
+    "K-Lo"
+  ],
+  "appearance": "Animated human character in Equestria Girls.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Equestria Girls: Sunset’s Backstage Pass (2019)"
+  ],
+  "namingHistory": "The special uses Kiwi Lollipop and the stage nickname K-Lo.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XwZYPZujYXM",
+      "label": "Official My Little Pony episode segment"
+    },
+    {
+      "url": "https://www.primevideo.com/detail/0NAQIBYKM4QMEDISWMLU1SRJ7M",
+      "label": "Licensed Sunset’s Backstage Pass listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Kiwi_Lollipop_and_Supernova_Zap",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.401Z",
+  "updatedAt": "2026-12-16T23:53:51.401Z"
+}

@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "mlp-4chan",
+  "slug": "nasapone",
+  "name": "NASApone",
+  "status": "draft",
+  "profile": "### NASApone\n\nNASApone appears alongside the distinct fan character SpaceXpone in a spacecraft-themed animation credited to Blackcat. The space theme does not indicate an official NASA affiliation.",
+  "aliases": [
+    "Nasapone"
+  ],
+  "appearance": "An earth pony in the community index.",
+  "speakingStatus": "No credited speaking role verified.",
+  "appearances": [
+    "Blackcat’s spacecraft-themed fan animation"
+  ],
+  "namingHistory": "The cited fan artwork or character index uses this name; origin unverified.",
+  "sources": [
+    {
+      "url": "https://ponies.fyi/",
+      "label": "Community character index"
+    },
+    {
+      "url": "https://twibooru.org/2311147",
+      "label": "Blackcat’s credited animation"
+    },
+    {
+      "url": "https://twibooru.org/3351087?q=oc%3Anasapone",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T01:50:35.363Z",
+  "updatedAt": "2026-12-17T01:50:35.363Z"
+}

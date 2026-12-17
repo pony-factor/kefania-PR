@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "hired-gun",
+  "name": "Hired Gun",
+  "status": "draft",
+  "profile": "### Hired Gun\n\nThe protagonist of No One’s Heroes takes on the name Hired Gun and tries to put her earlier ideas about heroism behind her. She introduces herself as a mercenary in Building Bridges. The epilogue explicitly connects Hired Gun to the name Silver Storm.",
+  "aliases": [
+    "Silver Storm"
+  ],
+  "appearance": "A pony mercenary in the Fallout: Equestria fan setting.",
+  "speakingStatus": "First-person narrator with dialogue.",
+  "appearances": [
+    "Fallout: Equestria – Heroes, Chapters 1 and 32 and the epilogue"
+  ],
+  "namingHistory": "Silver Storm and Hired Gun are names for the same character.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/662/2/fallout-equestria-heroes/chapter-1-deja-vu",
+      "label": "Author’s opening chapter"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/662/33/fallout-equestria-heroes/chapter-32-building-bridges",
+      "label": "Author’s chapter: Building Bridges"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/662/42/fallout-equestria-heroes/epilogue-seven-years-later",
+      "label": "Author’s epilogue: Seven Years Later"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.139Z",
+  "updatedAt": "2026-12-17T02:50:57.139Z"
+}

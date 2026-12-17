@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "blackjack",
+  "name": "Blackjack",
+  "status": "draft",
+  "profile": "### Blackjack\n\nBlackjack narrates Somber’s Fallout: Equestria – Project Horizons. She begins as a security officer in Stable 99 beneath Hoofington. After a raid connected with EC-1101, she and P-21 leave the stable for the Hoof.",
+  "aliases": [],
+  "appearance": "A unicorn mare who works in Stable 99 security.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria – Project Horizons, Chapter 1"
+  ],
+  "namingHistory": "The original prose uses this name.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/1",
+      "label": "Somber’s opening chapter, archived"
+    },
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/",
+      "label": "Author’s story description"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.091Z",
+  "updatedAt": "2026-12-17T02:50:57.091Z"
+}

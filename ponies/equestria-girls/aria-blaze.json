@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "equestria-girls",
+  "slug": "aria-blaze",
+  "name": "Aria Blaze",
+  "status": "draft",
+  "profile": "### Aria Blaze\n\nAria Blaze is one of the three sirens in Rainbow Rocks. She performs with Adagio Dazzle and Sonata Dusk as the Dazzlings and competes at Canterlot High’s Battle of the Bands.",
+  "aliases": [],
+  "appearance": "A siren who appears in human form while performing with the Dazzlings.",
+  "speakingStatus": "Speaking and singing role.",
+  "appearances": [
+    "Equestria Girls: Rainbow Rocks (2014)"
+  ],
+  "namingHistory": "The film credits name her Aria Blaze.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=edaVxeR05dY",
+      "label": "Official My Little Pony full film"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-iE_LU4OBRI",
+      "label": "Official Dazzlings group clip"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/movie/my-little-pony-equestria-girls-rainbow-rocks-animated/credits",
+      "label": "Licensed film cast listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Aria_Blaze",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:53:51.385Z",
+  "updatedAt": "2026-12-16T23:53:51.385Z"
+}

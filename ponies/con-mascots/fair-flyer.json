@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "fair-flyer",
+  "name": "Fair Flyer",
+  "status": "draft",
+  "profile": "### Fair Flyer\n\nFair Flyer is a pegasus mare created for the fan convention Mare Fair. The convention’s mascot biography describes her as an organizer who is good at getting events off the ground. Mare Fair’s 2026 photo album announcement frames her and the other mascots as sharing memories of previous conventions with Fun Raiser. The [official scrapbook](https://marefair.org/scrapbook/) credits TheBatFang for several Fair Flyer illustrations.",
+  "aliases": [],
+  "appearance": "Pegasus mare; Mare Fair’s credited art includes both hat-wearing and hatless variants.",
+  "speakingStatus": "Appears in convention materials; no spoken dialogue independently verified.",
+  "appearances": [
+    "Mare Fair official mascot pages (2024 and 2026)",
+    "2026 Fair Flyer’s Photo Album Sweepstakes announcement"
+  ],
+  "namingHistory": "Mare Fair uses Fair Flyer on its mascot pages. The origin of the name was not verified.",
+  "sources": [
+    {
+      "url": "https://marefair.org/mascots/",
+      "label": "Mare Fair mascot biography"
+    },
+    {
+      "url": "https://2024.marefair.org/mascots/",
+      "label": "2024 convention portraits"
+    },
+    {
+      "url": "https://marefair.org/news/fair-flyers-photo-album-sweepstakes/",
+      "label": "2026 photo album announcement"
+    },
+    {
+      "url": "https://marefair.org/scrapbook/",
+      "label": "Official scrapbook with TheBatFang credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.525Z",
+  "updatedAt": "2026-12-16T23:50:58.525Z"
+}

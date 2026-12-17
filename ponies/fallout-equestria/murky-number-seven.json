@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "murky-number-seven",
+  "name": "Murky Number Seven",
+  "status": "draft",
+  "profile": "### Murky Number Seven\n\nMurky Number Seven is the title character of FuzzyVeeVee’s Fallout: Equestria story. The author introduces him as a pegasus enslaved in Fillydelphia and follows his struggle to survive and imagine freedom.",
+  "aliases": [
+    "Murky"
+  ],
+  "appearance": "A pegasus.",
+  "speakingStatus": "No specific dialogue independently verified from the available primary pages.",
+  "appearances": [
+    "Fallout: Equestria – Murky Number Seven"
+  ],
+  "namingHistory": "The original title uses Murky Number Seven; Murky is the short form.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/story/47300/fallout-equestria---murky-number-seven",
+      "label": "Author’s storyline synopsis"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/47300/1/fallout-equestria---murky-number-seven/flying-without-wings",
+      "label": "Author’s first chapter listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.146Z",
+  "updatedAt": "2026-12-17T02:50:57.146Z"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "canni-soda",
+  "name": "Canni Soda",
+  "status": "draft",
+  "profile": "### Canni Soda\n\nCanni Soda is GalaCon’s earth pony mascot. The convention’s 2012 guide casts her as the host of its first event in Stuttgart. In its story, she earns her cutie mark by accidentally making excellent tea. She’s excited to host, but the scale of the occasion makes her nervous. The 2018 guide credits Serena Midori as her voice.\n\n### Fan artwork\n\n- [Canni Soda – GalaCon](https://www.deviantart.com/thechrispony/art/Canni-Soda-GalaCon-625766240), the original fan-art post by TheChrisPony.\n- [Mascot relationship illustration](https://galacon.eu/team/) by Lights Art, showing Canni with Sani Soda, Wachmann, and Aurora Harmony.",
+  "aliases": [
+    "Canni"
+  ],
+  "appearance": "Canterlonian earth pony in GalaCon’s 2012 guide; the vignette associates her cutie mark with tea-making.",
+  "speakingStatus": "GalaCon’s 2018 guide credits Serena Midori as Canni’s voice; this is convention media, not a television role.",
+  "appearances": [
+    "2012 GalaCon convention guide: mascot introduction",
+    "2018 GalaCon convention guide: voice credit",
+    "GalaCon mascot relationship illustration by Lights Art"
+  ],
+  "namingHistory": "The inaugural GalaCon guide uses Canni Soda; the 2018 guide also uses Canni.",
+  "sources": [
+    {
+      "url": "https://www.galacon.eu/wp-content/uploads/Convention-Guide-2012.pdf",
+      "label": "2012 GalaCon guide"
+    },
+    {
+      "url": "https://galacon.eu/wp-content/uploads/Convention-Guide-2018-Webversion.pdf",
+      "label": "2018 GalaCon voice credit"
+    },
+    {
+      "url": "https://galacon.eu/team/",
+      "label": "GalaCon relationship artwork by Lights Art"
+    },
+    {
+      "url": "https://www.deviantart.com/thechrispony/art/Canni-Soda-GalaCon-625766240",
+      "label": "TheChrisPony’s original fan-art post"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.519Z",
+  "updatedAt": "2026-12-16T23:50:58.519Z"
+}

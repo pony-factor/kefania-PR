@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "firebrand",
+  "name": "Firebrand",
+  "status": "draft",
+  "profile": "### Firebrand\n\nFirebrand is the phoenix of Penumbra Quill, the fictional author credited in Ponyville Mysteries. The series’ in-world author biography places them just outside Ponyville. The biography names Firebrand, but no separate role in the story was verified.",
+  "aliases": [],
+  "appearance": "A phoenix. No individual plumage details verified.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Ponyville Mysteries in-world author biography"
+  ],
+  "namingHistory": "The cited work identifies the character as Firebrand.",
+  "sources": [
+    {
+      "url": "https://books.google.com/books/about/My_Little_Pony_Ponyville_Mysteries_Peryt.html?id=AGndDgAAQBAJ",
+      "label": "Publisher-supplied book listing and author biography"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Avians",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.820Z",
+  "updatedAt": "2026-12-17T00:57:59.820Z"
+}

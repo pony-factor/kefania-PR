@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "the-olden-pony",
+  "name": "The Olden Pony",
+  "status": "draft",
+  "profile": "### The Olden Pony\n\nThe Olden Pony appears in a campfire story Rainbow Dash tells in Sleepless in Ponyville. The tale concerns an old mare and her missing rusty horseshoe, and the story frightens Scootaloo during the camping trip. She is identified in the story rather than as an established Ponyville resident.",
+  "aliases": [
+    "Olden Pony"
+  ],
+  "appearance": "An elderly earth pony mare in the dramatized campfire story.",
+  "speakingStatus": "Has dialogue in the dramatized campfire tale.",
+  "appearances": [
+    "Sleepless in Ponyville (S3E6), campfire story"
+  ],
+  "namingHistory": "The Olden Pony is a descriptive title, not a verified personal name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sleepless-in-ponyville/umc.cmc.227kq20o8z9tvioiz7i8azno",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Sleepless_in_Ponyville",
+      "label": "Episode context"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Elders",
+      "label": "Fandom visual reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.682Z",
+  "updatedAt": "2026-12-17T00:59:00.682Z"
+}

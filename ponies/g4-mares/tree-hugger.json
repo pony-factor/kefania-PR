@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tree-hugger",
+  "name": "Tree Hugger",
+  "status": "draft",
+  "profile": "### Tree Hugger\n\nTree Hugger is Fluttershy’s friend and guest at the Grand Galloping Gala. Discord feels left out when he learns Fluttershy invited her; Tree Hugger stays relaxed around some of the gala’s more unusual arrivals.",
+  "aliases": [],
+  "appearance": "A green earth pony with a long red-orange mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Make New Friends but Keep Discord (S5E7)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/make-new-friends-but-keep-discord/umc.cmc.2eeix415i493hsbfglhc2glvd",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Make_New_Friends_but_Keep_Discord",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.210Z",
+  "updatedAt": "2026-12-17T02:50:57.210Z"
+}

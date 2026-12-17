@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "yona",
+  "name": "Yona",
+  "status": "draft",
+  "profile": "### Yona\n\nYona attends the School of Friendship. When Sandbar invites her to a dance, she asks Rarity and her friends to help her fit in. At the Amity Ball she asks Sandbar to dance.",
+  "aliases": [],
+  "appearance": "A yak.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "She’s All Yak (S9E7)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165158/s09-e07-she-s-all-yak",
+      "label": "Licensed She’s All Yak"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Sf9vFc9a6OE",
+      "label": "Official Amity Ball clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.188Z",
+  "updatedAt": "2026-12-17T02:50:57.188Z"
+}

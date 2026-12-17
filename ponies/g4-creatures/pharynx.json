@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "pharynx",
+  "name": "Pharynx",
+  "status": "draft",
+  "profile": "### Pharynx\n\nPharynx is Thorax’s brother and initially resists the hive’s new practice of sharing love and transforming. When Starlight Glimmer and Trixie visit, they encounter the disagreement between Pharynx and Thorax.",
+  "aliases": [],
+  "appearance": "A changeling.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "To Change a Changeling (S7E17)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=uM9-UAK8Z4c",
+      "label": "Official To Change a Changeling"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-change-a-changeling/umc.cmc.1odttwqx9niu42mb7m899qob4",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.159Z",
+  "updatedAt": "2026-12-17T02:50:57.159Z"
+}

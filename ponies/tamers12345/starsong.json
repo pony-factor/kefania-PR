@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "tamers12345",
+  "slug": "starsong",
+  "name": "StarSong",
+  "status": "draft",
+  "profile": "### StarSong\n\nStarSong is one of the visiting friends in Tamers12345’s StarSong and Toola Roola Come to Visit. The creator’s description sets up a reunion with Rainbow Dash and Pinkie Pie, who have not seen their friends since the days of G3.5. This profile covers the fan-animation portrayal rather than the official older-generation toy or series character.",
+  "aliases": [
+    "Starsong"
+  ],
+  "appearance": "A pony depicted in Tamers12345’s fan animation.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "StarSong and Toola Roola Come to Visit (2024)"
+  ],
+  "namingHistory": "The original video title styles the name StarSong; the catalog slug is starsong.",
+  "sources": [
+    {
+      "url": "https://www.tamersarchive.com/videos/my-little-pony-starsong-and-toola-roola-come-to-visit",
+      "label": "Archived original Tamers12345 upload and creator description"
+    },
+    {
+      "url": "https://twibooru.org/3393812",
+      "label": "Credited contextual still from the fan animation"
+    },
+    {
+      "url": "https://tamers12345.fandom.com/wiki/StarSong",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.829Z",
+  "updatedAt": "2026-12-17T00:57:59.829Z"
+}

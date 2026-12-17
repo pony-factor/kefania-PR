@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "foreshock",
+  "name": "Foreshock",
+  "status": "draft",
+  "profile": "### Foreshock\n\nForeshock is a BABSCon mascot and a character in its fan-made San Franciscolt setting. She and Andreas are allies of Golden Gates, Silver Span, and Copper Chip. BABSCon’s 2025 casting materials describe a sharp-tongued magic user who is protective of her friends. BABSCon identifies CosmicKeyframe as the performer who originated the role.\n\nThe [casting call](https://www.babscon.com/2025/get-involved/casting-call/) includes her official portrait. The [2024 conbook cover listing](https://twibooru.org/3275034) attributes the cover art to MidnightPremiere.",
+  "aliases": [],
+  "appearance": "The 2025 casting portrait shows a pale yellow unicorn with a swept golden mane, dark glasses and clothing, and bright green accessories. No cutie mark was verified.",
+  "speakingStatus": "Speaking convention role. BABSCon credits CosmicKeyframe as the 2022 actress and identifies her as originating the role; the 2025 audition includes dialogue.",
+  "appearances": [
+    "BABSCon 2022 convention book: cast credit",
+    "BABSCon 2024 convention book: named in the story recap",
+    "BABSCon 2025 stage-play casting call: planned voice and stage role"
+  ],
+  "namingHistory": "BABSCon credits use Foreshock. No alternate name or naming explanation was verified.",
+  "sources": [
+    {
+      "url": "https://www.babscon.com/2025/get-involved/casting-call/",
+      "label": "2025 casting notes and portrait"
+    },
+    {
+      "url": "https://archive.babscon.com/2024/data/uploads/babs-2024-conbook-web.pdf#page=4",
+      "label": "2024 convention story recap"
+    },
+    {
+      "url": "https://www.babscon.com/2022/data/uploads/babscon-conbook-2022-final.pdf#page=25",
+      "label": "2022 cast credits"
+    },
+    {
+      "url": "https://2023.babscon.com/people-to-see/community-guests/",
+      "label": "2023 CosmicKeyframe guest biography"
+    },
+    {
+      "url": "https://twibooru.org/3275034",
+      "label": "Contextual conbook cover listing credited to MidnightPremiere"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.527Z",
+  "updatedAt": "2026-12-16T23:50:58.527Z"
+}

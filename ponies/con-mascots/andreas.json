@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "andreas",
+  "name": "Andreas",
+  "status": "draft",
+  "profile": "### Andreas\n\nAndreas is a character in BABSCon’s fan-convention fiction. The 2024 story recap names him and Foreshock as allies of Golden Gates, Silver Span, and Copper Chip in San Franciscolt. The 2025 audition presents him as a gentle giant who helps his friends and stands up for them. These are convention roles, not television appearances.",
+  "aliases": [],
+  "appearance": "An Andreas portrait is labeled in the 2025 casting materials; exact species and design details were not verified.",
+  "speakingStatus": "Speaking convention role. BABSCon's 2022 program credits Gabe Gentile; the 2025 audition included voiced lines and singing.",
+  "appearances": [
+    "BABSCon 2022 convention book: cast credit",
+    "BABSCon 2024 convention book: named in the story recap",
+    "BABSCon 2025 stage-play casting call: planned role; performance not independently confirmed"
+  ],
+  "namingHistory": "The name Andreas appears in BABSCon's 2022, 2024, and 2025 materials. No alternate name or documented naming origin was verified.",
+  "sources": [
+    {
+      "url": "https://www.babscon.com/2025/get-involved/casting-call/",
+      "label": "2025 casting notes and character portraits"
+    },
+    {
+      "url": "https://archive.babscon.com/2024/data/uploads/babs-2024-conbook-web.pdf#page=4",
+      "label": "2024 convention story recap"
+    },
+    {
+      "url": "https://www.babscon.com/2022/data/uploads/babscon-conbook-2022-final.pdf#page=25",
+      "label": "2022 cast credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:50:58.507Z",
+  "updatedAt": "2026-12-16T23:50:58.507Z"
+}

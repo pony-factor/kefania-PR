@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "goldenblood",
+  "name": "Goldenblood",
+  "status": "draft",
+  "profile": "### Goldenblood\n\nGoldenblood formerly directed the O.I.A. in Somber’s Project Horizons. Blackjack discovers he is still alive in a fortified Citadel cell. A historical scene shows him confessing his actions to Princess Luna.",
+  "aliases": [],
+  "appearance": "A brown unicorn.",
+  "speakingStatus": "Has dialogue in the original prose.",
+  "appearances": [
+    "Project Horizons, Chapter 67: Goldenblood"
+  ],
+  "namingHistory": "The original prose uses this name.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/68",
+      "label": "Somber’s primary prose: Goldenblood"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.112Z",
+  "updatedAt": "2026-12-17T02:50:57.112Z"
+}

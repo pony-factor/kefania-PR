@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "con-mascots",
+  "slug": "harmony-star",
+  "name": "Harmony Star",
+  "status": "draft",
+  "profile": "### Harmony Star\n\nHarmony Star represents HarmonyCon alongside Harmonic Tune. Its 2025 code of conduct features Harmony Star’s cutie mark and an in-character signature. The organizers offered a plush of Harmony Star with Harmonic Tune and Clawstin for the 2024 convention.",
+  "aliases": [],
+  "appearance": "HarmonyCon’s official pages show a named character illustration and cutie mark.",
+  "speakingStatus": "The convention code of conduct uses an in-character signature; spoken performance unverified.",
+  "appearances": [
+    "HarmonyCon 2024 plush announcement",
+    "HarmonyCon 2025 homepage and code of conduct"
+  ],
+  "namingHistory": "HarmonyCon uses Harmony Star in its materials.",
+  "sources": [
+    {
+      "url": "https://2025.harmonycon.org/",
+      "label": "Official HarmonyCon character illustrations"
+    },
+    {
+      "url": "https://2025.harmonycon.org/coc/",
+      "label": "Official code of conduct and cutie mark"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2024/01/harmonycon-2024-general-announcement.html",
+      "label": "Organizer announcement for HarmonyCon 2024"
+    },
+    {
+      "url": "https://www.deviantart.com/lonewolf3878/art/Harmonycon-Express-Trainset-1151776044",
+      "label": "lonewolf3878’s original HarmonyCon model train and mascot repaint gallery"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-16T23:51:55.741Z",
+  "updatedAt": "2026-12-16T23:51:55.741Z"
+}

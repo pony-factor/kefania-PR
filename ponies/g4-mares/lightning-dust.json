@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lightning-dust",
+  "name": "Lightning Dust",
+  "status": "draft",
+  "profile": "### Lightning Dust\n\nLightning Dust trains with Rainbow Dash at the Wonderbolts Academy. They both enjoy flying fast, but Lightning Dust takes risks that endanger Rainbow’s friends. She later leads the team in The Washouts.",
+  "aliases": [],
+  "appearance": "A teal pegasus with a yellow-orange mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Wonderbolts Academy (S3E7)",
+    "The Washouts (S8E20)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y",
+      "label": "Licensed Wonderbolts Academy"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/The_Washouts",
+      "label": "The Washouts dialogue and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.225Z",
+  "updatedAt": "2026-12-17T02:50:57.225Z"
+}

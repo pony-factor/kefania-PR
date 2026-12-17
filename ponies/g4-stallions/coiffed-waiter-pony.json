@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "coiffed-waiter-pony",
+  "name": "Coiffed Waiter Pony",
+  "status": "draft",
+  "profile": "### Coiffed Waiter Pony\n\nThis unicorn is identified in fan scene catalogs as a server at Twilight’s coronation in The Last Problem. Coiffed Waiter Pony is the label documented for the licensed Gameloft game, not a name spoken at the coronation.",
+  "aliases": [],
+  "appearance": "A unicorn stallion depicted as a server.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "The Last Problem (S9E26), Twilight’s coronation"
+  ],
+  "namingHistory": "Coiffed Waiter Pony is the documented game label.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-problem/umc.cmc.21jqmcqnrnbjqbilxxymh1gb9",
+      "label": "Licensed finale"
+    },
+    {
+      "url": "https://mlp-gameloft.fandom.com/wiki/Coiffed_Waiter_Pony",
+      "label": "Secondary reference for the game label"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies",
+      "label": "Fan scene identification"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:59:00.692Z",
+  "updatedAt": "2026-12-17T00:59:00.692Z"
+}

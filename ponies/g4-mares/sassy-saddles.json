@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sassy-saddles",
+  "name": "Sassy Saddles",
+  "status": "draft",
+  "profile": "### Sassy Saddles\n\nSassy Saddles manages Rarity’s Canterlot Carousel boutique. At the opening, she focuses on the success of one popular dress, while Rarity wants to make distinct designs. Sassy remains at the boutique once the two agree on a different way to run it.",
+  "aliases": [],
+  "appearance": "A tall, light-blue unicorn with a warm-colored mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Canterlot Boutique (S5E14)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/canterlot-boutique/umc.cmc.4i6502bkt1tt73omld43jof2",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Canterlot_Boutique",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.218Z",
+  "updatedAt": "2026-12-17T02:50:57.218Z"
+}

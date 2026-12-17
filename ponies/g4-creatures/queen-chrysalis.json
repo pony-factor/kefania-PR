@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "queen-chrysalis",
+  "name": "Queen Chrysalis",
+  "status": "draft",
+  "profile": "### Queen Chrysalis\n\nQueen Chrysalis is the shape-shifting ruler of the changelings in A Canterlot Wedding. She impersonates Princess Cadance and uses Shining Armor’s position to weaken Canterlot’s defenses. Twilight helps the real Cadance expose the impersonation. Chrysalis later faces Starlight Glimmer and her allies in To Where and Back Again.\n\n### Fandom cosplay\n\n- [Queen Chrysalis cosplay at BronyCon 2016](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_Bronycon_2016.jpg) by Ty Konzak, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, afternoon](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(28517589371).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, morning](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(27975080453).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.",
+  "aliases": [],
+  "appearance": "A dark, insect-like changeling with wings, a jagged horn, and holes through her legs.",
+  "speakingStatus": "Speaking role credited to Kathleen Barr. Her dialogue and singing are separate performance credits.",
+  "appearances": [
+    "A Canterlot Wedding – Part 2 (S2E26)",
+    "To Where and Back Again – Part 2 (S6E26)"
+  ],
+  "namingHistory": "The cited work identifies the character as Queen Chrysalis.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw",
+      "label": "Licensed wedding finale"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=O266NUUShwY",
+      "label": "Official This Day Aria clip"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2303845/characters/nm0056532/",
+      "label": "Episode dialogue cast listing"
+    },
+    {
+      "url": "https://www.deviantart.com/yayacosplay/art/Queen-Chrysalis---My-Little-Pony-cosplay-442820529",
+      "label": "Yaya Han’s original Queen Chrysalis cosplay post"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Queen_Chrysalis",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Queen_Chrysalis_Bronycon_2016.jpg/500px-Queen_Chrysalis_Bronycon_2016.jpg",
+      "alt": "Queen Chrysalis cosplay at BronyCon 2016",
+      "credit": "Ty Konzak, CC BY 2.0; resized thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_Bronycon_2016.jpg"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Queen_Chrysalis_%2828517589371%29.jpg/500px-Queen_Chrysalis_%2828517589371%29.jpg",
+      "alt": "Queen Chrysalis cosplay photographed July 27, 2016, afternoon",
+      "credit": "Renee (Monkeystyle3000), CC BY 2.0; resized thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(28517589371).jpg"
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Queen_Chrysalis_%2827975080453%29.jpg/330px-Queen_Chrysalis_%2827975080453%29.jpg",
+      "alt": "Queen Chrysalis cosplay photographed July 27, 2016, morning",
+      "credit": "Renee (Monkeystyle3000), CC BY 2.0; resized thumbnail",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(27975080453).jpg"
+    }
+  ],
+  "createdAt": "2026-12-16T23:54:35.758Z",
+  "updatedAt": "2026-12-16T23:54:35.758Z"
+}
