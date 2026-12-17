@@ -10,7 +10,32 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/eugenchen/art/Lady-742637960",
+      "label": "Fan art: Lady by eugenchen"
+    },
+    {
+      "url": "https://twibooru.org/4115",
+      "label": "Fan art: Rarity in a forest dress by holivi"
+    },
+    {
+      "url": "https://www.twibooru.org/1254",
+      "label": "Fan art: Rarity on a runway by johnjoseco"
+    },
+    {
+      "url": "https://twibooru.org/3012251",
+      "label": "Fan art: Punk Rarity by merisa"
+    },
+    {
+      "url": "https://twibooru.org/3908979",
+      "label": "Fan art: Rarity exploring underwater by aca23"
+    },
+    {
+      "url": "https://twibooru.org/1973913",
+      "label": "Fan art: Rarity plush in a dress by lanacraft"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T14:55:01.963Z",
   "updatedAt": "2026-10-23T14:55:01.963Z"
