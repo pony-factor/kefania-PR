@@ -2,6 +2,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 import { createActions, rules } from './pull-requests.js';
 import { readPonyCache, listPonyProfiles, curatePonyProfile } from './pony-cache.js';
+import { preparePonyReferenceReview, referenceRequest } from './pony-reference-review.js';
 import { createPreviewActions } from './preview-sites.js';
 
 const component = z.string().min(1).max(100).regex(/^[A-Za-z0-9_.-]+$/);
@@ -130,7 +131,23 @@ export function createMcpServer({ actions = createActions() } = {}) {
   server.registerTool('pony_get_profile', {
     description: 'Read a permanent curated pony record from Kefania/ponies with revision and this week’s featured artwork. A miss means the character has not been recorded; there is no expiry.',
     inputSchema: { pony: ponyIdentity }, annotations: { ...readOnly, openWorldHint: false },
-  }, call(async ({ pony }) => readPonyCache(pony)));
+  }, call(async ({ pony }) => {
+    const result = await readPonyCache(pony);
+    return result.featuredArtwork ? result : { ...result, referenceRequest };
+  }));
+  server.registerTool('pony_prepare_reference_review', {
+    description: 'Prepare user-supplied character references for manual review. Does not fetch candidate URLs, upload images, or save anything.',
+    inputSchema: { pony: ponyIdentity, references: z.array(z.object({
+      kind: z.enum(['post', 'reference-sheet', 'image', 'screenshot']),
+      source: z.string().url().startsWith('https://').max(2000),
+      image: z.string().url().startsWith('https://').max(2000).optional(),
+      evidence: z.string().trim().min(1).max(1500),
+      artist: z.string().max(250).optional(), uploader: z.string().max(250).optional(),
+      alt: z.string().max(500).optional(), permission: z.string().max(1000).optional(),
+      captureDate: z.iso.date().optional(),
+    })).min(1).max(12) },
+    annotations: { ...readOnly, openWorldHint: false },
+  }, call(preparePonyReferenceReview));
   server.registerTool('pony_list_profiles', {
     description: 'Browse reviewed and draft character records already stored in Kefania/ponies.',
     inputSchema: { packId: z.string().regex(/^[a-z0-9][a-z0-9_-]{0,127}$/).optional() },
@@ -154,7 +171,7 @@ export function createMcpServer({ actions = createActions() } = {}) {
     description: 'Guide research and human review of a permanent pony profile, including optional art rotation.',
     argsSchema: { packId: z.string(), slug: z.string() },
   }, async ({ packId, slug }) => ({ messages: [{ role: 'user', content: { type: 'text',
-    text: 'Curate pony ' + packId + '/' + slug + '. First call pony_get_profile and use its revision. Research facts with independent HTTPS sources, distinguish official names from fan labels, and review appearance, speaking status, appearances, aliases, and naming history. For characters with verified on-screen appearances, find one to three genuine episode screencaps (especially those showing the character), identify the episode, and embed the direct HTTPS image URL linked to the verified image/post page in a separate \'In the show\' section. Distinguish official television frames from fan art and credit the show\'s creators versus the image-site uploader; never call a distant crowd shot a close-up. Do not embed missing, blocked, mismatched, or unverified images; link to the episode/character gallery instead when no image can be verified. Offer attributed fan-art links separately; the fan-art gallery rotates weekly without expiring the biography. Show the proposed complete record, highlight uncertainty, ask for explicit approval, then call pony_curate_profile with approved=true and expectedRevision. Never place pony information in GitHub pull-request content. Saving changes local files only; obtain separate authorization for any Git commit or push.'
+    text: 'Curate pony ' + packId + '/' + slug + '. First call pony_get_profile and use its revision. Research facts with independent HTTPS sources, distinguish official names from fan labels, and review appearance, speaking status, appearances, aliases, and naming history. For characters with verified on-screen appearances, find one to three genuine episode screencaps (especially those showing the character), identify the episode, and embed the direct HTTPS image URL linked to the verified image/post page in a separate \'In the show\' section. Distinguish official television frames from fan art and credit the show\'s creators versus the image-site uploader; never call a distant crowd shot a close-up. Do not embed missing, blocked, mismatched, or unverified images; link to the episode/character gallery instead when no image can be verified. Offer attributed fan-art links separately; the fan-art gallery rotates weekly without expiring the biography. When research cannot confirm the character or find well-attributed artwork, explicitly use Request references. Ask for an original source that identifies the pony and use pony_prepare_reference_review on user-supplied candidates before proposing curation. Do not treat a candidate as verified or use generic creator branding. Show the proposed complete record, highlight uncertainty, ask for explicit approval, then call pony_curate_profile with approved=true and expectedRevision. Never place pony information in GitHub pull-request content. Saving changes local files only; obtain separate authorization for any Git commit or push.'
   } }] }));
   server.registerResource('drafting-rules', 'kefania://pull-request/rules', {
     description: 'Canonical Kefania PR drafting instructions', mimeType: 'text/markdown',

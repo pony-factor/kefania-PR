@@ -44,3 +44,11 @@ Screen appearance stills are **not** placed in the weekly-rotating `artwork` arr
 Store a small list of attributed, externally hosted HTTPS images in each record's `artwork` array, with `url`, `alt`, `credit`, and an optional source-page `source`. Kafania chooses a featured image each week using a stable per-character offset, so the art cycles over time while the text remains unchanged. Image URLs must remain valid and licensed/attributed appropriately; curated entries are not automatically claimed as verified. Sweetiebot can additionally retain successfully displayed artwork, including fallback show captures, as Git-trackable HTTPS link records in a separate [artwork reference index](../artwork-cache/README.md). It never downloads or rehosts artwork bytes. The source link and supplied attribution remain available across synchronized checkouts without changing the biography or curated artwork array.
 
 Files are shared and versioned only when **you choose to commit** them. If running an MCP instance on another server, its tools operate on *that server's* checkout, not automatically on your Mac.
+
+## Request references
+
+When a profile has no verified illustration, its read result offers **Request references**. Ask for a creator post or reference sheet that names the exact character, a contextual page and optionally an HTTPS image URL, and separate artist and uploader credits. For a permissioned screenshot, also collect the original page, capture date and reuse permission.
+
+Send only the submitted references to `pony_prepare_reference_review`. It returns an unverified candidate packet and the current profile revision without fetching, uploading, or saving anything. Review the source, character match, and permissions; retain the original context rather than treating a screenshot or an image CDN as proof. Only save evidence to the pony library through normal, explicitly approved curation with that revision. The fallback is not a reason to invent a biography or edit a pull request.
+
+Bad Taste remains an unconfirmed draft with no artwork: the catalog label and the creator's music presence did not establish an independently identified depiction. Do not substitute a brand illustration.
