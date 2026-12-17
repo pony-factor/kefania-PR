@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lily-lace",
+  "name": "lily-lace",
+  "status": "draft",
+  "createdAt": "2026-12-15T15:56:26.853Z",
+  "updatedAt": "2026-12-15T15:56:26.853Z",
+  "profile": "### lily-lace\n\nLily Lace is one of three designers competing in Rarity’s fashion show. She presents an elaborate dress, and Applejack’s blunt criticism upsets her and the other contestants.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Honest Apple (S7E9)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/honest-apple/umc.cmc.330cmiz025ul4d07hjax5wg2x",
+      "label": "Honest Apple (S7E9) — licensed episode"
+    }
+  ],
+  "artwork": []
+}
