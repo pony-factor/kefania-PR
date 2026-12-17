@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "xenith",
+  "name": "Xenith",
+  "status": "draft",
+  "profile": "### Xenith\n\nIn Kkat’s Fallout: Equestria, Xenith is forced into an arena where Littlepip is expected to fight her. They cooperate instead, and Xenith helps Littlepip escape Red Eye’s guards. The chapter introducing her by name is titled Xenith.",
+  "aliases": [],
+  "appearance": "A zebra.",
+  "speakingStatus": "Has dialogue in the original prose; no official television role.",
+  "appearances": [
+    "Fallout: Equestria, Chapter 26"
+  ],
+  "namingHistory": "The original prose uses this name.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/119190/fallout-equestria/28",
+      "label": "Chapter Twenty-Six: Xenith"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/197295/authors-helping-authors/thread/11895/author-interview-kkat-of-fallout-equestria-yes-its-her-its-awesome-read-it",
+      "label": "Firsthand interview with Kkat"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.083Z",
+  "updatedAt": "2026-12-17T02:50:57.083Z"
+}

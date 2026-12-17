@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "boo",
+  "name": "Boo",
+  "status": "draft",
+  "profile": "### Boo\n\nBlackjack befriends Boo in an underground facility in Somber’s Project Horizons. Boo hides at small noises, alerting Blackjack to trouble. Though she initially communicates without dialogue, she later says Blackjack’s name.",
+  "aliases": [],
+  "appearance": "A gaunt, pale earth pony identified as a Blank.",
+  "speakingStatus": "Initially nonverbal; later speaks Blackjack’s name.",
+  "appearances": [
+    "Project Horizons, Chapter 38 and Chapter 62, Part Two"
+  ],
+  "namingHistory": "Blackjack names her for her habit of darting into hiding.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/38",
+      "label": "Somber’s primary prose: Blood"
+    },
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/63",
+      "label": "Somber’s primary prose: Boo speaks"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.107Z",
+  "updatedAt": "2026-12-17T02:50:57.107Z"
+}

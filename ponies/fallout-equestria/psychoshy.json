@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "psychoshy",
+  "name": "Psychoshy",
+  "status": "draft",
+  "profile": "### Psychoshy\n\nRampage introduces Blackjack to Psychoshy in Project Horizons. Later Blackjack tells her what she has learned about her parents and the name they intended for her.",
+  "aliases": [
+    "Whisper"
+  ],
+  "appearance": "A yellow pegasus.",
+  "speakingStatus": "Has dialogue in the original prose.",
+  "appearances": [
+    "Project Horizons, Chapters 25 and 45"
+  ],
+  "namingHistory": "Her parents intended to name her Whisper. Her reference to calling herself Fluttershy does not identify her as the show character.",
+  "sources": [
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/25",
+      "label": "Somber’s primary prose: Competition"
+    },
+    {
+      "url": "https://fimfetch.net/story/208056/fallout-equestria-project-horizons/45",
+      "label": "Somber’s primary prose: Meatlocker"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.122Z",
+  "updatedAt": "2026-12-17T02:50:57.122Z"
+}

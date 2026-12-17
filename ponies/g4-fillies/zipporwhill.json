@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "zipporwhill",
+  "name": "Zipporwhill",
+  "status": "draft",
+  "profile": "### Zipporwhill\n\nZipporwhill and her dog Ripley appear in Filli Vanilli. In Forever Filly, she asks the Cutie Mark Crusaders for help when Ripley no longer responds to the games he liked as a puppy. They help her find a new way to play with him.",
+  "aliases": [],
+  "appearance": "A pegasus filly who wears black glasses.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Filli Vanilli (S4E14)",
+    "Forever Filly (S7E6)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/forever-filly/umc.cmc.1y9ynbrzqdqkxv71j0yjwh0ch",
+      "label": "Licensed Forever Filly"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Zipporwhill",
+      "label": "Appearance reference"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Forever_Filly",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.233Z",
+  "updatedAt": "2026-12-17T02:50:57.233Z"
+}

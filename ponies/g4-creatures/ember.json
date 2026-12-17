@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "ember",
+  "name": "Ember",
+  "status": "draft",
+  "profile": "### Ember\n\nEmber is Dragon Lord Torch’s daughter. She joins the contest to determine his successor in Gauntlet of Fire. By Triple Threat, Spike invites her to visit Ponyville and accidentally schedules Thorax’s visit for the same day.",
+  "aliases": [],
+  "appearance": "A dragon.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Gauntlet of Fire (S6E5)",
+    "Triple Threat (S7E15)"
+  ],
+  "namingHistory": "The cited episode identifies this character by name.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=7e7946t0qic",
+      "label": "Official Gauntlet of Fire"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/triple-threat/umc.cmc.637yabgfiq99ddok41gclpjzc",
+      "label": "Licensed Triple Threat"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T02:50:57.166Z",
+  "updatedAt": "2026-12-17T02:50:57.166Z"
+}
