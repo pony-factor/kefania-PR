@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "pipsqueak",
+  "name": "Pipsqueak",
+  "status": "draft",
+  "profile": "### Pipsqueak\n\nPipsqueak dresses as a pirate for Nightmare Night in Luna Eclipsed. He is frightened when Princess Luna first appears, but later asks her to come back and scare the foals again, helping her see that they can enjoy a playful scare.",
+  "aliases": [],
+  "appearance": "A small light-colored colt with prominent brown patches.",
+  "speakingStatus": "Speaks in Luna Eclipsed.",
+  "appearances": [
+    "Luna Eclipsed (S2E4)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed",
+      "label": "Licensed Luna Eclipsed (S2E4) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.250Z",
+  "updatedAt": "2026-12-17T05:49:45.250Z"
+}

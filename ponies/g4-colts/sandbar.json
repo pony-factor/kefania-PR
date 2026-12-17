@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "sandbar",
+  "name": "Sandbar",
+  "status": "draft",
+  "profile": "### Sandbar\n\nSandbar is an earth pony student at Twilight Sparkle’s School of Friendship. In School Daze, he leaves the school with five classmates rather than continue with lessons that keep them apart. Their friendship helps make the case for reopening the school on different terms.",
+  "aliases": [],
+  "appearance": "A pale green earth pony with a darker green mane.",
+  "speakingStatus": "Speaks in School Daze.",
+  "appearances": [
+    "School Daze, Part 2 (S8E2)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200170434/s08-e02-school-daze-pt-2",
+      "label": "Licensed School Daze, Part 2 (S8E2) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.320Z",
+  "updatedAt": "2026-12-17T05:49:45.320Z"
+}
