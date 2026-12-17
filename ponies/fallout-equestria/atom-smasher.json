@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "atom-smasher",
+  "name": "Atom Smasher",
+  "status": "draft",
+  "profile": "### Atom Smasher\n\nAtom Smasher narrates hahatimeforponies’ Duck and Cover! She grew up in the unfinished Stable 512 and guesses that her warning-sign colors explain her name. In the sequel, a letter asks her to join her brother in San Palomino to look for their missing father.",
+  "aliases": [],
+  "appearance": "Safety-orange coat and bright-green mane.",
+  "speakingStatus": "Has dialogue in the author’s prose.",
+  "appearances": [
+    "Duck and Cover!; Make Love, Not War"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.fanfiction.net/s/9815003/1/Fallout-Equestria-Duck-and-Cover",
+      "label": "Author’s original story or chapter"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/301900/fallout-equestria-make-love-not-war",
+      "label": "Author’s original story or chapter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.468Z",
+  "updatedAt": "2026-12-17T03:53:53.468Z"
+}

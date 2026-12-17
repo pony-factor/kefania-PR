@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "wicked-slit",
+  "name": "Wicked Slit",
+  "status": "draft",
+  "profile": "### Wicked Slit\n\nIn the opening chapter of Murky Number Seven, the narrator identifies Wicked Slit as an overseer at Fillydelphia’s metal presses. Murky later encounters her in her office.",
+  "aliases": [],
+  "appearance": "A unicorn mare.",
+  "speakingStatus": "Appears in the original prose.",
+  "appearances": [
+    "Murky Number Seven: Chapters 1 and 16"
+  ],
+  "namingHistory": "The name is used in FuzzyVeeVee’s story.",
+  "sources": [
+    {
+      "url": "https://books.djazz.se/murky-number-seven/",
+      "label": "Publisher’s author-approved edition: Chapters 1 and 16"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.567Z",
+  "updatedAt": "2026-12-17T03:53:53.567Z"
+}

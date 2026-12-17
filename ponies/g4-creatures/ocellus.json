@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "ocellus",
+  "name": "Ocellus",
+  "status": "draft",
+  "profile": "### Ocellus\n\nOcellus is a School of Friendship student. She explores the cavern beneath the school with her classmates in What Lies Beneath. She reads about Hearth’s Warming traditions in The Hearth’s Warming Club.",
+  "aliases": [],
+  "appearance": "A changeling.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "What Lies Beneath (S8E22); The Hearth’s Warming Club (S8E15)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XCiMHfPP5PA",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hearths-warming-club/umc.cmc.1e56698ftszhj7q7r8l4ei1uw",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/aleximusprime/art/The-Place-Where-We-Belong-799776182",
+      "label": "AleximusPrime’s original Young Six group illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/cloudyglow/art/Formal-Ocellus-793325765",
+      "label": "CloudyGlow’s original Formal Ocellus art"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.506Z",
+  "updatedAt": "2026-12-17T03:53:53.506Z"
+}

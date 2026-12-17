@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "fallout-equestria",
+  "slug": "cayenne",
+  "name": "Cayenne",
+  "status": "draft",
+  "profile": "### Cayenne\n\nCayenne frightens Murky at first because of his past experiences with guard dogs. She surprises him by licking him instead.",
+  "aliases": [],
+  "appearance": "A dog.",
+  "speakingStatus": "No speech in the verified scene.",
+  "appearances": [
+    "Murky Number Seven: Chapter 8: The Virtue of Freedom"
+  ],
+  "namingHistory": "The name is used in FuzzyVeeVee’s story.",
+  "sources": [
+    {
+      "url": "https://books.djazz.se/murky-number-seven/",
+      "label": "Publisher’s author-approved edition: Chapter 8: The Virtue of Freedom"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.568Z",
+  "updatedAt": "2026-12-17T03:53:53.568Z"
+}

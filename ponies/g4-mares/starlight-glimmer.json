@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "starlight-glimmer",
+  "name": "Starlight Glimmer",
+  "status": "draft",
+  "profile": "### Starlight Glimmer\n\nStarlight Glimmer makes friends with Trixie in No Second Prances, despite Twilight’s concerns about the magician’s past. In All Bottled Up, they work together when the Cutie Map goes missing.",
+  "aliases": [],
+  "appearance": "A lavender unicorn with a purple mane and teal stripe.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "No Second Prances; All Bottled Up"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/no-second-prances/umc.cmc.tmzpr9mfnhkbbtp0vosc4hze",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/all-bottled-up/umc.cmc.2qsqaj6pbe7z5gs5wb8ofmy16",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/aquaticvibes/art/Glimmer%21-1066312698",
+      "label": "AquaticVibes’s original Starlight Glimmer art"
+    },
+    {
+      "url": "https://www.deviantart.com/h1ppezz/art/Starlight-Glimmer-1304623152",
+      "label": "H1PpezZ’s Starlight Glimmer sculpture"
+    },
+    {
+      "url": "https://www.deviantart.com/julius-b/art/Starlight-Glimmer-1399781965",
+      "label": "Fan art: Julius-B"
+    },
+    {
+      "url": "https://www.deviantart.com/maytee/art/Starlight-Glimmer-929504493",
+      "label": "Fan art: Maytee (colored pencil)"
+    },
+    {
+      "url": "https://www.deviantart.com/melwyra/art/Starlight-Glimmer---accepting-the-past-930322305",
+      "label": "Fan art: Melwyra"
+    },
+    {
+      "url": "https://www.deviantart.com/mearinne/art/Starlight-Glimmer-830376285",
+      "label": "Fan art: Mearinne"
+    },
+    {
+      "url": "https://www.deviantart.com/dsana/art/Love-Conquers-All-787016978",
+      "label": "Fan art: dSana"
+    },
+    {
+      "url": "https://www.deviantart.com/davidsfire/art/Starlight-Glimmer-%28clapping-vector%29-583016155",
+      "label": "Fan art: davidsfire"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.546Z",
+  "updatedAt": "2026-12-17T03:53:53.546Z"
+}

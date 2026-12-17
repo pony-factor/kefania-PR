@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "garble",
+  "name": "Garble",
+  "status": "draft",
+  "profile": "### Garble\n\nGarble is Smolder’s brother. In Sweet and Smoky, she returns to the Dragon Lands with Spike and Fluttershy to cheer him up. The visit reveals Garble’s interest in poetry.",
+  "aliases": [],
+  "appearance": "A dragon.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sweet and Smoky (S9E9)"
+  ],
+  "namingHistory": "Named in cited works.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=XnXdER3ACEU",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-smoky/umc.cmc.32ca3da1vqeofhc8du81pl951",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T03:53:53.518Z",
+  "updatedAt": "2026-12-17T03:53:53.518Z"
+}
