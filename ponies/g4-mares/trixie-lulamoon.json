@@ -4,7 +4,7 @@
   "slug": "trixie-lulamoon",
   "name": "Trixie Lulamoon",
   "status": "draft",
-  "profile": "### Trixie Lulamoon\n\nTrixie is a traveling stage magician who becomes friends with Starlight Glimmer. In All Bottled Up, the two accidentally make the Cutie Map disappear. Hasbro’s Cutie Mark Crew sheet uses her full name.",
+  "profile": "### Trixie Lulamoon\n\nTrixie is a traveling stage magician who becomes friends with Starlight Glimmer. In All Bottled Up, the two accidentally make the Cutie Map disappear. Hasbro’s Cutie Mark Crew sheet uses her full name.\n\n#### Backstory and growth\n\nWhen Trixie first performs in Ponyville, she boasts that she defeated an Ursa Major. When an Ursa Minor actually threatens the town, Twilight deals with it instead. Trixie returns with the Alicorn Amulet, beats Twilight in a duel, and banishes her. After Twilight tricks her into removing the amulet, Trixie apologizes. Her friendship with Starlight lasts beyond the magic show that brings them together: she joins the changeling rescue and later works with Starlight to recover the missing Cutie Map.",
   "aliases": [
     "Trixie",
     "The Great and Powerful Trixie"
@@ -12,7 +12,12 @@
   "appearance": "A blue unicorn with a pale blue and white mane.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "All Bottled Up; Cutie Mark Crew"
+    "All Bottled Up; Cutie Mark Crew",
+    "Boast Busters",
+    "Magic Duel",
+    "No Second Prances",
+    "To Where and Back Again, Part 1",
+    "To Where and Back Again, Part 2"
   ],
   "namingHistory": "Documented names: Trixie Lulamoon; Trixie; The Great and Powerful Trixie.",
   "sources": [
@@ -83,9 +88,29 @@
     {
       "url": "https://www.deviantart.com/zamiverse-art/art/Day-151-of-drawing-Star.trix-%7C%7C-card-collection-1355780446",
       "label": "Zamiverse-art’s fan-made card collection featuring Trixie and Starlight"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/boast-busters/umc.cmc.40bnfzwa9ud42n78k9eqikp2f",
+      "label": "Boast Busters (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/magic-duel/umc.cmc.1jou41xhf9ejr8pnihzlfn8ei",
+      "label": "Magic Duel (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/no-second-prances/umc.cmc.tmzpr9mfnhkbbtp0vosc4hze",
+      "label": "No Second Prances (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme",
+      "label": "To Where and Back Again, Part 1 (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-2/umc.cmc.6j4h3i14tbr7nchixnhqfv9w8",
+      "label": "To Where and Back Again, Part 2 (licensed episode listing)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.543Z",
-  "updatedAt": "2026-12-17T03:53:53.543Z"
+  "updatedAt": "2026-12-17T14:50:23.325Z"
 }
