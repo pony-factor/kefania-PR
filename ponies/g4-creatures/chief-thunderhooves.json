@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "chief-thunderhooves",
+  "name": "Chief Thunderhooves",
+  "status": "draft",
+  "profile": "### Chief Thunderhooves\n\nChief Thunderhooves leads the buffalo herd during the land dispute with Appleloosa. He agrees that the orchard can stay in exchange for a share of the fruit and the restoration of the herd’s route.",
+  "aliases": [
+    "Thunderhooves"
+  ],
+  "appearance": "A broad brown buffalo with a dark mane and horns.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Over a Barrel (S1E21)"
+  ],
+  "namingHistory": "The cited media documents Chief Thunderhooves.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=isBwqABm2wI",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.050Z",
+  "updatedAt": "2026-12-17T04:19:41.050Z"
+}

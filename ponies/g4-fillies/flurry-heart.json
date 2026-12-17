@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "flurry-heart",
+  "name": "Flurry Heart",
+  "status": "draft",
+  "profile": "### Flurry Heart\n\nFlurry Heart is Twilight Sparkle’s niece. In A Flurry of Emotions, Twilight babysits her while trying to keep up with her other commitments.",
+  "aliases": [],
+  "appearance": "A pale pink alicorn foal.",
+  "speakingStatus": "Infant vocalizations; no verified words in the cited episode.",
+  "appearances": [
+    "A Flurry of Emotions (S7E3)"
+  ],
+  "namingHistory": "The cited media documents Flurry Heart.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-flurry-of-emotions/umc.cmc.3g4lbq9xu223cc4slmf0mzaes",
+      "label": "Licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.065Z",
+  "updatedAt": "2026-12-17T04:19:41.065Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "zephyr-breeze",
+  "name": "Zephyr Breeze",
+  "status": "draft",
+  "profile": "### Zephyr Breeze\n\nZephyr Breeze is Fluttershy’s brother. After she encourages him to leave their parents’ home he moves in with her. She sets limits while helping him confront his fear of failure.",
+  "aliases": [],
+  "appearance": "A pale aquamarine pegasus with a pale blond mane that he wears tied up.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Flutter Brutter (S6E11)"
+  ],
+  "namingHistory": "The cited media documents Zephyr Breeze.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/flutter-brutter/umc.cmc.m3w1kr4avsj4p31dr3vs2zf1",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=SIUJIvs7gbg&t=2585s",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.059Z",
+  "updatedAt": "2026-12-17T04:19:41.059Z"
+}

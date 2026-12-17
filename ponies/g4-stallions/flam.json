@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "flam",
+  "name": "Flam",
+  "status": "draft",
+  "profile": "### Flam\n\nFlam helps his brother Flim pitch their cider machine at Sweet Apple Acres. In Leap of Faith he is again working with Flim, this time promoting a tonic as a cure-all.",
+  "aliases": [],
+  "appearance": "A pale yellow unicorn with a red-and-white mane, a mustache, and a cutie mark showing an apple with a slice missing.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Super Speedy Cider Squeezy 6000 (S2E15); Leap of Faith (S4E20)"
+  ],
+  "namingHistory": "The cited media documents Flam.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=A2nTOMHolJU",
+      "label": "Official video"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-super-speedy-cider-squeezy-6000/umc.cmc.s5jz4rbhtkhu19x9y3b8h3w1",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/leap-of-faith/umc.cmc.5zzt381cbm8ywh4t5ef9h0sv9",
+      "label": "Licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.056Z",
+  "updatedAt": "2026-12-17T04:19:41.056Z"
+}

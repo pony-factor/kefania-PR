@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "steven-magnet",
+  "name": "Steven Magnet",
+  "status": "draft",
+  "profile": "### Steven Magnet\n\nRarity helps repair Steven’s mustache when she first meets him. He returns in Slice of Life as a friend of Cranky Doodle Donkey at Cranky and Matilda’s wedding.",
+  "aliases": [
+    "Sea Serpent"
+  ],
+  "appearance": "A purple sea serpent with an orange mane and elaborate mustache.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Friendship Is Magic, Part 2; Slice of Life (S5E9)"
+  ],
+  "namingHistory": "The cited media documents Steven Magnet.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=_xujMt8jee8",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.038Z",
+  "updatedAt": "2026-12-17T04:19:41.038Z"
+}

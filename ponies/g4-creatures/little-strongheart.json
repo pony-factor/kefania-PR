@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "little-strongheart",
+  "name": "Little Strongheart",
+  "status": "draft",
+  "profile": "### Little Strongheart\n\nLittle Strongheart explains why the Appleloosans’ orchard obstructs her herd’s traditional stampeding route. She helps open a discussion between the buffalo and the settlers.",
+  "aliases": [],
+  "appearance": "A young brown buffalo with a dark forelock.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Over a Barrel (S1E21)"
+  ],
+  "namingHistory": "The cited media documents Little Strongheart.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=isBwqABm2wI",
+      "label": "Official video"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.048Z",
+  "updatedAt": "2026-12-17T04:19:41.048Z"
+}
