@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mane-allgood",
+  "name": "mane-allgood",
+  "status": "draft",
+  "createdAt": "2026-12-17T16:03:04.284Z",
+  "updatedAt": "2026-12-17T16:03:04.284Z",
+  "profile": "### Mane Allgood\n\nMane Allgood is Scootaloo’s mother. She and Snap Shutter return to Ponyville and plan to take Scootaloo with them. Scootaloo and the other Crusaders show her parents why she wants to stay in Ponyville with the family and friends she already has there.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "The Last Crusade (S9E12)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-crusade/umc.cmc.52jwqv5auwq257njn8jz1r6oc",
+      "label": "The Last Crusade (S9E12) — licensed episode"
+    }
+  ],
+  "artwork": []
+}

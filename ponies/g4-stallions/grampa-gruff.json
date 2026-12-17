@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "grampa-gruff",
+  "name": "grampa-gruff",
+  "status": "draft",
+  "createdAt": "2026-12-17T16:03:04.284Z",
+  "updatedAt": "2026-12-17T16:03:04.284Z",
+  "profile": "### Grampa Gruff\n\nGrampa Gruff tells Rainbow Dash and Pinkie Pie about the Idol of Boreas and how Griffonstone lost it. His story explains the idol’s importance to the town. The two visitors ultimately help Gilda without recovering the idol.",
+  "aliases": [],
+  "appearance": "Griffon.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "The Lost Treasure of Griffonstone (S5E8)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-lost-treasure-of-griffonstone/umc.cmc.6vxe27zy3aznodn5tou9467lm",
+      "label": "The Lost Treasure of Griffonstone (S5E8) — licensed episode"
+    }
+  ],
+  "artwork": []
+}
