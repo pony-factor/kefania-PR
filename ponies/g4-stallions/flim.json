@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "flim",
+  "name": "Flim",
+  "status": "draft",
+  "profile": "### Flim\n\nFlim and his brother Flam demonstrate a cider machine and compete against the Apple family at Sweet Apple Acres. Later they sell a supposed cure-all tonic. Flim Flam Brothers names the duo, not either pony alone.",
+  "aliases": [],
+  "appearance": "A pale yellow unicorn with a red-and-white mane, no mustache, and an apple-slice cutie mark.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Super Speedy Cider Squeezy 6000 (S2E15); Leap of Faith (S4E20)"
+  ],
+  "namingHistory": "The cited media documents Flim.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=A2nTOMHolJU",
+      "label": "Official video"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-super-speedy-cider-squeezy-6000/umc.cmc.s5jz4rbhtkhu19x9y3b8h3w1",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/leap-of-faith/umc.cmc.5zzt381cbm8ywh4t5ef9h0sv9",
+      "label": "Licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.054Z",
+  "updatedAt": "2026-12-17T04:19:41.054Z"
+}

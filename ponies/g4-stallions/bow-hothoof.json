@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "bow-hothoof",
+  "name": "Bow Hothoof",
+  "status": "draft",
+  "profile": "### Bow Hothoof\n\nBow Hothoof is Rainbow Dash’s father. He and Windy Whistles cheer so enthusiastically during her Wonderbolts appearances that she asks them to stop.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Parental Glideance"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=W0JTIe6eYgA",
+      "label": "Episode source: Parental Glideance"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.304Z",
+  "updatedAt": "2026-12-17T10:58:38.304Z"
+}

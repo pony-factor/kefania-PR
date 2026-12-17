@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "ocean-flow",
+  "name": "Ocean Flow",
+  "status": "draft",
+  "profile": "### Ocean Flow\n\nOcean Flow is Terramar’s mother and lives as a seapony in Seaquestria. In Surf and/or Turf, Terramar worries that choosing where to live will disappoint one of his parents.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Surf and/or Turf"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/surf-andor-turf/umc.cmc.6oe14mzlgflevf8d04uez7b3n",
+      "label": "Publisher or licensed listing: Surf and/or Turf"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T07:51:32.274Z",
+  "updatedAt": "2026-12-17T07:51:32.274Z"
+}

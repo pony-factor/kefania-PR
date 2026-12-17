@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "sweetie-belle",
+  "name": "Sweetie Belle",
+  "status": "draft",
+  "profile": "### Sweetie Belle\n\nSweetie Belle is Rarity’s younger sister. In For Whom the Sweetie Belle Toils, she sabotages a costume piece when she thinks Rarity has overshadowed her, then fixes the damage.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "For Whom the Sweetie Belle Toils"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/for-whom-the-sweetie-belle-toils/umc.cmc.5hberbgcq81o386cong7j2n9x",
+      "label": "Episode source: For Whom the Sweetie Belle Toils"
+    },
+    {
+      "url": "https://www.deviantart.com/mirrorcrescent/art/Sweetie-Belle-900418726",
+      "label": "MirrorCrescent — Sweetie Belle"
+    },
+    {
+      "url": "https://www.deviantart.com/aquaticvibes/art/Sweetie-Belle-900722607",
+      "label": "AquaticVibes — Sweetie Belle"
+    },
+    {
+      "url": "https://www.deviantart.com/airiniblock/art/Sweetie-Belle-1114518223",
+      "label": "AiriniBlock — Sweetie Belle"
+    },
+    {
+      "url": "https://www.deviantart.com/imaplatypus/art/Sweetie-Belle-956884332",
+      "label": "Imaplatypus — Sweetie Belle keychain illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/mlp-silver-quill/art/Nuzzle-Belle-599076934",
+      "label": "MLP-Silver-Quill — Nuzzle Belle with the artist's original character"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.207Z",
+  "updatedAt": "2026-12-17T09:51:06.207Z"
+}

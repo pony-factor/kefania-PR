@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "dumb-bell",
+  "name": "Dumb-Bell",
+  "status": "draft",
+  "profile": "### Dumb-Bell\n\nDumb-Bell is a Cloudsdale pegasus who mocks Rainbow Dash’s aim to perform a sonic rainboom.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Sonic Rainboom — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Sonic_Rainboom",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.328Z",
+  "updatedAt": "2026-12-17T13:49:53.328Z"
+}

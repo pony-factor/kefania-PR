@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "clump",
+  "name": "Clump",
+  "status": "draft",
+  "profile": "### Clump\n\nClump is a brown teen dragon in Garble's group. In Sweet and Smoky, he suggests that the group go do dragon activities.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Sweet and Smoky"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-smoky/umc.cmc.32ca3da1vqeofhc8du81pl951",
+      "label": "Sweet and Smoky — episode listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters/Dragons",
+      "label": "Dragon appearances and licensed names"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T12:52:27.918Z",
+  "updatedAt": "2026-12-17T12:52:27.918Z"
+}

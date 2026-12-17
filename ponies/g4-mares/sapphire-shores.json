@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sapphire-shores",
+  "name": "Sapphire Shores",
+  "status": "draft",
+  "profile": "### Sapphire Shores\n\nSapphire Shores is a performer who visits Rarity’s boutique in A Dog and Pony Show. She tries on a gem-decorated outfit and asks Rarity for more stage costumes.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in A Dog and Pony Show.",
+  "appearances": [
+    "A Dog and Pony Show"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-dog-and-pony-show/umc.cmc.7hmpj1eq89marl28g7e07e0zz",
+      "label": "Licensed episode: A Dog and Pony Show"
+    },
+    {
+      "url": "https://www.deviantart.com/aschenstern/art/Celeb-Holiday-698144432",
+      "label": "Aschenstern — Celeb Holiday, with Coloratura and Songbird Serenade"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.863Z",
+  "updatedAt": "2026-12-17T06:56:06.863Z"
+}

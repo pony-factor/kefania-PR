@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "auntie-applesauce",
+  "name": "Auntie Applesauce",
+  "status": "draft",
+  "profile": "### Auntie Applesauce\n\nAuntie Applesauce is an Apple relative who joins Granny Smith and Apple Rose at the quilting station during Apple Family Reunion.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs",
+      "label": "Licensed episode: Apple Family Reunion"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=pE60FW0pLqg",
+      "label": "Episode footage: Apple Family Reunion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.762Z",
+  "updatedAt": "2026-12-17T08:51:40.762Z"
+}

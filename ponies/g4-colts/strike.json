@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "strike",
+  "name": "Strike",
+  "status": "draft",
+  "profile": "### Strike\n\nStrike is the catalog name for a colt seen at the Ponyville bowling alley. The licensed Gameloft game uses the name Formalwear Colt.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue unverified.",
+  "appearances": [
+    "The Cutie Pox"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-pox/umc.cmc.1z4npe3uwvq8ic8ufylxtajo4",
+      "label": "The Cutie Pox — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Bowler_Ponies",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.343Z",
+  "updatedAt": "2026-12-17T13:49:53.343Z"
+}

@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "soarin",
+  "name": "Soarin",
+  "status": "draft",
+  "profile": "### Soarin\n\nSoarin injures a wing during the Equestria Games trials in Rainbow Falls. Rainbow Dash saves him from a fall, and he returns to the Wonderbolts for the qualifier.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Rainbow Falls.",
+  "appearances": [
+    "Rainbow Falls"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rainbow-falls/umc.cmc.66t9lvpgqnll3u0bqesepp0q",
+      "label": "Licensed episode: Rainbow Falls"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xBrVWtMr6Uw",
+      "label": "Episode footage: Rainbow Falls"
+    },
+    {
+      "url": "https://www.deviantart.com/kp-shadowsquirrel/art/Speedpaint-31---Soarin-544030713",
+      "label": "KP-ShadowSquirrel’s Soarin speedpaint"
+    },
+    {
+      "url": "https://www.deviantart.com/stormblaze-pegasus/art/Soarin-the-Wonderbolt-633861168",
+      "label": "StormBlaze-Pegasus’s Soarin portrait"
+    },
+    {
+      "url": "https://www.deviantart.com/suulixs/art/Soarin-Betrayed-455532856",
+      "label": "Suulixs’s Soarin illustration, Betrayed"
+    },
+    {
+      "url": "https://www.deviantart.com/ivybruh/art/You-make-my-heart-soar-631068685",
+      "label": "Ivybruh’s Soarin and Pinkie fan illustration; cutie mark vectors by ChainChomp2 and BlackGryph0n"
+    },
+    {
+      "url": "https://www.deviantart.com/primrosepaper/art/The-Soarinfire-Family-883170771",
+      "label": "Primrosepaper’s non-canon Soarin and Spitfire family scene"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.859Z",
+  "updatedAt": "2026-12-17T06:56:06.859Z"
+}

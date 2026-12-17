@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "svengallop",
+  "name": "Svengallop",
+  "status": "draft",
+  "profile": "### Svengallop\n\nSvengallop manages Countess Coloratura and tries to stop a volunteer performance she gives for schoolponies. She parts ways with him when she learns what he has done.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Mane Attraction"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q",
+      "label": "Episode source: The Mane Attraction"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.310Z",
+  "updatedAt": "2026-12-17T10:58:38.310Z"
+}

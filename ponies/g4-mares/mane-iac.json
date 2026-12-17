@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mane-iac",
+  "name": "Mane-iac",
+  "status": "draft",
+  "profile": "### Mane-iac\n\nThe Mane-iac is a villain in Spike’s Power Ponies comic. She uses her animated mane to entangle the heroes after Spike and his friends enter the story.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Power Ponies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/power-ponies/umc.cmc.1zdjqy4flk8w1c4mbh9rtqdhh",
+      "label": "Episode source: Power Ponies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.316Z",
+  "updatedAt": "2026-12-17T10:58:38.316Z"
+}

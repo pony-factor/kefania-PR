@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "dinky-doo",
+  "name": "Dinky Doo",
+  "status": "draft",
+  "profile": "### Dinky Doo\n\nDinky Doo is a fan name for a background unicorn filly. Fans identify her alongside Amethyst Star in the Sisterhooves Social competition. The licensed episode listing does not name her, and her parentage is not established here.",
+  "aliases": [],
+  "appearance": "A pale lavender unicorn filly with a pale yellow mane.",
+  "speakingStatus": "No confirmed dialogue.",
+  "appearances": [
+    "Sisterhooves Social (S2E5), fan scene identification"
+  ],
+  "namingHistory": "Dinky Doo is a fan identification, not a name verified in the cited episode.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Dinky_Doo",
+      "label": "Fan identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.067Z",
+  "updatedAt": "2026-12-17T04:19:41.067Z"
+}

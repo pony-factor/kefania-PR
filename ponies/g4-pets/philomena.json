@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "philomena",
+  "name": "Philomena",
+  "status": "draft",
+  "profile": "### Philomena\n\nPhilomena is Princess Celestia’s pet phoenix. In A Bird in the Hoof, Fluttershy mistakes the bird’s bedraggled appearance for illness and tries to nurse her back to health. Celestia explains what is happening after Philomena bursts into flame and rises from the ashes with fresh plumage.",
+  "aliases": [],
+  "appearance": "A red-and-gold phoenix after renewal, initially depicted with sparse, ragged feathers.",
+  "speakingStatus": "No spoken dialogue verified in the featured episode.",
+  "appearances": [
+    "A Bird in the Hoof (S1E22)"
+  ],
+  "namingHistory": "Princess Celestia calls her Philomena in A Bird in the Hoof.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198857/s01-e22-a-bird-in-the-hoof",
+      "label": "Licensed A Bird in the Hoof episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iYSXw3tNRZ4",
+      "label": "Episode scene showing the transformation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

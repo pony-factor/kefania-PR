@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "jet-set",
+  "name": "Jet Set",
+  "status": "draft",
+  "profile": "### Jet Set\n\nJet Set is a Canterlot socialite who appears with Upper Crust at a society event in Sweet and Elite.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sweet and Elite"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-elite/umc.cmc.31hu3eghp95ap9zjfrwq5qa77",
+      "label": "Episode source: Sweet and Elite"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.308Z",
+  "updatedAt": "2026-12-17T10:58:38.308Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "quibble-pants",
+  "name": "Quibble Pants",
+  "status": "draft",
+  "profile": "### Quibble Pants\n\nQuibble Pants meets Rainbow Dash at a Daring Do convention. Their preference for different parts of the series brings them into conflict. He later asks Rainbow Dash to help him connect with his partner’s sports-loving daughter.",
+  "aliases": [],
+  "appearance": "A tan earth pony with a dark, gray-striped mane.",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Stranger Than Fan Fiction (S6E13); Common Ground (S9E6)"
+  ],
+  "namingHistory": "The cited media documents Quibble Pants.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ie/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/common-ground/umc.cmc.12kppblfghqf2ytao7atsrt40",
+      "label": "Licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:19:41.058Z",
+  "updatedAt": "2026-12-17T04:19:41.058Z"
+}

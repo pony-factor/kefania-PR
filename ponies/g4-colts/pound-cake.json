@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "pound-cake",
+  "name": "Pound Cake",
+  "status": "draft",
+  "profile": "### Pound Cake\n\nPound Cake is the pegasus twin of Pumpkin Cake. In Baby Cakes, Pinkie Pie volunteers to babysit the two foals. Pound Cake’s ability to fly makes it much harder for her to keep both of them in sight.",
+  "aliases": [],
+  "appearance": "A cream-colored pegasus foal with a brown mane.",
+  "speakingStatus": "Cries and babbles in Baby Cakes.",
+  "appearances": [
+    "Baby Cakes (S2E12)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198944/s02-e12-baby-cakes",
+      "label": "Licensed Baby Cakes (S2E12) episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T05:49:45.294Z",
+  "updatedAt": "2026-12-17T05:49:45.294Z"
+}

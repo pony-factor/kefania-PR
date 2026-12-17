@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "aunt-orange",
+  "name": "Aunt Orange",
+  "status": "draft",
+  "profile": "### Aunt Orange\n\nAunt Orange is one of the Manehattan relatives young Applejack stays with while trying city life in The Cutie Mark Chronicles.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "The Cutie Mark Chronicles"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=JHUzbrxbzv4",
+      "label": "Episode footage: The Cutie Mark Chronicles"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T08:51:40.775Z",
+  "updatedAt": "2026-12-17T08:51:40.775Z"
+}

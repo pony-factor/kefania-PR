@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "saddle-rager",
+  "name": "Saddle Rager",
+  "status": "draft",
+  "profile": "### Saddle Rager\n\nFluttershy takes on the role of the Saddle Rager in Power Ponies. The hero transforms into a much larger, stronger form when angered.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Power Ponies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lojX9zanpsE",
+      "label": "Episode source: Power Ponies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.190Z",
+  "updatedAt": "2026-12-17T09:51:06.190Z"
+}

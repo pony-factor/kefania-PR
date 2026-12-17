@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "tiberius",
+  "name": "Tiberius",
+  "status": "draft",
+  "profile": "### Tiberius\n\nTiberius is Princess Luna’s pet possum in the IDW comics. In Friends Forever #38, he and Princess Celestia’s phoenix Philomena quarrel while the royal sisters prepare for the Sisterhooves Social. The princesses have to cooperate to calm their oversized pets after the two eat enchanted berries.",
+  "aliases": [],
+  "appearance": "A gray possum with a pale face and bare tail.",
+  "speakingStatus": "No spoken dialogue verified in the featured comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #38, Battle Royal! (IDW, 2017)"
+  ],
+  "namingHistory": "Luna calls him Tiberius and identifies him as a possum in Friends Forever #38.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/04/exclusive-my-little-pony-friends.html",
+      "label": "IDW-authorized extended comic preview"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Friends_Forever_Issue_38",
+      "label": "Issue plot and dialogue reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

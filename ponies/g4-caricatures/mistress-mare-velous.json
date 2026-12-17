@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "mistress-mare-velous",
+  "name": "Mistress Mare-velous",
+  "status": "draft",
+  "profile": "### Mistress Mare-velous\n\nApplejack takes on the role of Mistress Mare-velous in Power Ponies. The masked superhero uses a lasso.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Power Ponies"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=lojX9zanpsE",
+      "label": "Episode source: Power Ponies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.186Z",
+  "updatedAt": "2026-12-17T09:51:06.186Z"
+}

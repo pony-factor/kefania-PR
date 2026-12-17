@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cloudy-quartz",
+  "name": "Cloudy Quartz",
+  "status": "draft",
+  "profile": "### Cloudy Quartz\n\nCloudy Quartz is Pinkie Pie’s mother. She and the Pie family host the Apples at their rock farm for Hearth’s Warming in Hearthbreakers.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Hearthbreakers.",
+  "appearances": [
+    "Hearthbreakers"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Licensed episode: Hearthbreakers"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IFwD0drRJys",
+      "label": "Episode footage: Hearthbreakers"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.843Z",
+  "updatedAt": "2026-12-17T06:56:06.843Z"
+}

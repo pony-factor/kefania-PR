@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "spot",
+  "name": "Spot",
+  "status": "draft",
+  "profile": "### Spot\n\nSpot is the smallest of the three Diamond Dogs and complains about Rarity's incessant talking while the group holds her captive.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "speaking",
+  "appearances": [
+    "A Dog and Pony Show"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-dog-and-pony-show/umc.cmc.7hmpj1eq89marl28g7e07e0zz",
+      "label": "A Dog and Pony Show — episode listing"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Diamond_Dogs",
+      "label": "Diamond Dogs — names and episode context"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T11:53:05.944Z",
+  "updatedAt": "2026-12-17T11:53:05.944Z"
+}

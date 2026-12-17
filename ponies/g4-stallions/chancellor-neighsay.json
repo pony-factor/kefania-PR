@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "chancellor-neighsay",
+  "name": "Chancellor Neighsay",
+  "status": "draft",
+  "profile": "### Chancellor Neighsay\n\nChancellor Neighsay represents the Equestria Education Association. In School Daze, he objects to the School of Friendship admitting non-pony students.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "School Daze"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/nz/episode/school-daze/umc.cmc.t0utq9g4a1gfwd7d9kvb75x",
+      "label": "Episode source: School Daze"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T09:51:06.210Z",
+  "updatedAt": "2026-12-17T09:51:06.210Z"
+}

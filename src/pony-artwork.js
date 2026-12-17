@@ -4,7 +4,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ponyCacheKey } from './pony-cache.js';
 
-const MAX_ARTWORK = 30;
+const MAX_ARTWORK = 50;
 const keyFor = url => createHash('sha256').update(url).digest('hex');
 export function artworkDirectory() {
   return resolve(dirname(fileURLToPath(import.meta.url)), '..', 'artwork-cache');

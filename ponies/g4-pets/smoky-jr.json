@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "smoky-jr",
+  "name": "Smoky Jr.",
+  "status": "draft",
+  "profile": "### Smoky Jr.\n\nSmoky Jr. is one of the raccoons Fluttershy finds at Rarity’s new Manehattan boutique. In The Saddle Row Review, Fluttershy recounts how Smoky Jr. found a home in the crawl space behind the building.",
+  "aliases": [],
+  "appearance": "A raccoon.",
+  "speakingStatus": "No spoken dialogue verified in the featured episode.",
+  "appearances": [
+    "The Saddle Row Review (S6E10; also listed as Saddle Row & Rec)"
+  ],
+  "namingHistory": "Fluttershy calls the raccoon Smoky Jr. in The Saddle Row Review.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165228/s06-e10-saddle-row-rec",
+      "label": "Licensed Saddle Row & Rec episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/The_Saddle_Row_Review",
+      "label": "Transcript reference for Fluttershy’s naming line"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

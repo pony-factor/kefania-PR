@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "score",
+  "name": "Score",
+  "status": "draft",
+  "profile": "### Score\n\nScore is part of the group of Cloudsdale pegasi who taunt Rainbow Dash at the Best Young Flyer Competition.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Individual dialogue unverified.",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Sonic Rainboom — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Sonic_Rainboom",
+      "label": "Character and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.340Z",
+  "updatedAt": "2026-12-17T13:49:53.340Z"
+}

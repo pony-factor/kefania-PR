@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "ahuizotl",
+  "name": "Ahuizotl",
+  "status": "draft",
+  "profile": "### Ahuizotl\n\nAhuizotl guards jungle artifacts. In Daring Doubt, he explains his responsibility for protecting them rather than accepting the role of villain in Daring Do’s stories.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role.",
+  "appearances": [
+    "Daring Doubt"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-doubt/umc.cmc.68srvi3mqfdensiu6p79i4h8p",
+      "label": "Episode source: Daring Doubt"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T10:58:38.314Z",
+  "updatedAt": "2026-12-17T10:58:38.314Z"
+}

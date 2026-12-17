@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "ripley",
+  "name": "Ripley",
+  "status": "draft",
+  "profile": "### Ripley\n\nRipley is Zipporwhill’s dog. In Forever Filly she still tries to play with him as she did when he was a puppy. The Cutie Mark Crusaders help her see that growing up changes what Ripley enjoys, not how much he cares about her.",
+  "aliases": [],
+  "appearance": "A small dog shown as both a puppy and an adult.",
+  "speakingStatus": "No spoken dialogue verified in the featured episode.",
+  "appearances": [
+    "Forever Filly (S7E6)"
+  ],
+  "namingHistory": "Zipporwhill uses the name Ripley in Forever Filly.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165208/s07-e06-forever-filly",
+      "label": "Licensed Forever Filly episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T04:54:15.331Z",
+  "updatedAt": "2026-12-17T04:54:15.331Z"
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "lightning-chill",
+  "name": "Lightning Chill",
+  "status": "draft",
+  "profile": "### Lightning Chill\n\nLightning Chill is one of the Wild Siders. Lightning Chill follows Pinkie Pie around Sugarcube Corner; the two cooks have different ideas about how to run the kitchen. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Life of Pie"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/magical-mare-story-tour-life-of-pie/umc.cmc.x5gogvygumwrczp2qdzsjin9",
+      "label": "Life of Pie — episode source"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.315Z",
+  "updatedAt": "2026-12-17T13:49:53.315Z"
+}

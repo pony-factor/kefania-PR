@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "firelight",
+  "name": "Firelight",
+  "status": "draft",
+  "profile": "### Firelight\n\nFirelight is Starlight Glimmer’s father and lives in Sire’s Hollow. In The Parent Map, Starlight wants her father to recognize that she has grown up.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in The Parent Map.",
+  "appearances": [
+    "The Parent Map"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5",
+      "label": "Licensed episode: The Parent Map"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=p2uiR1PPcG8",
+      "label": "Episode footage: The Parent Map"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.856Z",
+  "updatedAt": "2026-12-17T06:56:06.856Z"
+}
