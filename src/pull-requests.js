@@ -10,6 +10,24 @@ export const FOOTER = '';
 export const rules = async () => (await readFile(new URL('../PULL_REQUEST.md', import.meta.url), 'utf8')) + '\n\n' + writingInstructions(await loadPreferences());
 export const initialPromptBody = prompt => `## AI Prompt\n\n${prompt}`;
 
+// Publication owns the optional banner, not the AI-generated draft. The
+// hover text makes no claim about commits, changes, or later human edits.
+export function withAuthorshipBanner(body, kind, bannerUrl = process.env.CODEX_BANNER_URL) {
+  if (!bannerUrl) return body;
+  const message = kind === 'issue'
+    ? 'The issue above was written by AI.'
+    : 'The pull request description above was written by AI.';
+  let url;
+  try { url = new URL(bannerUrl); }
+  catch { throw new Error('CODEX_BANNER_URL must be a public HTTPS image URL.'); }
+  if (url.protocol !== 'https:' || url.username || url.password
+      || /[\s<>]/u.test(bannerUrl)) {
+    throw new Error('CODEX_BANNER_URL must be a public HTTPS image URL.');
+  }
+  const image = '![AI authorship disclosure](<' + url.href + '> "' + message + '")';
+  return [body.trimEnd(), image].filter(Boolean).join('\n\n');
+}
+
 function repository({ owner, repo }, allowedRepositories) {
   const name = `${owner}/${repo}`;
   if (allowedRepositories.length && !allowedRepositories.some(value => value.toLowerCase() === name.toLowerCase())) {
@@ -299,7 +317,7 @@ export function createActions({ request = githubRequest,
         if (currentSha !== args.expectedHeadSha) {
           throw new Error('The head changed since drafting. Read the comparison again before publishing.');
         }
-        const finalBody = descriptionBody(args.body);
+        const finalBody = withAuthorshipBanner(descriptionBody(args.body), 'pull-request');
         const payload = { title: args.title, body: args.prompt === undefined ? finalBody : initialPromptBody(args.prompt),
           head: scope.cross ? scope.qualifiedHead : args.head, base: args.base,
           draft: args.draft ?? false, maintainer_can_modify: args.maintainerCanModify ?? true,
@@ -384,11 +402,12 @@ export function createActions({ request = githubRequest,
     },
     async issue(args) {
       const root = repository(args, allowedRepositories);
+      const finalBody = withAuthorshipBanner(args.body, 'issue');
       const issue = await request(`${root}/issues`, { method: 'POST', body: {
         title: args.title, body: initialPromptBody(args.prompt), labels: args.labels || [], assignees: args.assignees || [],
       } });
       try {
-        await request(`${root}/issues/${issue.number}`, { method: 'PATCH', body: { body: args.body } });
+        await request(`${root}/issues/${issue.number}`, { method: 'PATCH', body: { body: finalBody } });
         return { number: issue.number, url: issue.html_url, finalized: true };
       } catch {
         return { number: issue.number, url: issue.html_url, finalized: false,

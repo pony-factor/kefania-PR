@@ -329,3 +329,25 @@ test('a failed retry is reconciled but never creates a third time', async () => 
   await assert.rejects(actions.create(create), /Automatic retry failed/);
   assert.equal(calls.filter(call => call.method === 'POST' && call.endpoint.endsWith('/pulls')).length, 2);
 });
+
+test('an enabled banner is added only to the final description and not to a reused PR', async t => {
+  const oldBanner = process.env.CODEX_BANNER_URL;
+  t.after(() => {
+    if (oldBanner === undefined) delete process.env.CODEX_BANNER_URL;
+    else process.env.CODEX_BANNER_URL = oldBanner;
+  });
+  process.env.CODEX_BANNER_URL = 'https://example.com/pony.png';
+  const { actions, calls } = fixture();
+  const prompt = 'Original prompt';
+  const result = await actions.create({ ...create, prompt });
+  assert.equal(result.description.finalized, true);
+  assert.equal(calls.find(call => call.method === 'POST').body.body, initialPromptBody(prompt));
+  const expected = create.body + '\n\n![AI authorship disclosure](<https://example.com/pony.png> "The pull request description above was written by AI.")';
+  assert.equal(calls.find(call => call.method === 'PATCH').body.body, expected);
+  const reused = await actions.create(create);
+  assert.equal(reused.existing, true);
+  assert.equal(calls.filter(call => call.method === 'PATCH').length, 1);
+  const direct = fixture();
+  await direct.actions.create(create);
+  assert.equal(direct.calls.find(call => call.method === 'POST').body.body, expected);
+});
