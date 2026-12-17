@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "discord",
+  "name": "Discord",
+  "status": "draft",
+  "profile": "### Discord\n\nDiscord insists on going solo rather than joining Fluttershy’s Trail Trotters. In a later episode, he steals the ponies’ cosmic wishes, prompting them to venture into his mind. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Mysterious Voice / The 5 Habits of Highly Effective Ponies",
+    "Journey to the Center of the 'Cord"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-mysterious-voice--the-5-habits-of-highly-effective-ponies/umc.cmc.4b7bxl1txm7ut4psomcl9bdpo",
+      "label": "The Mysterious Voice / The 5 Habits of Highly Effective Ponies — episode source"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/magic-is-ahoof-journey-to-the-center-of-the-cord/umc.cmc.3bxzn9ijb1fmhsxi7ot88i0vy",
+      "label": "Journey to the Center of the 'Cord"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T13:49:53.313Z",
+  "updatedAt": "2026-12-17T13:49:53.313Z"
+}
