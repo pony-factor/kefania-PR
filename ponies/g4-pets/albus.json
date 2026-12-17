@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "albus",
+  "name": "Albus",
+  "status": "draft",
+  "profile": "### Albus\n\nAlbus is Braeburn’s dog in G. M. Berrow’s Fluttershy and the Fine Furry Friends Fair. Applejack names him while discussing the herding event, where she says he has repeatedly finished last. She later compares Angel’s performance with Braeburn and Albus.",
+  "aliases": [],
+  "appearance": "A dog; breed and coat color have not been verified.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Fluttershy and the Fine Furry Friends Fair"
+  ],
+  "namingHistory": "The cited work identifies the character as Albus.",
+  "sources": [
+    {
+      "url": "https://jclc.overdrive.com/jclc-pinson/content/media/1940213",
+      "label": "Licensed OverDrive edition"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_non-pony_characters",
+      "label": "Sweetiebot catalog reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.812Z",
+  "updatedAt": "2026-12-17T00:57:59.812Z"
+}

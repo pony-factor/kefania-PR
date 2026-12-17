@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "fandom-ocs",
+  "slug": "leaf-litter",
+  "name": "Leaf Litter",
+  "status": "draft",
+  "profile": "### Leaf Litter\n\nLeaf Litter is an original pony character created by Cheeki. In the creator’s posts, her special talent is changing the colors of leaves during seasonal transitions. Cheeki also imagined her helping Applejack’s Winter Wrap Up team, but this is creator lore, not a television appearance.",
+  "aliases": [],
+  "appearance": "Illustrated in Cheeki’s original character posts.",
+  "speakingStatus": "No credited spoken performance verified.",
+  "appearances": [
+    "Cheeki’s original posts and Nightmare Night illustrations"
+  ],
+  "namingHistory": "The cited work identifies the character as Leaf Litter.",
+  "sources": [
+    {
+      "url": "https://x.com/cheekibat/status/2111134531751493961",
+      "label": "Cheeki’s original indexed artwork post"
+    },
+    {
+      "url": "https://x.com/cheekibat/status/2111066237820133658",
+      "label": "Cheeki’s second original indexed post"
+    },
+    {
+      "url": "https://www.teapawt.org/cheekibat",
+      "label": "Public mirror of Cheeki’s character descriptions and credited illustrations"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T00:57:59.828Z",
+  "updatedAt": "2026-12-17T00:57:59.828Z"
+}
