@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "auntie-lofty",
+  "name": "Auntie Lofty",
+  "status": "draft",
+  "profile": "### Auntie Lofty\n\nAuntie Lofty is one of Scootaloo’s aunts. In The Last Crusade, she and Holiday offer Scootaloo a home in Ponyville so she can stay near the other Crusaders.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in The Last Crusade.",
+  "appearances": [
+    "The Last Crusade"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-last-crusade/umc.cmc.52jwqv5auwq257njn8jz1r6oc",
+      "label": "Licensed episode: The Last Crusade"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=H2uqkufAzsc",
+      "label": "Episode footage: The Last Crusade"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.854Z",
+  "updatedAt": "2026-12-17T06:56:06.854Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "windy-whistles",
+  "name": "Windy Whistles",
+  "status": "draft",
+  "profile": "### Windy Whistles\n\nWindy Whistles is Rainbow Dash’s mother. Her enthusiastic cheering alongside Bow Hothoof embarrasses Rainbow Dash in Parental Glideance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Parental Glideance.",
+  "appearances": [
+    "Parental Glideance"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/parental-glideance/umc.cmc.299uxwd9dxtn9suz6y3p76s83",
+      "label": "Licensed episode: Parental Glideance"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=W0JTIe6eYgA",
+      "label": "Episode footage: Parental Glideance"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.846Z",
+  "updatedAt": "2026-12-17T06:56:06.846Z"
+}

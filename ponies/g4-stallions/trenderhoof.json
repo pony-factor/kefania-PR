@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "trenderhoof",
+  "name": "Trenderhoof",
+  "status": "draft",
+  "profile": "### Trenderhoof\n\nTrenderhoof is a travel writer. Rarity hopes to impress him at Ponyville Days in Simple Ways, but he becomes interested in Applejack instead.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Simple Ways.",
+  "appearances": [
+    "Simple Ways"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/simple-ways/umc.cmc.5m5iu88rtsfaf2q7mntofyykj",
+      "label": "Licensed episode: Simple Ways"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.870Z",
+  "updatedAt": "2026-12-17T06:56:06.870Z"
+}

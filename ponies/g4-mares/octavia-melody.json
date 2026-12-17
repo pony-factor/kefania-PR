@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "octavia-melody",
+  "name": "Octavia Melody",
+  "status": "draft",
+  "profile": "### Octavia Melody\n\nOctavia plays the cello. In Slice of Life, she and DJ Pon-3 collaborate on music for Cranky and Matilda’s wedding.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Slice of Life.",
+  "appearances": [
+    "Slice of Life"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/slice-of-life/umc.cmc.2h2dvz0h82a2nkwv70lefix78",
+      "label": "Licensed episode: Slice of Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.861Z",
+  "updatedAt": "2026-12-17T06:56:06.861Z"
+}

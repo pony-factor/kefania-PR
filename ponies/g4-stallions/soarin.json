@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "soarin",
+  "name": "Soarin",
+  "status": "draft",
+  "profile": "### Soarin\n\nSoarin injures a wing during the Equestria Games trials in Rainbow Falls. Rainbow Dash saves him from a fall, and he returns to the Wonderbolts for the qualifier.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Rainbow Falls.",
+  "appearances": [
+    "Rainbow Falls"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rainbow-falls/umc.cmc.66t9lvpgqnll3u0bqesepp0q",
+      "label": "Licensed episode: Rainbow Falls"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xBrVWtMr6Uw",
+      "label": "Episode footage: Rainbow Falls"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.859Z",
+  "updatedAt": "2026-12-17T06:56:06.859Z"
+}

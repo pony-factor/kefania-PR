@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "photo-finish",
+  "name": "Photo Finish",
+  "status": "draft",
+  "profile": "### Photo Finish\n\nPhoto Finish is a fashion photographer. In Green Isn’t Your Color, a visit to Rarity’s boutique turns Fluttershy into a fashion model.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Green Isn’t Your Color.",
+  "appearances": [
+    "Green Isn’t Your Color"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/green-isnt-your-color/umc.cmc.3kmxxhp9u00nn4fxj8itz6gh2",
+      "label": "Licensed episode: Green Isn’t Your Color"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.862Z",
+  "updatedAt": "2026-12-17T06:56:06.862Z"
+}

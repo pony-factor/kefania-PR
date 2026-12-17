@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cookie-crumbles",
+  "name": "Cookie Crumbles",
+  "status": "draft",
+  "profile": "### Cookie Crumbles\n\nCookie Crumbles is Rarity and Sweetie Belle’s mother. In Sisterhooves Social, she and their father drop Sweetie Belle off with Rarity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Sisterhooves Social.",
+  "appearances": [
+    "Sisterhooves Social"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow",
+      "label": "Licensed episode: Sisterhooves Social"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K3G5CVRlC30",
+      "label": "Episode footage: Sisterhooves Social"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.850Z",
+  "updatedAt": "2026-12-17T06:56:06.850Z"
+}

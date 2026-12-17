@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "princess-celestia",
+  "name": "Princess Celestia",
+  "status": "draft",
+  "profile": "### Princess Celestia\n\nPrincess Celestia is Princess Luna’s sister. In A Royal Problem, Starlight Glimmer switches the sisters’ cutie marks when she realizes they do not appreciate how much work the other’s duties involve.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in A Royal Problem.",
+  "appearances": [
+    "A Royal Problem"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/a-royal-problem/umc.cmc.73oymnmhxftpkrhndzqxqhff4",
+      "label": "Licensed episode: A Royal Problem"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.871Z",
+  "updatedAt": "2026-12-17T06:56:06.871Z"
+}

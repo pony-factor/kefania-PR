@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "spitfire",
+  "name": "Spitfire",
+  "status": "draft",
+  "profile": "### Spitfire\n\nSpitfire supervises trainee flyers at Wonderbolt Academy. She pairs Rainbow Dash with Lightning Dust and makes Rainbow Dash the wingpony.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Wonderbolts Academy.",
+  "appearances": [
+    "Wonderbolts Academy"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ie/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y",
+      "label": "Licensed episode: Wonderbolts Academy"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-3p9suO3hu0",
+      "label": "Episode footage: Wonderbolts Academy"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.857Z",
+  "updatedAt": "2026-12-17T06:56:06.857Z"
+}

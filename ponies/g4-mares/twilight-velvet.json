@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "twilight-velvet",
+  "name": "Twilight Velvet",
+  "status": "draft",
+  "profile": "### Twilight Velvet\n\nTwilight Velvet is the mother of Twilight Sparkle and Shining Armor. She joins her family for an airship vacation in Once Upon a Zeppelin.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Once Upon a Zeppelin.",
+  "appearances": [
+    "Once Upon a Zeppelin"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l",
+      "label": "Licensed episode: Once Upon a Zeppelin"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=edBwg26uwSY",
+      "label": "Episode footage: Once Upon a Zeppelin"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.848Z",
+  "updatedAt": "2026-12-17T06:56:06.848Z"
+}

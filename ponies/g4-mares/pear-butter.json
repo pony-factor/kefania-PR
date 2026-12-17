@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "pear-butter",
+  "name": "Pear Butter",
+  "status": "draft",
+  "profile": "### Pear Butter\n\nPear Butter, whom Bright Mac calls Buttercup, is the mother of Big McIntosh, Applejack, and Apple Bloom. Her children learn how the pair fell in love despite the Apple and Pear families’ feud in The Perfect Pear.",
+  "aliases": [
+    "Buttercup"
+  ],
+  "appearance": "",
+  "speakingStatus": "Speaks in The Perfect Pear.",
+  "appearances": [
+    "The Perfect Pear"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-perfect-pear/umc.cmc.36avaxlle2m3re2euahgv12rb",
+      "label": "Licensed episode: The Perfect Pear"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CEL0nhqbRGE",
+      "label": "Episode footage: The Perfect Pear"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T06:56:06.837Z",
+  "updatedAt": "2026-12-17T06:56:06.837Z"
+}
