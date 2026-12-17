@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "finn-tastic",
+  "name": "Finn Tastic",
+  "status": "draft",
+  "profile": "### Finn Tastic\n\nFinn Tastic is a celebrity dolphin in Pony Life. When Fluttershy’s friends discover she’s a fan, they try to arrange for her to meet him.",
+  "aliases": [],
+  "appearance": "Dolphin.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Dol-Fin-Ale"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/friendship-gems--dol-fin-ale/umc.cmc.4053quk96p0w6kkkiz7mm5r4o",
+      "label": "Dol-Fin-Ale — licensed episode"
+    },
+    {
+      "url": "https://www.synchronkartei.de/serie/48820",
+      "label": "Deutsche Synchronkartei — named role listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T16:58:06.399Z",
+  "updatedAt": "2026-12-17T16:58:06.399Z"
+}

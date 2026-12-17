@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "doctor-horse",
+  "name": "Doctor Horse",
+  "status": "draft",
+  "profile": "### Doctor Horse\n\nAt Ponyville Hospital, Doctor Horse treats Rainbow Dash after she breaks a wing and tells her she will need to stay for a few days. When she tries to get readmitted to finish a book, he recognizes that her wing is fine.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Read It and Weep (S2E16)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "label": "Read It and Weep (S2E16) — licensed episode",
+      "url": "https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz"
+    },
+    {
+      "label": "Secondary character or dialogue reference",
+      "url": "https://mlp.fandom.com/wiki/Doctor_Horse"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:54:44.793Z",
+  "updatedAt": "2026-12-17T18:54:44.793Z"
+}

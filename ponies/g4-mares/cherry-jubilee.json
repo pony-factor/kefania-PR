@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cherry-jubilee",
+  "name": "Cherry Jubilee",
+  "status": "draft",
+  "profile": "### Cherry Jubilee\n\nCherry Jubilee runs a cherry business in Dodge Junction. Applejack takes a job sorting cherries there after the Canterlot rodeo rather than face her friends without the prize money she promised to bring home.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "The Last Roundup (S2E14)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "label": "The Last Roundup (S2E14) — licensed episode",
+      "url": "https://tv.apple.com/us/episode/the-last-roundup/umc.cmc.3pp0jnch2bi35du5zg4n8eq4x"
+    },
+    {
+      "label": "Secondary character or dialogue reference",
+      "url": "https://mlp.fandom.com/wiki/Transcripts/The_Last_Roundup"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:54:44.792Z",
+  "updatedAt": "2026-12-17T18:54:44.792Z"
+}

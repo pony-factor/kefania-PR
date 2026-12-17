@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "spike",
+  "name": "Spike",
+  "status": "draft",
+  "profile": "### Spike\n\nIn Pony Life, Spike tries filmmaking by making a mockumentary about the ponies. This is his portrayal in the spin-off, separate from Friendship Is Magic.",
+  "aliases": [],
+  "appearance": "Dragon.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Director Spike’s Mockumentary"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/game-knight--director-spikes-mockumentary/umc.cmc.d7tgr695liypyykvzx5gv0z3",
+      "label": "Director Spike’s Mockumentary — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T16:58:06.399Z",
+  "updatedAt": "2026-12-17T16:58:06.399Z"
+}

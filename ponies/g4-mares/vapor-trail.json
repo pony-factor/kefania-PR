@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "vapor-trail",
+  "name": "Vapor Trail",
+  "status": "draft",
+  "profile": "### Vapor Trail\n\nVapor Trail attends the Wonderbolt Academy with her longtime friend Sky Stinger. She creates an updraft that makes his flying look stronger than it is. Rainbow Dash and Twilight help them practice independently so that both can succeed without hiding who is doing the work.",
+  "aliases": [],
+  "appearance": "Pegasus.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Top Bolt (S6E24)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry",
+      "label": "Top Bolt (S6E24) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:02:34.227Z",
+  "updatedAt": "2026-12-17T18:02:34.227Z"
+}

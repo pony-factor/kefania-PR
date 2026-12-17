@@ -4,12 +4,16 @@
   "slug": "starlight-glimmer",
   "name": "Starlight Glimmer",
   "status": "draft",
-  "profile": "### Starlight Glimmer\n\nStarlight Glimmer makes friends with Trixie in No Second Prances, despite Twilight’s concerns about the magician’s past. In All Bottled Up, they work together when the Cutie Map goes missing.",
+  "profile": "### Starlight Glimmer\n\nStarlight Glimmer makes friends with Trixie in No Second Prances, despite Twilight’s concerns about the magician’s past. In All Bottled Up, they work together when the Cutie Map goes missing.\n\n#### Backstory and growth\n\nWhen her childhood friend Sunburst earned his cutie mark and left to study magic, Starlight came to believe that differences in talent could drive friends apart. In the village she led, she took away ponies’ cutie marks. After Twilight and her friends exposed her, Starlight tried to undo their friendship by changing the past. Twilight showed her the consequences and offered her a chance to start over. As Twilight’s student, Starlight befriended Trixie and later led a rescue with Trixie, Thorax, and Discord when changelings replaced Equestria’s protectors. Twilight eventually chose her to take over the School of Friendship.",
   "aliases": [],
   "appearance": "A lavender unicorn with a purple mane and teal stripe.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "No Second Prances; All Bottled Up"
+    "No Second Prances; All Bottled Up",
+    "The Cutie Re-Mark, Part 2",
+    "To Where and Back Again, Part 1",
+    "To Where and Back Again, Part 2",
+    "A Horse Shoe-In"
   ],
   "namingHistory": "Named in cited works.",
   "sources": [
@@ -80,9 +84,25 @@
     {
       "url": "https://www.deviantart.com/zamiverse-art/art/Day-39-of-Drawing-Star.trix-%7C%7C-Hello...-Princess..-1306423661",
       "label": "Zamiverse-art’s Starlight and Trixie fan art"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-re-mark-part-2/umc.cmc.3cc40orsk2bxbfmtmvbnzeo05",
+      "label": "The Cutie Re-Mark, Part 2 (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme",
+      "label": "To Where and Back Again, Part 1 (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-2/umc.cmc.6j4h3i14tbr7nchixnhqfv9w8",
+      "label": "To Where and Back Again, Part 2 (licensed episode listing)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-horse-shoe-in/umc.cmc.46aoyjuuf4j03kowwk3wckyyv",
+      "label": "A Horse Shoe-In (licensed episode listing)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.546Z",
-  "updatedAt": "2026-12-17T03:53:53.546Z"
+  "updatedAt": "2026-12-17T14:50:23.324Z"
 }

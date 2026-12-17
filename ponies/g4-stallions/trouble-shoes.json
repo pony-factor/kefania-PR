@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "trouble-shoes",
+  "name": "Trouble Shoes",
+  "status": "draft",
+  "profile": "### Trouble Shoes\n\nTrouble Shoes dreams of performing in the Appleloosa rodeo, but his clumsiness makes him think his cutie mark is a sign of bad luck. The Cutie Mark Crusaders help him find a role that turns those mishaps into part of the act: rodeo clown.",
+  "aliases": [],
+  "appearance": "Earth pony.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Appleoosa’s Most Wanted (S5E6)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Appleoosa’s Most Wanted (S5E6) — licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ZW1ThRK3Hkc",
+      "label": "Official episode upload"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T16:58:06.399Z",
+  "updatedAt": "2026-12-17T16:58:06.399Z"
+}

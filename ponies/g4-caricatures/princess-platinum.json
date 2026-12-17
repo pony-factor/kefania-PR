@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "princess-platinum",
+  "name": "Princess Platinum",
+  "status": "draft",
+  "profile": "### Princess Platinum\n\nRarity plays the daughter of the unicorn king in the Hearth’s Warming pageant. She and Clover the Clever find promising land, only to discover that the other tribes claim it too. Platinum tries to keep the other leaders away in their shared cave and freezes before the warmth of their companions’ friendship thaws them.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Hearth’s Warming Eve (S2E11)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "label": "Hearth’s Warming Eve (S2E11) — licensed episode",
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh"
+    },
+    {
+      "label": "Hearth’s Warming Eve — fan transcript",
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Hearth%27s_Warming_Eve"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T19:57:45.060Z",
+  "updatedAt": "2026-12-17T19:57:45.060Z"
+}

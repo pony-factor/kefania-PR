@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "gladmane",
+  "name": "gladmane",
+  "status": "draft",
+  "createdAt": "2026-12-17T16:03:04.284Z",
+  "updatedAt": "2026-12-17T16:03:04.284Z",
+  "profile": "### Gladmane\n\nGladmane runs a resort in Las Pegasus. Applejack and Fluttershy discover that he keeps performers at odds so they will not work together. The two friends enlist Flim and Flam to expose him.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Viva Las Pegasus (S6E20) — licensed episode"
+    }
+  ],
+  "artwork": []
+}

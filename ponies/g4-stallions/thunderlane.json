@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "thunderlane",
+  "name": "Thunderlane",
+  "status": "draft",
+  "profile": "### Thunderlane\n\nThunderlane is a Wonderbolt and Rumble’s older brother. When Rumble worries that a cutie mark will limit what he can do, Thunderlane shows him that being a flyer hasn’t stopped him from enjoying cooking.",
+  "aliases": [],
+  "appearance": "Pegasus.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Marks and Recreation (S7E21)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/marks-and-recreation/umc.cmc.444ltt74jdshu60t80vgz94b0",
+      "label": "Marks and Recreation (S7E21) — licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=KcQ0EjQj95o",
+      "label": "Official episode upload"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Marks_and_Recreation",
+      "label": "Episode dialogue index (fan transcript)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:02:34.227Z",
+  "updatedAt": "2026-12-17T18:02:34.227Z"
+}

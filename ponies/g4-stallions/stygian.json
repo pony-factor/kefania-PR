@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "stygian",
+  "name": "Stygian",
+  "status": "draft",
+  "profile": "### Stygian\n\nStygian originally brought the Pillars together. The finale distinguishes him from the shadow that enveloped him: Twilight and her friends save Stygian while the Pillars banish the shadow.",
+  "aliases": [],
+  "appearance": "Unicorn.",
+  "speakingStatus": "",
+  "appearances": [
+    "Shadow Play, Part II (S7E26)"
+  ],
+  "namingHistory": "The cited episode identifies the character as Stygian.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-ii/umc.cmc.3vk26cshfk21nyomf6ov1lywl",
+      "label": "Shadow Play, Part II (S7E26) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T14:50:25.773Z",
+  "updatedAt": "2026-12-17T14:50:25.773Z"
+}

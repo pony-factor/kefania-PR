@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "herd-happily",
+  "name": "Herd Happily",
+  "status": "draft",
+  "profile": "### Herd Happily\n\nHerd Happily is a television reporter in Pony Life. The Rarity Report takes place during the Sportacular Spectacular, where Rarity looks for a role in the sporting event.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "The Rarity Report"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-rarity-report-the-great-divide/umc.cmc.6y07024crymukp1p1qd1r61iv",
+      "label": "The Rarity Report — licensed episode"
+    },
+    {
+      "url": "https://www.synchronkartei.de/serie/48820",
+      "label": "Deutsche Synchronkartei — named role listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T16:58:06.399Z",
+  "updatedAt": "2026-12-17T16:58:06.399Z"
+}

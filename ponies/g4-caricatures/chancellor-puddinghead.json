@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "chancellor-puddinghead",
+  "name": "Chancellor Puddinghead",
+  "status": "draft",
+  "profile": "### Chancellor Puddinghead\n\nPinkie Pie plays the Earth pony chancellor in the Hearth’s Warming pageant. When Smart Cookie tells Puddinghead that food is running out, the chancellor sets out to find land where the Earth ponies can grow crops. The chancellor claims the same land as the other two leaders and freezes when their quarrel attracts windigos.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Hearth’s Warming Eve (S2E11)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "label": "Hearth’s Warming Eve (S2E11) — licensed episode",
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh"
+    },
+    {
+      "label": "Hearth’s Warming Eve — fan transcript",
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Hearth%27s_Warming_Eve"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T19:57:45.059Z",
+  "updatedAt": "2026-12-17T19:57:45.059Z"
+}

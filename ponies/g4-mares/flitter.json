@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "flitter",
+  "name": "Flitter",
+  "status": "draft",
+  "profile": "### Flitter\n\nFlitter is one of the Ponyville pegasi who take part in Rainbow Dash’s effort to carry water to Cloudsdale in Hurricane Fluttershy.",
+  "aliases": [],
+  "appearance": "Pegasus.",
+  "speakingStatus": "Speaking character.",
+  "appearances": [
+    "Hurricane Fluttershy (S2E22)"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7",
+      "label": "Hurricane Fluttershy (S2E22) — licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Flitter",
+      "label": "Flitter character and appearance index (fan reference)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T18:02:34.227Z",
+  "updatedAt": "2026-12-17T18:02:34.227Z"
+}

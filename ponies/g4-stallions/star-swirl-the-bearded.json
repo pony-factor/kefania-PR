@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "star-swirl-the-bearded",
+  "name": "Star Swirl the Bearded",
+  "status": "draft",
+  "profile": "### Star Swirl the Bearded\n\nStar Swirl is a unicorn wizard and one of the Pillars of Old Equestria. After returning from limbo, he works with the other Pillars and Twilight’s friends to stop the Pony of Shadows.",
+  "aliases": [],
+  "appearance": "Bearded unicorn wizard.",
+  "speakingStatus": "",
+  "appearances": [
+    "Shadow Play, Part II (S7E26)"
+  ],
+  "namingHistory": "The cited episode identifies the character as Star Swirl the Bearded.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-ii/umc.cmc.3vk26cshfk21nyomf6ov1lywl",
+      "label": "Shadow Play, Part II (S7E26) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T14:50:25.773Z",
+  "updatedAt": "2026-12-17T14:50:25.773Z"
+}

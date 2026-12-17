@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mage-meadowbrook",
+  "name": "Mage Meadowbrook",
+  "status": "draft",
+  "profile": "### Mage Meadowbrook\n\nMage Meadowbrook was a healer in the Hayseed Swamp. In a flashback, she discovers that honey from flash bees can cure swamp fever. Fluttershy and Zecora later retrace her work.",
+  "aliases": [],
+  "appearance": "Earth pony healer.",
+  "speakingStatus": "",
+  "appearances": [
+    "A Health of Information (S7E20)"
+  ],
+  "namingHistory": "The cited episode identifies the character as Mage Meadowbrook.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-health-of-information/umc.cmc.3jqy2mmjyx584metjmv078ls1",
+      "label": "A Health of Information (S7E20) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T14:50:25.773Z",
+  "updatedAt": "2026-12-17T14:50:25.773Z"
+}
