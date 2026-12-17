@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "written-script",
+  "name": "written-script",
+  "status": "draft",
+  "profile": "### written-script\n\nWritten Script is a fandom name attached to a gray background unicorn with a scroll cutie mark. Early fan discussion identifies him by that name in Just for Sidekicks, without establishing an official name or relationship.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Just for Sidekicks (S3E11)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/just-for-sidekicks/umc.cmc.lwagw8fv8rdes0a19i0x2eo0",
+      "label": "Just for Sidekicks (S3E11) — episode source"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/119782/season-3-episode-11-spoilers-just-for-sidekicks",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-15T20:59:31.262Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "oregon-trail",
+  "name": "oregon-trail",
+  "status": "draft",
+  "profile": "### oregon-trail\n\nOregon Trail is the fan catalog name for a tan earth-pony stallion with a wheel cutie mark, identified among the pony customers during cider season.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "The Super Speedy Cider Squeezy 6000 (S2E15)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-super-speedy-cider-squeezy-6000/umc.cmc.s5jz4rbhtkhu19x9y3b8h3w1",
+      "label": "The Super Speedy Cider Squeezy 6000 (S2E15) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Earth_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T19:51:28.617Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

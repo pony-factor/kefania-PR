@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "earl-grey",
+  "name": "earl-grey",
+  "status": "draft",
+  "profile": "### earl-grey\n\nEarl Grey is the fan name for a unicorn waiter seen serving Rarity in Canterlot. A licensed mobile-game character is cataloged as Distinguished Waiter Pony.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "Sweet and Elite (S2E9)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sweet-and-elite/umc.cmc.31hu3eghp95ap9zjfrwq5qa77",
+      "label": "Sweet and Elite (S2E9) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T02:20:13.261Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

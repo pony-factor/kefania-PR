@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "emerald-beacon",
+  "name": "emerald-beacon",
+  "status": "draft",
+  "profile": "### emerald-beacon\n\nEmerald Beacon is a fandom name for a teal earth-pony stallion cataloged among the crowd in the royal wedding episode. No individual dialogue is verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "A Canterlot Wedding, Part 2 (S2E26)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw",
+      "label": "A Canterlot Wedding, Part 2 (S2E26) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Category:A_Canterlot_Wedding_-_Part_2_images",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-13T16:44:21.180Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

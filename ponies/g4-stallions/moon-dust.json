@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "moon-dust",
+  "name": "moon-dust",
+  "status": "draft",
+  "profile": "### moon-dust\n\nMoon Dust is a fan catalog name for a background design used among the villagers in Starlight Glimmer’s town. The image index records earth-pony and unicorn versions of the design; this does not establish a transformation.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "The Cutie Map, Part 1 (S5E1)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map, Part 1 (S5E1) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Category:The_Cutie_Map_-_Part_1_images",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T16:03:25.750Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}

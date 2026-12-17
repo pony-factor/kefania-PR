@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "soaring-virtue",
+  "name": "soaring-virtue",
+  "status": "draft",
+  "profile": "### soaring-virtue\n\nThe fandom character index identifies Soaring Virtue, also tagged Violet Twirl, as a background Pegasus student at the School of Friendship. This appearance does not establish an individual role in the school’s story.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No attributed dialogue verified.",
+  "appearances": [
+    "School Daze (S8E1)"
+  ],
+  "namingHistory": "The catalog uses a fan identification; no official television name is verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/nz/episode/school-daze/umc.cmc.t0utq9g4a1gfwd7d9kvb75x",
+      "label": "School Daze (S8E1) — episode source"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Pegasus_ponies",
+      "label": "Fandom identification reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-14T17:23:31.138Z",
+  "updatedAt": "2026-12-17T15:30:11.827Z"
+}
