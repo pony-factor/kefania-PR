@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rockhoof",
+  "name": "Rockhoof",
+  "status": "draft",
+  "profile": "### Rockhoof\n\nIn Applejack’s campfire story, Rockhoof uses a shovel to dig a trench that diverts lava away from his village. He later appears alongside the other Pillars of Old Equestria.",
+  "aliases": [],
+  "appearance": "Earth pony who carries a shovel.",
+  "speakingStatus": "",
+  "appearances": [
+    "Campfire Tales (S7E16)"
+  ],
+  "namingHistory": "The cited episode identifies the character as Rockhoof.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q",
+      "label": "Campfire Tales (S7E16) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T14:50:25.773Z",
+  "updatedAt": "2026-12-17T14:50:25.773Z"
+}

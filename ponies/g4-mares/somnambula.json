@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "somnambula",
+  "name": "Somnambula",
+  "status": "draft",
+  "profile": "### Somnambula\n\nThe episode recounts how Somnambula answers a sphinx’s riddle and crosses a bridge blindfolded to rescue Prince Hisan. The village is named for her.",
+  "aliases": [],
+  "appearance": "Pegasus.",
+  "speakingStatus": "",
+  "appearances": [
+    "Daring Done (S7E18)"
+  ],
+  "namingHistory": "The cited episode identifies the character as Somnambula.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Daring Done (S7E18) — licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T14:50:25.773Z",
+  "updatedAt": "2026-12-17T14:50:25.773Z"
+}
