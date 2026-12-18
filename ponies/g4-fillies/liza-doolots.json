@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "liza-doolots",
+  "name": "Liza Doolots",
+  "status": "draft",
+  "profile": "### Liza Doolots\n\nIn *Fame and Misfortune*, liza Doolots can be seen among the young ponies in the background. The sources do not establish a speaking role in this scene.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Fame and Misfortune"
+  ],
+  "namingHistory": "The screen capture is indexed under this catalog name by fans; it is not established as spoken dialogue.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165199/s07-e14-fame-and-misfortune",
+      "label": "Fame and Misfortune — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1986514",
+      "label": "Fan-tagged reference to the group in the episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T07:54:59.202Z",
+  "updatedAt": "2026-12-18T07:54:59.202Z"
+}
