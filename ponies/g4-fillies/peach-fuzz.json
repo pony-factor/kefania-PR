@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "peach-fuzz",
+  "name": "Peach Fuzz",
+  "status": "draft",
+  "profile": "### Peach Fuzz\n\nPeach Fuzz appears as a background filly in *Fame and Misfortune* and is also identified in a cropped still from *Twilight Time*.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Fame and Misfortune",
+    "Twilight Time"
+  ],
+  "namingHistory": "Used as the catalog identity; not established as spoken dialogue in these sources.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165199/s07-e14-fame-and-misfortune",
+      "label": "Fame and Misfortune — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1986514",
+      "label": "Fame and Misfortune — fan-tagged group frame"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Foals",
+      "label": "MLP Fandom — illustrated foals reference"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200164710/s04-e15-twilight-time",
+      "label": "Twilight Time — licensed episode"
+    },
+    {
+      "url": "https://ponerpics.org/images/7202335",
+      "label": "Twilight Time — fan-tagged episode crop"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T09:49:13.178Z",
+  "updatedAt": "2026-12-18T09:49:13.178Z"
+}
