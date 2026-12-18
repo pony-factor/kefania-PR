@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "namby-pamby",
+  "name": "Namby-Pamby",
+  "status": "draft",
+  "profile": "### Namby-Pamby\n\nNamby-Pamby is mentioned in *Ponyville Confidential* as the previous editor-in-chief of the school paper. Diamond Tiara dismisses the previous editor’s work with a play on the name before the Cutie Mark Crusaders take up their gossip column.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Ponyville Confidential"
+  ],
+  "namingHistory": "The dialogue names the previous editor; this entry does not claim an onscreen appearance.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198954/s02-e23-ponyville-confidential",
+      "label": "Ponyville Confidential — licensed episode"
+    },
+    {
+      "url": "https://www.ndz.it/mlpsub/stagioni/2/23.php",
+      "label": "Ponyville Confidential — annotated transcript at 03:36"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T13:53:01.000Z",
+  "updatedAt": "2026-12-18T13:53:01.000Z"
+}
