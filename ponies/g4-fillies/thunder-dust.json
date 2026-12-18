@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "thunder-dust",
+  "name": "Thunder Dust",
+  "status": "draft",
+  "profile": "### Thunder Dust\n\nThunder Dust is identified in a backyard scene with young Sky Stinger and his family in *Top Bolt*. The fan-indexed group still identifies her in the scene without establishing her relationship to Sky Stinger.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Top Bolt"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited scene does not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165215/s06-e24-top-bolt",
+      "label": "Top Bolt — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1373831",
+      "label": "Fan-indexed backyard group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T20:53:01.000Z",
+  "updatedAt": "2026-12-18T20:53:01.000Z"
+}
