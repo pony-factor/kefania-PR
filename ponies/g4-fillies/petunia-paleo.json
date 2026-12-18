@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "petunia-paleo",
+  "name": "Petunia Paleo",
+  "status": "draft",
+  "profile": "### Petunia Paleo\n\nPetunia Paleo plays in a sandbox with Scootaloo while Apple Bloom and Sweetie Belle talk with her parents. The parents are worried about the appearance of her new cutie mark.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Fault in Our Cutie Marks"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165229/s06-e09-the-fault-in-our-cutie-marks",
+      "label": "The Fault in Our Cutie Marks — licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Paleo_family",
+      "label": "Character identification and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T06:49:56.491Z",
+  "updatedAt": "2026-12-18T06:49:56.491Z"
+}

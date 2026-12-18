@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "first-base",
+  "name": "First Base",
+  "status": "draft",
+  "profile": "### First Base\n\nFirst Base is a background colt at the Ponyville Schoolhouse. He appears during the story of the class election.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Crusaders of the Lost Mark"
+  ],
+  "namingHistory": "First Base is the catalog’s fan identification; it is not treated as a name spoken in the episode.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165247/s05-e18-crusaders-of-the-lost-mark",
+      "label": "Crusaders of the Lost Mark — licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Foals",
+      "label": "Character identification and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T06:49:56.491Z",
+  "updatedAt": "2026-12-18T06:49:56.491Z"
+}
