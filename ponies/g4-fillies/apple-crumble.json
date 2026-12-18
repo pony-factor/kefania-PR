@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "apple-crumble",
+  "name": "Apple Crumble",
+  "status": "draft",
+  "profile": "### Apple Crumble\n\nApple Crumble is a young earth pony who appears at the Sweet Apple Acres reunion in *Apple Family Reunion*. A fan-indexed close-up identifies her in the crowd with one foreleg raised.",
+  "aliases": [],
+  "appearance": "Earth-pony filly.",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexes; the cited scenes do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://ponerpics.org/images/523108?sort%5B%5D=523108",
+      "label": "Fan-indexed close-up of Apple Crumble"
+    },
+    {
+      "url": "https://twibooru.org/585584",
+      "label": "Fan-indexed Sweet Apple Acres reunion crowd"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T19:53:01.000Z",
+  "updatedAt": "2026-12-18T19:53:01.000Z"
+}

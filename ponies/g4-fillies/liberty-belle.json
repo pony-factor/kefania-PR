@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "liberty-belle",
+  "name": "Liberty Belle",
+  "status": "draft",
+  "profile": "### Liberty Belle\n\nLiberty Belle appears among the ponies gathered for *Apple Family Reunion*. Fan scene indexes identify her in the crowd during the barn-raising sequence.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexes; the cited scenes do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/156076",
+      "label": "Fan-indexed barn-raising scene edit"
+    },
+    {
+      "url": "https://twibooru.org/240244",
+      "label": "Fan-indexed reunion music sequence edit"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T19:53:01.000Z",
+  "updatedAt": "2026-12-18T19:53:01.000Z"
+}
