@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "lemon-daze",
+  "name": "Lemon Daze",
+  "status": "draft",
+  "profile": "### Lemon Daze\n\nLemon Daze appears among Rainbow Dash’s fans in *The Mysterious Mare Do Well*. A tagged episode still shows her outdoors in a baseball cap and saddlebag.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Mysterious Mare Do Well"
+  ],
+  "namingHistory": "The catalog and tagged scene identify this character; these sources do not establish that the name is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198935/s02-e08-the-mysterious-mare-do-well",
+      "label": "The Mysterious Mare Do Well — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3503916",
+      "label": "The Mysterious Mare Do Well — fan-tagged episode frame"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T12:53:01.000Z",
+  "updatedAt": "2026-12-18T12:53:01.000Z"
+}
