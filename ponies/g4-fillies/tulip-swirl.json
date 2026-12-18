@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "tulip-swirl",
+  "name": "Tulip Swirl",
+  "status": "draft",
+  "profile": "### Tulip Swirl\n\nTulip Swirl is a pegasus filly seen at the Cutie Mark Crusaders’ day camp in *Marks and Recreation*. One shot shows her holding a pencil in her mouth. She appears again in the crowd outside Ponyville Town Hall in *The Last Crusade*.",
+  "aliases": [],
+  "appearance": "Pegasus filly.",
+  "speakingStatus": "",
+  "appearances": [
+    "Marks and Recreation",
+    "The Last Crusade"
+  ],
+  "namingHistory": "The catalog and tagged stills identify her; the cited scenes do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165192/s07-e21-marks-and-recreation",
+      "label": "Marks and Recreation — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1335192",
+      "label": "Fan-indexed camp still with Tulip Swirl holding a pencil"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NDKXIV61XO0",
+      "label": "The Last Crusade — official episode"
+    },
+    {
+      "url": "https://twibooru.org/1653743",
+      "label": "Fan-indexed Ponyville Town Hall crowd still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T17:53:01.000Z",
+  "updatedAt": "2026-12-18T17:53:01.000Z"
+}
