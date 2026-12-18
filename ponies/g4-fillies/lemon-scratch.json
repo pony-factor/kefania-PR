@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "lemon-scratch",
+  "name": "Lemon Scratch",
+  "status": "draft",
+  "profile": "### Lemon Scratch\n\nLemon Scratch is a pale yellow filly with a blue-violet mane. In *Ponyville Confidential*, she appears behind an orange unicorn beside an open newspaper. The episode follows the Cutie Mark Crusaders as they write the Gabby Gums gossip column for the school paper.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Ponyville Confidential"
+  ],
+  "namingHistory": "The catalog and archived fan scene index identify the filly; the cited sources do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://iview.abc.net.au/show/my-little-pony-friendship-is-magic/series/2/video/ZW4150A023S00",
+      "label": "Ponyville Confidential — ABC iview"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-mlp-ponies-json-L6807",
+      "label": "Archived fan scene index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T14:53:01.000Z",
+  "updatedAt": "2026-12-18T14:53:01.000Z"
+}

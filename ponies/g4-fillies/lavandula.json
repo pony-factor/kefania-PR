@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "lavandula",
+  "name": "Lavandula",
+  "status": "draft",
+  "profile": "### Lavandula\n\nLavandula appears in *The Mane Attraction* in a light green hat and vest with a red neckerchief and colorful badges. The indexed scene shows her outdoors in uniform, with a purple coat and a dark purple bob.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Mane Attraction"
+  ],
+  "namingHistory": "The catalog and archived fan scene index identify the filly; the cited sources do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=YLEWJkRlfxc",
+      "label": "The Mane Attraction — My Little Pony Official"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-mlp-ponies-json-L6793",
+      "label": "Archived fan scene index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T14:53:01.000Z",
+  "updatedAt": "2026-12-18T14:53:01.000Z"
+}
