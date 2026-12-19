@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "red-gala",
+  "name": "Red Gala",
+  "status": "draft",
+  "profile": "### Red Gala\n\nRed Gala appears in fan indexes for *Apple Family Reunion*. One still places her in a group with Apple Bloom and Babs Seed, and a wider shot indexes her among the ponies at Sweet Apple Acres.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited stills do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/156392",
+      "label": "Fan-indexed group still with Apple Bloom and Babs Seed"
+    },
+    {
+      "url": "https://twibooru.org/3287239",
+      "label": "Fan-indexed wide Sweet Apple Acres still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T00:53:01.000Z",
+  "updatedAt": "2026-12-19T00:53:01.000Z"
+}
