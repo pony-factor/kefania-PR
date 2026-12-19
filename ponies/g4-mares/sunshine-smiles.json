@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunshine-smiles",
+  "name": "Sunshine Smiles",
+  "status": "draft",
+  "profile": "### Sunshine Smiles\n\nFan scene indexes identify Sunshine Smiles in the ensemble scene in Yakity-Sax, the racetrack audience in Parental Glideance, and the Canterlot Carousel group scene in Canterlot Boutique. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Yakity-Sax",
+    "Parental Glideance",
+    "Canterlot Boutique"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Sunshine Smiles; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165172/s08-e18-yakity-sax",
+      "label": "Yakity-Sax — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3325713",
+      "label": "Fan-indexed ensemble scene in Yakity-Sax"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165206/s07-e07-parental-glideance",
+      "label": "Parental Glideance — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1137272",
+      "label": "Fan-indexed racetrack audience in Parental Glideance"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Canterlot Boutique — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1336866",
+      "label": "Fan-indexed Canterlot Carousel group scene in Canterlot Boutique"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T18:53:01.000Z",
+  "updatedAt": "2026-12-19T18:53:01.000Z"
+}

@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunshine-petals",
+  "name": "Sunshine Petals",
+  "status": "draft",
+  "profile": "### Sunshine Petals\n\nFan scene indexes identify Sunshine Petals in the ensemble scene in Yakity-Sax and the group scene in The Washouts. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Yakity-Sax",
+    "The Washouts"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Sunshine Petals; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165172/s08-e18-yakity-sax",
+      "label": "Yakity-Sax — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3325713",
+      "label": "Fan-indexed ensemble scene in Yakity-Sax"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1460841",
+      "label": "Fan-indexed group scene in The Washouts"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T18:53:01.000Z",
+  "updatedAt": "2026-12-19T18:53:01.000Z"
+}
