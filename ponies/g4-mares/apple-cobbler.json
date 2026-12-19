@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-cobbler",
+  "name": "Apple Cobbler",
+  "status": "draft",
+  "profile": "### Apple Cobbler\n\nApple Cobbler is an earth pony identified by fan scene indexes in the reunion crowd in Apple Family Reunion and among the background ponies in Pinkie Pride. The cited scenes do not establish dialogue, an on-screen name, or a specific relationship to Applejack.",
+  "aliases": [],
+  "appearance": "Orangey-gold coat, pale yellow mane, and blue eyes in a fan color index.",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion",
+    "Pinkie Pride"
+  ],
+  "namingHistory": "The catalog and fan indexes use Apple Cobbler; the sources do not establish that the name is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/240244",
+      "label": "Fan-indexed reunion barn scene (edited screencap)"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165275/s04-e11-pinkie-pride",
+      "label": "Pinkie Pride — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3784549?q=apple+cobbler",
+      "label": "Fan-indexed Pinkie Pride screencap"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Archived fan color index with Apple Cobbler’s swatches"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T06:53:01.000Z",
+  "updatedAt": "2026-12-19T06:53:01.000Z"
+}

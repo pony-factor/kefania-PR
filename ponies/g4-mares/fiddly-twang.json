@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fiddly-twang",
+  "name": "Fiddly Twang",
+  "status": "draft",
+  "profile": "### Fiddly Twang\n\nFiddly Twang is a background earth pony with a treble-clef cutie mark. A fan color guide documents her Luna Eclipsed design. Fans also identify her as Fiddlesticks in the musical ensemble from Apple Family Reunion. The scene index does not establish a specific family relationship or spoken dialogue.",
+  "aliases": [
+    "Fiddlesticks",
+    "Fiddly Faddly"
+  ],
+  "appearance": "Pale yellow coat, blue mane and tail with lighter blue stripes, teal eyes, and a blue treble-clef cutie mark.",
+  "speakingStatus": "",
+  "appearances": [
+    "Luna Eclipsed",
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog uses Fiddly Twang, also the name listed for the Wave 16 blind-bag figure. Fandom sources also use Fiddlesticks and Fiddly Faddly; this does not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed",
+      "label": "Luna Eclipsed — licensed episode"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/375-Fiddly-Twang",
+      "label": "Fan color guide based on Luna Eclipsed"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/240244",
+      "label": "Fan-indexed reunion barn scene (edited screencap)"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/16w2/",
+      "label": "Wave 16 Fiddly Twang blind-bag merchandise listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/989186/announcing-the-fiddledust-contest",
+      "label": "Fan usage of Fiddlesticks, Fiddly Faddly, and Fiddly Twang"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T06:53:01.000Z",
+  "updatedAt": "2026-12-19T06:53:01.000Z"
+}
