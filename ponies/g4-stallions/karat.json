@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "karat",
+  "name": "Karat",
+  "status": "draft",
+  "profile": "### Karat\n\nFan scene indexes identify Karat in a Ponyville ensemble shot from Slice of Life. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Slice of Life"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Karat; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165255/s05-e09-slice-of-life",
+      "label": "Slice of Life — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3435325",
+      "label": "Fan-indexed Ponyville ensemble in Slice of Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T17:53:01.000Z",
+  "updatedAt": "2026-12-19T17:53:01.000Z"
+}
