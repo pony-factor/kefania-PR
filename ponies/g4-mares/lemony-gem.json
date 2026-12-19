@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lemony-gem",
+  "name": "Lemony Gem",
+  "status": "draft",
+  "profile": "### Lemony Gem\n\nFan scene indexes identify Lemony Gem in the background group crop in Call of the Cutie. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Call of the Cutie"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Lemony Gem. An on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198842/s01-e12-call-of-the-cutie",
+      "label": "Call of the Cutie — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2392477",
+      "label": "Fan-indexed background group crop in Call of the Cutie"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T20:53:01.000Z",
+  "updatedAt": "2026-12-19T20:53:01.000Z"
+}

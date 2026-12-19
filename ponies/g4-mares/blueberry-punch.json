@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blueberry-punch",
+  "name": "Blueberry Punch",
+  "status": "draft",
+  "profile": "### Blueberry Punch\n\nFan scene indexes identify Blueberry Punch in the weather-factory ensemble in Sonic Rainboom. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Blueberry Punch. An on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Sonic Rainboom — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/63534",
+      "label": "Fan-indexed weather-factory ensemble in Sonic Rainboom"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T20:53:01.000Z",
+  "updatedAt": "2026-12-19T20:53:01.000Z"
+}
