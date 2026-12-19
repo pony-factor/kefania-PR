@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "helia",
+  "name": "Helia",
+  "status": "draft",
+  "profile": "### Helia\n\nA fan-indexed crop from Hurricane Fluttershy identifies Helia as a smiling winged mare. The cited images do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hurricane Fluttershy"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Helia; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198953/s02-e22-hurricane-fluttershy",
+      "label": "Hurricane Fluttershy — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2274595",
+      "label": "Fan-indexed crop of Helia from Hurricane Fluttershy"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T11:53:01.000Z",
+  "updatedAt": "2026-12-19T11:53:01.000Z"
+}
