@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "spearhead",
+  "name": "Spearhead",
+  "status": "draft",
+  "profile": "### Spearhead\n\nA fan scene index identifies Spearhead in a scene with three ponies in Royal Guard armor in Rarity Investigates!. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rarity Investigates!"
+  ],
+  "namingHistory": "The catalog and fan scene index use Spearhead; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates",
+      "label": "Rarity Investigates! — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2849702",
+      "label": "Fan scene index for Rarity Investigates!"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T21:53:01.000Z",
+  "updatedAt": "2026-12-19T21:53:01.000Z"
+}

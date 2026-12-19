@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lighthoof",
+  "name": "Lighthoof",
+  "status": "draft",
+  "profile": "### Lighthoof\n\nA fan scene index identifies Lighthoof in a group scene with Ocellus and Shimmy Shake in 2, 4, 6, Greaaat. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "2, 4, 6, Greaaat"
+  ],
+  "namingHistory": "The catalog and fan scene index use Lighthoof; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165151/s09-e15-2-4-6-great",
+      "label": "2, 4, 6, Greaaat — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3308435",
+      "label": "Fan scene index for 2, 4, 6, Greaaat"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T21:53:01.000Z",
+  "updatedAt": "2026-12-19T21:53:01.000Z"
+}
