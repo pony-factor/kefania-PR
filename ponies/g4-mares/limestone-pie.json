@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/topplush/art/Limestone-Pie-Plush-854498739",
+      "label": "TopPlush — handmade Limestone Pie plush"
+    },
+    {
+      "url": "https://www.deviantart.com/liv-and-b-merry/art/Defused-785490929",
+      "label": "Liv-and-B-Merry — Defused, a fan illustration pairing Limestone Pie and Short Fuse"
+    },
+    {
+      "url": "https://www.deviantart.com/samuel-grey/art/Comission-Limestone-Pie-663697055",
+      "label": "SaMueL-Grey — Limestone Pie commission illustration"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-20T13:00:21.552Z",
   "updatedAt": "2026-10-20T13:00:21.552Z"
