@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sassaflash",
+  "name": "Sassaflash",
+  "status": "draft",
+  "profile": "### Sassaflash\n\nSassaflash is identified by a fan scene index in a Cloudsdale group in Sonic Rainboom. The indexed still does not establish that the name is spoken or that she has dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "The catalog and fan indexes use Sassaflash; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Sonic Rainboom — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3343115",
+      "label": "Fan-indexed Cloudsdale group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T08:53:01.000Z",
+  "updatedAt": "2026-12-19T08:53:01.000Z"
+}

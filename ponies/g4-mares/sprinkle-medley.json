@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sprinkle-medley",
+  "name": "Sprinkle Medley",
+  "status": "draft",
+  "profile": "### Sprinkle Medley\n\nSprinkle Medley is identified by fan scene indexes in a flying-pony group in Sonic Rainboom and a group in Winter Wrap Up. The cited stills do not establish dialogue or a particular weather duty.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sonic Rainboom",
+    "Winter Wrap Up"
+  ],
+  "namingHistory": "The catalog and fan indexes use Sprinkle Medley; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Sonic Rainboom — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2145716",
+      "label": "Fan-indexed Cloudsdale group screencap"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198841/s01-e11-winter-wrap-up",
+      "label": "Winter Wrap Up — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/798677",
+      "label": "Fan-indexed winter-weather group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T08:53:01.000Z",
+  "updatedAt": "2026-12-19T08:53:01.000Z"
+}
