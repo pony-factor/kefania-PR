@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "florina-tart",
+  "name": "Florina Tart",
+  "status": "draft",
+  "profile": "### Florina Tart\n\nFlorina Tart is a background pony indexed at the Sweet Apple Acres gathering in *Apple Family Reunion*. Fan tags identify her in the wide shot at the farm and again among the ponies gathered around the barn.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use this name; the cited material does not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3287239",
+      "label": "Fan-indexed Sweet Apple Acres ensemble"
+    },
+    {
+      "url": "https://twibooru.org/3500037",
+      "label": "Fan-indexed barn group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T02:53:01.000Z",
+  "updatedAt": "2026-12-19T02:53:01.000Z"
+}

@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/setariplush/art/Big-Macintosh-Handmade-Plush-345815428",
+      "label": "Big Macintosh handmade plush by SetariPlush · original artist post"
+    },
+    {
+      "url": "https://www.deviantart.com/inspectornills/art/Transformares-Big-Macintosh-267344431",
+      "label": "Transformares Big Macintosh crossover by Inspectornills · original artist post"
+    },
+    {
+      "url": "https://www.deviantart.com/klarapl/art/%5BComm%5D-It-Takes-Two-974214924",
+      "label": "It Takes Two, alternate-universe farm illustration by KlaraPL · original artist post"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-27T08:02:54.623Z",
   "updatedAt": "2026-11-27T08:02:54.623Z"
