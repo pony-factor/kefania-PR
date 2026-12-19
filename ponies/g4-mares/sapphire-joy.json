@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sapphire-joy",
+  "name": "Sapphire Joy",
+  "status": "draft",
+  "profile": "### Sapphire Joy\n\nFan scene indexes identify Sapphire Joy in a Crystal Empire crowd shot from the two-part story The Crystal Empire; the exact part is unverified. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Crystal Empire"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Sapphire Joy; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165297/s03-e01-the-crystal-empire-pt-1",
+      "label": "The Crystal Empire (Part 1) — licensed episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165299/s03-e02-the-crystal-empire-pt-2",
+      "label": "The Crystal Empire (Part 2) — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/463026",
+      "label": "Fan-indexed scene from The Crystal Empire (exact part unverified)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T15:53:01.000Z",
+  "updatedAt": "2026-12-19T15:53:01.000Z"
+}
