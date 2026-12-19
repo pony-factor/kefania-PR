@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lavender-fritter",
+  "name": "Lavender Fritter",
+  "status": "draft",
+  "profile": "### Lavender Fritter\n\nLavender Fritter is indexed among the background ponies gathered at Sweet Apple Acres in the series premiere. The cited group still also shows familiar faces including Applejack and Granny Smith.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Friendship Is Magic, Part 1"
+  ],
+  "namingHistory": "The catalog and fan scene index use this name; the cited material does not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198829/s01-e01-friendship-is-magic-pt-1",
+      "label": "Friendship Is Magic, Part 1 — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2007517",
+      "label": "Fan-indexed pilot group still with Twilight and Spike"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T04:53:01.000Z",
+  "updatedAt": "2026-12-19T04:53:01.000Z"
+}
