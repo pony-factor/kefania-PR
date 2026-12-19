@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-greenhooves",
+  "name": "Mr. Greenhooves",
+  "status": "draft",
+  "profile": "### Mr. Greenhooves\n\nMr. Greenhooves is credited to Richard Ian Cox in Putting Your Hoof Down. A fan scene index also identifies him in a barn group from Apple Family Reunion. The group still does not establish which work he performs.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Putting Your Hoof Down",
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The name appears in the episode cast listing and fan scene index.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198950/s02-e19-putting-your-hoof-down",
+      "label": "Putting Your Hoof Down — licensed episode"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2230279/characters/nm0185214",
+      "label": "Episode cast listing — Richard Ian Cox as Mr. Greenhooves"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3500037",
+      "label": "Fan-indexed Apple Family Reunion barn group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T05:53:01.000Z",
+  "updatedAt": "2026-12-19T05:53:01.000Z"
+}

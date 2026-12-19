@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-top",
+  "name": "Apple Top",
+  "status": "draft",
+  "profile": "### Apple Top\n\nApple Top is a background pony identified by fan sources in an ensemble scene from Apple Family Reunion. The catalog uses the same name as the fan index and a separately credited fan illustration. The available sources do not establish dialogue or a particular role at the reunion.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan sources use Apple Top; the cited material does not establish that the name is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://www.bronies.de/showthread.php?pid=3664045",
+      "label": "Fan character guide with a named Apple Family Reunion still"
+    },
+    {
+      "url": "https://twibooru.org/3602133",
+      "label": "starryshineviolet — Apple Top fan vector, not an episode still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T05:53:01.000Z",
+  "updatedAt": "2026-12-19T05:53:01.000Z"
+}
