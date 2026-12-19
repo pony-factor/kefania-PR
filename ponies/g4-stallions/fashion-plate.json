@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fashion-plate",
+  "name": "Fashion Plate",
+  "status": "draft",
+  "profile": "### Fashion Plate\n\nFashion Plate appears in Canterlot Boutique. The episode cast listing on IMDb credits Peter Kelamis in the role, and a fan scene index identifies Fashion Plate in a group shot with Rarity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Voice credited to Peter Kelamis in the cited episode cast listing.",
+  "appearances": [
+    "Canterlot Boutique"
+  ],
+  "namingHistory": "Fashion Plate is used by the catalog and the cited episode cast listing.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Canterlot Boutique — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/749910",
+      "label": "Fan-indexed group shot with Rarity in Canterlot Boutique"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4534322/characters/nm0445389/",
+      "label": "IMDb episode cast entry for Peter Kelamis as Fashion Plate"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T16:53:01.000Z",
+  "updatedAt": "2026-12-19T16:53:01.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sweet-biscuit",
+  "name": "Sweet Biscuit",
+  "status": "draft",
+  "profile": "### Sweet Biscuit\n\nA fan scene index identifies Sweet Biscuit in a group frame with Rarity in Canterlot Boutique. The cited scene does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Canterlot Boutique"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Sweet Biscuit; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Canterlot Boutique — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/749910",
+      "label": "Fan-indexed group shot with Rarity in Canterlot Boutique"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T16:53:01.000Z",
+  "updatedAt": "2026-12-19T16:53:01.000Z"
+}
