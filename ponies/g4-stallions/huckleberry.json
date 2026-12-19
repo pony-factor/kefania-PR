@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "huckleberry",
+  "name": "Huckleberry",
+  "status": "draft",
+  "profile": "### Huckleberry\n\nFan scene indexes identify Huckleberry in the crowd in The Washouts and a school group scene in A Horse Shoe-In. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Washouts",
+    "A Horse Shoe-In"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Huckleberry; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1523950",
+      "label": "Fan-indexed crowd scene in The Washouts"
+    },
+    {
+      "url": "https://twibooru.org/1466984",
+      "label": "Fan-indexed bleacher audience in The Washouts"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165144/s09-e20-a-horse-shoe-in",
+      "label": "A Horse Shoe-In — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1682019",
+      "label": "Fan-indexed school group scene in A Horse Shoe-In"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T19:53:01.000Z",
+  "updatedAt": "2026-12-19T19:53:01.000Z"
+}
