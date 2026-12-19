@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "merry-may",
+  "name": "Merry May",
+  "status": "draft",
+  "profile": "### Merry May\n\nFan scene indexes identify Merry May in the Cloudiseum ensemble in Sonic Rainboom and in a score-card frame from Leap of Faith. The cited frames do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Sonic Rainboom",
+    "Leap of Faith"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Merry May; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Sonic Rainboom — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2146082",
+      "label": "Fan-indexed unedited Cloudiseum ensemble"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165266/s04-e21-leap-of-faith",
+      "label": "Leap of Faith — licensed episode"
+    },
+    {
+      "url": "https://www.twibooru.org/posts/440109?q=happy",
+      "label": "Fan-indexed frame crop of Merry May with a score card"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T12:53:01.000Z",
+  "updatedAt": "2026-12-19T12:53:01.000Z"
+}

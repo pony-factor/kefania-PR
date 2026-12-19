@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "buddy",
+  "name": "Buddy",
+  "status": "draft",
+  "profile": "### Buddy\n\nFan scene indexes identify Buddy in group frames from Hearth's Warming Eve and Rainbow Falls. The cited frames do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hearth's Warming Eve",
+    "Rainbow Falls"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Buddy; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198946/s02-e13-hearth-s-warming-eve",
+      "label": "Hearth's Warming Eve — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2003965",
+      "label": "Fan-indexed unedited Pegasus group scene"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165276/s04-e10-rainbow-falls",
+      "label": "Rainbow Falls — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2120564",
+      "label": "Fan-indexed unedited Rainbow Falls ensemble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T12:53:01.000Z",
+  "updatedAt": "2026-12-19T12:53:01.000Z"
+}
