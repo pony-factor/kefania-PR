@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-munchies",
+  "name": "Apple Munchies",
+  "status": "draft",
+  "profile": "### Apple Munchies\n\nApple Munchies is a G4 pony with a named toy in Hasbro’s [Nightmare Night collection](https://www.walmart.com/ip/45064654), also shown in a [packaged-figure unboxing](https://www.youtube.com/watch?v=XzpnQixzmog). A [fan-indexed stadium crowd still](https://ponerpics.org/images/6737779) uses the same name for a background pony in [Equestria Games](https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Equestria Games (fan-indexed crowd frame)"
+  ],
+  "namingHistory": "Apple Munchies is a merchandise name also used by fan indexes; spoken use in the episode is unverified.",
+  "sources": [
+    {
+      "url": "https://www.walmart.com/ip/45064654",
+      "label": "Nightmare Night collection retailer listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=XzpnQixzmog",
+      "label": "Packaged Apple Munchies figure unboxing"
+    },
+    {
+      "url": "https://ponerpics.org/images/6737779",
+      "label": "Fan-indexed stadium crowd frame"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Equestria Games, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T11:53:26.309Z",
+  "updatedAt": "2026-12-20T11:53:26.309Z"
+}

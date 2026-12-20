@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "powder-rouge",
+  "name": "Powder Rouge",
+  "status": "draft",
+  "profile": "### Powder Rouge\n\nPowder Rouge is the name on a [G4 Wave 19 blind-bag card](https://data.mlpmerch.com/blind-bag-cards/pony/powder-rouge/). A [fan character profile](https://milittleponi.blogspot.com/2014/03/powder-rouge-una-poni-terrestre-que.html) also applies the name to one of the stylists in [Green Isn’t Your Color](https://tv.apple.com/gb/episode/green-isnt-your-color/umc.cmc.3kmxxhp9u00nn4fxj8itz6gh2?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j); the licensed summary doesn’t name the pony.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Green Isn’t Your Color (fan identification)"
+  ],
+  "namingHistory": "The Wave 19 card documents the merchandise name. Its use for the TV stylist is a fan identification, not a verified on-screen credit.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/powder-rouge/",
+      "label": "Wave 19 Powder Rouge merchandise card"
+    },
+    {
+      "url": "https://milittleponi.blogspot.com/2014/03/powder-rouge-una-poni-terrestre-que.html",
+      "label": "Fan character profile and stylist identification"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/green-isnt-your-color/umc.cmc.3kmxxhp9u00nn4fxj8itz6gh2?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Green Isn’t Your Color, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T11:53:26.309Z",
+  "updatedAt": "2026-12-20T11:53:26.309Z"
+}
