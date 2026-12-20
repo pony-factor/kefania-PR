@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fire-streak",
+  "name": "Fire Streak",
+  "status": "draft",
+  "profile": "### Fire Streak\n\nFan scene indexes identify Fire Streak in a castle party scene in Rarity Investigates! and a Grand Galloping Gala group scene in The Best Night Ever. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rarity Investigates!",
+    "The Best Night Ever"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Fire Streak; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates",
+      "label": "Rarity Investigates! — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2158922",
+      "label": "Fan scene index for Rarity Investigates!"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever",
+      "label": "The Best Night Ever — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3272296",
+      "label": "Fan scene index for The Best Night Ever"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T22:53:01.000Z",
+  "updatedAt": "2026-12-19T22:53:01.000Z"
+}

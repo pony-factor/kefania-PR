@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-bumpkin",
+  "name": "Apple Bumpkin",
+  "status": "draft",
+  "profile": "### Apple Bumpkin\n\nApple Bumpkin is a background pony indexed in a wide shot at Sweet Apple Acres during *Apple Family Reunion*. A fan character guide depicts her with a green neckerchief.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use this name; the cited stills do not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3287239",
+      "label": "Fan-indexed Sweet Apple Acres still"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/52909.html",
+      "label": "Illustrated Apple Bumpkin fan character guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T01:53:01.000Z",
+  "updatedAt": "2026-12-19T01:53:01.000Z"
+}

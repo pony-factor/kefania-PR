@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "lucky-clover",
+  "name": "Lucky Clover",
+  "status": "draft",
+  "profile": "### Lucky Clover\n\nA fan scene index identifies Lucky Clover in the audience at Golden Oak Library in Too Many Pinkie Pies. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Too Many Pinkie Pies"
+  ],
+  "namingHistory": "The catalog and fan scene index use Lucky Clover; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165296/s03-e03-too-many-pinkie-pies",
+      "label": "Too Many Pinkie Pies — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/posts/129558?q=cool+star",
+      "label": "Fan scene index for Too Many Pinkie Pies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T21:53:01.000Z",
+  "updatedAt": "2026-12-19T21:53:01.000Z"
+}

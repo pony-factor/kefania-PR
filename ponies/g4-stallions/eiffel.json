@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "eiffel",
+  "name": "Eiffel",
+  "status": "draft",
+  "profile": "### Eiffel\n\nFan scene indexes identify Eiffel among the background ponies in Suited for Success and in a crowd in The Super Speedy Cider Squeezy 6000. The cited stills do not establish dialogue or individual actions.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Suited for Success",
+    "The Super Speedy Cider Squeezy 6000"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Eiffel; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198846/s01-e14-suited-for-success",
+      "label": "Suited for Success — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3290590",
+      "label": "Fan-indexed ensemble screencap from Suited for Success"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198945/s02-e15-the-super-speedy-cider-squeezy-6000",
+      "label": "The Super Speedy Cider Squeezy 6000 — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3289445",
+      "label": "Fan-indexed crowd screencap from The Super Speedy Cider Squeezy 6000"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T09:53:01.000Z",
+  "updatedAt": "2026-12-19T09:53:01.000Z"
+}

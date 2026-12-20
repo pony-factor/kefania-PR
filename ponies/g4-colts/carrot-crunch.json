@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "carrot-crunch",
+  "name": "Carrot Crunch",
+  "status": "draft",
+  "profile": "### Carrot Crunch\n\nCarrot Crunch appears in a group of young ponies in *Fame and Misfortune*. The available sources do not establish a speaking role in that scene.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Fame and Misfortune"
+  ],
+  "namingHistory": "The catalog identity is supported by fan indexing of the episode frame, not by spoken dialogue.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165199/s07-e14-fame-and-misfortune",
+      "label": "Fame and Misfortune — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1986514",
+      "label": "Fan-tagged reference to the group in the episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T08:53:23.188Z",
+  "updatedAt": "2026-12-18T08:53:23.188Z"
+}

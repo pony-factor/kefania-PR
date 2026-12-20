@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/bakufoon/art/Bon-Bon-571743743",
+      "label": "Bakufoon — Bon Bon minky plush"
+    },
+    {
+      "url": "https://www.deviantart.com/leonkay/art/Lyra-Rescue-Bon-Bon-852077649",
+      "label": "LeonKay — Lyra Rescue Bon Bon fan painting"
+    },
+    {
+      "url": "https://www.deviantart.com/marxhog/art/MLP-FiM---Bon-Bon-431577029",
+      "label": "Marxhog — Bon Bon vector, cutie mark credited to The-Smiling-Pony"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T06:05:43.504Z",
   "updatedAt": "2026-10-23T06:05:43.504Z"

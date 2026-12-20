@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "gourmand-ramsay",
+  "name": "Gourmand Ramsay",
+  "status": "draft",
+  "profile": "### Gourmand Ramsay\n\nFan scene indexes identify Gourmand Ramsay in a group scene at the Tasty Treat in Spice Up Your Life. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Spice Up Your Life"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Gourmand Ramsay; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165226/s06-e13-spice-up-your-life",
+      "label": "Spice Up Your Life — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1009484",
+      "label": "Fan scene index for Spice Up Your Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T22:53:01.000Z",
+  "updatedAt": "2026-12-19T22:53:01.000Z"
+}

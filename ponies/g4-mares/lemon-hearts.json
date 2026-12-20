@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lemon-hearts",
+  "name": "Lemon Hearts",
+  "status": "draft",
+  "profile": "### Lemon Hearts\n\nFan scene indexes identify Lemon Hearts in two small-group scenes in Amending Fences.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Amending Fences"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Lemon Hearts.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165252/s05-e12-amending-fences",
+      "label": "Amending Fences — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2274629",
+      "label": "Fan scene index for Amending Fences"
+    },
+    {
+      "url": "https://twibooru.org/2492622",
+      "label": "Fan scene index for Amending Fences"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T03:53:01.000Z",
+  "updatedAt": "2026-12-20T03:53:01.000Z"
+}

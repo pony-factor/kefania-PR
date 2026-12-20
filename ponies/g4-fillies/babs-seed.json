@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://drawinghowtodraw.com/2013/06/how-to-draw-babs-seed-from-my-little-pony-friendship-is-magic-with-easy-step-by-step-drawing-tutorial/",
+      "label": "Lisa — Illustrated Babs Seed drawing tutorial"
+    },
+    {
+      "url": "https://www.deviantart.com/ipandacakes/art/Pandaverse%3A-Babs-Seed-586571373",
+      "label": "iPandacakes — Pandaverse: Babs Seed, alternate-universe adult interpretation"
+    },
+    {
+      "url": "https://www.deviantart.com/caramelcookie/art/My-Little-Rookie-Pokemon-Trainer---Babs-Seed-635032867",
+      "label": "CaramelCookie — My Little Rookie Pokémon Trainer: Babs Seed, humanized crossover"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-02T15:59:20.159Z",
   "updatedAt": "2026-12-02T15:59:20.159Z"

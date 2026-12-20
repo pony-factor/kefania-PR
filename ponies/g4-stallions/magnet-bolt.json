@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "magnet-bolt",
+  "name": "Magnet Bolt",
+  "status": "draft",
+  "profile": "### Magnet Bolt\n\nFan scene indexes identify Magnet Bolt in the audience in The Washouts. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Washouts"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Magnet Bolt. An on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1523950",
+      "label": "Fan-indexed audience in The Washouts"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T20:53:01.000Z",
+  "updatedAt": "2026-12-19T20:53:01.000Z"
+}

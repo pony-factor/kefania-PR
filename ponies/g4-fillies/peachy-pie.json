@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "peachy-pie",
+  "name": "Peachy Pie",
+  "status": "draft",
+  "profile": "### Peachy Pie\n\nPeachy Pie is a background filly in *The Show Stoppers*. In the talent-show sequence, she roller-skates alongside Sunny Daze.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Show Stoppers"
+  ],
+  "namingHistory": "Peachy Pie is the catalog’s identification. These sources do not establish that the name is spoken in the episode.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers",
+      "label": "The Show Stoppers — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/401548",
+      "label": "The Show Stoppers — fan-tagged skating frame"
+    },
+    {
+      "url": "https://www.deviantart.com/media1997/art/The-Sunny-Lion-and-the-Bear-with-Brown-Peachy-Hair-894574272",
+      "label": "Media1997 — Sunny Daze and Peachy Pie crossover illustration (fan art)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T11:53:01.000Z",
+  "updatedAt": "2026-12-18T11:53:01.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cinnamon-pear",
+  "name": "Cinnamon Pear",
+  "status": "draft",
+  "profile": "### Cinnamon Pear\n\nCinnamon Pear is identified by a fan scene index in a group shot from the Apple–Pear rivalry flashback in The Perfect Pear. The shot does not establish her relationship to the Pear family.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Perfect Pear"
+  ],
+  "namingHistory": "The catalog and fan indexes use Cinnamon Pear; the cited sources do not establish an on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165201/s07-e13-the-perfect-pear",
+      "label": "The Perfect Pear — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1188307",
+      "label": "Fan-indexed rivalry flashback screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T07:53:01.000Z",
+  "updatedAt": "2026-12-19T07:53:01.000Z"
+}

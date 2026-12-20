@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sheriff-silverstar",
+  "name": "Sheriff Silverstar",
+  "status": "draft",
+  "profile": "### Sheriff Silverstar\n\nSheriff Silverstar is Appleloosa’s sheriff. He speaks for the settlers during their dispute with the buffalo over the orchard, and the dispute ends with an agreement that lets the buffalo stampede through the orchard.",
+  "aliases": [],
+  "appearance": "Earth pony stallion.",
+  "speakingStatus": "Speaking role in “Over a Barrel.”",
+  "appearances": [
+    "Over a Barrel"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/over-a-barrel/umc.cmc.3rijqnlzri8gtb5sh68yx1xfx",
+      "label": "Over a Barrel · licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Over_a_Barrel",
+      "label": "Episode transcript reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T22:59:03.176Z",
+  "updatedAt": "2026-12-17T22:59:03.176Z"
+}

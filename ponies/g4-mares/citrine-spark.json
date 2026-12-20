@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "citrine-spark",
+  "name": "Citrine Spark",
+  "status": "draft",
+  "profile": "### Citrine Spark\n\nFan scene indexes identify Citrine Spark in the student group in A Horse Shoe-In and the fireplace group in The Hearth’s Warming Club. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Horse Shoe-In",
+    "The Hearth’s Warming Club"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Citrine Spark. An on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165144/s09-e20-a-horse-shoe-in",
+      "label": "A Horse Shoe-In — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1682019",
+      "label": "Fan-indexed student group scene in A Horse Shoe-In"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165177/s08-e15-the-hearth-s-warming-club",
+      "label": "The Hearth’s Warming Club — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2009594",
+      "label": "Fan-indexed fireplace group in The Hearth’s Warming Club"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T20:53:01.000Z",
+  "updatedAt": "2026-12-19T20:53:01.000Z"
+}

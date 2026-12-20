@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "jeff-letrotski",
+  "name": "Jeff Letrotski",
+  "status": "draft",
+  "profile": "### Jeff Letrotski\n\nFan scene indexes identify Jeff Letrotski in two shots set in the bowling alley in The Big Mac Question.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Big Mac Question"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Jeff Letrotski.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165145/s09-e23-the-big-mac-question",
+      "label": "The Big Mac Question — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1703248",
+      "label": "Fan scene index for The Big Mac Question"
+    },
+    {
+      "url": "https://twibooru.org/1731576",
+      "label": "Fan scene index for The Big Mac Question"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T03:53:01.000Z",
+  "updatedAt": "2026-12-20T03:53:01.000Z"
+}

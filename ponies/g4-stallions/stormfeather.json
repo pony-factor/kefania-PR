@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "stormfeather",
+  "name": "Stormfeather",
+  "status": "draft",
+  "profile": "### Stormfeather\n\nA fan scene index identifies Stormfeather in a Pegasus group frame from Hearth's Warming Eve. The cited frames do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hearth's Warming Eve"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Stormfeather; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198946/s02-e13-hearth-s-warming-eve",
+      "label": "Hearth's Warming Eve — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2003965",
+      "label": "Fan-indexed unedited Pegasus group scene"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T12:53:01.000Z",
+  "updatedAt": "2026-12-19T12:53:01.000Z"
+}

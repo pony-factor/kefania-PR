@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "moonlight-raven",
+  "name": "Moonlight Raven",
+  "status": "draft",
+  "profile": "### Moonlight Raven\n\nFan scene indexes identify Moonlight Raven in the ensemble scene in Yakity-Sax, the racetrack audience in Parental Glideance, the Canterlot Carousel group scene in Canterlot Boutique, and the bleacher audience in The Washouts. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Yakity-Sax",
+    "Parental Glideance",
+    "Canterlot Boutique",
+    "The Washouts"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Moonlight Raven; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165172/s08-e18-yakity-sax",
+      "label": "Yakity-Sax — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3325713",
+      "label": "Fan-indexed ensemble scene in Yakity-Sax"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165206/s07-e07-parental-glideance",
+      "label": "Parental Glideance — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1137272",
+      "label": "Fan-indexed racetrack audience in Parental Glideance"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Canterlot Boutique — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1336866",
+      "label": "Fan-indexed Canterlot Carousel group scene in Canterlot Boutique"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1459125",
+      "label": "Fan-indexed bleacher audience in The Washouts"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T18:53:01.000Z",
+  "updatedAt": "2026-12-19T18:53:01.000Z"
+}

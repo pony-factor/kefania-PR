@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "goldengrape",
+  "name": "Goldengrape",
+  "status": "draft",
+  "profile": "### Goldengrape\n\nA fan scene index identifies Goldengrape among the background ponies gathered around Bright Mac and Pear Butter in a flashback in The Perfect Pear. The still does not establish an individual action or line.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Perfect Pear"
+  ],
+  "namingHistory": "The catalog and fan indexes use Goldengrape; the cited sources do not establish an on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165201/s07-e13-the-perfect-pear",
+      "label": "The Perfect Pear — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1159218",
+      "label": "Fan-indexed flashback crowd screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T07:53:01.000Z",
+  "updatedAt": "2026-12-19T07:53:01.000Z"
+}

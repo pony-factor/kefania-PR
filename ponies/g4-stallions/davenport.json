@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "davenport",
+  "name": "Davenport",
+  "status": "draft",
+  "profile": "### Davenport\n\nDavenport runs Quills and Sofas in Ponyville. When Spike needs a replacement quill, Davenport is out of stock and offers him a sofa instead.",
+  "aliases": [],
+  "appearance": "Earth pony stallion.",
+  "speakingStatus": "Speaking role in “Owl’s Well That Ends Well.”",
+  "appearances": [
+    "Owl’s Well That Ends Well"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=WMaYOSHVV0E",
+      "label": "Owl’s Well That Ends Well · licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Owl%27s_Well_That_Ends_Well",
+      "label": "Episode transcript reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T22:59:03.176Z",
+  "updatedAt": "2026-12-17T22:59:03.176Z"
+}

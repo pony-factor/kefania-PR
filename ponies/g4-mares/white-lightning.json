@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "white-lightning",
+  "name": "White Lightning",
+  "status": "draft",
+  "profile": "### White Lightning\n\nFan scene indexes identify White Lightning among the pegasi gathered in Hurricane Fluttershy. A separate fan-indexed still places White Lightning in a background group in Rainbow Falls. The cited images do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hurricane Fluttershy",
+    "Rainbow Falls"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use White Lightning; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198953/s02-e22-hurricane-fluttershy",
+      "label": "Hurricane Fluttershy — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/8974",
+      "label": "Fan-indexed gathering of pegasi"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165276/s04-e10-rainbow-falls",
+      "label": "Rainbow Falls — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2120564",
+      "label": "Fan-indexed Rainbow Falls background group"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T11:53:01.000Z",
+  "updatedAt": "2026-12-19T11:53:01.000Z"
+}

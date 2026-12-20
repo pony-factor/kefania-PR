@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "high-winds",
+  "name": "High Winds",
+  "status": "draft",
+  "profile": "### High Winds\n\nFan scene indexes identify High Winds in a castle gathering in Rarity Investigates! and a uniformed group in Newbie Dash. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rarity Investigates!",
+    "Newbie Dash"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use High Winds; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates",
+      "label": "Rarity Investigates! — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2158922",
+      "label": "Fan scene index for Rarity Investigates!"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165231/s06-e07-newbie-dash",
+      "label": "Newbie Dash — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1958014",
+      "label": "Fan scene index for Newbie Dash"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T23:53:01.000Z",
+  "updatedAt": "2026-12-19T23:53:01.000Z"
+}

@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ponet",
+  "name": "Ponet",
+  "status": "draft",
+  "profile": "### Ponet\n\nFan scene indexes identify Ponet in the Ponyville bridge scene in Hearts and Hooves Day, with additional indexed appearances in Canterlot Boutique and On Your Marks. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hearts and Hooves Day",
+    "Canterlot Boutique",
+    "On Your Marks"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Ponet; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198947/s02-e17-hearts-and-hooves-day",
+      "label": "Hearts and Hooves Day — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3322059",
+      "label": "Fan-indexed scene from Hearts and Hooves Day"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Canterlot Boutique — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/749910",
+      "label": "Fan-indexed scene from Canterlot Boutique"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165234/s06-e04-on-your-marks",
+      "label": "On Your Marks — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2629182",
+      "label": "Fan-indexed scene from On Your Marks"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T15:53:01.000Z",
+  "updatedAt": "2026-12-19T15:53:01.000Z"
+}

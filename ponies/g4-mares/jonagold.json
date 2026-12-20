@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "jonagold",
+  "name": "Jonagold",
+  "status": "draft",
+  "profile": "### Jonagold\n\nJonagold is indexed among the ponies gathered at Sweet Apple Acres in *Apple Family Reunion*. She is also identified in a cropped still that focuses on Apple Crumble.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited stills do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/585584",
+      "label": "Fan-indexed Sweet Apple Acres reunion crowd"
+    },
+    {
+      "url": "https://ponerpics.org/images/523108?sort%5B%5D=523108",
+      "label": "Fan-indexed cropped still focusing on Apple Crumble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T22:53:01.000Z",
+  "updatedAt": "2026-12-18T22:53:01.000Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rolling-thunder",
+  "name": "Rolling Thunder",
+  "status": "draft",
+  "profile": "### Rolling Thunder\n\nFan scene indexes identify Rolling Thunder in a uniformed group in The Washouts.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Washouts"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Rolling Thunder.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2014194",
+      "label": "Fan scene index for The Washouts"
+    },
+    {
+      "url": "https://twibooru.org/2013609",
+      "label": "Fan scene index for The Washouts"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T03:53:01.000Z",
+  "updatedAt": "2026-12-20T03:53:01.000Z"
+}

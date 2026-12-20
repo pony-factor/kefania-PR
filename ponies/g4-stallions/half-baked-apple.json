@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "half-baked-apple",
+  "name": "Half Baked Apple",
+  "status": "draft",
+  "profile": "### Half Baked Apple\n\nHalf Baked Apple appears with other ponies at the Sweet Apple Acres gathering in *Apple Family Reunion*. Two fan scene indexes identify him among the reunion attendees.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited stills do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/176187",
+      "label": "Fan-indexed Apple Family Reunion still"
+    },
+    {
+      "url": "https://twibooru.org/172854",
+      "label": "Second fan-indexed reunion still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T23:53:01.000Z",
+  "updatedAt": "2026-12-18T23:53:01.000Z"
+}

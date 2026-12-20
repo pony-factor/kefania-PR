@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "starburst",
+  "name": "Starburst",
+  "status": "draft",
+  "profile": "### Starburst\n\nFan scene indexes identify Starburst in two Rainbow Falls group shots and in a Golden Oak Library crowd in Too Many Pinkie Pies. The cited scenes do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rainbow Falls",
+    "Too Many Pinkie Pies"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Starburst; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165276/s04-e10-rainbow-falls",
+      "label": "Rainbow Falls — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2120564",
+      "label": "Fan-indexed group scene from Rainbow Falls"
+    },
+    {
+      "url": "https://twibooru.org/3211488",
+      "label": "Fan-indexed separate group scene from Rainbow Falls"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165296/s03-e03-too-many-pinkie-pies",
+      "label": "Too Many Pinkie Pies — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/129558",
+      "label": "Fan-indexed library crowd from Too Many Pinkie Pies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T14:53:01.000Z",
+  "updatedAt": "2026-12-19T14:53:01.000Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "kettle-corn",
+  "name": "Kettle Corn",
+  "status": "draft",
+  "profile": "### Kettle Corn\n\nKettle Corn attends the Cutie Mark Crusaders’ day camp. She paints circles and speaks in haiku.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Marks and Recreation"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165192/s07-e21-marks-and-recreation",
+      "label": "Marks and Recreation — licensed episode"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/10/marks-and-recreation-episode-followup.html",
+      "label": "Character identification and scene reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T06:49:56.491Z",
+  "updatedAt": "2026-12-18T06:49:56.491Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "lance",
+  "name": "Lance",
+  "status": "draft",
+  "profile": "### Lance\n\nLance is the colt identified by fan indexes in the fencing sequence of *The Cutie Pox*. He wears a mesh fencing mask and a padded white jacket; the scene is part of the episode in which Apple Bloom develops a succession of unwanted talents.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Pox"
+  ],
+  "namingHistory": "The name comes from fan indexing and the catalog, not dialogue verified in this episode.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
+      "label": "The Cutie Pox — licensed episode"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-mlp-ponies-json-L6786",
+      "label": "Archived fan scene index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T13:53:01.000Z",
+  "updatedAt": "2026-12-18T13:53:01.000Z"
+}

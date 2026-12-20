@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "skid-marks",
+  "name": "Skid Marks",
+  "status": "draft",
+  "profile": "### Skid Marks\n\nSkid Marks is identified in a crowd of foals gathered at the Golden Oak Library in *Twilight Time*. The scene is a background appearance rather than an individual storyline.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Twilight Time"
+  ],
+  "namingHistory": "Skid Marks is the catalog’s identification. These sources do not establish that the name is spoken in the episode.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200164710/s04-e15-twilight-time",
+      "label": "Twilight Time — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/410943",
+      "label": "Twilight Time — fan-tagged library crowd frame"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T11:53:01.000Z",
+  "updatedAt": "2026-12-18T11:53:01.000Z"
+}

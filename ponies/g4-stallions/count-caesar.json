@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "count-caesar",
+  "name": "Count Caesar",
+  "status": "draft",
+  "profile": "### Count Caesar\n\nFan scene indexes identify Count Caesar in a small group in The Ticket Master and in the Canterlot gala crowd in The Best Night Ever. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Ticket Master",
+    "The Best Night Ever"
+  ],
+  "namingHistory": "The catalog and fan indexes use Count Caesar. The gala index distinguishes this tag from Caesar; the cited evidence does not establish a title or an on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198828/s01-e03-the-ticket-master",
+      "label": "The Ticket Master — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2286785",
+      "label": "Fan-indexed group scene"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever",
+      "label": "The Best Night Ever — licensed episode"
+    },
+    {
+      "url": "https://www.twibooru.org/1498744",
+      "label": "Fan-indexed Canterlot gala crowd"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T01:53:01.000Z",
+  "updatedAt": "2026-12-20T01:53:01.000Z"
+}

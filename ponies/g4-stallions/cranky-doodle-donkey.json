@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cranky-doodle-donkey",
+  "name": "Cranky Doodle Donkey",
+  "status": "draft",
+  "profile": "### Cranky Doodle Donkey\n\nCranky Doodle Donkey moves to Ponyville and wants to be left alone. Pinkie Pie keeps trying to befriend him, then learns he has been looking for Matilda and helps reunite them.",
+  "aliases": [],
+  "appearance": "Donkey.",
+  "speakingStatus": "Speaking role in “A Friend in Deed.”",
+  "appearances": [
+    "A Friend in Deed"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk",
+      "label": "A Friend in Deed · Hasbro episode listing on Apple TV"
+    },
+    {
+      "url": "https://www.deviantart.com/sircxyrtyx/art/Cranky-Doodle-Donkey-286037729",
+      "label": "SirCxyrtyx — episode-traced vector of Cranky’s first toupee"
+    },
+    {
+      "url": "https://www.deviantart.com/andoanimalia/art/Younger-Cranky-Doodle-Donkey-x-Matilda-879962764",
+      "label": "AndoAnimalia — episode-traced vector of younger Cranky and Matilda"
+    },
+    {
+      "url": "https://www.deviantart.com/thebosscamacho/art/Cranky-Doodle-Donkey-534854320",
+      "label": "thebosscamacho — Cranky Doodle Donkey fan vector"
+    },
+    {
+      "url": "https://www.deviantart.com/3d4d/art/Cranky-Doodle-and-Matilda-528741895",
+      "label": "3D4D — Cranky Doodle Donkey and Matilda fan artwork"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T21:50:49.466Z",
+  "updatedAt": "2026-12-17T21:50:49.466Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "ginger-tea",
+  "name": "Ginger Tea",
+  "status": "draft",
+  "profile": "### Ginger Tea\n\nGinger Tea is one of the young ponies gathered with Flurry Heart in *Once Upon a Zeppelin*. A fan-indexed still identifies her among the foals in the group cuddle scene.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Once Upon a Zeppelin"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited scene does not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165190/s07-e22-once-upon-a-zeppelin",
+      "label": "Once Upon a Zeppelin — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1230649",
+      "label": "Fan-indexed group cuddle still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T20:53:01.000Z",
+  "updatedAt": "2026-12-18T20:53:01.000Z"
+}

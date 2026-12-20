@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lemon-chiffon",
+  "name": "Lemon Chiffon",
+  "status": "draft",
+  "profile": "### Lemon Chiffon\n\nA fan-indexed episode crop identifies Lemon Chiffon among the background ponies in Fame and Misfortune. The crop does not establish that she speaks or participates in the argument.",
+  "aliases": [],
+  "appearance": "Clothed earth pony in the indexed crop.",
+  "speakingStatus": "",
+  "appearances": [
+    "Fame and Misfortune"
+  ],
+  "namingHistory": "The catalog and fan indexes use Lemon Chiffon; the cited sources do not establish an on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165199/s07-e14-fame-and-misfortune",
+      "label": "Fame and Misfortune — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1193978",
+      "label": "Fan-indexed cropped episode still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T07:53:01.000Z",
+  "updatedAt": "2026-12-19T07:53:01.000Z"
+}

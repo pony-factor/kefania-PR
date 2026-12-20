@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "magdalena",
+  "name": "Magdalena",
+  "status": "draft",
+  "profile": "### Magdalena\n\nMagdalena is a background pony indexed both in the series premiere and in *Apple Family Reunion*. The first scene index places her in the group shown with Twilight Sparkle and Spike; the reunion index places her among the ponies gathered at Sweet Apple Acres.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Friendship Is Magic, Part 1",
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use this name; the cited material does not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198829/s01-e01-friendship-is-magic-pt-1",
+      "label": "Friendship Is Magic, Part 1 — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2007517",
+      "label": "Fan-indexed pilot group still with Twilight and Spike"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3287239",
+      "label": "Fan-indexed Sweet Apple Acres reunion ensemble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T03:53:01.000Z",
+  "updatedAt": "2026-12-19T03:53:01.000Z"
+}

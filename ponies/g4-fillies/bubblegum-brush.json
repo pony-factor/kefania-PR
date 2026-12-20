@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "bubblegum-brush",
+  "name": "Bubblegum Brush",
+  "status": "draft",
+  "profile": "### Bubblegum Brush\n\nBubblegum Brush is visible among the young ponies in a group scene in *Fame and Misfortune*.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Fame and Misfortune"
+  ],
+  "namingHistory": "Used as the catalog identity; not established as spoken dialogue in these sources.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165199/s07-e14-fame-and-misfortune",
+      "label": "Fame and Misfortune — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1986514",
+      "label": "Fame and Misfortune — fan-tagged group frame"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Foals",
+      "label": "MLP Fandom — illustrated foals reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T09:49:13.178Z",
+  "updatedAt": "2026-12-18T09:49:13.178Z"
+}

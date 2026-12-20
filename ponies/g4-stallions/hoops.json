@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hoops",
+  "name": "Hoops",
+  "status": "draft",
+  "profile": "### Hoops\n\nHoops is one of the pegasi who tease Rainbow Dash in Cloudsdale before the Best Young Flyer competition. His role here is separate from any names assigned to similar background designs.",
+  "aliases": [],
+  "appearance": "Pegasus stallion.",
+  "speakingStatus": "Speaking role in “Sonic Rainboom.”",
+  "appearances": [
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Sonic Rainboom · licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Sonic_Rainboom",
+      "label": "Episode transcript reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T22:59:03.176Z",
+  "updatedAt": "2026-12-17T22:59:03.176Z"
+}

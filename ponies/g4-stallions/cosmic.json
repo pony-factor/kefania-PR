@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cosmic",
+  "name": "Cosmic",
+  "status": "draft",
+  "profile": "### Cosmic\n\nFan scene indexes identify Cosmic in group shots from Rainbow Falls and It Isn't the Mane Thing About You. The cited images do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rainbow Falls",
+    "It Isn't the Mane Thing About You"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Cosmic; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165276/s04-e10-rainbow-falls",
+      "label": "Rainbow Falls — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2120564",
+      "label": "Fan-indexed unedited Rainbow Falls group scene"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165194/s07-e19-it-isn-t-the-mane-thing-about-you",
+      "label": "It Isn't the Mane Thing About You — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3336404",
+      "label": "Fan-indexed unedited Ponyville crowd"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T13:53:01.000Z",
+  "updatedAt": "2026-12-19T13:53:01.000Z"
+}

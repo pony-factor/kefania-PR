@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "warm-front",
+  "name": "Warm Front",
+  "status": "draft",
+  "profile": "### Warm Front\n\nFan scene indexes identify Warm Front in group frames from Rainbow Falls and Sonic Rainboom. The cited frames do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rainbow Falls",
+    "Sonic Rainboom"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Warm Front; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165276/s04-e10-rainbow-falls",
+      "label": "Rainbow Falls — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2120564",
+      "label": "Fan-indexed unedited Rainbow Falls ensemble"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Sonic Rainboom — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2146082",
+      "label": "Fan-indexed unedited Cloudiseum ensemble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T12:53:01.000Z",
+  "updatedAt": "2026-12-19T12:53:01.000Z"
+}

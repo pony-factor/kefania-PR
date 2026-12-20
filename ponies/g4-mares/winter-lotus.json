@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "winter-lotus",
+  "name": "Winter Lotus",
+  "status": "draft",
+  "profile": "### Winter Lotus\n\nA Ponyville group still from The Perfect Pear is fan-indexed with Winter Lotus alongside Big McIntosh and Twilight Sparkle. The still does not establish an individual speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Perfect Pear"
+  ],
+  "namingHistory": "The catalog and fan indexes use Winter Lotus; the cited sources do not establish an on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165201/s07-e13-the-perfect-pear",
+      "label": "The Perfect Pear — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3493317",
+      "label": "Fan-indexed Ponyville group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T07:53:01.000Z",
+  "updatedAt": "2026-12-19T07:53:01.000Z"
+}

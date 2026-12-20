@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rainbowshine",
+  "name": "Rainbowshine",
+  "status": "draft",
+  "profile": "### Rainbowshine\n\nFan scene indexes identify Rainbowshine among the pegasi gathered in Hurricane Fluttershy. The cited images do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Hurricane Fluttershy"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Rainbowshine; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198953/s02-e22-hurricane-fluttershy",
+      "label": "Hurricane Fluttershy — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/8974",
+      "label": "Fan-indexed gathering of pegasi"
+    },
+    {
+      "url": "https://twibooru.org/3044112",
+      "label": "Fan-indexed wider pegasus ensemble"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T11:53:01.000Z",
+  "updatedAt": "2026-12-19T11:53:01.000Z"
+}

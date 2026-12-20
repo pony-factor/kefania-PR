@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "perfect-pie",
+  "name": "Perfect Pie",
+  "status": "draft",
+  "profile": "### Perfect Pie\n\nPerfect Pie is indexed among the background ponies at Sweet Apple Acres in *Apple Family Reunion*. A fan-indexed still places her in the same group as Apple Cinnamon, Candy Apples, and Jonagold during the reunion.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use this name; the cited material does not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/156876",
+      "label": "Fan-indexed reunion group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T02:53:01.000Z",
+  "updatedAt": "2026-12-19T02:53:01.000Z"
+}

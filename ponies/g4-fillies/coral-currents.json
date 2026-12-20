@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "coral-currents",
+  "name": "Coral Currents",
+  "status": "draft",
+  "profile": "### Coral Currents\n\nCoral Currents is an earth-pony filly indexed in a shot with Sandbar’s family in *The Ending of the End*. She is also indexed among the ponies in a Ponyville crowd during the two-part story.",
+  "aliases": [],
+  "appearance": "Earth-pony filly.",
+  "speakingStatus": "",
+  "appearances": [
+    "The Ending of the End"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexing; the cited stills do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-ending-of-the-end-part-i/umc.cmc.33uphvi34f66lptbmw67s48g8?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Ending of the End, Part I — licensed episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-ending-of-the-end-part-ii/umc.cmc.3yodrmwvbr5gjua15wmrb0xcx?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Ending of the End, Part II — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1746622",
+      "label": "Fan-indexed cropped still of Sandbar’s family group"
+    },
+    {
+      "url": "https://twibooru.org/2051915",
+      "label": "Fan-indexed Ponyville crowd still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T21:53:01.000Z",
+  "updatedAt": "2026-12-18T21:53:01.000Z"
+}

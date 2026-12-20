@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "red-june",
+  "name": "Red June",
+  "status": "draft",
+  "profile": "### Red June\n\nRed June is an earth-pony filly seen at the Sweet Apple Acres reunion in *Apple Family Reunion*. A fan-indexed close-up singles her out, and she is also indexed in the plate-spinning scene with Babs Seed and Apple Squash.",
+  "aliases": [],
+  "appearance": "Earth-pony filly.",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "Identified by the catalog and fan scene indexes; the cited scenes do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/246521",
+      "label": "Fan-indexed solo still of Red June"
+    },
+    {
+      "url": "https://ponerpics.org/images/190363",
+      "label": "Fan-indexed plate-spinning scene with Babs Seed"
+    },
+    {
+      "url": "https://twibooru.org/585584",
+      "label": "Fan-indexed crowd still at Sweet Apple Acres"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T18:53:01.000Z",
+  "updatedAt": "2026-12-18T18:53:01.000Z"
+}

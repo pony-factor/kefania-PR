@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rainbow-stars",
+  "name": "Rainbow Stars",
+  "status": "draft",
+  "profile": "### Rainbow Stars\n\nA fan scene index identifies Rainbow Stars in a Ponyville crowd shot from It Isn't the Mane Thing About You. The cited scenes do not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "It Isn't the Mane Thing About You"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Rainbow Stars; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165194/s07-e19-it-isn-t-the-mane-thing-about-you",
+      "label": "It Isn't the Mane Thing About You — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3336404",
+      "label": "Fan-indexed Ponyville crowd from It Isn't the Mane Thing About You"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T14:53:01.000Z",
+  "updatedAt": "2026-12-19T14:53:01.000Z"
+}

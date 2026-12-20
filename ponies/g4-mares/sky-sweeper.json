@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sky-sweeper",
+  "name": "Sky Sweeper",
+  "status": "draft",
+  "profile": "### Sky Sweeper\n\nFan scene indexes identify Sky Sweeper among the ponies in an ensemble shot with Rainbow Dash and Tank in Tanks for the Memories. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Tanks for the Memories"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Sky Sweeper; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165259/s05-e05-tanks-for-the-memories",
+      "label": "Tanks for the Memories — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3339790",
+      "label": "Fan-indexed scene from Tanks for the Memories"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T15:53:01.000Z",
+  "updatedAt": "2026-12-19T15:53:01.000Z"
+}

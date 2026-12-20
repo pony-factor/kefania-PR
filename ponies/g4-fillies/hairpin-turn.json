@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "hairpin-turn",
+  "name": "Hairpin Turn",
+  "status": "draft",
+  "profile": "### Hairpin Turn\n\nHairpin Turn is one of three fillies in helmets and roller skates in *Call of the Cutie*. Her individual scene index identifies her by her tan coat and dark brown mane.",
+  "aliases": [],
+  "appearance": "Tan coat and dark brown mane.",
+  "speakingStatus": "",
+  "appearances": [
+    "Call of the Cutie"
+  ],
+  "namingHistory": "The catalog and fan scene index identify the filly; the cited sources do not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198842/s01-e12-call-of-the-cutie",
+      "label": "Call of the Cutie — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1070712",
+      "label": "Fan-indexed roller-skating scene"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-mlp-ponies-json-L6765",
+      "label": "Archived individual scene index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T15:53:01.000Z",
+  "updatedAt": "2026-12-18T15:53:01.000Z"
+}

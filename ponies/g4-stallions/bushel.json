@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "bushel",
+  "name": "Bushel",
+  "status": "draft",
+  "profile": "### Bushel\n\nBushel is one of the background ponies fan indexes identify in *Apple Family Reunion*. He is tagged in both a crowd scene at the reunion and a separate group shot at the barn.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Apple Family Reunion"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use this name; the cited stills do not establish that it is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165290/s03-e09-apple-family-reunion",
+      "label": "Apple Family Reunion — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/156401",
+      "label": "Fan-indexed reunion crowd still"
+    },
+    {
+      "url": "https://twibooru.org/3500037",
+      "label": "Fan-indexed barn group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T01:53:01.000Z",
+  "updatedAt": "2026-12-19T01:53:01.000Z"
+}

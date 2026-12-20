@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "spring-fresh",
+  "name": "Spring Fresh",
+  "status": "draft",
+  "profile": "### Spring Fresh\n\nFan scene indexes identify Spring Fresh in a Canterlot gala crowd in The Best Night Ever. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Best Night Ever"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Spring Fresh; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever",
+      "label": "The Best Night Ever — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1498744",
+      "label": "Fan scene index for The Best Night Ever"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T00:53:01.000Z",
+  "updatedAt": "2026-12-20T00:53:01.000Z"
+}

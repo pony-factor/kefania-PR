@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sun-chaser",
+  "name": "Sun Chaser",
+  "status": "draft",
+  "profile": "### Sun Chaser\n\nFan scene indexes identify Sun Chaser in a castle gathering in Rarity Investigates!. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Rarity Investigates!"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Sun Chaser; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates",
+      "label": "Rarity Investigates! — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2158922",
+      "label": "Fan scene index for Rarity Investigates!"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T23:53:01.000Z",
+  "updatedAt": "2026-12-19T23:53:01.000Z"
+}

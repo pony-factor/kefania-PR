@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/bloodypink-m/art/Mlp-Fanart:-Cheerilee-914796221",
+      "label": "BloodyPink-M — Mlp Fanart: Cheerilee"
+    },
+    {
+      "url": "https://www.deviantart.com/little-broy-peep/art/MLP-Cheerilee-Plush-953105503",
+      "label": "Little-Broy-Peep — MLP Cheerilee Plush"
+    },
+    {
+      "url": "https://www.deviantart.com/royalshine/art/Cheerilee-on-the-beach.-387574033",
+      "label": "RoyalShine — Cheerilee on the beach; cutie mark credited to ooklah"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-20T11:35:15.505Z",
   "updatedAt": "2026-10-20T11:35:15.505Z"

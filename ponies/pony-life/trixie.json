@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "trixie",
+  "name": "Trixie",
+  "status": "draft",
+  "profile": "### Trixie\n\nTrixie spends time with the ponies, who help her discover what it means to be a friend. This profile follows the *Pony Life* series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Friendship Gems"
+  ],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/friendship-gems--dol-fin-ale/umc.cmc.4053quk96p0w6kkkiz7mm5r4o",
+      "label": "Friendship Gems / Dol-Fin-ale — Apple TV episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T23:57:22.341Z",
+  "updatedAt": "2026-12-17T23:57:22.341Z"
+}

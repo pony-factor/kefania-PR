@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "neon-lights",
+  "name": "Neon Lights",
+  "status": "draft",
+  "profile": "### Neon Lights\n\nFan scene indexes identify Neon Lights in an ensemble shot from Yakity-Sax and the racetrack audience in Parental Glideance. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Yakity-Sax",
+    "Parental Glideance"
+  ],
+  "namingHistory": "The catalog and fan scene indexes use Neon Lights; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165172/s08-e18-yakity-sax",
+      "label": "Yakity-Sax — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3325713",
+      "label": "Fan-indexed ensemble in Yakity-Sax"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165206/s07-e07-parental-glideance",
+      "label": "Parental Glideance — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1137272",
+      "label": "Fan-indexed racetrack audience in Parental Glideance"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-19T17:53:01.000Z",
+  "updatedAt": "2026-12-19T17:53:01.000Z"
+}

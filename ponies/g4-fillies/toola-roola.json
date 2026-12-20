@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "toola-roola",
+  "name": "Toola Roola",
+  "status": "draft",
+  "profile": "### Toola Roola\n\nToola Roola is one of two fillies Twilight Sparkle meets in the middle of a falling-out in “Fame and Misfortune.” Twilight offers the fillies her friends’ published journal for advice. Toola Roola and Coconut Cream later visit the castle together and explain that the journal helped them make up.",
+  "aliases": [],
+  "appearance": "Earth pony filly.",
+  "speakingStatus": "Speaking role in “Fame and Misfortune.”",
+  "appearances": [
+    "Fame and Misfortune"
+  ],
+  "namingHistory": "Twilight addresses her by name in “Fame and Misfortune.”",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=9VD69mYisoU",
+      "label": "Fame and Misfortune · Hasbro official full episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/Transcripts/Fame_and_Misfortune",
+      "label": "Fan transcript for dialogue and identity cross-check"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-17T20:56:14.140Z",
+  "updatedAt": "2026-12-17T20:56:14.140Z"
+}

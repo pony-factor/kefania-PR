@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "archer",
+  "name": "Archer",
+  "status": "draft",
+  "profile": "### Archer\n\nIn *Call of the Cutie*, a tagged schoolhouse shot places Archer among the fillies sitting at desks during Apple Bloom’s school day.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Call of the Cutie"
+  ],
+  "namingHistory": "The catalog and tagged scene identify this character; these sources do not establish that the name is spoken.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198842/s01-e12-call-of-the-cutie",
+      "label": "Call of the Cutie — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2057457",
+      "label": "Call of the Cutie — fan-tagged episode frame"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T12:53:01.000Z",
+  "updatedAt": "2026-12-18T12:53:01.000Z"
+}

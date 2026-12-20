@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "aura",
+  "name": "Aura",
+  "status": "draft",
+  "profile": "### Aura\n\nIn *The Mysterious Mare Do Well*, Rainbow Dash pulls a filly out of a well. The fan character index identifies the rescued filly as Aura.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Mysterious Mare Do Well"
+  ],
+  "namingHistory": "Catalog name; the cited scene does not establish a spoken name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198935/s02-e08-the-mysterious-mare-do-well",
+      "label": "The Mysterious Mare Do Well — licensed episode"
+    },
+    {
+      "url": "https://www.bronies.de/showthread.php?mode=linear&pid=3661292&tid=17117#pid3661292",
+      "label": "Fan character index identifying the well rescue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-18T16:53:01.000Z",
+  "updatedAt": "2026-12-18T16:53:01.000Z"
+}
