@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "peanut-plant",
+  "name": "Peanut Plant",
+  "status": "draft",
+  "profile": "### Peanut Plant\n\nPeanut Plant is a G4 background stallion also indexed as Keykeeper Concierge in the [fan-tagged convention episode still](https://ponerpics.org/images/7406394). The alternate label is a fan identifier, not a verified production credit. See [Stranger Than Fan Fiction](https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) for the episode listing.",
+  "aliases": [
+    "Keykeeper Concierge"
+  ],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Stranger Than Fan Fiction (fan-indexed scene)"
+  ],
+  "namingHistory": "Peanut Plant is the catalog and fan-indexed name; spoken use is unverified.",
+  "sources": [
+    {
+      "url": "https://ponerpics.org/images/7406394",
+      "label": "Fan-indexed Stranger Than Fan Fiction screenshot"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Stranger Than Fan Fiction, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T14:54:44.379Z",
+  "updatedAt": "2026-12-20T14:54:44.379Z"
+}
