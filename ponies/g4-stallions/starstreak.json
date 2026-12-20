@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "starstreak",
+  "name": "Starstreak",
+  "status": "draft",
+  "profile": "### Starstreak\n\nStarstreak is one of the fashion-show participants shown with Inky Rose and Lily Lace in [Honest Apple](https://tv.apple.com/us/episode/honest-apple/umc.cmc.330cmiz025ul4d07hjax5wg2x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-indexed scene capture](https://twibooru.org/1131649) tags the three together.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Honest Apple"
+  ],
+  "namingHistory": "Starstreak is the name used in Sweetiebot’s catalog and the indexed frame.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/honest-apple/umc.cmc.330cmiz025ul4d07hjax5wg2x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Honest Apple — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1131649",
+      "label": "Friendship Is Magic fashion-show frame, fan-indexed under Starstreak"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T09:53:53.994Z",
+  "updatedAt": "2026-12-20T09:53:53.994Z"
+}
