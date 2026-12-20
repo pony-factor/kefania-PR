@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "blue-moon",
+  "name": "Blue Moon",
+  "status": "draft",
+  "profile": "### Blue Moon\n\nBlue Moon is a G4 background stallion identified by name in a [fan-indexed Crystal Stadium crowd still](https://ponerpics.org/images/6737779) from [Equestria Games](https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The still does not establish a role in the competition.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Equestria Games (fan-indexed scene)"
+  ],
+  "namingHistory": "The catalog and fan scene index use Blue Moon; the licensed listing does not credit that name.",
+  "sources": [
+    {
+      "url": "https://ponerpics.org/images/6737779",
+      "label": "Fan scene index for Equestria Games"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Equestria Games, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T12:54:28.787Z",
+  "updatedAt": "2026-12-20T12:54:28.787Z"
+}
