@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/shortandshy/art/Minuette-378793750",
+      "label": "Minuette mixed-media painting by ShortAndShy"
+    },
+    {
+      "url": "https://www.deviantart.com/the-bitterman/art/Minuette-with-ponytail-414588507",
+      "label": "Minuette with ponytail by the-bitterman"
+    },
+    {
+      "url": "https://www.deviantart.com/solid32/art/Hug-Me%21-Minuette-679706832",
+      "label": "Young Minuette illustration by solid32"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-17T18:21:13.593Z",
-  "updatedAt": "2026-11-17T18:21:13.593Z"
+  "updatedAt": "2026-12-20T13:55:54.847Z"
 }

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fast-clip",
+  "name": "Fast Clip",
+  "status": "draft",
+  "profile": "### Fast Clip\n\nFast Clip is a G4 background pony identified in a [fan-indexed scene](https://twibooru.org/995728) from [Top Bolt](https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry). The scene index supplies the name, not the licensed episode listing.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Top Bolt"
+  ],
+  "namingHistory": "Fast Clip is used by the catalog and fan scene index; spoken use is unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/995728",
+      "label": "Top Bolt, fan-indexed scene"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry",
+      "label": "Top Bolt, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T13:55:54.847Z",
+  "updatedAt": "2026-12-20T13:55:54.847Z"
+}
