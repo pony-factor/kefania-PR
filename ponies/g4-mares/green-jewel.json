@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "green-jewel",
+  "name": "Green Jewel",
+  "status": "draft",
+  "profile": "### Green Jewel\n\nGreen Jewel is the name used for a small Hasbro G4 collectible. The [Series 8 product listing](https://toywiz.com/my-little-pony-series-8-green-jewel-2-inch-pvc-figure/) shows the two-inch PVC figure. This record covers that toy release and does not identify it with a television or game character.",
+  "aliases": [],
+  "appearance": "Two-inch Series 8 PVC figure",
+  "speakingStatus": "",
+  "appearances": [
+    "Two-inch Series 8 PVC figure (Hasbro merchandise)"
+  ],
+  "namingHistory": "Green Jewel is used in G4 merchandise records.",
+  "sources": [
+    {
+      "url": "https://toywiz.com/my-little-pony-series-8-green-jewel-2-inch-pvc-figure/",
+      "label": "Hasbro Series 8 Green Jewel product photographs"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/bbcmcgj/",
+      "label": "MLP Merch Crystal Mini Collection reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T17:50:01.652Z",
+  "updatedAt": "2026-12-20T17:50:01.652Z"
+}
