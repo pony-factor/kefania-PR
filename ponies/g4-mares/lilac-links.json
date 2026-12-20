@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lilac-links",
+  "name": "Lilac Links",
+  "status": "draft",
+  "profile": "### Lilac Links\n\nLilac Links is the name on a G4 blind-bag collectible. The [retailer’s figure photo](https://newgraymare.com/shop/home/279-wave-1-applejack-02.html) documents the toy; this profile does not assign her a television role.",
+  "aliases": [],
+  "appearance": "Small blind-bag figure.",
+  "speakingStatus": "",
+  "appearances": [
+    "G4 blind-bag figure (merchandise)"
+  ],
+  "namingHistory": "Lilac Links is the name used in merchandise listings.",
+  "sources": [
+    {
+      "url": "https://newgraymare.com/shop/home/279-wave-1-applejack-02.html",
+      "label": "New Gray Mare figure photo and listing"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/17w10/",
+      "label": "MLP Merch collectible index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T18:51:03.414Z",
+  "updatedAt": "2026-12-20T18:51:03.414Z"
+}
