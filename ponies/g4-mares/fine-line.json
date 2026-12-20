@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fine-line",
+  "name": "Fine Line",
+  "status": "draft",
+  "profile": "### Fine Line\n\nFan scene indexes identify Fine Line in a Canterlot gala crowd in The Best Night Ever and a wedding audience in A Canterlot Wedding (part unverified). The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Best Night Ever",
+    "A Canterlot Wedding"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Fine Line; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever",
+      "label": "The Best Night Ever — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/37599?q=caesar",
+      "label": "Fan scene index for The Best Night Ever"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198956/s02-e25-a-canterlot-wedding-pt-1",
+      "label": "A Canterlot Wedding, Part 1 — licensed episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198957/s02-e26-a-canterlot-wedding-pt-2",
+      "label": "A Canterlot Wedding, Part 2 — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/47154",
+      "label": "Fan-indexed wedding audience; exact part unverified"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T00:53:01.000Z",
+  "updatedAt": "2026-12-20T00:53:01.000Z"
+}
