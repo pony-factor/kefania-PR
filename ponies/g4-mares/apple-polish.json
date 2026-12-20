@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-polish",
+  "name": "Apple Polish",
+  "status": "draft",
+  "profile": "### Apple Polish\n\nLook for Apple Polish in the [bleachers in The Washouts](https://twibooru.org/1523950). The fan scene index identifies Apple Polish in the stands, and another index places the pony in the [crowd in Yakity-Sax](https://twibooru.org/3325713). These are background appearances, not evidence of a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Washouts",
+    "Yakity-Sax"
+  ],
+  "namingHistory": "Apple Polish is the catalog and fan-index name. No spoken name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1523950",
+      "label": "Fan scene index for the bleachers in The Washouts"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165172/s08-e18-yakity-sax",
+      "label": "Yakity-Sax — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3325713",
+      "label": "Fan scene index for the crowd in Yakity-Sax"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T05:54:23.396Z",
+  "updatedAt": "2026-12-20T05:54:23.396Z"
+}
