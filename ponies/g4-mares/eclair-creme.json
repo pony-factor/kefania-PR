@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "eclair-creme",
+  "name": "Éclair Crème",
+  "status": "draft",
+  "profile": "### Éclair Crème\n\nA fan scene index identifies Éclair Crème in the wedding audience in A Canterlot Wedding. The exact part is unverified. The cited material does not establish a speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "A Canterlot Wedding"
+  ],
+  "namingHistory": "The G4 catalog uses the key eclair-creme; an on-screen name was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198956/s02-e25-a-canterlot-wedding-pt-1",
+      "label": "A Canterlot Wedding, Part 1 — licensed episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198957/s02-e26-a-canterlot-wedding-pt-2",
+      "label": "A Canterlot Wedding, Part 2 — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/47154",
+      "label": "Fan-indexed wedding audience; exact part unverified"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T01:53:01.000Z",
+  "updatedAt": "2026-12-20T01:53:01.000Z"
+}
