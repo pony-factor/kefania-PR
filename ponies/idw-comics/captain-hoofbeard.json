@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "status": "draft",
+  "packId": "idw-comics",
+  "slug": "captain-hoofbeard",
+  "name": "Captain Hoofbeard",
+  "profile": "### Captain Hoofbeard\n\nCaptain Hoofbeard is the pirate who captures the ponies on their Horseshoe Bay trip while looking for lost treasure, according to the [solicitation for IDW issue #13](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-13). He belongs to the [IDW Friendship Is Magic comic story](https://www.comics.org/issue/1161242/); these sources do not establish a television appearance.",
+  "aliases": [
+    "Hoofbeard the Pirate"
+  ],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #13 (IDW)"
+  ],
+  "namingHistory": "The issue solicitation calls him Hoofbeard the Pirate; the Sweetiebot catalog uses Captain Hoofbeard.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-13",
+      "label": "IDW issue #13 solicitation reproduced by Comic Previews"
+    },
+    {
+      "url": "https://www.comics.org/issue/1161242/",
+      "label": "Grand Comics Database entry for IDW issue #13"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T20:50:32.203Z",
+  "updatedAt": "2026-12-20T20:50:32.203Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "status": "draft",
+  "packId": "g4-stallions",
+  "slug": "king-sombra",
+  "name": "King Sombra",
+  "profile": "### King Sombra\n\nKing Sombra is the shadowy former ruler who returns to threaten the Crystal Empire in [The Crystal Empire – Part 2](https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [episode still indexed as King Sombra](https://twibooru.org/463025) shows his armored appearance. This profile covers the television character, not his alternate comic counterpart.",
+  "aliases": [],
+  "appearance": "An armored, dark-coated unicorn whose shadowy form is central to the Crystal Empire story.",
+  "speakingStatus": "",
+  "appearances": [
+    "The Crystal Empire – Part 2"
+  ],
+  "namingHistory": "King Sombra is the name used in the licensed episode synopsis.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Crystal Empire – Part 2, licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/463025",
+      "label": "Friendship Is Magic screencap indexed as King Sombra"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T20:50:32.203Z",
+  "updatedAt": "2026-12-20T20:50:32.203Z"
+}
