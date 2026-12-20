@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mare-e-lynn",
+  "name": "Mare E. Lynn",
+  "status": "draft",
+  "profile": "### Mare E. Lynn\n\nMare E. Lynn is tagged alongside Honey Curls in a [boutique scene with Fluttershy](https://twibooru.org/2001702) during Fluttershy’s Manehattan stint in [Fake It ‘Til You Make It](https://tv.apple.com/us/episode/fake-it-til-you-make-it/umc.cmc.4wegtuwp67l7nzmysnr097131?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Fake It ‘Til You Make It"
+  ],
+  "namingHistory": "Mare E. Lynn is the Sweetiebot catalog name and the name used by the fan reference. An on-screen name is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/fake-it-til-you-make-it/umc.cmc.4wegtuwp67l7nzmysnr097131?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Fake It ‘Til You Make It — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2001702",
+      "label": "Fan-indexed Friendship Is Magic boutique scene"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T07:56:26.761Z",
+  "updatedAt": "2026-12-20T07:56:26.761Z"
+}

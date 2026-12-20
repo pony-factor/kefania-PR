@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lavender-bloom",
+  "name": "Lavender Bloom",
+  "status": "draft",
+  "profile": "### Lavender Bloom\n\nLavender Bloom is a background pony indexed by a [fan project collecting episode references](https://mlpvector.club/episode/S6E9-The-Saddle-Row-Review) for [The Saddle Row Review](https://tv.apple.com/au/episode/the-saddle-row-review/umc.cmc.735k67a01cv13cjscxs8xhwz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the episode about the opening of Rarity For You.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Saddle Row Review"
+  ],
+  "namingHistory": "Lavender Bloom is the Sweetiebot catalog name and the name used by the fan reference. An on-screen name is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/au/episode/the-saddle-row-review/umc.cmc.735k67a01cv13cjscxs8xhwz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Saddle Row Review — licensed episode"
+    },
+    {
+      "url": "https://mlpvector.club/episode/S6E9-The-Saddle-Row-Review",
+      "label": "Fan episode reference project with original scene references"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T07:56:26.761Z",
+  "updatedAt": "2026-12-20T07:56:26.761Z"
+}

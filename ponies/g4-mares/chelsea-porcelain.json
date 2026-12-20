@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "chelsea-porcelain",
+  "name": "Chelsea Porcelain",
+  "status": "draft",
+  "profile": "### Chelsea Porcelain\n\nChelsea Porcelain is one of three ponies identified in a [small musical scene with Dusty Pages and Mr. Waddle](https://twibooru.org/1639827) in [The Point of No Return](https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Point of No Return"
+  ],
+  "namingHistory": "Chelsea Porcelain is the Sweetiebot catalog name and the name used by the fan reference. An on-screen name is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Point of No Return — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1639827",
+      "label": "Fan-indexed Friendship Is Magic band scene"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T07:56:26.761Z",
+  "updatedAt": "2026-12-20T07:56:26.761Z"
+}

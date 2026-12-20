@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "tangerine-twist",
+  "name": "Tangerine Twist",
+  "status": "draft",
+  "profile": "### Tangerine Twist\n\nTangerine Twist is a pink-maned background filly seen among the other school-age ponies in [Twilight Time](https://tubitv.com/tv-shows/200164710/s04-e15-twilight-time). A [fan-indexed group frame](https://twibooru.org/846503) tags her under that name, and a [separately indexed crop](https://ponerpics.org/images/7274396) singles out the unicorn.",
+  "aliases": [],
+  "appearance": "The fan-indexed close-up shows a red-coated unicorn filly with a pink mane.",
+  "speakingStatus": "",
+  "appearances": [
+    "Twilight Time"
+  ],
+  "namingHistory": "Tangerine Twist is the Sweetiebot catalog name and a fan scene tag. The uploader of the close-up proposes Maria as a fan name; that post is not evidence of an official name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200164710/s04-e15-twilight-time",
+      "label": "Twilight Time — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/846503",
+      "label": "Friendship Is Magic group frame, fan-indexed under Tangerine Twist"
+    },
+    {
+      "url": "https://ponerpics.org/images/7274396",
+      "label": "Fan-indexed episode crop and separate naming proposal"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T07:56:13.566Z",
+  "updatedAt": "2026-12-20T07:56:13.566Z"
+}
