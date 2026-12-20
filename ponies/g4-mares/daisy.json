@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "daisy",
+  "name": "Daisy",
+  "status": "draft",
+  "profile": "### Daisy\n\nFan scene indexes identify Daisy in a background group in The Cutie Pox, a flower-trio scene in Slice of Life, and a group scene with Rarity in It Isn’t the Mane Thing About You.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Pox",
+    "Slice of Life",
+    "It Isn’t the Mane Thing About You"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Daisy.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
+      "label": "The Cutie Pox — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/128122",
+      "label": "Fan scene index for The Cutie Pox"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165255/s05-e09-slice-of-life",
+      "label": "Slice of Life — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2273995",
+      "label": "Fan scene index for Slice of Life"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165194/s07-e19-it-isn-t-the-mane-thing-about-you",
+      "label": "It Isn’t the Mane Thing About You — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2273982",
+      "label": "Fan scene index for It Isn’t the Mane Thing About You"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T02:53:01.000Z",
+  "updatedAt": "2026-12-20T02:53:01.000Z"
+}

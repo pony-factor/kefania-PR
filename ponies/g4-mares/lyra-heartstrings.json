@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lyra-heartstrings",
+  "name": "Lyra Heartstrings",
+  "status": "draft",
+  "profile": "### Lyra Heartstrings\n\nFan scene indexes identify Lyra Heartstrings in a background group in The Cutie Pox and a two-pony scene with Bon Bon in Slice of Life.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Pox",
+    "Slice of Life"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Lyra Heartstrings.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
+      "label": "The Cutie Pox — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/128122",
+      "label": "Fan scene index for The Cutie Pox"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165255/s05-e09-slice-of-life",
+      "label": "Slice of Life — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1970828",
+      "label": "Fan scene index for Slice of Life"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T02:53:01.000Z",
+  "updatedAt": "2026-12-20T02:53:01.000Z"
+}
