@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "silver-shill",
+  "name": "Silver Shill",
+  "status": "draft",
+  "profile": "### Silver Shill\n\nSilver Shill is the pony who pretends the Flim Flam brothers’ tonic cured him as part of their sales pitch in [Leap of Faith](https://tubitv.com/tv-shows/200165266/s04-e21-leap-of-faith). The [episode plot summary](https://en.wikipedia.org/wiki/My_Little_Pony%3A_Friendship_Is_Magic_season_4#Episodes) identifies the trick and his role in that particular pitch.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Leap of Faith"
+  ],
+  "namingHistory": "Silver Shill is the catalog name and the name used in the episode plot summary.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165266/s04-e21-leap-of-faith",
+      "label": "Leap of Faith — licensed episode"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/My_Little_Pony%3A_Friendship_Is_Magic_season_4#Episodes",
+      "label": "Season four episode list and Leap of Faith plot summary"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T06:56:20.201Z",
+  "updatedAt": "2026-12-20T06:56:20.201Z"
+}

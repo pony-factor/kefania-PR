@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "screwball",
+  "name": "Screwball",
+  "status": "draft",
+  "profile": "### Screwball\n\nThe propeller beanie and spiral eyes give Screwball away in the background while Discord turns Ponyville upside down in [The Return of Harmony, Part 2](https://tubitv.com/tv-shows/200198939/s02-e02-the-return-of-harmony-pt-2). An [illustrated fan write-up](https://thesouthernnerd.com/2021/05/01/meet-screwball-the-crazy-pony/) identifies the cameo; it does not establish a family connection to Discord.",
+  "aliases": [],
+  "appearance": "Propeller beanie and spiral eyes in the indexed cameo.",
+  "speakingStatus": "",
+  "appearances": [
+    "The Return of Harmony, Part 2"
+  ],
+  "namingHistory": "Screwball is the catalog name. The reviewed sources do not establish that the name was used in the episode.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198939/s02-e02-the-return-of-harmony-pt-2",
+      "label": "The Return of Harmony, Part 2 — licensed episode"
+    },
+    {
+      "url": "https://thesouthernnerd.com/2021/05/01/meet-screwball-the-crazy-pony/",
+      "label": "Illustrated fan identification of the cameo"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T06:56:20.201Z",
+  "updatedAt": "2026-12-20T06:56:20.201Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sable-spirit",
+  "name": "Sable Spirit",
+  "status": "draft",
+  "profile": "### Sable Spirit\n\nSable Spirit is the curved-horn unicorn on the throne opposite Mistmane in an [indexed animation frame of the palace scene](https://twibooru.org/1485639). The scene belongs to Mistmane’s story in [Campfire Tales](https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), not the episode’s present-day campfire.",
+  "aliases": [],
+  "appearance": "A unicorn with a curved horn and flowing mane in the palace scene.",
+  "speakingStatus": "",
+  "appearances": [
+    "Campfire Tales"
+  ],
+  "namingHistory": "Sable Spirit is the catalog name and the name used by the scene index.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Campfire Tales — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/1485639",
+      "label": "Fan-indexed animation frame from Mistmane’s story"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T06:56:20.201Z",
+  "updatedAt": "2026-12-20T06:56:20.201Z"
+}
