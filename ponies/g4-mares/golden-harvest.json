@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "golden-harvest",
+  "name": "Golden Harvest",
+  "status": "draft",
+  "profile": "### Golden Harvest\n\nFan scene indexes identify Golden Harvest among the Ponyville ponies in Slice of Life and in the Smile Song sequence in A Friend in Deed.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Slice of Life",
+    "A Friend in Deed"
+  ],
+  "namingHistory": "The G4 catalog and fan scene indexes use Golden Harvest.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165255/s05-e09-slice-of-life",
+      "label": "Slice of Life — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3435325",
+      "label": "Fan scene index for Slice of Life"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198949/s02-e18-a-friend-in-deed",
+      "label": "A Friend in Deed — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/127954",
+      "label": "Fan scene index for A Friend in Deed"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T03:53:01.000Z",
+  "updatedAt": "2026-12-20T03:53:01.000Z"
+}
