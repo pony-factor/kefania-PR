@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "berry-punch",
+  "name": "Berry Punch",
+  "status": "draft",
+  "profile": "### Berry Punch\n\nBerry Punch is the plum-pink background pony with a berry-themed cutie mark in this [illustrated color guide](https://mlpvector.club/cg/pony/v/358-Berry-Punch). Fan indexes identify her in the [Ponyville crowd](https://twibooru.org/3417873) in *The Cutie Mark Chronicles* and the [audience](https://twibooru.org/2629182) in *On Your Marks*.",
+  "aliases": [],
+  "appearance": "Plum-pink show pony with a berry-themed cutie mark (illustrated fan color guide).",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Mark Chronicles",
+    "On Your Marks"
+  ],
+  "namingHistory": "Berry Punch is the fan-index name. Collectors associate the character with a Hasbro figure sold as Berryshine, but the toy is a unicorn and its design is not identical to the show pony. This profile does not treat Berryshine as an established on-screen name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198859/s01-e23-the-cutie-mark-chronicles",
+      "label": "The Cutie Mark Chronicles — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3417873",
+      "label": "Fan scene index for the Ponyville crowd in The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165234/s06-e04-on-your-marks",
+      "label": "On Your Marks — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2629182",
+      "label": "Fan scene index for the seated audience in On Your Marks"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/358-Berry-Punch",
+      "label": "Berry Punch — illustrated fan color guide"
+    },
+    {
+      "url": "https://www.strawberryreef.com/Index/Name/berryshineFIMmini.html",
+      "label": "Collector reference for the Hasbro Berryshine figure"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/G4_Background_Characters",
+      "label": "Collector wiki associating the figure with the fan name"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:23:24.539Z",
+  "updatedAt": "2026-12-20T04:23:24.539Z"
+}

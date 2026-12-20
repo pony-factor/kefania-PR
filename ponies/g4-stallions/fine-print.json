@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fine-print",
+  "name": "Fine Print",
+  "status": "draft",
+  "profile": "### Fine Print\n\nLook for Fine Print in the [restaurant scene in Amending Fences](https://twibooru.org/2843555), where a fan index identifies him among the ponies in the room. The scene reference supports the identification, not an occupation or a line of dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Amending Fences"
+  ],
+  "namingHistory": "Fine Print is the name used in the catalog and by the fan scene index. No official naming source was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165252/s05-e12-amending-fences",
+      "label": "Amending Fences — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2843555",
+      "label": "Fan scene index for the restaurant in Amending Fences"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:23:24.539Z",
+  "updatedAt": "2026-12-20T04:23:24.539Z"
+}

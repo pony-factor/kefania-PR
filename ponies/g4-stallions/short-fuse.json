@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "short-fuse",
+  "name": "Short Fuse",
+  "status": "draft",
+  "profile": "### Short Fuse\n\nShort Fuse is one of the uniformed ponies in the [small group with Lightning Dust and Rolling Thunder](https://twibooru.org/2014194) in *The Washouts*. An [illustrated character guide](https://mlpvector.club/cg/pony/v/421-Short-Fuse) helps distinguish him from the rest of the group.",
+  "aliases": [],
+  "appearance": "Shown in uniform in the indexed scene from The Washouts.",
+  "speakingStatus": "Speaking role; the episode cast listing credits Andrew McNee as Short Fuse.",
+  "appearances": [
+    "The Washouts"
+  ],
+  "namingHistory": "The catalog, fan scene indexes, and the episode cast listing use Short Fuse.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165170/s08-e20-the-washouts",
+      "label": "The Washouts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2014194",
+      "label": "Fan scene index for the group in The Washouts"
+    },
+    {
+      "url": "https://twibooru.org/2013609",
+      "label": "Second fan scene index for the group in The Washouts"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/421-Short-Fuse",
+      "label": "Short Fuse — illustrated fan color guide"
+    },
+    {
+      "url": "https://pro.imdb.com/title/tt8074570/",
+      "label": "Episode cast listing for The Washouts"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:23:24.539Z",
+  "updatedAt": "2026-12-20T04:23:24.539Z"
+}

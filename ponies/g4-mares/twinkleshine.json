@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "twinkleshine",
+  "name": "Twinkleshine",
+  "status": "draft",
+  "profile": "### Twinkleshine\n\nTwinkleshine is the pale unicorn with pink curls in the [trio with Minuette and Lemon Hearts](https://twibooru.org/2274629) when Twilight reconnects with her old Canterlot friends in *Amending Fences*. An illustrated [Twinkleshine guide](https://mlpvector.club/cg/pony/v/16-Twinkleshine) helps pick her out; a fan index also identifies her in a [crowd in The Cutie Pox](https://twibooru.org/128122).",
+  "aliases": [],
+  "appearance": "Pale unicorn with a curled pink mane, as shown in the indexed trio and illustrated fan guide.",
+  "speakingStatus": "",
+  "appearances": [
+    "Amending Fences",
+    "The Cutie Pox"
+  ],
+  "namingHistory": "The catalog and the fan scene index identify this portrayal as Twinkleshine.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165252/s05-e12-amending-fences",
+      "label": "Amending Fences — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2274629",
+      "label": "Fan scene index for the small group in Amending Fences"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
+      "label": "The Cutie Pox — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/128122",
+      "label": "Fan scene index for the crowd in The Cutie Pox"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/16-Twinkleshine",
+      "label": "Twinkleshine — illustrated fan color guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:23:24.539Z",
+  "updatedAt": "2026-12-20T04:23:24.539Z"
+}
