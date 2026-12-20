@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mrs-shy",
+  "name": "Mrs. Shy",
+  "status": "draft",
+  "profile": "### Mrs. Shy\n\nMrs. Shy is Fluttershy and Zephyr Breeze’s flower-loving mom. In [Flutter Brutter](https://tv.apple.com/us/episode/flutter-brutter/umc.cmc.m3w1kr4avsj4p31dr3vs2zf1?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), Zephyr is pressed to move out of his parents’ home. The [illustrated scene review](https://cookiefonster.com/2023/02/10/cookie-fonster-reviews-every-mlp-episode-part-66-applejacks-day-off-flutter-brutter/) also shows a gentler family moment: she politely compliments the hair model he makes.",
+  "aliases": [],
+  "appearance": "Fluttershy’s mother is the flower enthusiast in the family scenes.",
+  "speakingStatus": "Speaking role in Flutter Brutter.",
+  "appearances": [
+    "Flutter Brutter"
+  ],
+  "namingHistory": "Mrs. Shy is the Sweetiebot catalog name and is used in the illustrated episode review; no first name is established by these sources.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/flutter-brutter/umc.cmc.m3w1kr4avsj4p31dr3vs2zf1?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Flutter Brutter, licensed episode listing"
+    },
+    {
+      "url": "https://cookiefonster.com/2023/02/10/cookie-fonster-reviews-every-mlp-episode-part-66-applejacks-day-off-flutter-brutter/",
+      "label": "Illustrated Flutter Brutter scene review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T19:56:14.046Z",
+  "updatedAt": "2026-12-20T19:56:14.046Z"
+}
