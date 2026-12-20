@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "snappy-scoop",
+  "name": "Snappy Scoop",
+  "status": "draft",
+  "profile": "### Snappy Scoop\n\nSnappy Scoop is the stallion singled out by a [fan-indexed animation frame](https://twibooru.org/945322) from [Leap of Faith](https://tv.apple.com/us/episode/leap-of-faith/umc.cmc.5zzt381cbm8ywh4t5ef9h0sv9?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the episode about Flim and Flam’s tonic. The frame identifies a background appearance, not a role in the brothers’ sales pitch.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Leap of Faith"
+  ],
+  "namingHistory": "Snappy Scoop is the Sweetiebot catalog name and a fan scene-index tag. An on-screen name is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/leap-of-faith/umc.cmc.5zzt381cbm8ywh4t5ef9h0sv9?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Leap of Faith — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/945322",
+      "label": "Friendship Is Magic frame indexed under Snappy Scoop"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T08:53:02.157Z",
+  "updatedAt": "2026-12-20T08:53:02.157Z"
+}
