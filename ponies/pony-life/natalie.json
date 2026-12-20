@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "pony-life",
+  "slug": "natalie",
+  "name": "Natalie",
+  "status": "draft",
+  "profile": "### Natalie\n\nNatalie is the other robot character identified alongside Pulverizer in the [Rainbow Dash clip](https://twibooru.org/2339416) from *Planet of the Apps*. The [licensed episode listing](https://tv.apple.com/us/episode/planet-of-the-apps--back-to-the-present/umc.cmc.4jb14icu6o6yz5mhcaopbv15d) pairs it with *Back to the Present*. This is the *Pony Life* portrayal.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Planet of the Apps"
+  ],
+  "namingHistory": "Natalie appears under that name in the Sweetiebot catalog and the Polish dub roster. An English voice credit was not verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/planet-of-the-apps--back-to-the-present/umc.cmc.4jb14icu6o6yz5mhcaopbv15d",
+      "label": "Planet of the Apps / Back to the Present — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2339416",
+      "label": "Fan-indexed Pony Life production clip with Rainbow Dash and the robot characters"
+    },
+    {
+      "url": "https://dubbingpedia.pl/wiki/My_Little_Pony:_Pony_Life",
+      "label": "Polish dub roster — segment 32a character names"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:50:46.143Z",
+  "updatedAt": "2026-12-20T04:50:46.143Z"
+}

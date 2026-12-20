@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "purple-haze",
+  "name": "Purple Haze",
+  "status": "draft",
+  "profile": "### Purple Haze\n\nPurple Haze is one of the background ponies fan indexes identify in the [Ponyville talent-show ensemble](https://twibooru.org/3334532) in [The Show Stoppers](https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers). The available scene establishes a crowd appearance, not a performance or a line.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Show Stoppers"
+  ],
+  "namingHistory": "Purple Haze is the catalog and fan-index name; no official naming evidence was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers",
+      "label": "The Show Stoppers — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3334532",
+      "label": "Fan scene index for the Ponyville talent show"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:50:46.143Z",
+  "updatedAt": "2026-12-20T04:50:46.143Z"
+}

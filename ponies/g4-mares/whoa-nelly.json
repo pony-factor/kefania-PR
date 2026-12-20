@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "whoa-nelly",
+  "name": "Whoa Nelly",
+  "status": "draft",
+  "profile": "### Whoa Nelly\n\nLook for the wide-grinning unicorn by the [Manehattan newsstand](https://twibooru.org/758181) in [Made in Manehattan](https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan). The fan scene index identifies her as Whoa Nelly.",
+  "aliases": [],
+  "appearance": "Unicorn with a wide grin in the indexed newsstand still.",
+  "speakingStatus": "",
+  "appearances": [
+    "Made in Manehattan"
+  ],
+  "namingHistory": "Whoa Nelly is the catalog and fan-index name; its use in dialogue was not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan",
+      "label": "Made in Manehattan — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/758181",
+      "label": "Fan scene index for the Manehattan newsstand"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:50:46.143Z",
+  "updatedAt": "2026-12-20T04:50:46.143Z"
+}
