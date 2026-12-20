@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "diamond-rose",
+  "name": "Diamond Rose",
+  "status": "draft",
+  "profile": "### Diamond Rose\n\nDiamond Rose is one of the friends Cadance confides in before the school dance. In the [illustrated issue review](https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html), she and Lemony Gems vie over who gets to console Buck after Cadance sets her sights on Shining Armor.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #12 (IDW)"
+  ],
+  "namingHistory": "This entry follows the Sweetiebot IDW catalog and covers the comics portrayal only.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12",
+      "label": "IDW issue #12 solicitation reproduced by Comic Previews"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html",
+      "label": "Illustrated fan review of Neigh Anything, part two"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T21:49:16.598Z",
+  "updatedAt": "2026-12-20T21:49:16.598Z"
+}

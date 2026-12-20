@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "8-bit",
+  "name": "8-Bit",
+  "status": "draft",
+  "profile": "### 8-Bit\n\n8-Bit is part of Shining Armor’s gaming group in the [IDW issue #11 backup story](https://www.comics.org/issue/1142530/?display=list). In the [illustrated review of issue #12](https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html), he helps Gaffer distract Buck from above the dance floor.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #11 (IDW)",
+    "My Little Pony: Friendship Is Magic #12 (IDW)"
+  ],
+  "namingHistory": "This entry follows the Sweetiebot IDW catalog and covers the comics portrayal only.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12",
+      "label": "IDW issue #12 solicitation reproduced by Comic Previews"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html",
+      "label": "Illustrated fan review of Neigh Anything, part two"
+    },
+    {
+      "url": "https://www.comics.org/issue/1142530/?display=list",
+      "label": "Grand Comics Database issue #11 and Oubliettes & Ogres credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T21:49:16.598Z",
+  "updatedAt": "2026-12-20T21:49:16.598Z"
+}
