@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "merry",
+  "name": "Merry",
+  "status": "draft",
+  "profile": "### Merry\n\nMerry is the Rarity lookalike in the holiday story Twilight reads in [A Hearth’s Warming Tail](https://tubitv.com/tv-shows/200165230/s06-e08-a-hearth-s-warming-tail). She is a character in that story, not an alternate name for Rarity. At the party, she asks what is bothering Snowdash and listens to her describe Snowfall Frost’s objections to the holiday. The exchange is recorded in the [fan dialogue index](https://en.wikiquote.org/wiki/My_Little_Pony:_Friendship_is_Magic_(season_6)).",
+  "aliases": [],
+  "appearance": "Rarity-like unicorn at the holiday party in Twilight’s story.",
+  "speakingStatus": "Speaking role in the embedded story.",
+  "appearances": [
+    "A Hearth’s Warming Tail (Friendship Is Magic, story within the episode)"
+  ],
+  "namingHistory": "Snowdash addresses her as Merry in dialogue. She is distinct from Merry May.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165230/s06-e08-a-hearth-s-warming-tail",
+      "label": "A Hearth’s Warming Tail — licensed episode"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/My_Little_Pony:_Friendship_is_Magic_(season_6)",
+      "label": "Season six fan dialogue index"
+    }
+  ],
+  "artwork": []
+}

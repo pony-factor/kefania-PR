@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "smash-fortune",
+  "name": "Smash Fortune",
+  "status": "draft",
+  "profile": "### Smash Fortune\n\nSmash Fortune is the in-universe comic character on a poster among the childhood favorites Twilight collects for Shining Armor in [The One Where Pinkie Pie Knows](https://tubitv.com/en-gb/tv-shows/200165246/s05-e19-the-one-where-pinky-pie-knows). In [The Point of No Return](https://tubitv.com/tv-shows/200165159/s09-e05-the-point-of-no-return), Spike asks whether his missing Smash Fortune comic is among Twilight’s old belongings.",
+  "aliases": [],
+  "appearance": "Depicted on a poster in the first episode; referenced through a comic in the second.",
+  "speakingStatus": "No separate spoken lines or voice credit verified.",
+  "appearances": [
+    "The One Where Pinkie Pie Knows (Friendship Is Magic, poster)",
+    "The Point of No Return (Friendship Is Magic, comic mentioned)"
+  ],
+  "namingHistory": "The name is spoken in both episodes.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/en-gb/tv-shows/200165246/s05-e19-the-one-where-pinky-pie-knows",
+      "label": "The One Where Pinkie Pie Knows — licensed episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165159/s09-e05-the-point-of-no-return",
+      "label": "The Point of No Return — licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e20&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Season-five fan transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51830",
+      "label": "The Point of No Return — fan transcript"
+    }
+  ],
+  "artwork": []
+}
