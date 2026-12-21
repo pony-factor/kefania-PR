@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "inspector-leigh-stride",
+  "name": "Inspector Leigh Stride",
+  "status": "draft",
+  "profile": "### Inspector Leigh Stride\n\nInspector Leigh Stride is named in the Highlands tortoise-racing mystery in IDW’s Friendship Is Magic #83. The name is a play on Inspector Lestrade, fitting the story’s Sherlock Holmes references. See the [illustrated issue review](https://comicsworthreading.com/2021/10/24/ponies-solve-the-silver-blaze-mystery/) and the [issue catalog](https://www.keycollectorcomics.com/issue/my-little-pony-83-510639%2C510639/).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #83"
+  ],
+  "namingHistory": "The illustrated review names the character Inspector Leigh Stride; the Lestrade reference is wordplay, not an alias.",
+  "sources": [
+    {
+      "url": "https://comicsworthreading.com/2021/10/24/ponies-solve-the-silver-blaze-mystery/",
+      "label": "Illustrated issue #83 review"
+    },
+    {
+      "url": "https://www.keycollectorcomics.com/issue/my-little-pony-83-510639%2C510639/",
+      "label": "Issue #83 catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T16:53:01.000Z",
+  "updatedAt": "2026-12-21T16:53:01.000Z"
+}
