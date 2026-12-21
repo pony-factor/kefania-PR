@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "prim-hemline",
+  "name": "Prim Hemline",
+  "status": "draft",
+  "profile": "### Prim Hemline\n\nPrim Hemline is the Fashion Week host who greets Rarity when she arrives late for the Manehattan competition. The [licensed storybook adaptation](https://playdatedigital.com/my-little-pony-rarity-takes-manehattan/) also names her, separately from her appearance in the [television episode](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "Recognizable as the host at the competition check-in.",
+  "speakingStatus": "Speaking role; no individual voice credit verified.",
+  "appearances": [
+    "Rarity Takes Manehattan (Friendship Is Magic)"
+  ],
+  "namingHistory": "She introduces herself in the episode; the licensed storybook uses the same name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Rarity Takes Manehattan — licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e08&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Fashion Week introduction — fan transcript"
+    },
+    {
+      "url": "https://playdatedigital.com/my-little-pony-rarity-takes-manehattan/",
+      "label": "PlayDate Digital — licensed adaptation"
+    }
+  ],
+  "artwork": []
+}
