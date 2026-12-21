@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "stormy-flare",
+  "name": "Stormy Flare",
+  "status": "draft",
+  "profile": "### Stormy Flare\n\nStormy Flare is Spitfire’s mother. Her name comes up when Rarity investigates why Spitfire suddenly left before a Wonderbolts performance. See [Rarity Investigates!](https://tv.apple.com/us/episode/rarity-investigates/umc.cmc.1tfn41q61y5k4v47gytl2dngf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) and the [fan transcript naming stormy flare](https://transcripts.foreverdreaming.org/viewtopic.php?t=64643).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Rarity Investigates!"
+  ],
+  "namingHistory": "Stormy Flare is named in the episode dialogue, as transcribed by fans.",
+  "sources": [
+    {
+      "label": "Licensed episode listing: Rarity Investigates!",
+      "url": "https://tv.apple.com/us/episode/rarity-investigates/umc.cmc.1tfn41q61y5k4v47gytl2dngf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j"
+    },
+    {
+      "label": "Fan transcript naming Stormy Flare",
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64643"
+    },
+    {
+      "label": "Fan reference for Spitfire’s mother",
+      "url": "https://mlpvector.club/cg/pony/v/20-Stormy-Flare"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T11:53:01.000Z",
+  "updatedAt": "2026-12-21T11:53:01.000Z"
+}
