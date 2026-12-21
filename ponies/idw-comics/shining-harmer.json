@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "shining-harmer",
+  "name": "Shining Harmer",
+  "status": "draft",
+  "profile": "### Shining Harmer\n\nShining Harmer is a Manehattan roller derby skater in IDW’s Friends Forever #13. The derby name riffs on Shining Armor; it does not identify the skater as Shining Armor. The [illustrated issue review](https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/) singles out the moment when Snowpain knocks Shining Harmer aside. The [IDW solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-13) places the story in Manehattan.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #13"
+  ],
+  "namingHistory": "Shining Harmer is a derby stage name in the IDW story; the skater’s off-track name is unverified.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/",
+      "label": "Illustrated Friends Forever #13 review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-13",
+      "label": "IDW issue #13 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T20:53:01.000Z",
+  "updatedAt": "2026-12-21T20:53:01.000Z"
+}
