@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "radiant-hope",
+  "name": "Radiant Hope",
+  "status": "draft",
+  "profile": "### Radiant Hope\n\nRadiant Hope is Sombra’s childhood friend in the IDW comics. She returns after a long absence and restores him after the Crystal Heart is stolen in Siege of the Crystal Empire. See the [My Little Pony: Friendship Is Magic #37 reference](https://www.mlpmerch.com/2015/09/idw-previews-friendship-is-magic-37.html) and the [illustrated review of the crystal empire arc](https://www.equestriadaily.com/2016/03/lets-review-siege-of-crystal-empire.html).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Has comic dialogue; no voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #37"
+  ],
+  "namingHistory": "Radiant Hope is an IDW character featured on Sara Richard’s cover for issue #37; no television portrayal is claimed.",
+  "sources": [
+    {
+      "url": "https://www.mlpmerch.com/2015/09/idw-previews-friendship-is-magic-37.html",
+      "label": "My Little Pony: Friendship Is Magic #37 reference"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/03/lets-review-siege-of-crystal-empire.html",
+      "label": "Illustrated review of the Crystal Empire arc"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T15:53:01.000Z",
+  "updatedAt": "2026-12-21T15:53:01.000Z"
+}

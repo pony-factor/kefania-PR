@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "buffalo-bull",
+  "name": "Buffalo Bull",
+  "status": "draft",
+  "profile": "### Buffalo Bull\n\nBuffalo Bull runs the traveling Wild West show that stops near Cherry Jubilee’s ranch in the IDW comic. The show brings Applejack and Cherry Jubilee into the same adventure. See the [My Little Pony: Friends Forever #33 reference](https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33) and the [illustrated review of the wild west show story](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Has comic dialogue; no voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #33"
+  ],
+  "namingHistory": "Buffalo Bull is named in the IDW issue; no television counterpart is claimed.",
+  "sources": [
+    {
+      "url": "https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33",
+      "label": "My Little Pony: Friends Forever #33 reference"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html",
+      "label": "Illustrated review of the Wild West show story"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T15:53:01.000Z",
+  "updatedAt": "2026-12-21T15:53:01.000Z"
+}
