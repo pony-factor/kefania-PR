@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "berry-dreams",
+  "name": "Berry Dreams",
+  "status": "draft",
+  "profile": "### Berry Dreams\n\nBerry Dreams is the pony named “Pom-Pom Pony” on an [Enterplay trading card](https://www.ccgcastle.com/product/my-little-pony/premiere/berry-dreams-pom-pom-pony-foil). She also appears as a [G4 blind-bag mini figure](https://data.mlpmerch.com/blind-bags/details/7w16/). Those are merchandise appearances, not evidence of a television role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [],
+  "namingHistory": "Berry Dreams is the merchandise name; Pom-Pom Pony is a printed card epithet, not a verified spoken nickname.",
+  "sources": [
+    {
+      "url": "https://www.ccgcastle.com/product/my-little-pony/premiere/berry-dreams-pom-pom-pony-foil",
+      "label": "Berry Dreams, Pom-Pom Pony card listing"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/7w16/",
+      "label": "G4 blind-bag figure collector entry"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T06:53:01.000Z",
+  "updatedAt": "2026-12-21T06:53:01.000Z"
+}
