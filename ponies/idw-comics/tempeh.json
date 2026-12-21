@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "tempeh",
+  "name": "Tempeh",
+  "status": "draft",
+  "profile": "### Tempeh\n\nTempeh is the pony Rarity initially finds charming during her visit to a rustic spa. Her impression changes when he speaks, according to [an illustrated review of the issue](https://fouchapelier.wordpress.com/2013/05/04/my-little-pony-micro-series-3-how-rarity-got-her-groovy-back/). The scene is from IDW’s [*My Little Pony Micro-Series* #3](https://www.comics.org/issue/1106052/), not the television series.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in the comic; no voice credit established.",
+  "appearances": [
+    "My Little Pony Micro-Series #3 (IDW), Rarity’s story."
+  ],
+  "namingHistory": "The illustrated issue review identifies him as Tempeh.",
+  "sources": [
+    {
+      "url": "https://fouchapelier.wordpress.com/2013/05/04/my-little-pony-micro-series-3-how-rarity-got-her-groovy-back/",
+      "label": "Illustrated review of Rarity’s issue"
+    },
+    {
+      "url": "https://www.comics.org/issue/1106052/",
+      "label": "Micro-Series #3 issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T23:53:01.000Z",
+  "updatedAt": "2026-12-21T23:53:01.000Z"
+}
