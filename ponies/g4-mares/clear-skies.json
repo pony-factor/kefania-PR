@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "clear-skies",
+  "name": "Clear Skies",
+  "status": "draft",
+  "profile": "### Clear Skies\n\nClear Skies is the pony identified in a [fan-indexed group shot with Rainbow Dash](https://twibooru.org/2312082) from [Tanks for the Memories](https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). This is the plural name in the fan index, not an alias for Clear Sky from Common Ground.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Tanks for the Memories (fan-indexed)"
+  ],
+  "namingHistory": "Clear Skies is the name used by the cited fan index; no on-screen naming was verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Tanks for the Memories licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2312082",
+      "label": "Fan-indexed group still with Rainbow Dash"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T09:53:01.000Z",
+  "updatedAt": "2026-12-21T09:53:01.000Z"
+}

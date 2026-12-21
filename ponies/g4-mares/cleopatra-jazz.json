@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cleopatra-jazz",
+  "name": "Cleopatra Jazz",
+  "status": "draft",
+  "profile": "### Cleopatra Jazz\n\nCleopatra Jazz is the name a [fan-indexed show still](https://twibooru.org/2032842) gives a pony in the black-and-white tavern vignette in [Sparkle’s Seven](https://tv.apple.com/gb/episode/sparkles-seven/umc.cmc.3ophkd62oxkvglycn4z4lvg9f?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The vignette is the useful visual clue; the index does not establish a speaking role or an official credit.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Sparkle’s Seven (fan-indexed)"
+  ],
+  "namingHistory": "Cleopatra Jazz is the name used by the cited fan index; no on-screen naming was verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/sparkles-seven/umc.cmc.3ophkd62oxkvglycn4z4lvg9f?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Sparkle’s Seven licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2032842",
+      "label": "Fan-indexed tavern vignette still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T09:53:01.000Z",
+  "updatedAt": "2026-12-21T09:53:01.000Z"
+}
