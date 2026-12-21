@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "grub-hooffield",
+  "name": "Grub Hooffield",
+  "status": "draft",
+  "profile": "### Grub Hooffield\n\nGrub Hooffield is the farmer in the valley’s founding story. He and his friend Piles McColt wanted to protect the valley’s animals, but Grub wanted to plant food first. When Piles built where Grub meant to plant, Grub tore down the shelter. The account is told in [Fluttershy’s flashback](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts); the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64746) captures the naming dialogue.",
+  "aliases": [],
+  "appearance": "Depicted in the historical flashback narrated by Fluttershy.",
+  "speakingStatus": "No separate spoken lines or voice credit verified.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic, historical flashback)"
+  ],
+  "namingHistory": "The episode’s narration names him Grub Hooffield.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64746",
+      "label": "Fan transcript of the episode"
+    }
+  ],
+  "artwork": []
+}
