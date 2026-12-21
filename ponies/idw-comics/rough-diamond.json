@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "rough-diamond",
+  "name": "Rough Diamond",
+  "status": "draft",
+  "profile": "### Rough Diamond\n\nRough Diamond is the jewel thief in IDW’s Manehattan Mysteries. Babs Seed spots that the police-badge cutie mark is a disguise, exposing the diamond mark underneath. See the [issue #21 solicitation](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21) for the setup and the [illustrated arc review](https://pcclsky.wordpress.com/2015/02/16/my-little-pony-friendship-is-magic-reviews-comic-arc-8-idw-my-little-pony-friendship-is-magic-issues-21-22-manehattan-mysteries/) for the reveal.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #21–22"
+  ],
+  "namingHistory": "Rough Diamond is named in coverage of the IDW story; the police-badge mark is a disguise, not a separate identity.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21",
+      "label": "Issue #21 solicitation"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/16/my-little-pony-friendship-is-magic-reviews-comic-arc-8-idw-my-little-pony-friendship-is-magic-issues-21-22-manehattan-mysteries/",
+      "label": "Illustrated Manehattan Mysteries review"
+    },
+    {
+      "url": "https://twibooru.org/2847568",
+      "label": "Fan-indexed IDW panel, art credited to Agnes Garbowska"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T17:53:01.000Z",
+  "updatedAt": "2026-12-21T17:53:01.000Z"
+}
