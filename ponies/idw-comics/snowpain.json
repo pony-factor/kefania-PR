@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "snowpain",
+  "name": "Snowpain",
+  "status": "draft",
+  "profile": "### Snowpain\n\nSnowpain is a Manehattan roller derby skater in IDW’s _Friends Forever_ #13. The skater is recognizable by a blond braid and snowflake accessory and knocks Shining Harmer aside during the match. See the [Illustrated Friends Forever #13 review](https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/) and [IDW issue #13 solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-13).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #13"
+  ],
+  "namingHistory": "Snowpain is the derby name reported in the issue review; no off-track name is verified.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/",
+      "label": "Illustrated Friends Forever #13 review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-13",
+      "label": "IDW issue #13 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T21:53:01Z",
+  "updatedAt": "2026-12-21T21:53:01Z"
+}
