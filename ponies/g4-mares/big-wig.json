@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "big-wig",
+  "name": "Big Wig",
+  "status": "draft",
+  "profile": "### Big Wig\n\nBig Wig is the yellow earth pony with a large red mane whom [a fan character reference](https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies) identifies beside Allie Way in the bowling alley at the start of [The Cutie Pox](https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox).",
+  "aliases": [],
+  "appearance": "Yellow earth pony with a red mane.",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "The Cutie Pox"
+  ],
+  "namingHistory": "Big Wig is the name used by the cited fan character reference; on-screen naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
+      "label": "The Cutie Pox licensed episode"
+    },
+    {
+      "url": "https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies",
+      "label": "Fan archive identifying the bowling-alley pony"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T07:53:01.000Z",
+  "updatedAt": "2026-12-21T07:53:01.000Z"
+}

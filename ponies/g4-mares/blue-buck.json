@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blue-buck",
+  "name": "Blue Buck",
+  "status": "draft",
+  "profile": "### Blue Buck\n\nBlue Buck is the light-blue G4 mini figure from the [2017 Friendship Festival mystery assortment](https://toywiz.com/my-little-pony-the-movie-2017-series-3-mystery-pack/). The [Wave 21 collector checklist](https://data.mlpmerch.com/blind-bags/set/wave-21/) lists the figure under bag code AU. The movie branding identifies the toy assortment, not a verified film appearance.",
+  "aliases": [],
+  "appearance": "Light-blue mini figure.",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [],
+  "namingHistory": "Blue Buck is the name used for the G4 Wave 21 figure and insert card.",
+  "sources": [
+    {
+      "url": "https://toywiz.com/my-little-pony-the-movie-2017-series-3-mystery-pack/",
+      "label": "Hasbro mystery-assortment retailer listing"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-21/",
+      "label": "Wave 21 figure checklist"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-21/",
+      "label": "Wave 21 insert-card gallery"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T07:53:01.000Z",
+  "updatedAt": "2026-12-21T07:53:01.000Z"
+}
