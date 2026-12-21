@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "open-skies",
+  "name": "Open Skies",
+  "status": "draft",
+  "profile": "### Open Skies\n\nOpen Skies is one of the weather ponies whose names fluster Rainbow Dash in [Tanks for the Memories](https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?p=178447) distinguishes Open Skies from Clear Skies, and a [fan-indexed episode still](https://twibooru.org/2312082) places both in the group.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual voice credit verified.",
+  "appearances": [
+    "Tanks for the Memories"
+  ],
+  "namingHistory": "The name Open Skies appears in the dialogue as transcribed by fans; it is distinct from Clear Skies.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Tanks for the Memories licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=178447",
+      "label": "Fan transcript of the weather-pony exchange"
+    },
+    {
+      "url": "https://twibooru.org/2312082",
+      "label": "Fan-indexed weather-pony group still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T10:53:01.000Z",
+  "updatedAt": "2026-12-21T10:53:01.000Z"
+}
