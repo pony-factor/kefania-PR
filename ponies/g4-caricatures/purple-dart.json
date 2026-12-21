@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "purple-dart",
+  "name": "Purple Dart",
+  "status": "draft",
+  "profile": "### Purple Dart\n\nColonel Purple Dart is one of the historical Wonderbolts Pinkie Pie pairs with Admiral Fairweather in her history rap. A later costume lesson invokes the colonel’s uniform, and Rainbow Dash remembers the name when she recounts the team’s history. [Testing, Testing, 1, 2, 3](https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3) is the episode source; see the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64421) for the naming dialogue.",
+  "aliases": [
+    "Colonel Purple Dart"
+  ],
+  "appearance": "Historical figure described during the episode; no independent on-screen appearance verified.",
+  "speakingStatus": "No speaking role verified for the historical figure.",
+  "appearances": [
+    "Testing, Testing, 1, 2, 3 (Friendship Is Magic, historical reference)"
+  ],
+  "namingHistory": "The episode calls the historical figure Colonel Purple Dart; the costume is not evidence that the colonel appears in person.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3",
+      "label": "Testing, Testing, 1, 2, 3 — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64421",
+      "label": "Testing, Testing, 1, 2, 3 — fan transcript"
+    }
+  ],
+  "artwork": []
+}

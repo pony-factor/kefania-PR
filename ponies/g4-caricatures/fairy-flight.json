@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "fairy-flight",
+  "name": "Fairy Flight",
+  "status": "draft",
+  "profile": "### Fairy Flight\n\nAdmiral Fairy Flight is a historical Wonderbolt associated with the seventh squadron. Pinkie Pie pairs the admiral with General Flash in her history rap, and a costumed stand-in invokes Fairy Flight during the study session. [Testing, Testing, 1, 2, 3](https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3) is the episode source; see the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64421) for the naming dialogue.",
+  "aliases": [
+    "Admiral Fairy Flight"
+  ],
+  "appearance": "Historical figure described during the episode; no independent on-screen appearance verified.",
+  "speakingStatus": "No speaking role verified for the historical figure.",
+  "appearances": [
+    "Testing, Testing, 1, 2, 3 (Friendship Is Magic, historical reference)"
+  ],
+  "namingHistory": "The episode identifies the historical figure as Admiral Fairy Flight; the reenactment is not a separate identity or proof of the original’s appearance.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3",
+      "label": "Testing, Testing, 1, 2, 3 — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64421",
+      "label": "Testing, Testing, 1, 2, 3 — fan transcript"
+    }
+  ],
+  "artwork": []
+}
