@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "king-thrace",
+  "name": "King Thrace",
+  "status": "draft",
+  "profile": "### King Thrace\n\nKing Thrace leads the fourth tribe in Swift Foot’s version of Equestria’s founding story in [IDW’s _Feats of Friendship_ #2](https://www.equestriadaily.com/2019/10/my-little-pony-feats-of-friendship-2.html?hl=en). A [character-specific fan discussion](https://www.equestriadaily.com/2020/07/community-soapbox-pony-life-n-chill.html) distinguishes him from the present-day King Diomedes. This is Swift Foot’s account in the G4 IDW comic, not an assertion about television continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit established.",
+  "appearances": [
+    "Feats of Friendship #2 (IDW), Swift Foot’s historical account"
+  ],
+  "namingHistory": "Identified in coverage of the IDW comic; no separate origin of the name established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/10/my-little-pony-feats-of-friendship-2.html?hl=en",
+      "label": "Comic issue coverage"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/07/community-soapbox-pony-life-n-chill.html",
+      "label": "Illustrated fan discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T03:51:39.667Z",
+  "updatedAt": "2026-12-22T03:51:39.667Z"
+}

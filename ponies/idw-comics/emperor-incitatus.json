@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "emperor-incitatus",
+  "name": "Emperor Incitatus",
+  "status": "draft",
+  "profile": "### Emperor Incitatus\n\nEmperor Incitatus accepts a giant wooden pony into his city, unaware that it hides Queen Chrysalis and her changelings, in the second of her tales in [IDW’s _FIENDship Is Magic_ #5](https://cannonballread.com/2017/04/secret-origins-of-fiendish-pony-villains/). A [contemporary issue review](https://www.fimfiction.net/blog/478073/comic-review-fiendship-is-magic-5-chrysalis) also describes the ruse. His story belongs to the G4 comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit established.",
+  "appearances": [
+    "FIENDship Is Magic #5 (IDW)"
+  ],
+  "namingHistory": "Identified in coverage of the IDW comic; no separate origin of the name established.",
+  "sources": [
+    {
+      "url": "https://cannonballread.com/2017/04/secret-origins-of-fiendish-pony-villains/",
+      "label": "Villain-origin comic review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/478073/comic-review-fiendship-is-magic-5-chrysalis",
+      "label": "Contemporary issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T03:51:39.667Z",
+  "updatedAt": "2026-12-22T03:51:39.667Z"
+}
