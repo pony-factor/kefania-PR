@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "king-aspen",
+  "name": "King Aspen",
+  "status": "draft",
+  "profile": "### King Aspen\n\nKing Aspen is a deer, not a pony, and rules the deer of the Everfree Forest in the G4 IDW comic story [The Root of the Problem](https://pcclsky.wordpress.com/2015/08/14/my-little-pony-friendship-is-magic-reviews-comic-arc-12-idw-my-little-pony-friendship-is-magic-issues-27-28-the-root-of-the-problem/), issues #27–28. The [issue #27 listing](https://www.mlpmerch.com/2015/01/my-little-pony-friendship-is-magic-27.html) and [contemporary review](https://louderyay.blogspot.com/2015/03/comic-review-my-little-pony-friendship.html) provide additional context.",
+  "aliases": [],
+  "appearance": "Deer",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "Friendship Is Magic #27–28 (IDW)"
+  ],
+  "namingHistory": "Identified by name in discussion of the IDW comic continuity; naming origin beyond the comic reference is not established.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/08/14/my-little-pony-friendship-is-magic-reviews-comic-arc-12-idw-my-little-pony-friendship-is-magic-issues-27-28-the-root-of-the-problem/",
+      "label": "Illustrated comic arc review"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2015/01/my-little-pony-friendship-is-magic-27.html",
+      "label": "Issue #27 listing"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2015/03/comic-review-my-little-pony-friendship.html",
+      "label": "Contemporary comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T02:53:17.547Z",
+  "updatedAt": "2026-12-22T02:53:17.547Z"
+}
