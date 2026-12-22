@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "dewdrop-dazzle",
+  "name": "Dewdrop Dazzle",
+  "status": "draft",
+  "profile": "### Dewdrop Dazzle\n\nRecognizable by her umbrella cutie mark, Dewdrop Dazzle is an aqua unicorn from Hasbro's G4 toy line. [Archived packaging and release photographs](https://mylittlewiki.org/wiki/Dewdrop_Dazzle) document her 2011 Playful Pony figure with a duck, wagon, and comb, as well as the later Midnight in Canterlot release. Her toy backcard describes her playing in rain puddles with her duck. A comic or television appearance has not been verified.",
+  "aliases": [],
+  "appearance": "Aqua unicorn, pink and yellow hair, umbrella cutie mark.",
+  "speakingStatus": "No verified screen appearance or voice credit.",
+  "appearances": [
+    "2011 Playful Pony figure",
+    "Midnight in Canterlot set"
+  ],
+  "namingHistory": "Dewdrop Dazzle is the merchandise packaging name.",
+  "sources": [
+    {
+      "url": "https://mylittlewiki.org/wiki/Dewdrop_Dazzle",
+      "label": "Archived Hasbro packaging and toy releases"
+    },
+    {
+      "url": "https://data.mlpmerch.com/brushables/details/osrs3dd/",
+      "label": "2011 brushable release index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T06:55:10.364Z",
+  "updatedAt": "2026-12-22T06:55:10.364Z"
+}

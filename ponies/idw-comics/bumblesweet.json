@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "bumblesweet",
+  "name": "Bumblesweet",
+  "status": "draft",
+  "profile": "### Bumblesweet\n\nBumblesweet is a bee-themed G4 merchandise pony also sold under the name Honeybuzz. [Photos of Hasbro packaging](https://mylittlewiki.org/wiki/G4_Bumblesweet) and [the brushable catalog record](https://data.mlpmerch.com/brushables/details/osdvdshb/) identify the Honeybuzz figure, accompanied by a small bee. The [blind-bag release index](https://www.strawberryreef.com/Index/G4/IndexBBtext.html) uses Bumblesweet. A G4 comic or television portrayal has not been verified.",
+  "aliases": [
+    "Honeybuzz"
+  ],
+  "appearance": "Earth pony with bee cutie mark.",
+  "speakingStatus": "No verified screen appearance or voice credit.",
+  "appearances": [
+    "G4 blind-bag figure",
+    "2011 Honeybuzz brushable"
+  ],
+  "namingHistory": "Bumblesweet and Honeybuzz appear on different G4 merchandise releases; no screen naming verified.",
+  "sources": [
+    {
+      "url": "https://mylittlewiki.org/wiki/G4_Bumblesweet",
+      "label": "Archived G4 merchandise and packaging"
+    },
+    {
+      "url": "https://data.mlpmerch.com/brushables/details/osdvdshb/",
+      "label": "Honeybuzz brushable release index"
+    },
+    {
+      "url": "https://www.strawberryreef.com/Index/G4/IndexBBtext.html",
+      "label": "G4 blind-bag index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T06:55:10.364Z",
+  "updatedAt": "2026-12-22T06:55:10.364Z"
+}
