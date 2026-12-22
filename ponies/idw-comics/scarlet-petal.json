@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "scarlet-petal",
+  "name": "Scarlet Petal",
+  "status": "draft",
+  "profile": "### Scarlet Petal\n\nScarlet Petal is a young filly who steals Princess Celestia’s changeling amulet while the princess is disguised as an ordinary pony in [IDW’s _Queen for One Less Day_](https://pcclsky.wordpress.com/2020/08/09/my-little-pony-friendship-is-magic-reviews-comic-arc-35-idw-my-little-pony-friendship-is-magic-issue-65-queen-for-one-less-day/). Scarlet has been pressured into theft by her guardian Auntie Shadowfall, but eventually chooses to return the amulet. Winter Comet is her younger brother.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue described in comic reviews; no television voice credit verified.",
+  "appearances": [
+    "Friendship Is Magic #65 (IDW)"
+  ],
+  "namingHistory": "Named in coverage of the IDW comic; separate naming origin not established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-65-cover-a-price",
+      "label": "Issue #65 solicitation and creator credits"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2020/08/09/my-little-pony-friendship-is-magic-reviews-comic-arc-35-idw-my-little-pony-friendship-is-magic-issue-65-queen-for-one-less-day/",
+      "label": "Detailed issue #65 review (secondary source)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/04/lets-review-fim-65.html",
+      "label": "Illustrated issue #65 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T04:52:08.836Z",
+  "updatedAt": "2026-12-22T04:52:08.836Z"
+}

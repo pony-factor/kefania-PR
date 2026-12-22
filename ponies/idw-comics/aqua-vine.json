@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "aqua-vine",
+  "name": "Aqua Vine",
+  "status": "draft",
+  "profile": "### Aqua Vine\n\nAqua Vine is a horticulturalist connected to Mage Meadowbrook’s search for the Magenta Bloom. In [IDW’s _The Vines That Bind_](https://pcclsky.wordpress.com/2018/12/02/my-little-pony-friendship-is-magic-reviews-comic-arc-29-idw-my-little-pony-friendship-is-magic-issue-58-the-vines-that-bind/), her unsent letters to him prompt Twilight and her friends to seek his descendants in Fillydelphia. This character’s story belongs to the G4 comic continuity; the story follows the TV episode _A Health of Information_, but that does not establish a television appearance for Aqua Vine.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Referred to in the comic; direct dialogue and television voice credit not verified.",
+  "appearances": [
+    "Friendship Is Magic #58 (IDW)"
+  ],
+  "namingHistory": "Named in coverage of the IDW comic; separate naming origin not established.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2018/12/02/my-little-pony-friendship-is-magic-reviews-comic-arc-29-idw-my-little-pony-friendship-is-magic-issue-58-the-vines-that-bind/",
+      "label": "Detailed issue #58 review (secondary source)"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-58-cover-a-garbowska",
+      "label": "Issue #58 solicitation and credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T04:52:08.836Z",
+  "updatedAt": "2026-12-22T04:52:08.836Z"
+}
