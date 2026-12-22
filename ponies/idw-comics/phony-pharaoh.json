@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "phony-pharaoh",
+  "name": "Phony Pharaoh",
+  "status": "draft",
+  "profile": "### Phony Pharaoh\n\nThe Phony Pharaoh is one of the costumed villains in [IDW’s 2014 _Power Ponies_ annual](https://www.g-mart.com/static/f133449.html). A [contemporary illustrated review](https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html) compares the character to King Tut from the 1960s _Batman_ series. This describes the comic’s superhero setting, not a separately verified television appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony Annual 2014 (IDW), Power Ponies story"
+  ],
+  "namingHistory": "The contemporary review identifies the villain by name; the suggested Batman connection is the reviewer’s interpretation.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f133449.html",
+      "label": "Annual issue listing"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html",
+      "label": "Contemporary comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T00:53:01.000Z",
+  "updatedAt": "2026-12-22T00:53:01.000Z"
+}

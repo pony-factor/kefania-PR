@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "high-heel",
+  "name": "High Heel",
+  "status": "draft",
+  "profile": "### High Heel\n\nHigh Heel is one of the supervillains in the [2014 IDW _Power Ponies_ annual](https://www.g-mart.com/static/f133449.html). An [illustrated review](https://www.equestriadaily.com/2019/05/lets-review-annual-comic-2014.html) identifies the antagonist, and a [fan synopsis](https://www.youtube.com/watch?v=2xl1yrQJtok) describes High Heel receiving Saddle Rager’s powers. This is the comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony Annual 2014 (IDW), Power Ponies story"
+  ],
+  "namingHistory": "The illustrated review identifies High Heel by name.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f133449.html",
+      "label": "Annual issue listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/05/lets-review-annual-comic-2014.html",
+      "label": "Illustrated annual review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2xl1yrQJtok",
+      "label": "Fan plot synopsis"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T01:53:01.000Z",
+  "updatedAt": "2026-12-22T01:53:01.000Z"
+}

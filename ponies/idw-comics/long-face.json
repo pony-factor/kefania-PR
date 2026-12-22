@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "long-face",
+  "name": "Long-Face",
+  "status": "draft",
+  "profile": "### Long-Face\n\nLong-Face is part of the villain cast in the [2014 IDW _Power Ponies_ annual](https://www.g-mart.com/static/f133449.html). A [fan synopsis](https://www.youtube.com/watch?v=2xl1yrQJtok) describes the character joining the asylum alliance and taking Radiance’s powers. A [contemporary comic review](https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html) suggests a resemblance to Sandman, but creator intent has not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony Annual 2014 (IDW), Power Ponies story"
+  ],
+  "namingHistory": "The illustrated reviews identify the comic character; the Sandman connection is a reviewer’s interpretation.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f133449.html",
+      "label": "Annual issue listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/05/lets-review-annual-comic-2014.html",
+      "label": "Illustrated annual review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2xl1yrQJtok",
+      "label": "Fan plot synopsis"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html",
+      "label": "Contemporary comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T01:53:01.000Z",
+  "updatedAt": "2026-12-22T01:53:01.000Z"
+}

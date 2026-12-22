@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "nock-pointe",
+  "name": "Nock Pointe",
+  "status": "draft",
+  "profile": "### Nock Pointe\n\nA collection of dolls is Nock Pointe’s memorable detail in [IDW’s _Friendship Is Magic_ #83](https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof). Writer Thom Zahler says the doll habit replaces a subplot from the original Sherlock Holmes story and the name comes from Nocking Point wine.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #83 (IDW), pages 8–9"
+  ],
+  "namingHistory": "Writer Thom Zahler confirms the name’s inspiration.",
+  "sources": [
+    {
+      "url": "https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof",
+      "label": "Writer Thom Zahler’s issue annotations"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T00:53:01.000Z",
+  "updatedAt": "2026-12-22T00:53:01.000Z"
+}
