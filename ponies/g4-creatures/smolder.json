@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/emberslament/art/Tsunderagon-871312098",
+      "label": "EmbersLament — Tsunderagon (traditional Smolder fan art; creator post)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-17T10:21:21.871Z",
-  "updatedAt": "2026-10-17T10:21:21.871Z"
+  "updatedAt": "2026-12-24T22:53:05.615021Z"
 }

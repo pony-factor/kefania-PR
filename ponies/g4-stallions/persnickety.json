@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "persnickety",
+  "name": "Persnickety",
+  "status": "draft",
+  "profile": "### Persnickety\n\nPersnickety is a stallion the Cutie Mark Crusaders dismiss during their search for Cheerilee’s ideal date in Hearts and Hooves Day. He briefly voices his objection. The [official music channel listing](https://www.youtube.com/watch?v=mJ98IZ4nJhE) uses the name for his part in The Perfect Stallion, and a [fan-indexed show capture](https://twibooru.org/2112393) identifies the top hat and monocle.",
+  "aliases": [],
+  "appearance": "Top hat and monocle, as indexed in a show capture.",
+  "speakingStatus": "Brief speaking role; no verified voice actor.",
+  "appearances": [
+    "Hearts and Hooves Day (S2E17)"
+  ],
+  "namingHistory": "Fandom nickname also used as a speaker label in the official music channel description; no verified spoken personal name.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=mJ98IZ4nJhE",
+      "label": "Official channel speaker label"
+    },
+    {
+      "url": "https://twibooru.org/2112393",
+      "label": "Fan-indexed television capture"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T22:53:05.615021Z",
+  "updatedAt": "2026-12-24T22:53:05.615021Z"
+}

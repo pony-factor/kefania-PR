@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "withers",
+  "name": "Withers",
+  "status": "draft",
+  "profile": "### Withers\n\nWithers is a fandom identification for one of Dr. Caballeron’s henchponies in Daring Don’t. The [Macintosh & Maud episode spotlight](https://www.macintoshandmaud.com/randopony-of-the-week-season-four/2018/7/25/randopony-s4e4-daring-dont) labels the group as Withers, Rogue, and Biff; a [fan character index](https://www.fimfiction.net/group/204531/ponies-with-glasses) identifies Withers as the glasses-wearing pony. Neither source establishes an official television name or individual voice credit.",
+  "aliases": [],
+  "appearance": "Glasses, according to the fan character index.",
+  "speakingStatus": "Individual dialogue and voice actor unverified.",
+  "appearances": [
+    "Daring Don’t (S4E4; fan-indexed group appearance)"
+  ],
+  "namingHistory": "Fan-indexed name for a member of the group.",
+  "sources": [
+    {
+      "url": "https://www.macintoshandmaud.com/randopony-of-the-week-season-four/2018/7/25/randopony-s4e4-daring-dont",
+      "label": "Fan episode scene index"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/204531/ponies-with-glasses",
+      "label": "Fan character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T22:53:05.615021Z",
+  "updatedAt": "2026-12-24T22:53:05.615021Z"
+}
