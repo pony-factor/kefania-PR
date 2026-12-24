@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "feldspar-granite-pie",
+  "name": "Feldspar Granite Pie",
+  "status": "draft",
+  "profile": "### Feldspar Granite Pie\n\nFeldspar Granite Pie is Pinkie Pie's paternal grandfather, named by his son Igneous Rock Pie during the Apple family's visit in [Hearthbreakers](https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [episode caption transcript](https://www.subtitlecat.com/subs/929/My%20Little%20Pony%20Friendship%20Is%20Magic%20S05%20E20%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D9%82%D9%88%D9%82%D9%84.html) records that introduction. He is known here through dialogue, not a verified visual appearance or speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mentioned in dialogue; no verified speaking role or voice credit.",
+  "appearances": [
+    "Hearthbreakers (S5E20; mentioned)"
+  ],
+  "namingHistory": "Name spoken by Igneous Rock Pie in the television continuity.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Hearthbreakers — official episode listing"
+    },
+    {
+      "url": "https://www.subtitlecat.com/subs/929/My%20Little%20Pony%20Friendship%20Is%20Magic%20S05%20E20%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D9%82%D9%88%D9%82%D9%84.html",
+      "label": "Episode caption transcript (secondary)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T14:50:09.894125Z",
+  "updatedAt": "2026-12-24T14:50:09.894125Z"
+}

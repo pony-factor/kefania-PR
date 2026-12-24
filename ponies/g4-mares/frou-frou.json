@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "frou-frou",
+  "name": "Frou Frou",
+  "status": "draft",
+  "profile": "### Frou Frou\n\nFrou Frou is the name attached to a G4 background pony in the [Macintosh & Maud season-one still index](https://www.macintoshandmaud.com/randopony-of-the-week), which places the pictured character in The Show Stoppers (S1E18). This source establishes a fan-index identification only; an official name, occupation, dialogue, and voice credit have not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role or voice credit.",
+  "appearances": [
+    "The Show Stoppers (fan still index)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming unverified.",
+  "sources": [
+    {
+      "url": "https://www.macintoshandmaud.com/randopony-of-the-week",
+      "label": "Macintosh & Maud — season-one still index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T14:50:09.894125Z",
+  "updatedAt": "2026-12-24T14:50:09.894125Z"
+}
