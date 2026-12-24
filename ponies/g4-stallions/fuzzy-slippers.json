@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fuzzy-slippers",
+  "name": "Fuzzy Slippers",
+  "status": "draft",
+  "profile": "### Fuzzy Slippers\n\nFuzzy Slippers is the hospital patient who mistakes Rainbow Dash’s secret book retrieval for an attempt to steal his slippers in [Read It and Weep](https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz). The [cast and dialogue index](https://www.imdb.com/title/tt2173457/characters/nm0238546/) identifies the patient as Fuzzy Slippers and lists Brian Drummond for the role.",
+  "aliases": [],
+  "appearance": "Ponyville Hospital patient.",
+  "speakingStatus": "Speaking role; Brian Drummond according to the cast index.",
+  "appearances": [
+    "Read It and Weep (S2E16)"
+  ],
+  "namingHistory": "Name used by the cast index; not verified as spoken in the episode.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2173457/characters/nm0238546/",
+      "label": "Cast and dialogue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T23:54:43.988450Z",
+  "updatedAt": "2026-12-24T23:54:43.988450Z"
+}

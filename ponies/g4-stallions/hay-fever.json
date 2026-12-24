@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hay-fever",
+  "name": "Hay Fever",
+  "status": "draft",
+  "profile": "### Hay Fever\n\nHay Fever is the sneezing stallion the Cutie Mark Crusaders consider while looking for a date for Cheerilee in [Hearts and Hooves Day](https://tv.apple.com/ca/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg). They assume he has a cold; that is their impression, not a confirmed diagnosis. The [official music channel description](https://www.youtube.com/watch?v=mJ98IZ4nJhE) identifies his sneeze with the name Hay Fever.",
+  "aliases": [],
+  "appearance": "Recognized by the sneeze during the Crusaders’ search.",
+  "speakingStatus": "Audible sneeze; no verified voice actor.",
+  "appearances": [
+    "Hearts and Hooves Day (S2E17)"
+  ],
+  "namingHistory": "Used as a speaker label in the official channel description; not verified as a spoken personal name.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mJ98IZ4nJhE",
+      "label": "Official channel speaker label"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T23:54:43.988450Z",
+  "updatedAt": "2026-12-24T23:54:43.988450Z"
+}

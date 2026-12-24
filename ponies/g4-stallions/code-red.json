@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "code-red",
+  "name": "Code Red",
+  "status": "draft",
+  "profile": "### Code Red\n\nCode Red is a speaking character in [My Little Pony: The Movie](https://www.lionsgate.com/movies/my-little-pony-the-movie) (2017). During the concluding celebration, he cheers for Twilight and her friends after Songbird Serenade introduces them, according to a [scene dialogue index](https://www.moviefone.com/movie/my-little-pony-the-movie/ouIO5WQ62s2yfJK0cEb6v4/quotes/). The [film cast index](https://www.imdb.com/title/tt4131800/fullcredits/) lists Adam Bengis as Code Red.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Adam Bengis according to the film cast index.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)"
+  ],
+  "namingHistory": "Name used in the film cast index; not verified as a spoken personal name.",
+  "sources": [
+    {
+      "url": "https://www.lionsgate.com/movies/my-little-pony-the-movie",
+      "label": "Official film listing"
+    },
+    {
+      "url": "https://www.moviefone.com/movie/my-little-pony-the-movie/ouIO5WQ62s2yfJK0cEb6v4/quotes/",
+      "label": "Finale dialogue index"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4131800/fullcredits/",
+      "label": "Film cast index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T23:54:43.988450Z",
+  "updatedAt": "2026-12-24T23:54:43.988450Z"
+}
