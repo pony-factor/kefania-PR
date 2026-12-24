@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "chase-palomino",
+  "name": "Chase Palomino",
+  "status": "draft",
+  "profile": "### Chase Palomino\n\nChase Palomino is the royal chef who helps Pinkie Pie in the Canterlot palace kitchen while she tries to prepare a birthday cake for Princess Luna. The [review of Friends Forever #22](https://pcclsky.wordpress.com/tag/friends-forever/page/2/) identifies him by name and describes his supporting role. The [IDW issue announcement](https://www.equestriadaily.com/2015/08/my-little-pony-friends-forever.html?hl=en) identifies the comic. His story belongs to the licensed G4 comic continuity; the exact name is documented here by a reader review, not an independently inspected dialogue panel.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic supporting role; dialogue and television voice unverified.",
+  "appearances": [
+    "Friends Forever #22 (IDW)"
+  ],
+  "namingHistory": "Named Chef Chase Palomino in the issue review; primary naming panel not inspected.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/tag/friends-forever/page/2/",
+      "label": "Named comic issue review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/08/my-little-pony-friends-forever.html?hl=en",
+      "label": "IDW issue announcement"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T17:53:14.493503Z",
+  "updatedAt": "2026-12-24T17:53:14.493503Z"
+}

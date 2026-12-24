@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-kingpin",
+  "name": "Mr. Kingpin",
+  "status": "draft",
+  "profile": "### Mr. Kingpin\n\nMr. Kingpin is the pony Scootaloo worries will not allow her to bowl again after a mishap at the beginning of [The Cutie Pox](https://tv.apple.com/us/episode/the-cutie-pox/umc.cmc.1z4npe3uwvq8ic8ufylxtajo4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [episode transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e06&tv-show=my-little-pony-friendship-is-magic) preserves the name in her dialogue. This implies some authority over bowling access, but does not establish his exact job, appearance, or voice.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mentioned; no independently verified speaking appearance.",
+  "appearances": [
+    "The Cutie Pox (S2E6; mentioned)"
+  ],
+  "namingHistory": "Name is spoken in episode dialogue.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-pox/umc.cmc.1z4npe3uwvq8ic8ufylxtajo4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Official episode listing"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e06&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T17:53:14.493503Z",
+  "updatedAt": "2026-12-24T17:53:14.493503Z"
+}
