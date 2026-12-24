@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "royal-pin",
+  "name": "Royal Pin",
+  "status": "draft",
+  "profile": "### Royal Pin\n\nRoyal Pin is a named G4 miniature documented as figure 20, code AV, in the [2014 Wave 11 collector-card guide](https://www.mlpmerch.com/2014/08/mlp-wave-11-blind-bag-codes-wave-11.html?showComment=1420134359733). The [fan color guide](https://mlpvector.club/cg/pony/v/477-Royal-Pin) associates the name with a blue unicorn with a pale mane, but flags recurring changes in his eye colors and cutie marks on the show. The merchandise naming is documented; the fan design identification is not proof of a spoken name or separate television voice credit.",
+  "aliases": [],
+  "appearance": "Blue unicorn with pale mane in fan color guide; design details vary.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://www.mlpmerch.com/2014/08/mlp-wave-11-blind-bag-codes-wave-11.html?showComment=1420134359733",
+      "label": "Wave 11 collector-card guide"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/477-Royal-Pin",
+      "label": "Fan color guide and visual variability note"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T13:54:22.610044Z",
+  "updatedAt": "2026-12-24T13:54:22.610044Z"
+}
