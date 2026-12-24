@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "stellar-eclipse",
+  "name": "Stellar Eclipse",
+  "status": "draft",
+  "profile": "### Stellar Eclipse\n\nStellar Eclipse is a wheelchair-using pony who appears at the Rainbow Falls Traders Exchange in [Trade Ya!](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22). He is a named speaking character, with Sylvain LeVasseur-Portelance credited as his voice in the episode listing. [Contemporary production reporting](https://www.equestriadaily.com/2014/04/trade-yah-story-behind-wheel-chair-pony.html) explains that the character was brought into the show through a Make-A-Wish collaboration and voiced by his creator, distinguishing the character's fan origin from his television appearance.",
+  "aliases": [],
+  "appearance": "Uses a distinctive steampunk-style wheelchair.",
+  "speakingStatus": "Speaking; Sylvain LeVasseur-Portelance (cast listing).",
+  "appearances": [
+    "Trade Ya! (S4E22)"
+  ],
+  "namingHistory": "Fan-created character incorporated into the G4 television continuity and named in the episode credits.",
+  "sources": [
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22",
+      "label": "Trade Ya! — episode and cast listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/04/trade-yah-story-behind-wheel-chair-pony.html",
+      "label": "Equestria Daily — contemporary production report"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:00:03.519115Z",
+  "updatedAt": "2026-12-24T16:00:03.519115Z"
+}

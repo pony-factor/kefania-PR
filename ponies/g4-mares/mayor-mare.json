@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mayor-mare",
+  "name": "Mayor Mare",
+  "status": "draft",
+  "profile": "### Mayor Mare\n\nMayor Mare is Ponyville's earth-pony mayor, recognizable by her spectacles and gray mane. The [character reference](https://mylittlepony.neoseeker.com/wiki/Mayor) identifies Cathy Weseluck as her voice and recalls her civic appearances, including organizing Winter Wrap Up. [Premiere card #58](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/mayor-mare-elected-official-58) names her Mayor Mare, Elected Official. The [fan character reference](https://archive.baltosource.org/little_pony/en/chars/23441.html) notes that Ponyville Confidential reveals her natural pink mane beneath the gray dye.",
+  "aliases": [],
+  "appearance": "Tan earth pony with spectacles and gray (dyed) mane.",
+  "speakingStatus": "Speaking; Cathy Weseluck.",
+  "appearances": [
+    "Friendship Is Magic",
+    "Applebuck Season",
+    "Winter Wrap Up",
+    "Ponyville Confidential"
+  ],
+  "namingHistory": "Mayor Mare is an established title/name in the licensed card game; personal name not established.",
+  "sources": [
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/mayor-mare-elected-official-58",
+      "label": "Premiere card #58"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Mayor",
+      "label": "Fan character and voice index"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/23441.html",
+      "label": "Fan appearance reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:00:03.519115Z",
+  "updatedAt": "2026-12-24T16:00:03.519115Z"
+}
