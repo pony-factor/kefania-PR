@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "prism-glider",
+  "name": "Prism Glider",
+  "status": "draft",
+  "profile": "### Prism Glider\n\nPrism Glider is a named G4 miniature whose [figure catalog](https://data.mlpmerch.com/blind-bags/pony/prism-glider/) identifies a Wave 9 release with code AY. The [collector-card index](https://data.mlpmerch.com/blind-bag-cards/pony/prism-glider/) documents his printed merchandise name. A separate television identity or voice credit has not been verified.",
+  "aliases": [],
+  "appearance": "G4 Wave 9 miniature.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/prism-glider/",
+      "label": "G4 figure collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/prism-glider/",
+      "label": "Prism Glider collector-card gallery"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T12:59:08.467354Z",
+  "updatedAt": "2026-12-24T12:59:08.467354Z"
+}

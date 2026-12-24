@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "b-sharp",
+  "name": "B. Sharp",
+  "status": "draft",
+  "profile": "### B. Sharp\n\nB. Sharp is a named G4 miniature from the 2017 Wave 20 blind-bag series. His name appears in the [December 2016 product preview](https://www.mlpmerch.com/2016/12/exclusive-wave-19-and-20-megapost-lots.html), while the [collector figure catalog](https://data.mlpmerch.com/blind-bags/pony/b.-sharp/) identifies the final Wave 20 code as AS. This is merchandise evidence; no distinct television role or speaking credit has been verified.",
+  "aliases": [],
+  "appearance": "G4 Wave 20 miniature.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://www.mlpmerch.com/2016/12/exclusive-wave-19-and-20-megapost-lots.html",
+      "label": "Contemporary Wave 20 product preview"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/b.-sharp/",
+      "label": "B. Sharp figure catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T12:59:08.467354Z",
+  "updatedAt": "2026-12-24T12:59:08.467354Z"
+}
