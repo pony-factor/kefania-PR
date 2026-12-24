@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "onyx-ardor",
+  "name": "Onyx Ardor",
+  "status": "draft",
+  "profile": "### Onyx Ardor\n\nOnyx Ardor is Songbird Serenade’s temporary assistant in Ponyville Mysteries #5. The [issue review](https://popgoesthedarkeraven.wordpress.com/2020/11/03/idw-mlpfim-ponyville-mysteries-2018-5-review/) describes how the assistant becomes implicated in the mystery of the missing family keepsake while Rarity is preparing costumes. A [separate contemporary comic discussion](https://www.resetera.com/threads/my-little-pony-friendship-is-magic-season-8-ot-princess-twilights-animal-house.31634/page-19) confirms the full name and role.",
+  "aliases": [],
+  "appearance": "No independently verified visual description.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Ponyville Mysteries #5 (IDW, 2018)"
+  ],
+  "namingHistory": "Full name and role identified in fan discussion of the licensed comic.",
+  "sources": [
+    {
+      "url": "https://popgoesthedarkeraven.wordpress.com/2020/11/03/idw-mlpfim-ponyville-mysteries-2018-5-review/",
+      "label": "Story review"
+    },
+    {
+      "url": "https://www.resetera.com/threads/my-little-pony-friendship-is-magic-season-8-ot-princess-twilights-animal-house.31634/page-19",
+      "label": "Contemporary reader discussion"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/09/my-little-pony-ponyville-mysteries-5.html",
+      "label": "Comic release coverage"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T21:52:18.016003Z",
+  "updatedAt": "2026-12-24T21:52:18.016003Z"
+}

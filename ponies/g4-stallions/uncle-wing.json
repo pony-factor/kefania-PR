@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "uncle-wing",
+  "name": "Uncle Wing",
+  "status": "draft",
+  "profile": "### Uncle Wing\n\nUncle Wing is the Merchant Pony in Magic Duel, the shopkeeper who initially declines to sell a dangerous Alicorn Amulet to a cloaked Trixie before accepting her payment, as summarized in an [episode review](https://cookiefonster.com/2022/01/21/cookie-fonster-reviews-every-mlp-episode-part-24-magic-duel-sleepless-in-ponyville/). The [SeaBronies convention announcement](https://www.equestriadaily.com/2015/04/lee-tockar-to-return-to-his-sea-serpent.html) identifies the character by both names and credits Lee Tockar as the voice.",
+  "aliases": [
+    "Merchant Pony"
+  ],
+  "appearance": "Shopkeeper; no additional visual detail independently verified.",
+  "speakingStatus": "Speaks in Magic Duel; Lee Tockar per convention announcement.",
+  "appearances": [
+    "Magic Duel (S3E5)"
+  ],
+  "namingHistory": "Uncle Wing is a fandom designation used by SeaBronies alongside the Merchant Pony role; no spoken personal name established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2015/04/lee-tockar-to-return-to-his-sea-serpent.html",
+      "label": "Convention announcement and voice-actor biography"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/01/21/cookie-fonster-reviews-every-mlp-episode-part-24-magic-duel-sleepless-in-ponyville/",
+      "label": "Episode review"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63936",
+      "label": "Episode dialogue transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T21:52:18.016003Z",
+  "updatedAt": "2026-12-24T21:52:18.016003Z"
+}
