@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "tall-order",
+  "name": "Tall Order",
+  "status": "draft",
+  "profile": "### Tall Order\n\nTall Order is a named G4 miniature. His name appears on a [Hasbro US Wave 22 blind-bag card](https://data.mlpmerch.com/blind-bag-cards/release/wave-22), and a [June 2017 preview](https://www.mlpmerch.com/2017/06/exclusive-wave-22-blind-bag-characters.html) shows the miniature in the second row. No distinct television appearance or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-22",
+      "label": "Archived Wave 22 Hasbro cards"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2017/06/exclusive-wave-22-blind-bag-characters.html",
+      "label": "June 2017 exclusive figure preview"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T12:49:42.497Z",
+  "updatedAt": "2026-12-23T12:49:42.497Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "donut-joe",
+  "name": "Donut Joe",
+  "status": "draft",
+  "profile": "### Donut Joe\n\nDonut Joe is the doughnut-shop owner who brings Donutopia, a confection built from doughnuts, to the Canterlot dessert contest in [MMMystery on the Friendship Express](https://tubitv.com/tv-shows/200198955/s02-e24-mmmystery-on-the-friendship-express). A [contemporary episode recap](https://darksnyder.blogspot.com/2012/07/picking-apart-my-little-pony-friendship_4057.html) records his boast about his entry and identifies him by name.",
+  "aliases": [],
+  "appearance": "Doughnut-shop owner; contest entry is Donutopia.",
+  "speakingStatus": "Speaking role documented in the episode recap; voice credit not independently verified.",
+  "appearances": [
+    "MMMystery on the Friendship Express"
+  ],
+  "namingHistory": "The contemporary recap uses both Joe and Donut Joe; the latter is the catalog name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198955/s02-e24-mmmystery-on-the-friendship-express",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://darksnyder.blogspot.com/2012/07/picking-apart-my-little-pony-friendship_4057.html",
+      "label": "Contemporary episode recap and dialogue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T19:53:16.127Z",
+  "updatedAt": "2026-12-22T19:53:16.127Z"
+}

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "picture-frame",
+  "name": "Picture Frame",
+  "status": "draft",
+  "profile": "### Picture Frame\n\nPicture Frame appears under code AA in [2017 Wave 19](https://data.mlpmerch.com/blind-bags/pony/picture-frame/), using the Maud Pie figure mold; Wave 19A kept the same code. The [archived Wave 19 cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-19) establish the merchandise name.",
+  "aliases": [],
+  "appearance": "Maud Pie mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise; mold reuse does not imply an alternate identity.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/picture-frame/",
+      "label": "G4 blind-bag figure release"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-19",
+      "label": "Archived Wave 19 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T03:56:31.854Z",
+  "updatedAt": "2026-12-23T03:56:31.854Z"
+}

@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mrs-trotsworth",
+  "name": "Mrs. Trotsworth",
+  "status": "draft",
+  "profile": "### Mrs. Trotsworth\n\nMrs. Trotsworth runs the Get-On Inn in [Daring Done?](https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4). Rainbow Dash and Pinkie Pie encounter her while investigating Daring Do’s reputation; she remembers the adventurer leaving without paying the bill. The [episode cast index](https://www.imdb.com/title/tt6574076/fullcredits/) lists Janyse Jaud as her voice. An [episode review](https://pcclsky.wordpress.com/2017/12/10/my-little-pony-friendship-is-magic-reviews-season-seven-episode-eighteen-daring-done/) also identifies the innkeeper as returning from G. M. Berrow’s licensed novel [Daring Do and the Marked Thief of Marapore](https://books.google.com/books/about/My_Little_Pony_Daring_Do_and_the_Marked.html?id=K34UswEACAAJ).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Janyse Jaud, as listed in the episode cast index.",
+  "appearances": [
+    "Daring Done? (S7E18)",
+    "Daring Do and the Marked Thief of Marapore (licensed novel, identified in episode review)"
+  ],
+  "namingHistory": "Named character in the episode cast listing; no further naming history established.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6574076/fullcredits/",
+      "label": "Episode cast and voice credit"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2017/12/10/my-little-pony-friendship-is-magic-reviews-season-seven-episode-eighteen-daring-done/",
+      "label": "Episode review identifying the innkeeper and novel connection"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/953066/episode-re-review-daring-done",
+      "label": "Independent episode review describing the unpaid bill"
+    },
+    {
+      "url": "https://books.google.com/books/about/My_Little_Pony_Daring_Do_and_the_Marked.html?id=K34UswEACAAJ",
+      "label": "Licensed novel bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T17:53:47Z",
+  "updatedAt": "2026-12-22T17:53:47Z"
+}

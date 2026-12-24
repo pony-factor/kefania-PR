@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "full-steam",
+  "name": "Full Steam",
+  "status": "draft",
+  "profile": "### Full Steam\n\nFull Steam is the pony featured on Enterplay's [Full Steam, Smoke Stacked](https://data.mlpmerch.com/ccg/details/p31/) Friend card, number 31 in the Premiere set. The collectible card establishes his published G4 name, but a television appearance or speaking role has not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay's Premiere collectible card #31.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/p31/",
+      "label": "Enterplay Premiere card #31 archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T23:51:24.730Z",
+  "updatedAt": "2026-12-23T23:51:24.730Z"
+}

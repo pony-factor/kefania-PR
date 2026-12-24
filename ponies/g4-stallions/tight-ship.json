@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "tight-ship",
+  "name": "Tight Ship",
+  "status": "draft",
+  "profile": "### Tight Ship\n\nTight Ship is named on Enterplay’s [Tight Ship, Meticulous Planner](https://www.ponydex.de/index.php?NoW=0&id=58&page=DB_KARTE&serie=10), Friend card #58 in The Crystal Games. The card describes him as the dependable organizer of the Wonderbolts’ training and performance calendar under Spitfire. These details come from the card’s characterization rather than an independently verified television appearance.",
+  "aliases": [],
+  "appearance": "Pegasus, as classified on the collectible card.",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay’s The Crystal Games Friend card #58.",
+  "sources": [
+    {
+      "url": "https://www.ponydex.de/index.php?NoW=0&id=58&page=DB_KARTE&serie=10",
+      "label": "The Crystal Games #58 — Carddex card transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T04:56:09.440Z",
+  "updatedAt": "2026-12-24T04:56:09.440Z"
+}

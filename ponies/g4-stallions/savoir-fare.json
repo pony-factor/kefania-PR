@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "savoir-fare",
+  "name": "Savoir Fare",
+  "status": "draft",
+  "profile": "### Savoir Fare\n\nSavoir Fare is named on the [Savoir Fare, Snooty Server](https://data.mlpmerch.com/ccg/details/p72/) collectible card from Enterplay’s G4 Premiere set. The card subtitle describes a server; it does not independently establish a television role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "The name is documented in the collector listing of Enterplay’s Premiere card.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/p72/",
+      "label": "Enterplay Premiere card listing — collector archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T02:54:23.029Z",
+  "updatedAt": "2026-12-24T02:54:23.029Z"
+}

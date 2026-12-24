@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "doc-top",
+  "name": "Doc Top",
+  "status": "draft",
+  "profile": "### Doc Top\n\nDoc Top is named on the G4 collectible card [Doc Top, Pony Pediatrician](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/doc-top-pony-pediatrician/9j49Vc), common Friend card #32 from Canterlot Nights. The card identifies him as a pediatrician; it does not establish a television role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #32.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/doc-top-pony-pediatrician/9j49Vc",
+      "label": "Canterlot Nights #32 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T07:52:12.074Z",
+  "updatedAt": "2026-12-24T07:52:12.074Z"
+}

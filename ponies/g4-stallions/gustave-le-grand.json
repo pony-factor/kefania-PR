@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "gustave-le-grand",
+  "name": "Gustave le Grand",
+  "status": "draft",
+  "profile": "### Gustave le Grand\n\nGustave le Grand is a griffon who enters éclairs in the Canterlot dessert competition in [MMMystery on the Friendship Express](https://tubitv.com/tv-shows/200198955/s02-e24-mmmystery-on-the-friendship-express). The [episode recap](https://darksnyder.blogspot.com/2012/07/picking-apart-my-little-pony-friendship_4057.html) identifies him as a competitor to the Cakes and Donut Joe, not a pony.",
+  "aliases": [],
+  "appearance": "Griffon, pastry competitor.",
+  "speakingStatus": "Speaking role described in the episode recap; voice credit not independently verified.",
+  "appearances": [
+    "MMMystery on the Friendship Express"
+  ],
+  "namingHistory": "The episode recap identifies the character as Gustave le Grand, as does the catalog.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198955/s02-e24-mmmystery-on-the-friendship-express",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://darksnyder.blogspot.com/2012/07/picking-apart-my-little-pony-friendship_4057.html",
+      "label": "Contemporary episode recap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T19:53:16.127Z",
+  "updatedAt": "2026-12-22T19:53:16.127Z"
+}

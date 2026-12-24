@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "bright-bulb",
+  "name": "Bright Bulb",
+  "status": "draft",
+  "profile": "### Bright Bulb\n\nBright Bulb is named on the G4 collectible card [Bright Bulb, Seasoned Strategist](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/bright-bulb-seasoned-strategist-53), rare Friend card #53 from Premiere. The card describes him as an experienced strategist. A specific television appearance or voice is not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Premiere #53.",
+  "sources": [
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/bright-bulb-seasoned-strategist-53",
+      "label": "Premiere #53 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T08:52:02.670Z",
+  "updatedAt": "2026-12-24T08:52:02.670Z"
+}

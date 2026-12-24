@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "midnight-fun",
+  "name": "Midnight Fun",
+  "status": "draft",
+  "profile": "### Midnight Fun\n\nMidnight Fun uses the Apple Munchies mold and was sold under code AB in [Wave 19 and 19A](https://data.mlpmerch.com/blind-bags/pony/midnight-fun/). The name appears on [archived Wave 19 cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-19).",
+  "aliases": [],
+  "appearance": "Apple Munchies mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise; mold reuse does not imply an alternate identity.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/midnight-fun/",
+      "label": "G4 blind-bag figure release"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-19",
+      "label": "Archived Wave 19 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T03:56:31.854Z",
+  "updatedAt": "2026-12-23T03:56:31.854Z"
+}

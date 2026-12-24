@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "summer-van-der-hoof",
+  "name": "Summer Van der Hoof",
+  "status": "draft",
+  "profile": "### Summer Van der Hoof\n\nSummer Van der Hoof is one of Pinkie Pie's culinary rivals in the televised cooking competition of [Friends Forever #1](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html). A [contemporary review](https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html) notes her visual resemblance to Fluttershy, but she is a separate character in the IDW story.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #1 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html",
+      "label": "Illustrated Friends Forever #1 review"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html",
+      "label": "Independent Friends Forever #1 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

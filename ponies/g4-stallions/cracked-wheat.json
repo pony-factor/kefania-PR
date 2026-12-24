@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cracked-wheat",
+  "name": "Cracked Wheat",
+  "status": "draft",
+  "profile": "### Cracked Wheat\n\nCracked Wheat is a fan-indexed background pony in [The Parent Map](https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5), set in Sire's Hollow. The [indexed bookshelf scene](https://twibooru.org/2479707) groups Cracked Wheat with Ever Essence, Raspberry Latte, and Minty Mocha. A distinct speaking role and official naming credit have not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Individual speech and voice credit not established.",
+  "appearances": [
+    "The Parent Map"
+  ],
+  "namingHistory": "Cracked Wheat is the name used by the fan scene index; official naming is unverified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/2479707",
+      "label": "Fan-indexed group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T09:52:25.229Z",
+  "updatedAt": "2026-12-22T09:52:25.229Z"
+}

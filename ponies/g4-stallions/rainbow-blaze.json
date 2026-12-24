@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rainbow-blaze",
+  "name": "Rainbow Blaze",
+  "status": "draft",
+  "profile": "### Rainbow Blaze\n\nRainbow Blaze is named on the G4 collectible card [Rainbow Blaze, Dashing Mentor](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/rainbow-blaze-dashing-mentor/blqMA5), common card #17 from Canterlot Nights. The card presents him as a mentor. This source does not establish a family relationship to Rainbow Dash or an identity with Bow Hothoof.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #17.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/rainbow-blaze-dashing-mentor/blqMA5",
+      "label": "Canterlot Nights #17 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T09:56:19.660Z",
+  "updatedAt": "2026-12-24T09:56:19.660Z"
+}

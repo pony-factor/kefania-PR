@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "golden-gavel",
+  "name": "Golden Gavel",
+  "status": "draft",
+  "profile": "### Golden Gavel\n\nGolden Gavel is the pony featured on Enterplay's [Golden Gavel, Fast Talker](https://data.mlpmerch.com/ccg/details/cn72/) Friend card, number 72 in the Canterlot Nights set. The collectible card establishes his published G4 name, but a television appearance or speaking role has not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay's Canterlot Nights collectible card #72.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/cn72/",
+      "label": "Enterplay Canterlot Nights card #72 archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T23:51:24.730Z",
+  "updatedAt": "2026-12-23T23:51:24.730Z"
+}

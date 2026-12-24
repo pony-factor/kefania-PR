@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "big-shot",
+  "name": "Big Shot",
+  "status": "draft",
+  "profile": "### Big Shot\n\nBig Shot is named on the G4 collectible card [Big Shot, Wildlife Photographer](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/big-shot-wildlife-photographer-66), rare Friend card #66 from Premiere. The card identifies him as a wildlife photographer, not a verified television job. A specific television appearance or voice is not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Premiere #66.",
+  "sources": [
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/big-shot-wildlife-photographer-66",
+      "label": "Premiere #66 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T08:52:02.670Z",
+  "updatedAt": "2026-12-24T08:52:02.670Z"
+}

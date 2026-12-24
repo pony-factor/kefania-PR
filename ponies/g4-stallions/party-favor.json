@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "label": "Party Favor redesign drawing by kazmuun (artist's original post)",
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-71-505-%28-Party-Favor-%29-960360671"
+    },
+    {
+      "label": "Party Favor with balloon binoculars, Sugar Belle, and Double Diamond — balloon sculptures by NoOrdinaryBalloonMan (artist's original post)",
+      "url": "https://www.deviantart.com/noordinaryballoonman/art/Season-5-premier-ponies-close-up-528140054"
+    },
+    {
+      "label": "Party Favor chalk drawing by comicmaker (credited Twibooru archive)",
+      "url": "https://twibooru.org/3246733"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T01:57:20.757Z",
-  "updatedAt": "2026-11-25T01:57:20.757Z"
+  "updatedAt": "2026-12-23T14:52:55.719Z"
 }

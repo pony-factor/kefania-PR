@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "gizmo",
+  "name": "Gizmo",
+  "status": "draft",
+  "profile": "### Gizmo\n\nGizmo is the white stallion with a bow tie, glasses, buck teeth, and a small moustache whom Rarity persuades to give Fluttershy his asparagus in [_Putting Your Hoof Down_](https://tv.apple.com/us/episode/putting-your-hoof-down/umc.cmc.4qnymhj7uhdbqc3zfl4wdcp5z), according to [his fan profile](https://archive.baltosource.org/little_pony/en/chars/52843.html). The same profile says the name is not spoken in the episode.",
+  "aliases": [],
+  "appearance": "White coat, brown-rimmed glasses, green bow tie, small moustache, and buck teeth, according to the fan profile.",
+  "speakingStatus": "Individual dialogue and voice credit not verified.",
+  "appearances": [
+    "Putting Your Hoof Down"
+  ],
+  "namingHistory": "Gizmo is used by the fan profile; its claim of a comic appearance is not independently verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/putting-your-hoof-down/umc.cmc.4qnymhj7uhdbqc3zfl4wdcp5z",
+      "label": "Putting Your Hoof Down — licensed episode listing"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/52843.html",
+      "label": "Fan character profile and visual description"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T01:54:33.610Z",
+  "updatedAt": "2026-12-24T01:54:33.610Z"
+}

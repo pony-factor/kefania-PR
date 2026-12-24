@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "eff-stop",
+  "name": "Eff Stop",
+  "status": "draft",
+  "profile": "### Eff Stop\n\nEff Stop is named on the G4 collectible card [Eff Stop, Muckraker](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/eff-stop-muckraker-69), rare Friend card #69 from Premiere. The pegasus is characterized as an investigative reporter by the card title. A specific television appearance or voice is not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Premiere #69.",
+  "sources": [
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/eff-stop-muckraker-69",
+      "label": "Premiere #69 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T08:52:02.670Z",
+  "updatedAt": "2026-12-24T08:52:02.670Z"
+}

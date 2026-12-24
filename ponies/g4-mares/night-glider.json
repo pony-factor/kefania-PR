@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/malinraf1615/art/YCH-Lovers%3A-Double-Diamond-x-Night-Glider-1223329842",
+      "label": "MalinRaf1615 — commissioned Night Glider and Double Diamond fan pairing"
+    },
+    {
+      "url": "https://twibooru.org/660503",
+      "label": "Scarletts-Fever — Our Town ensemble illustration (credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-27T08:19:11.800Z",
-  "updatedAt": "2026-11-27T08:19:11.800Z"
+  "updatedAt": "2026-12-23T13:54:41.321Z"
 }

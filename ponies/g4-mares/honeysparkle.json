@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "honeysparkle",
+  "name": "Honeysparkle",
+  "status": "draft",
+  "profile": "### Honeysparkle\n\nHoneysparkle is a named mare figurine in the [2018 Wave 23 blind-bag collection](https://data.mlpmerch.com/blind-bags/pony/honeysparkle/). The collector catalog records the figure under code AD with the Lotus Blossom mold, and the [archived Wave 23 card index](https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_23_Blind_Bag_Cards_-_US) lists her by name. A television identity is not independently established.",
+  "aliases": [],
+  "appearance": "Lotus Blossom figurine mold.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 23 merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/honeysparkle/",
+      "label": "Honeysparkle collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-23/",
+      "label": "Wave 23 release catalog"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_23_Blind_Bag_Cards_-_US",
+      "label": "Archived Wave 23 merchandise cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T00:52:50.514Z",
+  "updatedAt": "2026-12-23T00:52:50.514Z"
+}

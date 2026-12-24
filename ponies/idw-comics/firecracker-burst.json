@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "firecracker-burst",
+  "name": "Firecracker Burst",
+  "status": "draft",
+  "profile": "### Firecracker Burst\n\nThe flame cutie mark makes Firecracker Burst easy to recognize in the [G4 miniature figure photo archive](https://strawberryreef.com/Index/Name/firecrackerburstFIMmini.html). She was figure #21 of the first blind-bag wave; the [release index](https://data.mlpmerch.com/blind-bags/pony/firecracker-burst/) documents additional merchandise. A comic or television role has not been verified.",
+  "aliases": [],
+  "appearance": "Green miniature with a flame cutie mark.",
+  "speakingStatus": "No verified screen or voice credit.",
+  "appearances": [
+    "Wave 1 blind bag #21",
+    "Additional G4 miniature releases"
+  ],
+  "namingHistory": "Firecracker Burst is documented as a merchandise name, not a verified comic character name.",
+  "sources": [
+    {
+      "url": "https://strawberryreef.com/Index/Name/firecrackerburstFIMmini.html",
+      "label": "Miniature figure photos and release history"
+    },
+    {
+      "url": "https://www.strawberryreef.com/Index/G4/IndexBB.html",
+      "label": "Blind-bag wave index"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/firecracker-burst/",
+      "label": "Independent merchandise release index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T08:50:29.244Z",
+  "updatedAt": "2026-12-22T08:50:29.244Z"
+}

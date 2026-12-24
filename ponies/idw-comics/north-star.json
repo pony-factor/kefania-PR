@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "north-star",
+  "name": "North Star",
+  "status": "draft",
+  "profile": "### North Star\n\nNorth Star is one of the returning G1 ponies in [IDW's _Generations_ #4 solicitation](https://gocollect.com/blog/idw-publishing-january-2022-solicitations), where the original cast helps Twilight and Starlight investigate the Smooze. The [G1 So Soft toy](https://ponylandpress.com/us/sosoft.shtml) is a pink pegasus with lavender hair and a compass symbol; those details refer to the merchandise design.",
+  "aliases": [],
+  "appearance": "G1 toy: pink pegasus, lavender hair, compass symbol.",
+  "speakingStatus": "Comic dialogue and television voice credit not verified for this portrayal.",
+  "appearances": [
+    "Generations #4 (IDW, G1/G4 crossover)"
+  ],
+  "namingHistory": "The name appears in the G1 toy catalog and publisher's crossover solicitation.",
+  "sources": [
+    {
+      "url": "https://gocollect.com/blog/idw-publishing-january-2022-solicitations",
+      "label": "IDW issue #4 solicitation"
+    },
+    {
+      "url": "https://ponylandpress.com/us/sosoft.shtml",
+      "label": "G1 So Soft toy reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T12:52:14.115Z",
+  "updatedAt": "2026-12-22T12:52:14.115Z"
+}

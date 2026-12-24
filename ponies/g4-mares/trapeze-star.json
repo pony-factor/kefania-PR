@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "trapeze-star",
+  "name": "Trapeze Star",
+  "status": "draft",
+  "profile": "### Trapeze Star\n\nTrapeze Star is the acrobat who wants to combine magic tricks with trapeze performance in _Viva Las Pegasus_. The [production script](https://artfullygrateful.com/wp-content/uploads/2018/11/mlp_620_viva_las_pegasus_locked_polish.pdf#page=15) names her and shows her arguing for that idea backstage with her director. The [episode cast listing](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/20/credits) credits Zara Durrani as her voice. Trapeze Star is a credited character designation, not an independently established personal name.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Zara Durrani in the episode cast listing.",
+  "appearances": [
+    "Viva Las Pegasus (Friendship Is Magic, season 6, episode 20)"
+  ],
+  "namingHistory": "Named in the production script and episode cast listing.",
+  "sources": [
+    {
+      "url": "https://artfullygrateful.com/wp-content/uploads/2018/11/mlp_620_viva_las_pegasus_locked_polish.pdf#page=15",
+      "label": "Viva Las Pegasus — locked polish script"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/20/credits",
+      "label": "Plex episode cast listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T07:52:12.074Z",
+  "updatedAt": "2026-12-24T07:52:12.074Z"
+}

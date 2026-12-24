@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "toffee-truffle",
+  "name": "Toffee Truffle",
+  "status": "draft",
+  "profile": "### Toffee Truffle\n\nToffee Truffle enters the cooking contest hoping to reopen her restaurant. Pinkie Pie and Applejack try to help, but Toffee wants to earn the prize fairly. [The illustrated issue review](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html) describes how she ultimately helps Pinkie stop Marine Sandwich; a [contemporary review](https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html) identifies her former restaurant as the Cherry Pit in Dodge City.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #1 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html",
+      "label": "Illustrated Friends Forever #1 review"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html",
+      "label": "Independent Friends Forever #1 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

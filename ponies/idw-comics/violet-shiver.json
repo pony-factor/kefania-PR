@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "violet-shiver",
+  "name": "Violet Shiver",
+  "status": "draft",
+  "profile": "### Violet Shiver\n\nViolet Shiver is one of Grackle and Dyre's creations posing as teachers in [IDW's _Generations_](https://graphicpolicy.com/2022/08/17/preview-my-little-pony-generations/). The [issue #2 review](https://www.equestriadaily.com/2021/11/lets-review-generations-2.html) identifies her particular affinity for cold magic and the crystal-like markings on her hooves, distinguishing her from Black Belle and Shadow Storm.",
+  "aliases": [],
+  "appearance": "Crystal-like hoof markings.",
+  "speakingStatus": "Comic character; television voice credit unverified.",
+  "appearances": [
+    "Generations #1–2 (IDW)"
+  ],
+  "namingHistory": "The publisher's solicitation names Violet Shiver alongside the other two creations.",
+  "sources": [
+    {
+      "url": "https://graphicpolicy.com/2022/08/17/preview-my-little-pony-generations/",
+      "label": "Publisher preview"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2021/11/lets-review-generations-2.html",
+      "label": "Issue #2 character design and role"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T12:52:14.115Z",
+  "updatedAt": "2026-12-22T12:52:14.115Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "junebug",
+  "name": "Junebug",
+  "status": "draft",
+  "profile": "### Junebug\n\nJunebug is the Ponyville mare Spike encounters by the fountain during [Secret of My Excess](https://tv.apple.com/us/episode/secret-of-my-excess/umc.cmc.4qhpsqanbvzeoaf594edejbgc). The [episode transcript](https://mylittlepony.neoseeker.com/wiki/Secret_of_My_Excess/Transcript) identifies her by name in dialogue: she wishes Spike a happy birthday, and Twilight intervenes when he starts demanding a gift. The same name appears in [G4 miniature merchandise](https://data.mlpmerch.com/blind-bags/pony/junebug/), including wave 5 figure #04.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaks in Secret of My Excess; individual voice actor not verified.",
+  "appearances": [
+    "Secret of My Excess",
+    "2012 Wave 5 blind bag #04"
+  ],
+  "namingHistory": "Named in episode dialogue and in miniature merchandise.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/secret-of-my-excess/umc.cmc.4qhpsqanbvzeoaf594edejbgc",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Secret_of_My_Excess/Transcript",
+      "label": "Fan episode transcript"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/junebug/",
+      "label": "Miniature merchandise index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T10:51:27.171Z",
+  "updatedAt": "2026-12-22T10:51:27.171Z"
+}

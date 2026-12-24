@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ms-peachbottom",
+  "name": "Ms. Peachbottom",
+  "status": "draft",
+  "profile": "### Ms. Peachbottom\n\nMs. Peachbottom is the tourist who receives a surprisingly elaborate welcome in the Crystal Empire. In [Games Ponies Play](https://tv.apple.com/us/episode/games-ponies-play/umc.cmc.4o4hzz99atqsvsqnu4bt1k1ld), Twilight’s friends mistake her for the actual Equestria Games inspector, Ms. Harshwhinny. The [episode cast index](https://www.imdb.com/title/tt2516586/characters/nm0236983/) identifies Patricia Drake as Peachbottom’s voice; the [episode overview](https://en.wikipedia.org/wiki/Games_Ponies_Play) explains the mistaken identity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role voiced by Patricia Drake, according to the episode cast index.",
+  "appearances": [
+    "Games Ponies Play (S3E12)"
+  ],
+  "namingHistory": "Named Ms. Peachbottom in the episode cast index; not another name for Ms. Harshwhinny.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/games-ponies-play/umc.cmc.4o4hzz99atqsvsqnu4bt1k1ld",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2516586/characters/nm0236983/",
+      "label": "Episode cast listing for Patricia Drake"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Games_Ponies_Play",
+      "label": "Episode plot and cast summary"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/02/11/cookie-fonster-reviews-every-mlp-episode-part-27-just-for-sidekicks-games-ponies-play/",
+      "label": "Independent illustrated episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T18:49:58Z",
+  "updatedAt": "2026-12-22T18:49:58Z"
+}

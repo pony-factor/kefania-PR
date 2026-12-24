@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "silver-frames",
+  "name": "Silver Frames",
+  "status": "draft",
+  "profile": "### Silver Frames\n\nSilver Frames is named on the G4 collectible card [Silver Frames, Art Curator](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/silver-frames-art-curator/Iokub9), common Friend card #81 from Canterlot Nights. The title identifies her as an art curator; it does not establish a television role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #81.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/silver-frames-art-curator/Iokub9",
+      "label": "Canterlot Nights #81 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T07:52:12.074Z",
+  "updatedAt": "2026-12-24T07:52:12.074Z"
+}

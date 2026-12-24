@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jade-singer",
+  "name": "Jade Singer",
+  "status": "draft",
+  "profile": "### Jade Singer\n\nJade Singer, Twilight Sparkle's favorite reclusive author, is hiding under the identity of Summer Mane, a Royal Library archivist. Twilight is sent to help the injured archivist in [IDW's _Micro-Series_ #1](https://comicpreviews.com/series/my-little-pony-micro-series) and eventually learns who she really is. [A review of the issue](https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-1-idw-my-little-pony-friendship-is-magic-micro-series-issue-1-twilight-sparkle/) describes the reveal and her fear of following up her successful first book.",
+  "aliases": [
+    "Summer Mane"
+  ],
+  "appearance": "",
+  "speakingStatus": "Speaking role in the comic; television voice credit unverified.",
+  "appearances": [
+    "Micro-Series #1 (IDW)"
+  ],
+  "namingHistory": "Jade Singer is the author identity; Summer Mane is the identity under which she works in the library.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/series/my-little-pony-micro-series",
+      "label": "Publisher solicitation"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-1-idw-my-little-pony-friendship-is-magic-micro-series-issue-1-twilight-sparkle/",
+      "label": "Review of the identity reveal"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T12:52:14.115Z",
+  "updatedAt": "2026-12-22T12:52:14.115Z"
+}

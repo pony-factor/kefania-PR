@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "label": "LeonKay — Big Mac and Sugar Belle Meeting (artist post)",
+      "url": "https://www.deviantart.com/leonkay/art/Big-Mac-And-Sugar-Belle-Meeting-1139372037"
+    },
+    {
+      "label": "vanilla-chan (@vanilla_pie_2) — Sugar Belle and Big Mac under intertwined trees (credited artwork archive)",
+      "url": "https://twibooru.org/3228093"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-19T05:56:38.233Z",
-  "updatedAt": "2026-10-19T05:56:38.233Z"
+  "updatedAt": "2026-12-23T12:49:42.497Z"
 }

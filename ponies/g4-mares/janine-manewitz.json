@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "janine-manewitz",
+  "name": "Janine Manewitz",
+  "status": "draft",
+  "profile": "### Janine Manewitz\n\nJanine Manewitz is a named G4 figurine in the [2017 Wave 20 blind-bag collection](https://data.mlpmerch.com/blind-bags/release/wave-20/), code AO, using the Peachy Sweet mold. The [individual figure listing](https://data.mlpmerch.com/blind-bags/details/20w9/) documents the release; the reused mold is not evidence of a shared identity. The [archived Wave 20 card collection](https://data.mlpmerch.com/blind-bag-cards/release/wave-20) records the name. A specific television appearance or voice credit is not established here.",
+  "aliases": [],
+  "appearance": "Peachy Sweet figurine mold.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 20 merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-20/",
+      "label": "Wave 20 collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-20",
+      "label": "Archived Wave 20 cards"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/20w9/",
+      "label": "Janine Manewitz figure listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T01:50:00.930Z",
+  "updatedAt": "2026-12-23T01:50:00.930Z"
+}

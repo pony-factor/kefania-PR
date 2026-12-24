@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "periwinkle-pace",
+  "name": "Periwinkle Pace",
+  "status": "draft",
+  "profile": "### Periwinkle Pace\n\nPeriwinkle Pace is named on Enterplay’s [Periwinkle Pace, Agile Athlete](https://www.ponydex.de/index.php?NoW=0&id=11&page=DB_KARTE&serie=10), Friend card #11 in The Crystal Games. His card describes an experienced athlete who recalls a Crystal Empire jump-rope championship win and recommends stretching before physical activity. These details come from the card’s characterization rather than an independently verified television appearance.",
+  "aliases": [],
+  "appearance": "Crystal pony, as classified on the collectible card.",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay’s The Crystal Games Friend card #11.",
+  "sources": [
+    {
+      "url": "https://www.ponydex.de/index.php?NoW=0&id=11&page=DB_KARTE&serie=10",
+      "label": "The Crystal Games #11 — Carddex card transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T04:56:09.440Z",
+  "updatedAt": "2026-12-24T04:56:09.440Z"
+}

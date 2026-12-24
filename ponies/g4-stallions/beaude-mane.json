@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "beaude-mane",
+  "name": "Beaude Mane",
+  "status": "draft",
+  "profile": "### Beaude Mane\n\nBeaude Mane is a named G4 figurine in the [2017 Wave 20 blind-bag collection](https://data.mlpmerch.com/blind-bags/release/wave-20/), code AK, using the Golden Delicious mold. The [promotional concept listing](https://data.mlpmerch.com/blind-bags/details/bbpebm/) records a design difference: the released figure has white hair. The [archived Wave 20 card collection](https://data.mlpmerch.com/blind-bag-cards/release/wave-20) records the name. A specific television appearance or voice credit is not established here.",
+  "aliases": [],
+  "appearance": "Golden Delicious figurine mold.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 20 merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-20/",
+      "label": "Wave 20 collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-20",
+      "label": "Archived Wave 20 cards"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/bbpebm/",
+      "label": "Promotional concept and released hair color comparison"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T01:50:00.930Z",
+  "updatedAt": "2026-12-23T01:50:00.930Z"
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ms-harshwhinny",
+  "name": "Ms. Harshwhinny",
+  "status": "draft",
+  "profile": "### Ms. Harshwhinny\n\nMs. Harshwhinny is the head of the Equestria Games who announces the competition to represent Ponyville by carrying its flag in [Flight to the Finish](https://tv.apple.com/us/episode/flight-to-the-finish/umc.cmc.1k76w4b5k3ozw915f722rwm82). The [episode transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e05&tv-show=my-little-pony-friendship-is-magic) identifies her by name and shows her setting rules for the teams, in contrast with Rainbow Dash’s exuberance.",
+  "aliases": [
+    "Miss Harshwhinny"
+  ],
+  "appearance": "",
+  "speakingStatus": "Speaking role; voice credit not independently verified.",
+  "appearances": [
+    "Flight to the Finish"
+  ],
+  "namingHistory": "Name spoken in the episode; transcript spells the honorific Miss, while the bundled catalog uses Ms.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/flight-to-the-finish/umc.cmc.1k76w4b5k3ozw915f722rwm82",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e05&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Fan episode transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T20:55:13.816Z",
+  "updatedAt": "2026-12-22T20:55:13.816Z"
+}

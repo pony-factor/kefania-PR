@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "nurse-neightingale",
+  "name": "Nurse Nightingale",
+  "status": "draft",
+  "profile": "### Nurse Nightingale\n\nNurse Nightingale works at the hospital where the Cutie Mark Crusaders investigate missing supplies in [IDW's _Ponyville Mysteries_ #1](https://www.weirdsciencedccomics.com/2018/06/my-little-pony-ponyville-mysteries-1.html?m=1). She offers to help the janitor Distemper train as a nurse, after the mystery is resolved.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; television voice credit unverified.",
+  "appearances": [
+    "Ponyville Mysteries #1 (IDW)"
+  ],
+  "namingHistory": "The issue review calls her Nightingale; the catalog slug has an alternate spelling.",
+  "sources": [
+    {
+      "url": "https://www.weirdsciencedccomics.com/2018/06/my-little-pony-ponyville-mysteries-1.html?m=1",
+      "label": "Issue review identifying the nurse and Distemper"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T13:53:46.275Z",
+  "updatedAt": "2026-12-22T13:53:46.275Z"
+}

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rooks-rampart",
+  "name": "Rooks Rampart",
+  "status": "draft",
+  "profile": "### Rooks Rampart\n\nRooks Rampart is a G4 miniature, code AM in [2017 Wave 22](https://data.mlpmerch.com/blind-bags/set/wave-22/). It shares the Apple Split mold with Wolfgang Canter but is separately named on the [archived Hasbro cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-22).",
+  "aliases": [],
+  "appearance": "Apple Split mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise; mold reuse does not imply an alternate identity.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-22/",
+      "label": "G4 blind-bag figure release"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-22",
+      "label": "Archived Wave 22 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T12:42:21.181Z",
+  "updatedAt": "2026-12-23T12:42:21.181Z"
+}

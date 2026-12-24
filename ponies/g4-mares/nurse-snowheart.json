@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nurse-snowheart",
+  "name": "Nurse Snowheart",
+  "status": "draft",
+  "profile": "### Nurse Snowheart\n\nNurse Snowheart is a named G4 nurse figurine documented in [Molloy University’s nursing history collection](https://digitalcommons.molloy.edu/nur_hagan/1287/). The museum holds a plastic figure from the ninth blind-bag wave, and the [collector catalog](https://data.mlpmerch.com/blind-bags/body/nurse/) lists the original and UK wave 9A releases. Her merchandise identity is established, but a specific television appearance or voice credit has not been independently verified.",
+  "aliases": [],
+  "appearance": "Nurse figurine from the G4 blind-bag collection.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "The nursing history collection and collector catalog identify the figurine as Nurse Snowheart.",
+  "sources": [
+    {
+      "url": "https://digitalcommons.molloy.edu/nur_hagan/1287/",
+      "label": "Molloy University historical collection — named figurine"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/body/nurse/",
+      "label": "G4 blind-bag nurse figures catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T22:54:41.136Z",
+  "updatedAt": "2026-12-22T22:54:41.136Z"
+}

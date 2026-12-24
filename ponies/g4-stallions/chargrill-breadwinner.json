@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "chargrill-breadwinner",
+  "name": "Chargrill Breadwinner",
+  "status": "draft",
+  "profile": "### Chargrill Breadwinner\n\nChargrill Breadwinner is a named speaking character in the Canterlot restaurant story [_Spice Up Your Life_](https://tubitv.com/tv-shows/200165226/s06-e13-spice-up-your-life). The [Big Cartoon DataBase cast index](https://www.bcdb.com/cartoon/188449-spice-up-your-life) credits Jim Miller with his role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Jim Miller according to the cast index.",
+  "appearances": [
+    "Spice Up Your Life"
+  ],
+  "namingHistory": "The cast index lists the full name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165226/s06-e13-spice-up-your-life",
+      "label": "Spice Up Your Life — licensed episode listing"
+    },
+    {
+      "url": "https://www.bcdb.com/cartoon/188449-spice-up-your-life",
+      "label": "Big Cartoon DataBase cast and voice credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T01:54:33.610Z",
+  "updatedAt": "2026-12-24T01:54:33.610Z"
+}

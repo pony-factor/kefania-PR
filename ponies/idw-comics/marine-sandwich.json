@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "marine-sandwich",
+  "name": "Marine Sandwich",
+  "status": "draft",
+  "profile": "### Marine Sandwich\n\nMarine Sandwich is the chef whose identity Applejack is mistaken for in [Friends Forever #1](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html). She disrupts the contest with frosting, and Pinkie Pie and Toffee Truffle ultimately stop her. A [contemporary review](https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html) describes her interrobang cutie mark and the mistaken-identity plot.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #1 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html",
+      "label": "Illustrated Friends Forever #1 review"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html",
+      "label": "Independent Friends Forever #1 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

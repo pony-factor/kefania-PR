@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "steam-roller",
+  "name": "Steam Roller",
+  "status": "draft",
+  "profile": "### Steam Roller\n\nSteam Roller is named on Enterplay's [Steam Roller, Juggernaut](https://data.mlpmerch.com/ccg/details/cn38/) Friend card, number 38 in Canterlot Nights. The collectible card establishes his G4 name; a named television appearance is unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay's Canterlot Nights card #38.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/cn38/",
+      "label": "Enterplay Canterlot Nights card #38 archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T00:55:43.026Z",
+  "updatedAt": "2026-12-24T00:55:43.026Z"
+}

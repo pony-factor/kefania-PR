@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "blade-sparxx",
+  "name": "Blade Sparxx",
+  "status": "draft",
+  "profile": "### Blade Sparxx\n\nBlade Sparxx is among the rival chefs competing with Pinkie Pie and Toffee Truffle in [Friends Forever #1](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html). The character belongs to the cooking contest story in IDW's comic continuity; [a contemporary review](https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html) also identifies Blade among the supporting cast.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #1 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-1.html",
+      "label": "Illustrated Friends Forever #1 review"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html",
+      "label": "Independent Friends Forever #1 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

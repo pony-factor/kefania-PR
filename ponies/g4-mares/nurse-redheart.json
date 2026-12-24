@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nurse-redheart",
+  "name": "Nurse Redheart",
+  "status": "draft",
+  "profile": "### Nurse Redheart\n\nNurse Redheart is the white-coated, pink-maned pony working at Ponyville Hospital. A [fan character reference](https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies) identifies her in [Applebuck Season](https://tubitv.com/tv-shows/200198831/s01-e04-applebuck-season), caring for the sick ponies, and [Baby Cakes](https://tubitv.com/tv-shows/200198944/s02-e12-baby-cakes), where she asks Pinkie Pie to quiet down near the newborns. The [merchandise catalog](https://data.mlpmerch.com/brushables/pony/nurse-redheart/) records named Rainbow Power (2014), Cutie Mark Magic (2015), and Explore Equestria (2016) releases.",
+  "aliases": [],
+  "appearance": "White coat, pink mane; earth pony.",
+  "speakingStatus": "Speaking role reported in the fan character reference; voice credit not independently verified.",
+  "appearances": [
+    "Applebuck Season",
+    "Baby Cakes"
+  ],
+  "namingHistory": "Nurse Redheart is a documented merchandise name; a spoken on-screen name has not been verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198831/s01-e04-applebuck-season",
+      "label": "Licensed Applebuck Season episode"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198944/s02-e12-baby-cakes",
+      "label": "Licensed Baby Cakes episode"
+    },
+    {
+      "url": "https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies",
+      "label": "Fan character reference"
+    },
+    {
+      "url": "https://data.mlpmerch.com/brushables/pony/nurse-redheart/",
+      "label": "Named G4 merchandise releases"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T20:55:13.816Z",
+  "updatedAt": "2026-12-22T20:55:13.816Z"
+}

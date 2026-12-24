@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sugar-twist",
+  "name": "Sugar Twist",
+  "status": "draft",
+  "profile": "### Sugar Twist\n\nSugar Twist is named on the G4 collectible card [Sugar Twist, Twister Sister](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/sugar-twist-twister-sister-79), common Friend card #79 from Premiere. The playful descriptor does not establish a sibling relationship. A specific television appearance or voice is not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Premiere #79.",
+  "sources": [
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/premiere/sugar-twist-twister-sister-79",
+      "label": "Premiere #79 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T08:52:02.670Z",
+  "updatedAt": "2026-12-24T08:52:02.670Z"
+}

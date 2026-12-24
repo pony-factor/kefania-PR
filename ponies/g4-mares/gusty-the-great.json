@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "gusty-the-great",
+  "name": "Gusty the Great",
+  "status": "draft",
+  "profile": "### Gusty the Great\n\nGusty the Great is a legendary pony in the history of G4 Equestria, remembered for overcoming Grogar. In [Frenemies](https://www.youtube.com/watch?v=FVhFGRmlpRY), the figure presenting himself as Grogar recounts how Gusty took his Bewitching Bell and hid it on Mount Everhoof. The [episode dialogue index](https://www.imdb.com/title/tt10084446/quotes/) preserves this account; the [series finale](https://en.wikipedia.org/wiki/My_Little_Pony%3A_Friendship_Is_Magic_finale) later reveals that the present-day Grogar was Discord in disguise. This profile describes the G4 legend, not the original-generation pony Gusty.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mentioned in dialogue; separate speaking role not verified.",
+  "appearances": [
+    "Frenemies (legend recounted)"
+  ],
+  "namingHistory": "The title Gusty the Great is used in the episode dialogue.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=FVhFGRmlpRY",
+      "label": "Official My Little Pony clip from Frenemies"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt10084446/quotes/",
+      "label": "Episode dialogue index"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/My_Little_Pony%3A_Friendship_Is_Magic_finale",
+      "label": "Finale plot summary explaining Discord’s disguise"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T18:49:58Z",
+  "updatedAt": "2026-12-22T18:49:58Z"
+}

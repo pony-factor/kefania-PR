@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "hoggle",
+  "name": "Hoggle",
+  "status": "draft",
+  "profile": "### Hoggle\n\nHoggle is identified as a unicorn in a [review of Friends Forever #15](https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-15-idw-my-little-pony-friendship-is-magic-friends-forever-15-mayor-mare-applejack/), the IDW comic about Applejack’s encounter with the bureaucracy of Ponyville City Hall. The reviewer notices a resemblance to the character Hoggle in _Labyrinth_; the comic’s [solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-15) confirms the setting, but the individual’s exact role and the creator’s naming intent are not independently verified.",
+  "aliases": [],
+  "appearance": "Unicorn, according to the issue reviewer.",
+  "speakingStatus": "Comic character; individual dialogue and television voice credit not established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #15 (IDW)"
+  ],
+  "namingHistory": "Hoggle is the catalog and review name; no primary naming confirmation or confirmed Labyrinth connection.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-15-idw-my-little-pony-friendship-is-magic-friends-forever-15-mayor-mare-applejack/",
+      "label": "Issue review identifying Hoggle"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-15",
+      "label": "IDW solicitation for Friends Forever #15"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T16:54:51Z",
+  "updatedAt": "2026-12-22T16:54:51Z"
+}

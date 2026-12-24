@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "neigh-sayer",
+  "name": "Neigh Sayer",
+  "status": "draft",
+  "profile": "### Neigh Sayer\n\nNeigh Sayer is a named G4 blind-bag miniature listed in the [December 2016 product preview for Wave 20](https://www.mlpmerch.com/2016/12/exclusive-wave-19-and-20-megapost-lots.html), a set planned for 2017. That preview identifies the figure and its name but notes that the proposed bag codes were not final. The merchandise identity is documented; a distinct television appearance, occupation, or voice credit has not been verified.",
+  "aliases": [],
+  "appearance": "G4 Wave 20 miniature.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in contemporary G4 merchandise reporting.",
+  "sources": [
+    {
+      "url": "https://www.mlpmerch.com/2016/12/exclusive-wave-19-and-20-megapost-lots.html",
+      "label": "Contemporary Wave 20 product preview"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T11:53:52.049210Z",
+  "updatedAt": "2026-12-24T11:53:52.049210Z"
+}

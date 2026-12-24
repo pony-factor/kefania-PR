@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "wind-sock",
+  "name": "Wind Sock",
+  "status": "draft",
+  "profile": "### Wind Sock\n\nWind Sock is the earth pony whose dream of joining the Wonderbolts leads him to invent a gliding harness in General Dauntless's story in [IDW's _Friendship Is Magic_ #81](https://www.equestriadaily.com/2019/08/lets-review-mlp-81.html?variant=3181225977953). He uses the invention to reach a stranded Wonderbolt where flying pegasi cannot withstand the wind, and his legacy inspires Rumble. This is the comic's historical account.",
+  "aliases": [],
+  "appearance": "Earth pony with an artificial gliding harness.",
+  "speakingStatus": "Comic character; television voice credit unverified.",
+  "appearances": [
+    "Friendship Is Magic #81 (IDW)"
+  ],
+  "namingHistory": "Named Wind Sock in the character-specific issue review.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/08/lets-review-mlp-81.html?variant=3181225977953",
+      "label": "Issue review and illustrated Wind Sock story"
+    },
+    {
+      "url": "https://www.g-mart.com/static/f182075.html",
+      "label": "Publisher issue solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T13:53:46.275Z",
+  "updatedAt": "2026-12-22T13:53:46.275Z"
+}

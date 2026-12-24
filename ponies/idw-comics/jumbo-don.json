@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jumbo-don",
+  "name": "Jumbo Don",
+  "status": "draft",
+  "profile": "### Jumbo Don\n\nJumbo Don is part of the supporting cast of the televised cooking-competition story in [Friends Forever #1](https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html). A [review of the first collected volume](https://wethenerdy.com/my-little-pony-friends-forever-vol-1-review/) identifies him by name and notes his dialogue. He is a character in the IDW comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic portrayal; television voice credit not established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #1 (IDW)"
+  ],
+  "namingHistory": "Name identified in issue-specific fan commentary; origin not independently established.",
+  "sources": [
+    {
+      "url": "https://louderyay.blogspot.com/2014/01/comic-review-mlp-friends-forever-1.html",
+      "label": "Contemporary issue-specific review"
+    },
+    {
+      "url": "https://wethenerdy.com/my-little-pony-friends-forever-vol-1-review/",
+      "label": "Collected volume review identifying his dialogue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T16:16:16Z",
+  "updatedAt": "2026-12-22T16:16:16Z"
+}

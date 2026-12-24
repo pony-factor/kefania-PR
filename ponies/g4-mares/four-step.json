@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "four-step",
+  "name": "Four Step",
+  "status": "draft",
+  "profile": "### Four Step\n\nFour Step is named in Enterplay’s G4 collectible card game as [Four Step, Dance Teacher](https://data.mlpmerch.com/ccg/details/cn56/), Friend card #56 in the Canterlot Nights set. The card supplies the character’s name and descriptor; a named television appearance is not verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay Canterlot Nights Friend card #56.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/cn56/",
+      "label": "Enterplay Canterlot Nights card #56 — collector archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T03:50:24.270Z",
+  "updatedAt": "2026-12-24T03:50:24.270Z"
+}

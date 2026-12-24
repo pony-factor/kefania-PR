@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "symphony-song",
+  "name": "Symphony Song",
+  "status": "draft",
+  "profile": "### Symphony Song\n\nSymphony Song is a G4 miniature, code AK, using the Jonagold mold in [2017 Wave 22](https://data.mlpmerch.com/blind-bags/set/wave-22/). Her name appears on the [archived Hasbro cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-22).",
+  "aliases": [],
+  "appearance": "Jonagold mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise; mold reuse does not imply an alternate identity.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-22/",
+      "label": "G4 blind-bag figure release"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-22",
+      "label": "Archived Wave 22 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T12:42:21.181Z",
+  "updatedAt": "2026-12-23T12:42:21.181Z"
+}
