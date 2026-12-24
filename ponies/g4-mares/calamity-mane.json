@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "calamity-mane",
+  "name": "Calamity Mane",
+  "status": "draft",
+  "profile": "### Calamity Mane\n\nCalamity Mane is a name Rainbow Dash excitedly brings up when asking Applejack about the Equestria Rodeo in [The Last Roundup transcript](https://mylittlepony.neoseeker.com/wiki/The_Last_Roundup/Transcript). The name also appears in IDW’s [Friends Forever #33](https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33), where a pony using that name is associated with Buffalo Bull’s traveling show, as described by an [illustrated review](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html). The comic design is not evidence of a television appearance or voice credit.",
+  "aliases": [],
+  "appearance": "The comic portrayal has a colorful costume covering its cutie mark, according to the illustrated review.",
+  "speakingStatus": "Television dialogue mentions the name; no verified television speaking role.",
+  "appearances": [
+    "The Last Roundup (S2E14; mentioned)",
+    "Friends Forever #33 (IDW, 2016; comic portrayal)"
+  ],
+  "namingHistory": "Name spoken in the television episode and used in the licensed comic; details from the two portrayals are not assumed interchangeable.",
+  "sources": [
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/The_Last_Roundup/Transcript",
+      "label": "Fan-maintained episode transcript"
+    },
+    {
+      "url": "https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33",
+      "label": "Comic issue index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html",
+      "label": "Illustrated comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T19:56:17.842450Z",
+  "updatedAt": "2026-12-24T19:56:17.842450Z"
+}

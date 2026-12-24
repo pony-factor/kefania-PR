@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "ginger-gold",
+  "name": "Ginger Gold",
+  "status": "draft",
+  "profile": "### Ginger Gold\n\nGinger Gold is one of the wedding clients in IDW’s [Friends Forever #19](https://comicpreviews.com/products/my-little-pony-friends-forever-19). She and Apple Crisp want a straightforward celebration, but Rarity’s ambitious plan includes a strawberry cake despite Ginger Gold’s allergy, as recounted in the [contemporary story review](https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-my-little-pony_23.html).",
+  "aliases": [],
+  "appearance": "No independently verified visual description.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #19 (IDW, 2015)"
+  ],
+  "namingHistory": "Name identified in the story review of the licensed comic; no television identity established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-19",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-my-little-pony_23.html",
+      "label": "Contemporary story review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/03/lets-review-friends-forever-19.html",
+      "label": "Illustrated comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T19:56:17.842450Z",
+  "updatedAt": "2026-12-24T19:56:17.842450Z"
+}
