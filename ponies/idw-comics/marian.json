@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "marian",
+  "name": "Marian",
+  "status": "draft",
+  "profile": "### Marian\n\nMarian is the librarian who helps Applejack look for answers in IDW’s Friends Forever #33. The [illustrated issue review](https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html) calls her Marian the Librarian; the [issue catalog](https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33) identifies the Applejack and Cherry Jubilee story.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #33"
+  ],
+  "namingHistory": "Marian the Librarian is the identifying form used by the illustrated issue review.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/10/lets-review-friends-forever-33.html",
+      "label": "Illustrated Friends Forever #33 review"
+    },
+    {
+      "url": "https://versedb.com/issue/138252/my-little-pony-friends-forever-11355-33",
+      "label": "Friends Forever #33 catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T17:53:01.000Z",
+  "updatedAt": "2026-12-21T17:53:01.000Z"
+}

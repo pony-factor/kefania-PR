@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "autumn-gem",
+  "name": "Autumn Gem",
+  "status": "draft",
+  "profile": "### Autumn Gem\n\nAutumn Gem is a G4 blind-bag pony sold in Hasbro’s Wave 22 assortment. The [figure and insert-card catalog](https://data.mlpmerch.com/blind-bag-cards/pony/autumn-gem) uses that name, and [photos of a surviving figure](https://www.mercari.com/us/item/m46087872580/) show the release. This documents a toy identity, not an animated appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [],
+  "namingHistory": "Autumn Gem is the name of the Wave 22 figure and its insert card.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/autumn-gem",
+      "label": "Autumn Gem insert-card index"
+    },
+    {
+      "url": "https://www.mercari.com/us/item/m46087872580/",
+      "label": "Photographs of the Hasbro mini figure"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T07:53:01.000Z",
+  "updatedAt": "2026-12-21T07:53:01.000Z"
+}

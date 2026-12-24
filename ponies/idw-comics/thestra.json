@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "thestra",
+  "name": "Thestra",
+  "status": "draft",
+  "profile": "### Thestra\n\nThestra is the lonely filly who gets teased about her skull-and-crossbones cutie mark at Princess Luna’s royal sleepover. In [Friends Forever #28](https://comicpreviews.com/products/my-little-pony-friends-forever-28), her unusual talent becomes the solution to a magical threat, and Luna and the Cutie Mark Crusaders encourage her to see its value. The [illustrated issue review](https://www.equestriadaily.com/2016/05/lets-review-friends-forever-28.html) describes her encounter with the Mirrorca.",
+  "aliases": [],
+  "appearance": "Skull-and-crossbones cutie mark, as described in the comic synopsis.",
+  "speakingStatus": "Comic dialogue; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #28 (IDW)"
+  ],
+  "namingHistory": "Named in contemporary issue reviews; a reviewer suggests a resemblance to Harry Potter’s thestral name, but creator confirmation was not found.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-28",
+      "label": "IDW solicitation for Friends Forever #28"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/05/lets-review-friends-forever-28.html",
+      "label": "Illustrated review naming Thestra and her story"
+    },
+    {
+      "url": "https://ogresfeathers.wordpress.com/2016/05/13/reviews-for-5-12-16/",
+      "label": "Contemporary review and suggested naming allusion"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing",
+      "label": "Issue 28 plot synopsis"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T16:54:51Z",
+  "updatedAt": "2026-12-22T16:54:51Z"
+}

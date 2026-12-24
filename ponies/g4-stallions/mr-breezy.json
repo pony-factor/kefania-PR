@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-breezy",
+  "name": "Mr. Breezy",
+  "status": "draft",
+  "profile": "### Mr. Breezy\n\nMr. Breezy is a shopkeeper recognizable by his green cap, green vest, red bow tie, and fan cutie mark. A [fan character profile](https://archive.baltosource.org/little_pony/en/chars/52964.html) identifies him as the pony who sells a fan to the Cutie Mark Crusaders in [The Show Stoppers](https://tv.apple.com/us/episode/the-show-stoppers/umc.cmc.7ao48e47dx11qk2hs0d4vbqsl). That profile attributes his name to the licensed game rather than spoken television dialogue.",
+  "aliases": [],
+  "appearance": "Green cap and vest, red bow tie, and fan cutie mark, according to the fan profile.",
+  "speakingStatus": "Speaking status and voice credit not independently verified.",
+  "appearances": [
+    "The Show Stoppers"
+  ],
+  "namingHistory": "The fan profile attributes Mr. Breezy to the official app; an independent game record has not been verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-show-stoppers/umc.cmc.7ao48e47dx11qk2hs0d4vbqsl",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/52964.html",
+      "label": "Fan character profile and game-name attribution"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T19:53:16.127Z",
+  "updatedAt": "2026-12-22T19:53:16.127Z"
+}

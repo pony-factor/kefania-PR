@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "charity-kindheart",
+  "name": "Charity Kindheart",
+  "status": "draft",
+  "profile": "### Charity Kindheart\n\nCharity Kindheart is the Bridleway costume designer who started the Midsummer Theatre Revival so her Manehattan neighbors could make and enjoy theatre together. The neighborhood loses the tradition when Charity moves away to be closer to her grandfillies. Coco Pommel and her friends revive it with a play about Charity, as seen in [Made in Manehattan](https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan) and transcribed in the [fan transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic).",
+  "aliases": [],
+  "appearance": "Shown as the subject of the episode’s story and portrayed in a neighborhood play; the performer is not Charity herself.",
+  "speakingStatus": "The stage portrayal speaks; no independent speaking appearance or voice credit for Charity herself was verified.",
+  "appearances": [
+    "Made in Manehattan (Friendship Is Magic, story and stage portrayal)"
+  ],
+  "namingHistory": "Coco names Charity Kindheart when describing the revival’s founder, and the name is spoken in the play.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan",
+      "label": "Made in Manehattan — licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Made in Manehattan — fan transcript"
+    }
+  ],
+  "artwork": []
+}

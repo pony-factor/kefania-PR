@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3064492",
+      "label": "Jaye — Wind Rider among desktop pony pixel sprites (credited archive)"
+    },
+    {
+      "url": "https://www.deviantart.com/guardiansoulmlp/art/Guardian-Soul-Confronts-Wind-Rider-1047711411",
+      "label": "GuardianSoulMLP — Guardian Soul Confronts Wind Rider (assembled fan scene using credited Pony Creator assets)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-21T16:32:23.232Z",
-  "updatedAt": "2026-10-21T16:32:23.232Z"
+  "updatedAt": "2026-12-23T16:50:41.389666Z"
 }

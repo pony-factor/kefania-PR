@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "professor-fossil",
+  "name": "Professor Fossil",
+  "status": "draft",
+  "profile": "### Professor Fossil\n\nProfessor Fossil is a gray earth pony with green hair, glasses, and an excavation-themed cutie mark, according to the [fan color guide](https://mlpvector.club/cg/pony/v/434-Professor-Fossil). She appears in [_A Rockhoof and a Hard Place_](https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the episode about Rockhoof adjusting to modern Equestria. [Plex’s cast listing](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/8/episode/21/credits) identifies Kelli Ogmundson as her voice actor.",
+  "aliases": [],
+  "appearance": "Gray coat, green mane and tail, glasses, excavation-tool cutie mark; fan color guide.",
+  "speakingStatus": "Speaking role credited to Kelli Ogmundson.",
+  "appearances": [
+    "A Rockhoof and a Hard Place"
+  ],
+  "namingHistory": "Named in the episode cast listing.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "A Rockhoof and a Hard Place — licensed episode listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/434-Professor-Fossil",
+      "label": "MLP Vector Club fan color guide"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/8/episode/21/credits",
+      "label": "Plex cast and voice credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T06:55:29.042Z",
+  "updatedAt": "2026-12-24T06:55:29.042Z"
+}

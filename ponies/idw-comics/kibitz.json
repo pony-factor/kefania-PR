@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "kibitz",
+  "name": "Kibitz",
+  "status": "draft",
+  "profile": "### Kibitz\n\nKibitz is Celestia’s meticulous schedule adviser, a comic foil to Luna’s impulsive approach to governing during her sister’s day off in [IDW’s Princess Luna Micro-Series #10](https://www.equestriadaily.com/2016/09/lets-review-lunas-micro.html). His conversations with Luna help show how differently the sisters handle their royal duties.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue in the comic; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony Micro-Series #10 (IDW)"
+  ],
+  "namingHistory": "Named in coverage of the IDW comic; separate naming origin not established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/09/lets-review-lunas-micro.html",
+      "label": "Illustrated review of Luna’s Micro-Series"
+    },
+    {
+      "url": "https://aiptcomics.com/2013/12/18/is-it-good-my-little-pony-micro-series-10-review/",
+      "label": "Contemporary review of Micro-Series #10"
+    },
+    {
+      "url": "https://www.comics.org/issue/1170945/",
+      "label": "Grand Comics Database issue record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T04:52:08.836Z",
+  "updatedAt": "2026-12-22T04:52:08.836Z"
+}

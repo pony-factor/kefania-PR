@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "distemper",
+  "name": "Distemper",
+  "status": "draft",
+  "profile": "### Distemper\n\nDistemper is the hospital janitor the Cutie Mark Crusaders suspect in [IDW's _Ponyville Mysteries_ #1](https://www.weirdsciencedccomics.com/2018/06/my-little-pony-ponyville-mysteries-1.html?m=1). Their investigation leads them to follow him around the hospital. The issue review describes Nurse Nightingale offering him the chance to attend nursing school at the end.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking or television voice credit not independently verified.",
+  "appearances": [
+    "Ponyville Mysteries #1 (IDW)"
+  ],
+  "namingHistory": "The issue review identifies him by name.",
+  "sources": [
+    {
+      "url": "https://www.weirdsciencedccomics.com/2018/06/my-little-pony-ponyville-mysteries-1.html?m=1",
+      "label": "Issue review and nursing-school outcome"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T12:52:14.115Z",
+  "updatedAt": "2026-12-22T12:52:14.115Z"
+}

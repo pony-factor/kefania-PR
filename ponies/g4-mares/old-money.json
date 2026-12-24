@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "old-money",
+  "name": "Old Money",
+  "status": "draft",
+  "profile": "### Old Money\n\nOld Money is named on the G4 collectible card [Old Money, Particular Socialite](https://www.ccgcastle.com/product/my-little-pony/friends-forever/old-money-particular-socialite-78), rare card #78 from Friends Forever. The card title establishes her name and socialite descriptor, not a verified episode appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on the Friends Forever card.",
+  "sources": [
+    {
+      "url": "https://www.ccgcastle.com/product/my-little-pony/friends-forever/old-money-particular-socialite-78",
+      "label": "Friends Forever #78 — collector retailer listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T06:55:29.042Z",
+  "updatedAt": "2026-12-24T06:55:29.042Z"
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "turner-mccolt",
+  "name": "Turner McColt",
+  "status": "draft",
+  "profile": "### Turner McColt\n\nTurner McColt is a background pony on the McColt side of the [family feud](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). His hat, suit, and prominent moustache make him easy to pick out in the [fan-indexed solo frame](https://twibooru.org/2910412).",
+  "aliases": [],
+  "appearance": "Earth pony stallion with a hat, suit, moustache, and sideburns.",
+  "speakingStatus": "No individually attributable line or voice credit verified.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic)"
+  ],
+  "namingHistory": "Turner McColt is a fan-indexed name; no on-screen use of the name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2910412",
+      "label": "Fan-indexed solo frame"
+    },
+    {
+      "url": "https://www.twibooru.org/2912847",
+      "label": "Fan-indexed McColt ensemble frame"
+    }
+  ],
+  "artwork": []
+}

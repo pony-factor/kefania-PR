@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "shadow-spade",
+  "name": "Shadow Spade",
+  "status": "draft",
+  "profile": "### Shadow Spade\n\nShadow Spade is an in-universe fictional detective whose adventures inspire Rarity's Femme Mystique clothing collection in [Rarity Investigates!](https://tv.apple.com/us/episode/rarity-investigates/umc.cmc.1tfn41q61y5k4v47gytl2dngf). Rarity models her detective outfit and mystery-solving approach on the character while investigating Spitfire's disappearance. The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64643) names Shadow Spade directly and distinguishes her from Rarity, who channels her style. A separate speaking appearance or voice credit for Shadow Spade is not verified.",
+  "aliases": [],
+  "appearance": "Rarity imitates the fictional detective's style; her costume is not evidence of Shadow Spade's own appearance.",
+  "speakingStatus": "No independently verified separate speaking appearance or voice credit.",
+  "appearances": [
+    "Rarity Investigates! (S5E15, referenced in dialogue)"
+  ],
+  "namingHistory": "Named by Rarity in the television episode; fictional within the G4 television continuity.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-investigates/umc.cmc.1tfn41q61y5k4v47gytl2dngf",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64643",
+      "label": "Episode transcript naming Shadow Spade"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T18:55:42.529240Z",
+  "updatedAt": "2026-12-23T18:55:42.529240Z"
+}

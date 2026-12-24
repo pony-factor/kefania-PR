@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "holder-cobblestone",
+  "name": "Holder Cobblestone",
+  "status": "draft",
+  "profile": "### Holder Cobblestone\n\nHolder Cobblestone is the Pie family's distant ancestor mentioned in [Hearthbreakers](https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05). The family's history relates that he discovered Holder's Boulder in a dragon nest and built the farm around his lucky rock. The [episode transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e19&tv-show=my-little-pony-friendship-is-magic) preserves the named reference; no visual appearance or individual speaking role is verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [
+    "Hearthbreakers (mentioned)"
+  ],
+  "namingHistory": "Name spoken in Hearthbreakers.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Licensed episode: Hearthbreakers"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e19&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Hearthbreakers transcript (index uses alternative episode numbering)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T00:55:43.026Z",
+  "updatedAt": "2026-12-24T00:55:43.026Z"
+}

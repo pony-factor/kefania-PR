@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "candy-caramel-tooth",
+  "name": "Candy Caramel Tooth",
+  "status": "draft",
+  "profile": "### Candy Caramel Tooth\n\nCandy Caramel Tooth is the filly figure paired with Apple Flora in Hasbro’s 2015 Sweet Apple Acres story pack. The [Hasbro packaging photos](https://thetoybarn.co.uk/my-little-pony-friendship-is-magic-collection-apple-flora-candy-caramel-story-pack/) place her in the toy line; they do not establish that she is the same filly fans call Sweet Tooth in the television series.",
+  "aliases": [],
+  "appearance": "A filly figure packaged with Apple Flora.",
+  "speakingStatus": "",
+  "appearances": [
+    "Sweet Apple Acres Apple Flora & Candy Caramel Story Pack (Hasbro merchandise)"
+  ],
+  "namingHistory": "The story pack uses Candy Caramel, while the merchandise index and Sweetiebot catalog use Candy Caramel Tooth.",
+  "sources": [
+    {
+      "url": "https://thetoybarn.co.uk/my-little-pony-friendship-is-magic-collection-apple-flora-candy-caramel-story-pack/",
+      "label": "Hasbro story pack packaging, photographed by The Toy Barn"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/05/packaging-and-stock-images-of-all.html",
+      "label": "Contemporary Hasbro packaging and stock photographs"
+    },
+    {
+      "url": "https://data.mlpmerch.com/fim-collection/pony/candy-caramel-tooth/",
+      "label": "MLP Merch figure index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T16:52:14.931Z",
+  "updatedAt": "2026-12-20T16:52:14.931Z"
+}

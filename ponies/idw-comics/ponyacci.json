@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "ponyacci",
+  "name": "Ponyacci",
+  "status": "draft",
+  "profile": "### Ponyacci\n\nPonyacci is the famous clown who visits Ponyville in [IDW’s Pinkie Pie micro-series issue](https://books.google.com/books/about/My_Little_Pony_Micro_Series_5_Pinkie_Pie.html?id=6fj5AQAAQBAJ). Pinkie treats him as an idol and tries to coax him out of retirement, as described in an [illustrated issue review](https://spongey444.wordpress.com/2016/05/05/a-look-at-the-my-little-pony-comics-part-2-micro-seriesfriends-forever/).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony Micro-Series #5 (IDW)"
+  ],
+  "namingHistory": "This is the name used in the cited issue or series material and the Sweetiebot catalog.",
+  "sources": [
+    {
+      "url": "https://books.google.com/books/about/My_Little_Pony_Micro_Series_5_Pinkie_Pie.html?id=6fj5AQAAQBAJ",
+      "label": "Publisher-provided Pinkie Pie issue synopsis"
+    },
+    {
+      "url": "https://spongey444.wordpress.com/2016/05/05/a-look-at-the-my-little-pony-comics-part-2-micro-seriesfriends-forever/",
+      "label": "Illustrated review of the Pinkie Pie micro-series issue"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T22:53:02.068Z",
+  "updatedAt": "2026-12-20T22:53:02.068Z"
+}

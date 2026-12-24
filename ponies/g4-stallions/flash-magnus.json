@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/artistnjc/art/Flash-Magnus-1175642002",
+      "label": "artistNJC — Flash Magnus (traditional drawing)"
+    },
+    {
+      "url": "https://www.deviantart.com/brownie-bytes/art/Warrior-Flash-Magnus-812507662",
+      "label": "Brownie-Bytes — Warrior Flash Magnus (Final Fantasy interpretation)"
+    },
+    {
+      "url": "https://www.deviantart.com/gokaisliver6/art/Flash-Magnus-and-Buster-Blader%2C-the-Dragon-DS-1154071657",
+      "label": "GokaiSliver6 — Flash Magnus and Buster Blader, the Dragon DS (Yu-Gi-Oh crossover)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-08T11:15:14.055Z",
   "updatedAt": "2026-11-08T11:15:14.055Z"

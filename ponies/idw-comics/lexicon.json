@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "lexicon",
+  "name": "Lexicon",
+  "status": "draft",
+  "profile": "### Lexicon\n\nLexicon is the nearsighted Crystal Empire librarian in [IDW's _Friends Forever_ #4](https://www.equestriadaily.com/2016/12/lets-review-friends-forever-4.html), where Twilight Sparkle visits Shining Armor during a mysterious haunting. [The issue's distributor listing](https://comicpreviews.com/products/my-little-pony-friends-forever-4) identifies the sibling adventure, written by Rob Anderson and illustrated by Amy Mebberson.",
+  "aliases": [],
+  "appearance": "Nearsighted librarian of the Crystal Empire.",
+  "speakingStatus": "Comic character; television voice credit unverified.",
+  "appearances": [
+    "Friends Forever #4 (IDW)"
+  ],
+  "namingHistory": "Named Lexicon in the illustrated issue review.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/12/lets-review-friends-forever-4.html",
+      "label": "Illustrated Friends Forever #4 review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-4",
+      "label": "Issue solicitation and creator credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T06:55:10.364Z",
+  "updatedAt": "2026-12-22T06:55:10.364Z"
+}

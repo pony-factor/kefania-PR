@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sprig-hooffield",
+  "name": "Sprig Hooffield",
+  "status": "draft",
+  "profile": "### Sprig Hooffield\n\nSprig Hooffield is a rust-colored background stallion on the Hooffield side of the [family feud](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). The [fan character index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies him by his reddish coat and lighter orange mane, and a [fan-indexed ensemble frame](https://twibooru.org/1511601) tags the character.",
+  "aliases": [],
+  "appearance": "Rust-colored earth pony with a lighter orange mane, as shown in the fan index.",
+  "speakingStatus": "No individually attributable line or voice credit verified.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic)"
+  ],
+  "namingHistory": "Sprig Hooffield is a fan-indexed name; no on-screen use of the name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://twibooru.org/1511601",
+      "label": "Fan-indexed Hooffield ensemble frame"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "chilly-puddle",
+  "name": "Chilly Puddle",
+  "status": "draft",
+  "profile": "### Chilly Puddle\n\nChilly Puddle is a Ponyville background pony identified by the [fan scene index for the crowd with the Cutie Mark Crusaders](https://twibooru.org/3417873) in [The Cutie Mark Chronicles](https://tubitv.com/tv-shows/200198859/s01-e23-the-cutie-mark-chronicles). The indexed frame identifies the character without establishing dialogue or an individual action.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Mark Chronicles"
+  ],
+  "namingHistory": "Chilly Puddle is the catalog and fan-index name. No official naming evidence was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198859/s01-e23-the-cutie-mark-chronicles",
+      "label": "The Cutie Mark Chronicles — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3417873",
+      "label": "Fan scene index for the Ponyville crowd"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T05:54:23.396Z",
+  "updatedAt": "2026-12-20T05:54:23.396Z"
+}

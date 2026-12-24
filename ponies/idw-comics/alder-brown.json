@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "alder-brown",
+  "name": "Alder Brown",
+  "status": "draft",
+  "profile": "### Alder Brown\n\nAlder Brown enters the Silver Blaze mystery with a racing tortoise called Scarlet Study, who turns out to be the missing champion in disguise. [Writer Thom Zahler’s notes](https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof) explain that Alder’s name nods to Silas Brown and her tortoise’s name to _A Study in Scarlet_.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #83 (IDW)"
+  ],
+  "namingHistory": "The writer identifies the Sherlock Holmes references.",
+  "sources": [
+    {
+      "url": "https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof",
+      "label": "Writer Thom Zahler’s issue annotations"
+    },
+    {
+      "url": "https://www.g-mart.com/static/f183746.html",
+      "label": "Issue #83 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T01:53:01.000Z",
+  "updatedAt": "2026-12-22T01:53:01.000Z"
+}

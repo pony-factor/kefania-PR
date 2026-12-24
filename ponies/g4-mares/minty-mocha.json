@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "minty-mocha",
+  "name": "Minty Mocha",
+  "status": "draft",
+  "profile": "### Minty Mocha\n\nMinty Mocha is the fan-indexed name of a background pony in [The Parent Map](https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5), when the Cutie Map sends Starlight Glimmer and Sunburst to Sire's Hollow. An [indexed group screencap](https://twibooru.org/2479707) includes Minty Mocha, Ever Essence, Raspberry Latte, and Cracked Wheat near a bookshelf. No individual dialogue or official naming credit is established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Individual dialogue and voice credit unverified.",
+  "appearances": [
+    "The Parent Map"
+  ],
+  "namingHistory": "Minty Mocha is a fan-indexed name; official naming is unverified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5",
+      "label": "Licensed The Parent Map episode listing"
+    },
+    {
+      "url": "https://twibooru.org/2479707",
+      "label": "Fan-indexed background group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T08:50:29.244Z",
+  "updatedAt": "2026-12-22T08:50:29.244Z"
+}

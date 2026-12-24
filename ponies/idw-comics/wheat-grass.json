@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "wheat-grass",
+  "name": "Wheat Grass",
+  "status": "draft",
+  "profile": "### Wheat Grass\n\nWheat Grass and Flax Seed run a rustic spa and farm in [Rarity’s _Micro-Series_ #3](https://louderyay.blogspot.com/2013/04/comic-review-mlpfim-micro-series-issue.html). Their hippie-inspired establishment is a far cry from the luxurious retreat Rarity expects, but she helps when their dealings with Flim and Flam threaten their livelihood.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue in the IDW comic; television voice credit unverified.",
+  "appearances": [
+    "My Little Pony Micro-Series #3 (IDW)"
+  ],
+  "namingHistory": "Named in the illustrated issue review; no separate name origin verified.",
+  "sources": [
+    {
+      "url": "https://louderyay.blogspot.com/2013/04/comic-review-mlpfim-micro-series-issue.html",
+      "label": "Illustrated contemporaneous review of Rarity’s Micro-Series"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T05:55:00.839Z",
+  "updatedAt": "2026-12-22T05:55:00.839Z"
+}

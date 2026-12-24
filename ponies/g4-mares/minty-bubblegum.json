@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "minty-bubblegum",
+  "name": "Minty Bubblegum",
+  "status": "draft",
+  "profile": "### Minty Bubblegum\n\nThe gumball-machine cutie mark helps identify this background unicorn in the [fan color guide](https://mlpvector.club/cg/pony/v/108-Minty-Bubblegum), which indexes her appearances in [On Your Marks](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0) and [A Rockhoof and a Hard Place](https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp). The color-guide illustrations are fan reconstructions rather than original screenshots.",
+  "aliases": [],
+  "appearance": "Unicorn with gumball-machine cutie mark (fan color guide).",
+  "speakingStatus": "Individual dialogue and voice credit not verified.",
+  "appearances": [
+    "On Your Marks",
+    "A Rockhoof and a Hard Place"
+  ],
+  "namingHistory": "Minty Bubblegum is the name used by the fan color guide; official naming is unverified.",
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/108-Minty-Bubblegum",
+      "label": "Fan color guide and episode index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0",
+      "label": "Licensed On Your Marks listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp",
+      "label": "Licensed A Rockhoof and a Hard Place listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T08:50:29.244Z",
+  "updatedAt": "2026-12-22T08:50:29.244Z"
+}

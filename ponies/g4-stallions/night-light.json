@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "night-light",
+  "name": "Night Light",
+  "status": "draft",
+  "profile": "### Night Light\n\nNight Light is Twilight Sparkle’s father. Look for him on the family airship vacation in [Once Upon a Zeppelin](https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j); a [fan-indexed still](https://twibooru.org/3901865) places him alongside Star Tracker and Mr. Waddle. The [episode cast database](https://www.intanibase.com/iad_entries/entry?shortID=47680) lists Charles Demers as his voice.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Charles Demers is listed by the Internet Animation Database.",
+  "appearances": [
+    "Once Upon a Zeppelin"
+  ],
+  "namingHistory": "Night Light is the name used in the cited episode cast database.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Once Upon a Zeppelin licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3901865",
+      "label": "Fan-indexed Night Light group still"
+    },
+    {
+      "url": "https://www.intanibase.com/iad_entries/entry?shortID=47680",
+      "label": "Internet Animation Database episode cast"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T10:53:01.000Z",
+  "updatedAt": "2026-12-21T10:53:01.000Z"
+}

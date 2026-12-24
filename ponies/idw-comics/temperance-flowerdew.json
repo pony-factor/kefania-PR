@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "temperance-flowerdew",
+  "name": "Temperance Flowerdew",
+  "status": "draft",
+  "profile": "### Temperance Flowerdew\n\nTemperance Flowerdew is the outspoken anti-sugar campaigner who arrives in Ponyville in [IDW's _Friendship Is Magic_ #63](https://comicbuzz.com/my-little-pony-friendship-is-magic-63-review/). Her campaign leads to a sweets boycott that threatens Sugarcube Corner and shakes Pinkie Pie's confidence. The story was written by Christina Rice and drawn by Brenda Hickey, as documented in the [issue release index](https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/63/). This entry describes the IDW comic character.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role in the comic; no verified television voice credit.",
+  "appearances": [
+    "Friendship Is Magic #63 (IDW)"
+  ],
+  "namingHistory": "The contemporary issue review names her Temperance Flowerdew.",
+  "sources": [
+    {
+      "url": "https://comicbuzz.com/my-little-pony-friendship-is-magic-63-review/",
+      "label": "Named contemporary issue review"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/63/",
+      "label": "Issue release and creator credits"
+    },
+    {
+      "url": "https://www.comics.org/issue/1827463/",
+      "label": "Issue publication record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T10:51:27.171Z",
+  "updatedAt": "2026-12-22T10:51:27.171Z"
+}

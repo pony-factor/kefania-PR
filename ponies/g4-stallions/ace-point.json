@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ace-point",
+  "name": "Ace Point",
+  "status": "draft",
+  "profile": "### Ace Point\n\nAce Point is a named stallion figurine from the [2016 Nightmare Night blind-bag collection](https://data.mlpmerch.com/blind-bags/set/wave-17/). His figure uses the Golden Delicious mold and the collector catalog also records a [UK-exclusive Wave 17B release](https://data.mlpmerch.com/blind-bags/body/golden-delicious/). The name appears in the [archived Wave 17 card collection](https://data.mlpmerch.com/blind-bag-cards/release/wave-17/), rather than a verified spoken name.",
+  "aliases": [],
+  "appearance": "Golden Delicious figurine mold; Nightmare Night-themed releases.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 17 and UK Wave 17B merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-17/",
+      "label": "Wave 17 collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/body/golden-delicious/",
+      "label": "Figurine mold and alternate release catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-17/",
+      "label": "Archived Wave 17 cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T00:52:50.514Z",
+  "updatedAt": "2026-12-23T00:52:50.514Z"
+}

@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/azdaracylius/art/Vote-Blueblood-481674655",
+      "label": "Azdaracylius — Vote Blueblood, fictional Equestrian election fan poster"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T11:08:32.344Z",
-  "updatedAt": "2026-11-26T11:08:32.344Z"
+  "updatedAt": "2026-12-24T11:53:52.049210Z"
 }

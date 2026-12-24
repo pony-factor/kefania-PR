@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "granny-pie",
+  "name": "Granny Pie",
+  "status": "draft",
+  "profile": "### Granny Pie\n\nGranny Pie is the older relative Pinkie remembers when explaining how she learned to cope with frightening things. In the Laughter Song from [Friendship Is Magic, Part 2](https://www.youtube.com/watch?v=Zy35wItoClU), Pinkie remembers being taught to confront her fears with laughter. The [song transcript](https://lyricstranslate.com/en/my-little-pony-friendship-magic-laughter-song-lyrics.html) names Granny Pie; this is a remembered lesson rather than an independently established on-screen appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mentioned by Pinkie; separate voice credit not established.",
+  "appearances": [
+    "Friendship Is Magic, Part 2 (mentioned in the Laughter Song)"
+  ],
+  "namingHistory": "Named by Pinkie in the episode song, not a verified visual or production label.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Zy35wItoClU",
+      "label": "Official My Little Pony episode upload"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198827/s01-e02-friendship-is-magic-pt-2",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://lyricstranslate.com/en/my-little-pony-friendship-magic-laughter-song-lyrics.html",
+      "label": "Fan-transcribed Laughter Song lyrics"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T17:53:47Z",
+  "updatedAt": "2026-12-22T17:53:47Z"
+}

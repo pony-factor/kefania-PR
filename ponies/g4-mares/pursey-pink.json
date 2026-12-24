@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "pursey-pink",
+  "name": "Pursey Pink",
+  "status": "draft",
+  "profile": "### Pursey Pink\n\nPursey Pink is one of the customers who keeps Fluttershy guessing at Rarity’s Manehattan boutique. A [transcribed exchange](https://www.quotes.net/show-quote/151995) attributes a series of contradictory fashion requests to her in [Fake It ’Til You Make It](https://www.youtube.com/watch?v=LeixCyoTlQc). She also appeared by name on a [Hasbro Explore Equestria figure](https://toywiz.com/my-little-pony-friendship-is-magic-explore-equestria-pursey-pink-figure/).",
+  "aliases": [],
+  "appearance": "A yellow pony with pink hair and a purse cutie mark, as shown on the packaged figure.",
+  "speakingStatus": "Speaking appearance. A [credit index](https://www.bcdb.com/cartoon/188903-fake-it-til-you-make-it) lists Mariee Devereux as the Fashion Savvy Customer rather than using the merchandise name.",
+  "appearances": [
+    "Fake It ’Til You Make It (Friendship Is Magic)"
+  ],
+  "namingHistory": "Pursey Pink is the name printed on the Hasbro toy packaging; that does not establish that the name is spoken in the episode.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=LeixCyoTlQc",
+      "label": "Fake It ’Til You Make It — official episode"
+    },
+    {
+      "url": "https://www.quotes.net/show-quote/151995",
+      "label": "Boutique scene — third-party transcript"
+    },
+    {
+      "url": "https://toywiz.com/my-little-pony-friendship-is-magic-explore-equestria-pursey-pink-figure/",
+      "label": "Hasbro Explore Equestria packaging and figure"
+    },
+    {
+      "url": "https://www.bcdb.com/cartoon/188903-fake-it-til-you-make-it",
+      "label": "Episode credits index — Fashion Savvy Customer"
+    }
+  ],
+  "artwork": []
+}

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "piles-mccolt",
+  "name": "Piles McColt",
+  "status": "draft",
+  "profile": "### Piles McColt\n\nPiles McColt is the builder in the valley’s founding story. He and his friend Grub Hooffield wanted to protect the valley’s animals, but Piles thought shelter should come first. He built where Grub meant to plant, and the disagreement grew into the family feud. See [Fluttershy’s flashback](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts) and the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64746).",
+  "aliases": [],
+  "appearance": "Depicted in the historical flashback narrated by Fluttershy.",
+  "speakingStatus": "No separate spoken lines or voice credit verified.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic, historical flashback)"
+  ],
+  "namingHistory": "The episode’s narration names him Piles McColt.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64746",
+      "label": "Fan transcript of the episode"
+    }
+  ],
+  "artwork": []
+}

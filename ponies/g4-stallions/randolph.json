@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "randolph",
+  "name": "Randolph",
+  "status": "draft",
+  "profile": "### Randolph\n\nRandolph is Diamond Tiara's butler in Gameloft's licensed mobile-game portrayal. Its [fan-maintained game index](https://all-the-ponies.com/en/pony/Pony_Randolph/) names him Randolph the Butler and places him at the Rich family mansion in Ponyville. The game entry does not by itself establish his television dialogue.",
+  "aliases": [
+    "Randolph the Butler"
+  ],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [
+    "Gameloft mobile game"
+  ],
+  "namingHistory": "Listed as Randolph the Butler in the mobile-game reference.",
+  "sources": [
+    {
+      "url": "https://all-the-ponies.com/en/pony/Pony_Randolph/",
+      "label": "All The Ponies game index: Randolph the Butler"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T00:55:43.026Z",
+  "updatedAt": "2026-12-24T00:55:43.026Z"
+}

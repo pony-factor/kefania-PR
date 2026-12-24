@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-paleo",
+  "name": "Mr. Paleo",
+  "status": "draft",
+  "profile": "### Mr. Paleo\n\nMr. Paleo is the G4 stallion pictured with Petunia Paleo and the Cutie Mark Crusaders in a [fan-indexed scene](https://twibooru.org/970362) from [The Fault in Our Cutie Marks](https://tv.apple.com/us/episode/the-fault-in-our-cutie-marks/umc.cmc.3y4hy9dsgw6oij6cprhmaxn7g). The scene index supplies the name, not the licensed episode listing.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Fault in Our Cutie Marks"
+  ],
+  "namingHistory": "Mr. Paleo is used by the catalog and fan scene index; spoken use is unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/970362",
+      "label": "The Fault in Our Cutie Marks, fan-indexed scene"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-fault-in-our-cutie-marks/umc.cmc.3y4hy9dsgw6oij6cprhmaxn7g",
+      "label": "The Fault in Our Cutie Marks, licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T13:55:54.847Z",
+  "updatedAt": "2026-12-20T13:55:54.847Z"
+}

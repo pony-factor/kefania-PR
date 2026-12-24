@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cherry-blossom",
+  "name": "Cherry Blossom",
+  "status": "draft",
+  "profile": "### Cherry Blossom\n\nCherry Blossom is Cheerilee’s twin sister and a professional wrestler in the IDW continuity. When she’s injured before a title match in issue #29, Cheerilee stands in for her. See the [issue catalog](https://www.keycollectorcomics.com/issue/my-little-pony-29-510720%2C510720/) and the [contemporary reader discussion that identifies Cherry Blossom](https://www.bronies.de/showthread.php?tid=21857).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #29"
+  ],
+  "namingHistory": "Cherry Blossom is the name used for the wrestler in coverage of the IDW comic; no television identity is claimed.",
+  "sources": [
+    {
+      "url": "https://www.keycollectorcomics.com/issue/my-little-pony-29-510720%2C510720/",
+      "label": "Issue #29 catalog"
+    },
+    {
+      "url": "https://www.bronies.de/showthread.php?tid=21857",
+      "label": "Contemporary issue discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T16:53:01.000Z",
+  "updatedAt": "2026-12-21T16:53:01.000Z"
+}

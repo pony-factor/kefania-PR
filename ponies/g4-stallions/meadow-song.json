@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "meadow-song",
+  "name": "Meadow Song",
+  "status": "draft",
+  "profile": "### Meadow Song\n\nLook for Meadow Song in the [party-game scene](https://twibooru.org/873734) at the Grand Galloping Gala in [The Best Night Ever](https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever). Fan scene indexes also place him among the [Nightmare Night crowd](https://twibooru.org/106731) in [Luna Eclipsed](https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Best Night Ever",
+    "Luna Eclipsed",
+    "The Show Stoppers"
+  ],
+  "namingHistory": "Meadow Song is the catalog and fan-index name; no spoken name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198864/s01-e26-the-best-night-ever",
+      "label": "The Best Night Ever — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/873734",
+      "label": "Fan scene index for the gala party-game scene"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed",
+      "label": "Luna Eclipsed — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/106731",
+      "label": "Fan scene index for Ponyville’s Nightmare Night crowd"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers",
+      "label": "The Show Stoppers — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3334532",
+      "label": "Fan scene index for the Ponyville talent show"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:50:46.143Z",
+  "updatedAt": "2026-12-20T04:50:46.143Z"
+}

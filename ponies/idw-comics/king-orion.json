@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "king-orion",
+  "name": "King Orion",
+  "status": "draft",
+  "profile": "### King Orion\n\nKing Orion rules a cloud kingdom of pegasi in the first of Queen Chrysalis’s recollections in [IDW’s _FIENDship Is Magic_ #5](https://cannonballread.com/2017/04/secret-origins-of-fiendish-pony-villains/). Chrysalis’s attack brings down his kingdom. This is a story within the G4 IDW comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit established.",
+  "appearances": [
+    "FIENDship Is Magic #5 (IDW)"
+  ],
+  "namingHistory": "Identified in coverage of the IDW comic; no separate origin of the name established.",
+  "sources": [
+    {
+      "url": "https://cannonballread.com/2017/04/secret-origins-of-fiendish-pony-villains/",
+      "label": "Illustrated villain-origin comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T03:51:39.667Z",
+  "updatedAt": "2026-12-22T03:51:39.667Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "mayor-blossom",
+  "name": "Mayor Blossom",
+  "status": "draft",
+  "profile": "### Mayor Blossom\n\nBlossom is the mayor of Maretropolis in [IDW’s 2014 _Power Ponies_ annual](https://www.g-mart.com/static/f133449.html). A [contemporary illustrated review](https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html) identifies her by name and sees a nod to _The Powerpuff Girls_.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit established.",
+  "appearances": [
+    "My Little Pony Annual 2014 (IDW), Power Ponies story"
+  ],
+  "namingHistory": "The review identifies her as Blossom; the suggested Powerpuff Girls reference is the reviewer’s interpretation.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f133449.html",
+      "label": "Annual issue listing"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/10/comic-review-my-little-pony-annual-2014.html",
+      "label": "Contemporary comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T00:53:01.000Z",
+  "updatedAt": "2026-12-22T00:53:01.000Z"
+}

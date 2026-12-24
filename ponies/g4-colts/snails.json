@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/667",
+      "label": "johnjoseco — sleepy Snails against a pillow (credited fan-art archive)"
+    },
+    {
+      "url": "https://www.twibooru.org/3827801",
+      "label": "spongesquirrel44 — Snails levitating pudding (credited fan-art archive)"
+    },
+    {
+      "url": "https://www.twibooru.org/3275",
+      "label": "sb — Snails portrait with a muffin (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T02:13:47.965Z",
   "updatedAt": "2026-11-26T02:13:47.965Z"

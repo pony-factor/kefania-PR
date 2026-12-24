@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "grimhorn",
+  "name": "Grimhorn",
+  "status": "draft",
+  "profile": "### Grimhorn\n\nGrimhorn is Prince Rutherford’s last guess before Pinkie Pie reveals herself at Snildar Fest in [Best Gift Ever](https://tubitv.com/movies/100032446/my-little-pony-best-gift-ever). The holiday-special exchange establishes the name, but not a visual design or voice.",
+  "aliases": [],
+  "appearance": "Mentioned in dialogue; no on-screen design verified.",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Best Gift Ever (Friendship Is Magic holiday special, dialogue mention)"
+  ],
+  "namingHistory": "The name is spoken by Prince Rutherford during the special, not a fan-assigned visual identity.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/movies/100032446/my-little-pony-best-gift-ever",
+      "label": "Licensed Best Gift Ever episode"
+    },
+    {
+      "url": "https://www.subtitlecat.com/subs/45/My-Little-Pony-Best-Gift-Ever.html",
+      "label": "Best Gift Ever dialogue transcript (secondary corroboration)"
+    }
+  ],
+  "artwork": []
+}

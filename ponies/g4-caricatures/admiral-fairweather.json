@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "admiral-fairweather",
+  "name": "Admiral Fairweather",
+  "status": "draft",
+  "profile": "### Admiral Fairweather\n\nAdmiral Fairweather is one of the historic Wonderbolts Rainbow Dash has to remember for her entrance exam. Pinkie Pie pairs the admiral with Colonel Purple Dart in her history rap, and Rainbow later recalls both names. [Testing, Testing, 1, 2, 3](https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3) is the episode source; see the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64421) for the naming dialogue.",
+  "aliases": [],
+  "appearance": "Historical figure described during the episode; no independent on-screen appearance verified.",
+  "speakingStatus": "No speaking role verified for the historical figure.",
+  "appearances": [
+    "Testing, Testing, 1, 2, 3 (Friendship Is Magic, historical reference)"
+  ],
+  "namingHistory": "Admiral Fairweather is the title and name used in the episode’s dialogue.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3",
+      "label": "Testing, Testing, 1, 2, 3 — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64421",
+      "label": "Testing, Testing, 1, 2, 3 — fan transcript"
+    }
+  ],
+  "artwork": []
+}

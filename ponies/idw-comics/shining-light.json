@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "shining-light",
+  "name": "Shining Light",
+  "status": "draft",
+  "profile": "### Shining Light\n\nShining Light is one of Swift Foot’s older sisters in IDW’s _Feats of Friendship_ #3. The illustrated issue review identifies her among the sisters who tease Swift Foot in the family scenes on Thrace. See the [Illustrated Feats of Friendship #3 review](https://www.equestriadaily.com/2019/11/lets-review-feats-of-friendship-3.html) and [Writer Ian Flynn’s series page](https://bumbleking.com/mlp-feats-of-friendship/).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Feats of Friendship #3"
+  ],
+  "namingHistory": "Shining Light is the name used for the character in the IDW comic continuity.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/11/lets-review-feats-of-friendship-3.html",
+      "label": "Illustrated Feats of Friendship #3 review"
+    },
+    {
+      "url": "https://bumbleking.com/mlp-feats-of-friendship/",
+      "label": "Writer Ian Flynn’s series page"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T22:53:01.000Z",
+  "updatedAt": "2026-12-21T22:53:01.000Z"
+}

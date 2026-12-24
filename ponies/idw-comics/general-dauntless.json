@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "general-dauntless",
+  "name": "General Dauntless",
+  "status": "draft",
+  "profile": "### General Dauntless\n\nGeneral Dauntless tells Rumble the story of an earth pony who served in the Wonderbolts after Rumble is grounded following a training accident. [The solicitation for _Friendship Is Magic_ #81](https://www.g-mart.com/static/f182075.html) identifies the general as the storyteller in this IDW comic.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Storytelling role in the comic; television voice credit unverified.",
+  "appearances": [
+    "Friendship Is Magic #81 (IDW)"
+  ],
+  "namingHistory": "The publisher’s solicitation identifies him as General Dauntless.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f182075.html",
+      "label": "IDW issue #81 solicitation (retailer archive)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T05:55:00.839Z",
+  "updatedAt": "2026-12-22T05:55:00.839Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-shy",
+  "name": "Mr. Shy",
+  "status": "draft",
+  "profile": "### Mr. Shy\n\nMr. Shy is Fluttershy and Zephyr Breeze’s soft-spoken dad. In [Flutter Brutter](https://tv.apple.com/us/episode/flutter-brutter/umc.cmc.m3w1kr4avsj4p31dr3vs2zf1?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), Zephyr’s move out of his parents’ home brings the family together. An [illustrated scene review](https://cookiefonster.com/2023/02/10/cookie-fonster-reviews-every-mlp-episode-part-66-applejacks-day-off-flutter-brutter/) shows what Dad has been doing with the back house: turning it into a display for his cloud collection.",
+  "aliases": [],
+  "appearance": "Fluttershy’s father is recognizable in the family scenes as the soft-spoken cloud collector.",
+  "speakingStatus": "Speaking role in Flutter Brutter.",
+  "appearances": [
+    "Flutter Brutter"
+  ],
+  "namingHistory": "Mr. Shy is the Sweetiebot catalog name and is used in the illustrated episode review; no first name is established by these sources.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/flutter-brutter/umc.cmc.m3w1kr4avsj4p31dr3vs2zf1?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Flutter Brutter, licensed episode listing"
+    },
+    {
+      "url": "https://cookiefonster.com/2023/02/10/cookie-fonster-reviews-every-mlp-episode-part-66-applejacks-day-off-flutter-brutter/",
+      "label": "Illustrated Flutter Brutter scene review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T19:56:14.046Z",
+  "updatedAt": "2026-12-20T19:56:14.046Z"
+}

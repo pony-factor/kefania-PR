@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-waddle",
+  "name": "Mr. Waddle",
+  "status": "draft",
+  "profile": "### Mr. Waddle\n\nMr. Waddle is the older stallion fan indexes pick out in the [retirement-community band scene](https://twibooru.org/1639827) in [The Point of No Return](https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). He appears in the same group as Dusty Pages and Chelsea Porcelain.",
+  "aliases": [],
+  "appearance": "An older stallion in the retirement-community ensemble.",
+  "speakingStatus": "",
+  "appearances": [
+    "The Point of No Return"
+  ],
+  "namingHistory": "Mr. Waddle is the catalog and fan-indexed name; this scene does not independently establish a spoken name or an individual voice credit.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Point of No Return, licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/1639827",
+      "label": "Friendship Is Magic band scene indexed as Mr. Waddle"
+    },
+    {
+      "url": "https://twibooru.org/1620687",
+      "label": "Friendship Is Magic retirement-community ensemble still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T15:53:02.320Z",
+  "updatedAt": "2026-12-20T15:53:02.320Z"
+}

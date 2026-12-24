@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "charged-up",
+  "name": "Charged Up",
+  "status": "draft",
+  "profile": "### Charged Up\n\nCharged Up is the light green coat, orange mane, earth pony shown in the center of the Iron Pony competition cheering trio in a [fan-indexed scene](https://mlp.huijiwiki.com/wiki/Lucky_Star) from [Fall Weather Friends](https://tubitv.com/en-gb/tv-shows/200198844/s01-e13-fall-weather-friends). Her name is also documented on the collectible card [Charged Up, Energizer Pony](https://data.mlpmerch.com/ccg/details/p39/), number 39 in the Premiere set. A spoken on-screen name or individual speaking role has not been verified.",
+  "aliases": [],
+  "appearance": "Light green coat, orange mane, earth pony",
+  "speakingStatus": "Individual speaking role and voice credit not verified.",
+  "appearances": [
+    "Fall Weather Friends"
+  ],
+  "namingHistory": "Named Enterplay collectible card Charged Up, Energizer Pony, Premiere #39; the fan scene index associates this name with the TV character.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/en-gb/tv-shows/200198844/s01-e13-fall-weather-friends",
+      "label": "Licensed episode"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Lucky_Star",
+      "label": "Fan-indexed trio and naming context"
+    },
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/p39/",
+      "label": "Collectible card listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T21:51:37.421Z",
+  "updatedAt": "2026-12-22T21:51:37.421Z"
+}

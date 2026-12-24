@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "golden-hooves",
+  "name": "Golden Hooves",
+  "status": "draft",
+  "profile": "### Golden Hooves\n\nGolden Hooves is a named G4 miniature using the nurse mold, released under code AL in [2017 Wave 22](https://data.mlpmerch.com/blind-bags/details/22wbbm/). The [archived Hasbro card](https://data.mlpmerch.com/blind-bag-cards/release/wave-22) confirms the merchandise name; the mold alone does not establish a nursing role.",
+  "aliases": [],
+  "appearance": "Nurse mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/22wbbm/",
+      "label": "Wave 22 figurine"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-22",
+      "label": "Archived Wave 22 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T02:55:04.407Z",
+  "updatedAt": "2026-12-23T02:55:04.407Z"
+}

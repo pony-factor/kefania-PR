@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "angel-wings",
+  "name": "Angel Wings",
+  "status": "draft",
+  "profile": "### Angel Wings\n\nAngel Wings is the white-and-pink pegasus recruit who stops to tell Rainbow Dash and Twilight that they’re her favorite ponies in [Top Bolt](https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). [Ponyville Ciderfest’s guest program](https://ponyvilleciderfest.com/wp-content/uploads/2022/09/CiderFestConBook2016-3.pdf#page=13) credits Alexis “Lexi” Heule with designing and voicing her: a character created by a fan who actually appears in the G4 television continuity.",
+  "aliases": [],
+  "appearance": "White pegasus with a pink mane.",
+  "speakingStatus": "Speaking role voiced by Alexis “Lexi” Heule.",
+  "appearances": [
+    "Top Bolt"
+  ],
+  "namingHistory": "Heule designed the original character and voiced her under the name Angel Wings in the television episode through Make-A-Wish and the production studios.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Top Bolt licensed episode"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/wp-content/uploads/2022/09/CiderFestConBook2016-3.pdf#page=13",
+      "label": "Ponyville Ciderfest guest credit for Alexis Heule"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/10/top-bolt-episode-followup.html",
+      "label": "Fan episode recap and scene still"
+    },
+    {
+      "url": "https://www.deviantart.com/xlightningnovax/art/Hi-I-m-Angel-Wings-676340437",
+      "label": "xLightningNovax — Hi!!! I'm Angel Wings!!! (creator-posted fan picture)"
+    },
+    {
+      "url": "https://twibooru.org/1242007",
+      "label": "pixelkitties — Angel Wings, Spitfire, and Whiplash academy autograph artwork (credited archive photograph)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T06:53:01.000Z",
+  "updatedAt": "2026-12-23T18:55:42.529240Z"
+}

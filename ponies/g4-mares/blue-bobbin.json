@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blue-bobbin",
+  "name": "Blue Bobbin",
+  "status": "draft",
+  "profile": "### Blue Bobbin\n\nBlue Bobbin is the personal shopping assistant who welcomes customers at the opening of Rarity For You in Manehattan. She introduces herself in [the opening-night episode](https://tubitv.com/tv-shows/200165228/s06-e10-saddle-row-rec), and returns when Fluttershy looks after the boutique in [Fake It ’Til You Make It](https://tubitv.com/tv-shows/200165185/s08-e04-fake-it-til-you-make-it). [Caitlyn Bairstow’s portfolio](https://www.caitlynbairstow.com/) identifies Blue Bobbin among her voice roles.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role voiced by Caitlyn Bairstow.",
+  "appearances": [
+    "The Saddle Row Review (listed by Tubi as Saddle Row & Rec)",
+    "Fake It 'Til You Make It"
+  ],
+  "namingHistory": "Blue Bobbin introduces herself by name at the opening and is listed by that name in the later episode’s cast.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165228/s06-e10-saddle-row-rec",
+      "label": "Saddle Row & Rec licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s06e09&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Opening-night dialogue transcript, unofficial"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165185/s08-e04-fake-it-til-you-make-it",
+      "label": "Fake It ’Til You Make It licensed episode"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/8/episode/4",
+      "label": "Fake It ’Til You Make It cast"
+    },
+    {
+      "url": "https://www.caitlynbairstow.com/",
+      "label": "Caitlyn Bairstow’s voice portfolio"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T06:53:01.000Z",
+  "updatedAt": "2026-12-21T06:53:01.000Z"
+}

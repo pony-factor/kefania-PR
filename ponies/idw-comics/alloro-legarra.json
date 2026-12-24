@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "alloro-legarra",
+  "name": "Alloro Legarra",
+  "status": "draft",
+  "profile": "### Alloro Legarra\n\nAlloro Legarra is Cadance’s adoptive parent in IDW’s Rise of Cadance. When villagers find young Cadance in a basket, Alloro takes her in. See the [illustrated issue review](https://www.equestriadaily.com/2025/01/lets-review-rise-of-cadance.html) and the [IDW one-shot catalog entry](https://www.comics.org/issue/2707069/).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Rise of Cadance #1"
+  ],
+  "namingHistory": "Alloro Legarra is named in coverage of the 2025 IDW one-shot; no television appearance is claimed.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2025/01/lets-review-rise-of-cadance.html",
+      "label": "Illustrated Rise of Cadance review"
+    },
+    {
+      "url": "https://www.comics.org/issue/2707069/",
+      "label": "IDW one-shot catalog entry"
+    },
+    {
+      "url": "https://gocollect.com/blog/comiclist-previews-my-little-pony-rise-of-cadance-1-one-shot",
+      "label": "Rise of Cadance solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T18:53:01.000Z",
+  "updatedAt": "2026-12-21T18:53:01.000Z"
+}

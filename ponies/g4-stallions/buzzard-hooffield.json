@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "buzzard-hooffield",
+  "name": "Buzzard Hooffield",
+  "status": "draft",
+  "profile": "### Buzzard Hooffield\n\nBuzzard Hooffield is a reddish stallion with a pale mane in the [fan character index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010), which labels his still from the [Hooffield–McColt feud episode](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts).",
+  "aliases": [],
+  "appearance": "Reddish earth pony stallion with a pale mane in the fan index.",
+  "speakingStatus": "No individually attributable voice credit was verified under this name.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic)"
+  ],
+  "namingHistory": "Buzzard Hooffield is a fan-indexed identification.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character index"
+    }
+  ],
+  "artwork": []
+}

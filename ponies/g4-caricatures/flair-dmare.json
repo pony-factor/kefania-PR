@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "flair-dmare",
+  "name": "Flair d’Mare",
+  "status": "draft",
+  "profile": "### Flair d’Mare\n\nFlair d’Mare is the designer Rarity credits with making the Wonderbolts’ old uniforms more streamlined and breathable. Rarity turns Rainbow Dash’s entrance-exam study session into a fashion show to explain the redesign in [Testing, Testing, 1, 2, 3](https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3). The [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64421) uses a different spelling.",
+  "aliases": [
+    "Flair-du-Mare"
+  ],
+  "appearance": "Named during Rarity’s costume demonstration; no independent TV depiction verified.",
+  "speakingStatus": "No individual speech or voice credit verified in the episode.",
+  "appearances": [
+    "Testing, Testing, 1, 2, 3 (Friendship Is Magic, historical reference)"
+  ],
+  "namingHistory": "Rarity names the designer, transcribed as Flair-du-Mare in the cited fan transcript.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3",
+      "label": "Testing, Testing, 1, 2, 3 — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64421",
+      "label": "Testing, Testing, 1, 2, 3 — fan transcript"
+    }
+  ],
+  "artwork": []
+}

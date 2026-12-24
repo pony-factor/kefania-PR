@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "golden-glitter",
+  "name": "Golden Glitter",
+  "status": "draft",
+  "profile": "### Golden Glitter\n\nGolden Glitter uses the Florina Tart mold in [Wave 22](https://data.mlpmerch.com/blind-bags/set/wave-22/), where her figure is code AP. The [archived Wave 22 cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-22) establish the merchandise name.",
+  "aliases": [],
+  "appearance": "Florina Tart mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise; mold reuse does not imply an alternate identity.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-22/",
+      "label": "G4 blind-bag figure release"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-22",
+      "label": "Archived Wave 22 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T03:56:31.854Z",
+  "updatedAt": "2026-12-23T03:56:31.854Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "commander-easyglider",
+  "name": "Commander Easyglider",
+  "status": "draft",
+  "profile": "### Commander Easyglider\n\nCommander Easyglider is the Wonderbolts’ original choreographer. Twilight Sparkle quizzes Rainbow Dash about the commander, and Rainbow later recalls that the team still uses the flight choreography. [Testing, Testing, 1, 2, 3](https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3) is the episode source; see the [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64421) for the naming dialogue.",
+  "aliases": [
+    "Commander Easy Glider"
+  ],
+  "appearance": "Historical figure described during the episode; no independent on-screen appearance verified.",
+  "speakingStatus": "No speaking role verified for the historical figure.",
+  "appearances": [
+    "Testing, Testing, 1, 2, 3 (Friendship Is Magic, historical reference)"
+  ],
+  "namingHistory": "The episode uses the title Commander; the fan transcript alternates between Easyglider and Easy Glider.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165267/s04-e22-testing-testing-1-2-3",
+      "label": "Testing, Testing, 1, 2, 3 — licensed episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64421",
+      "label": "Testing, Testing, 1, 2, 3 — fan transcript"
+    }
+  ],
+  "artwork": []
+}

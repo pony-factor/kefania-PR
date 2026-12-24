@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "zecora",
+  "name": "Zecora",
+  "status": "draft",
+  "profile": "### Zecora\n\nZecora is the zebra who lives in a hut in the Everfree Forest. In [Bridle Gossip](https://tubitv.com/tv-shows/200198838/s01-e09-bridle-gossip), Ponyville blames her when the ponies develop strange symptoms. The trouble comes from Poison Joke, not a curse, and Zecora helps them find a remedy.",
+  "aliases": [],
+  "appearance": "A black-and-white striped zebra with a short upright mane, gold neck rings, and gold earrings.",
+  "speakingStatus": "Speaking role in Friendship Is Magic.",
+  "appearances": [
+    "Bridle Gossip (Friendship Is Magic, season 1, episode 9)"
+  ],
+  "namingHistory": "Zecora is the character’s name in the television series.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198838/s01-e09-bridle-gossip",
+      "label": "Licensed Bridle Gossip episode"
+    },
+    {
+      "url": "https://twibooru.org/37005",
+      "label": "Bridle Gossip scene at Zecora’s hut (fan-indexed show still)"
+    }
+  ],
+  "artwork": []
+}

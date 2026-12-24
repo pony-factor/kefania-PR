@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "rambler",
+  "name": "Rambler",
+  "status": "draft",
+  "profile": "### Rambler\n\nRambler is the caravan leader who helps Tempest Shadow travel in [IDW's _The Movie Prequel_ #4](https://www.equestriadaily.com/2017/09/lets-review-prequel-4-legends-of-magic.html). She tells him of the injury that cost her horn, but later leaves him behind when danger strikes. [A review of the prequel chapters](https://www.fimfiction.net/blog/840062/friendship-is-card-games-movie-prequel-3-and-4) also identifies Rambler by name and discusses their conversation.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role in the comic; no television voice credit verified.",
+  "appearances": [
+    "The Movie Prequel #4 (IDW)"
+  ],
+  "namingHistory": "Named Rambler in the comic issue reviews.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/09/lets-review-prequel-4-legends-of-magic.html",
+      "label": "Illustrated review of the Tempest prequel"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/840062/friendship-is-card-games-movie-prequel-3-and-4",
+      "label": "Prequel chapter review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T13:53:46.275Z",
+  "updatedAt": "2026-12-22T13:53:46.275Z"
+}

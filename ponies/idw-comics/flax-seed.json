@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "flax-seed",
+  "name": "Flax Seed",
+  "status": "draft",
+  "profile": "### Flax Seed\n\nFlax Seed helps run the struggling rustic spa Rarity visits in her IDW micro-series story. The issue recap picks out his habit of saying “like” in conversation. See the [My Little Pony: Micro-Series #3 listing](https://www.comics.org/issue/1106052/) and the [illustrated fan recap of the spa story](https://spongey444.wordpress.com/2016/05/05/a-look-at-the-my-little-pony-comics-part-2-micro-seriesfriends-forever/).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Has dialogue in the comic.",
+  "appearances": [
+    "My Little Pony: Micro-Series #3"
+  ],
+  "namingHistory": "Flax Seed is named in the IDW story; no television appearance is claimed here.",
+  "sources": [
+    {
+      "url": "https://www.comics.org/issue/1106052/",
+      "label": "My Little Pony: Micro-Series #3 listing"
+    },
+    {
+      "url": "https://spongey444.wordpress.com/2016/05/05/a-look-at-the-my-little-pony-comics-part-2-micro-seriesfriends-forever/",
+      "label": "Illustrated fan recap of the spa story"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T14:53:01.000Z",
+  "updatedAt": "2026-12-21T14:53:01.000Z"
+}

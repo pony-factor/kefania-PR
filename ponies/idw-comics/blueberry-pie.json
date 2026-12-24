@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "blueberry-pie",
+  "name": "Blueberry Pie",
+  "status": "draft",
+  "profile": "### Blueberry Pie\n\nThe [Chinese-language fan character index](https://mlp.huijiwiki.com/wiki/Pony_Pickers) identifies Blueberry Pie as one of the three ponies in the Pony Pickers band, alongside Raspberry Fluff and Strawberry Gem. A [contemporary issue commentary](https://sonic-tales.blogspot.com/2015/09/?m=0) places the band on the final page of [IDW's _Friends Forever_ #16](https://www.comics.org/issue/1356152/), a Diamond Tiara and Silver Spoon story. This entry refers to the pony portrayal rather than the human counterpart; the individual name has not been verified in the comic dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or television voice credit verified.",
+  "appearances": [
+    "Friends Forever #16 (IDW; group appearance indexed by fans)"
+  ],
+  "namingHistory": "Blueberry Pie is the name used by the fan index; an official individual naming credit is unverified.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Pony_Pickers",
+      "label": "Fan index for Pony Pickers lineup"
+    },
+    {
+      "url": "https://sonic-tales.blogspot.com/2015/09/?m=0",
+      "label": "2015 commentary identifying the band in issue 16"
+    },
+    {
+      "url": "https://www.comics.org/issue/1356152/",
+      "label": "Issue credits and publication record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T07:50:39.127Z",
+  "updatedAt": "2026-12-22T07:50:39.127Z"
+}

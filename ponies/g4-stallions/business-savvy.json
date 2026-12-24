@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "business-savvy",
+  "name": "Business Savvy",
+  "status": "draft",
+  "profile": "### Business Savvy\n\nBusiness Savvy is a named G4 earth-pony figurine in the [2017 Wave 20 blind-bag collection](https://data.mlpmerch.com/blind-bags/release/wave-20/), under code AL. The [archived merchandise cards](https://data.mlpmerch.com/blind-bag-cards/release/wave-20) identify him by name. A specific television appearance is not established here.",
+  "aliases": [],
+  "appearance": "Earth Colt figurine mold.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 20 merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-20/",
+      "label": "Wave 20 collector catalog"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-20",
+      "label": "Archived Wave 20 cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T00:52:50.514Z",
+  "updatedAt": "2026-12-23T00:52:50.514Z"
+}

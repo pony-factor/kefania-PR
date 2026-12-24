@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "first-folio",
+  "name": "First Folio",
+  "status": "draft",
+  "profile": "### First Folio\n\nFirst Folio is the bespectacled Canterlot librarian who handles the really overdue books. When Twilight needs to return one, she has to track First Folio down during lunch in [The Point of No Return](https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=51830) names First Folio as the pony to see about the late return.",
+  "aliases": [],
+  "appearance": "A unicorn with glasses, recognizable with a book in the library scene.",
+  "speakingStatus": "Speaks in The Point of No Return; the episode cast listing on IMDbPro attributes the voice to Tabitha St. Germain.",
+  "appearances": [
+    "The Point of No Return"
+  ],
+  "namingHistory": "First Folio is spoken in the episode, not just used as a fan tag.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-point-of-no-return/umc.cmc.6s4lgy0xcl2gr33qp0c1iqsqi?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Point of No Return, licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51830",
+      "label": "The Point of No Return, fan transcript"
+    },
+    {
+      "url": "https://twibooru.org/1621825",
+      "label": "Friendship Is Magic library still indexed as First Folio"
+    },
+    {
+      "url": "https://pro.imdb.com/title/tt10084434/",
+      "label": "IMDbPro episode cast listing for First Folio"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T15:53:02.320Z",
+  "updatedAt": "2026-12-20T15:53:02.320Z"
+}

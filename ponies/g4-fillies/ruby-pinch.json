@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/angrymetal/art/Berry-Punch-and-Ruby-Pinch-Ballet-Dancing-822616156",
+      "label": "AngryMetal: Berry Punch and Ruby Pinch Ballet Dancing (original artist post)"
+    },
+    {
+      "url": "https://twibooru.org/2485987",
+      "label": "heretichesh: Ruby Pinch and Scootaloo monochrome drawing (credited archive)"
+    },
+    {
+      "url": "https://twibooru.org/3499410",
+      "label": "katiehits: Ruby Pinch smiling portrait (credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T15:54:41.147Z",
   "updatedAt": "2026-11-26T15:54:41.147Z"

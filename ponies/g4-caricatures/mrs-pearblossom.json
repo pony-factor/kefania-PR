@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "mrs-pearblossom",
+  "name": "Mrs. Pearblossom",
+  "status": "draft",
+  "profile": "### Mrs. Pearblossom\n\nMrs. Pearblossom is the neighbor who helps Charity Kindheart pick up her dropped costumes and reassures her that the neighborhood is proud of her, even without tickets to the show. She is portrayed in the revival’s play in [Made in Manehattan](https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan); the [fan transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic) records their conversation.",
+  "aliases": [],
+  "appearance": "Portrayed by a Method Mare in the play; no separate appearance verified.",
+  "speakingStatus": "The stage portrayal speaks. No direct voice credit under Mrs. Pearblossom was verified.",
+  "appearances": [
+    "Made in Manehattan (Friendship Is Magic, stage portrayal)"
+  ],
+  "namingHistory": "Charity addresses her as Mrs. Pearblossom in the play. No first name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan",
+      "label": "Made in Manehattan — licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Made in Manehattan — fan transcript"
+    }
+  ],
+  "artwork": []
+}

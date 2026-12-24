@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "biddy-broomtail",
+  "name": "Biddy Broomtail",
+  "status": "draft",
+  "profile": "### Biddy Broomtail\n\nBiddy Broomtail is the name a [preserved fan screenshot index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-ponies-json-L1634) uses for a pink pony with a pale mane indexed to [Appleoosa’s Most Wanted](https://tv.apple.com/gb/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The archived index identifies the design, but the original still was unavailable to confirm the exact scene.",
+  "aliases": [],
+  "appearance": "Pink coat and pale mane in the archived fan color index.",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Appleoosa’s Most Wanted (fan-indexed)"
+  ],
+  "namingHistory": "Biddy Broomtail is the name used by the cited fan index; no on-screen naming was verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010#file-ponies-json-L1634",
+      "label": "Archived fan screenshot index for Biddy Broomtail"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Appleoosa’s Most Wanted licensed episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T08:53:01.000Z",
+  "updatedAt": "2026-12-21T08:53:01.000Z"
+}

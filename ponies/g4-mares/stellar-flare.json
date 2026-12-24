@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/bobthedalek/art/Four-Move-Mare-966422974",
+      "label": "bobthedalek — Four Move Mare (Stellar Flare and Sunburst chess illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T04:09:54.205Z",
-  "updatedAt": "2026-11-25T04:09:54.205Z"
+  "updatedAt": "2026-12-23T22:50:51.218Z"
 }

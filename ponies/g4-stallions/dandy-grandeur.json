@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "dandy-grandeur",
+  "name": "Dandy Grandeur",
+  "status": "draft",
+  "profile": "### Dandy Grandeur\n\nDandy Grandeur is the Canterlot interior designer Rarity recommends to Fluttershy for her animal sanctuary in [Fluttershy Leans In](https://tv.apple.com/us/episode/fluttershy-leans-in/umc.cmc.2zk5t97tpegc64jq175kpug03?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [named episode excerpt](https://www.youtube.com/watch?v=ShECEYoDQNk) and an [illustrated fan recap](https://cookiefonster.com/2023/11/11/cookie-fonster-reviews-every-mlp-episode-part-79-fluttershy-leans-in-forever-filly/) document his part in the project.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role verified; voice actor not verified.",
+  "appearances": [
+    "Fluttershy Leans In"
+  ],
+  "namingHistory": "Rarity introduces him by name when recommending him to Fluttershy.",
+  "sources": [
+    {
+      "label": "Fluttershy Leans In licensed episode",
+      "url": "https://tv.apple.com/us/episode/fluttershy-leans-in/umc.cmc.2zk5t97tpegc64jq175kpug03?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j"
+    },
+    {
+      "label": "Named episode excerpt",
+      "url": "https://www.youtube.com/watch?v=ShECEYoDQNk"
+    },
+    {
+      "label": "Illustrated fan recap quoting the introductions",
+      "url": "https://cookiefonster.com/2023/11/11/cookie-fonster-reviews-every-mlp-episode-part-79-fluttershy-leans-in-forever-filly/"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T12:53:01.000Z",
+  "updatedAt": "2026-12-21T12:53:01.000Z"
+}

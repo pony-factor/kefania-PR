@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "chestnut-falls",
+  "name": "Chestnut Falls",
+  "status": "draft",
+  "profile": "### Chestnut Falls\n\nChestnut Falls is an older mare who cares for and tutors the young orphan Sombra in the Crystal Empire. In [IDW's _FIENDship Is Magic_ #1](https://www.equestriadaily.com/2019/04/lets-review-fiendship-is-magic-1.html), her concern for him during his illness complicates his sense that no one accepted him. This is Sombra's comic backstory, not a claim about his television origin.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "FIENDship Is Magic #1 (IDW)"
+  ],
+  "namingHistory": "A retrospective review of the comic identifies her by name.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/04/lets-review-fiendship-is-magic-1.html",
+      "label": "Sombra's childhood and Chestnut Falls in the issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T11:51:55.404Z",
+  "updatedAt": "2026-12-22T11:51:55.404Z"
+}

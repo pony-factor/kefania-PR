@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "princess-skullestia",
+  "name": "Princess Skullestia",
+  "status": "draft",
+  "profile": "### Princess Skullestia\n\nPrincess Skullestia is one of the roller derby players Rarity and Babs Seed watch in IDW’s Friends Forever #13. The derby name plays on Princess Celestia, but it belongs to a different character in the match. See the [illustrated issue review](https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/) and the [IDW solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-13).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friends Forever #13"
+  ],
+  "namingHistory": "Princess Skullestia is a derby name in the IDW story; the skater’s name off the track is unverified.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-13-idw-my-little-pony-friendship-is-magic-friends-forever-13-rarity-babs-seed/",
+      "label": "Illustrated Friends Forever #13 review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-13",
+      "label": "IDW issue #13 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T19:53:01.000Z",
+  "updatedAt": "2026-12-21T19:53:01.000Z"
+}

@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "label": "TraLaLayla: Money is power (paired fan painting)",
+      "url": "https://www.deviantart.com/tralalayla/art/Money-is-power-565598174"
+    },
+    {
+      "label": "3D4D: The Rich Family (credited archive)",
+      "url": "https://twibooru.org/2505860"
+    },
+    {
+      "label": "gibina4ever: A Christmas Carol (credited archive)",
+      "url": "https://twibooru.org/2587383"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-27T21:48:31.951Z",
   "updatedAt": "2026-11-27T21:48:31.951Z"

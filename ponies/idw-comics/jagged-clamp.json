@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jagged-clamp",
+  "name": "Jagged Clamp",
+  "status": "draft",
+  "profile": "### Jagged Clamp\n\nJagged Clamp is one of the distinctive ponies drawn for the IDW _Ponyville Mysteries_ miniseries. A [review of the five-issue series](https://www.equestriadaily.com/2018/09/lets-review-ponyville-mysteries.html) draws attention to his large Afro hairstyle and red eyes, which make him easy to pick out. The precise issue and his role in the mystery remain unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic portrayal; television voice credit not established.",
+  "appearances": [
+    "My Little Pony: Ponyville Mysteries (IDW miniseries)"
+  ],
+  "namingHistory": "Name identified in issue-specific fan commentary; origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/09/lets-review-ponyville-mysteries.html",
+      "label": "Illustrated miniseries review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T16:16:16Z",
+  "updatedAt": "2026-12-22T16:16:16Z"
+}

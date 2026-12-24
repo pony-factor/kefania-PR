@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "swift-foot",
+  "name": "Swift Foot",
+  "status": "draft",
+  "profile": "### Swift Foot\n\nSwift Foot is the mysterious exchange student recruited as an extra teammate for the Young Six at the School of Friendship’s first athletic event, according to [writer Ian Flynn’s series overview](https://bumbleking.com/mlp-feats-of-friendship/). This is the IDW comics portrayal.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Feats of Friendship #1 (IDW)"
+  ],
+  "namingHistory": "This is the name used in the cited issue or series material and the Sweetiebot catalog.",
+  "sources": [
+    {
+      "url": "https://bumbleking.com/mlp-feats-of-friendship/",
+      "label": "Ian Flynn’s Feats of Friendship series overview"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/08/my-little-pony-feats-of-friendship-1.html",
+      "label": "Contemporary issue #1 release and cover"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T22:53:02.068Z",
+  "updatedAt": "2026-12-20T22:53:02.068Z"
+}

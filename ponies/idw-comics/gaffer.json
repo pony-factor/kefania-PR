@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "gaffer",
+  "name": "Gaffer",
+  "status": "draft",
+  "profile": "### Gaffer\n\nGaffer is one of Shining Armor’s gaming friends. The [indexed backup story in issue #11](https://www.comics.org/issue/1142530/?display=list) names him as part of the group, and the [illustrated issue #12 review](https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html) describes him helping 8-Bit distract Buck at the dance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #11 (IDW)",
+    "My Little Pony: Friendship Is Magic #12 (IDW)"
+  ],
+  "namingHistory": "This entry follows the Sweetiebot IDW catalog and covers the comics portrayal only.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12",
+      "label": "IDW issue #12 solicitation reproduced by Comic Previews"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html",
+      "label": "Illustrated fan review of Neigh Anything, part two"
+    },
+    {
+      "url": "https://www.comics.org/issue/1142530/?display=list",
+      "label": "Grand Comics Database issue #11 and Oubliettes & Ogres credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T21:49:16.598Z",
+  "updatedAt": "2026-12-20T21:49:16.598Z"
+}

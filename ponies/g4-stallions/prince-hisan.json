@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "prince-hisan",
+  "name": "Prince Hisan",
+  "status": "draft",
+  "profile": "### Prince Hisan\n\nPrince Hisan is the pharaoh’s son whom Somnambula rescues from a sphinx in the ancient legend recounted in [_Daring Done?_](https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4). The [fan transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=68369) renders his name as Hizan and describes her crossing a chasm blindfolded with guidance from his voice. Hisan is the spelling used by the catalog.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "The legend describes his voice guiding Somnambula; individual voice credit is unverified.",
+  "appearances": [
+    "Daring Done? (legend)"
+  ],
+  "namingHistory": "Catalog spelling Hisan; fan transcript spells it Hizan.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Daring Done? — licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68369",
+      "label": "Fan transcript of Somnambula’s legend"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T01:54:33.610Z",
+  "updatedAt": "2026-12-24T01:54:33.610Z"
+}

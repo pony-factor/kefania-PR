@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "crusoe-palm",
+  "name": "Crusoe Palm",
+  "status": "draft",
+  "profile": "### Crusoe Palm\n\nCrusoe Palm is a named G4 stallion figurine in the [2018 Wave 23 blind-bag collection](https://data.mlpmerch.com/blind-bags/release/wave-23/). The name is documented in the [archived packaging and card index](https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_23_Blind_Bag_Cards_-_US). A specific television appearance or voice credit is not established here.",
+  "aliases": [],
+  "appearance": "Uses the Golden Delicious figurine mold.",
+  "speakingStatus": "Television speaking status and voice credit unverified.",
+  "appearances": [],
+  "namingHistory": "Wave 23 merchandise name.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-23/",
+      "label": "Wave 23 collector catalog"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_23_Blind_Bag_Cards_-_US",
+      "label": "Archived Wave 23 packaging and card index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T23:52:17.029Z",
+  "updatedAt": "2026-12-22T23:52:17.029Z"
+}

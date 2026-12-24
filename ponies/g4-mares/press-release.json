@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "press-release",
+  "name": "Press Release",
+  "status": "draft",
+  "profile": "### Press Release\n\nPress Release is a background pony tagged in a [stadium crowd frame](https://ponerpics.org/images/6737779) from [Equestria Games](https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [separately edited fan image](https://twibooru.org/91372) also uses the name; it helps locate the fandom identification but is not an unaltered show still.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Equestria Games"
+  ],
+  "namingHistory": "Press Release is the Sweetiebot catalog name and a fan scene-index tag. An on-screen name is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Equestria Games — licensed episode"
+    },
+    {
+      "url": "https://ponerpics.org/images/6737779",
+      "label": "Fan-indexed Friendship Is Magic crowd frame tagged Press Release"
+    },
+    {
+      "url": "https://twibooru.org/91372",
+      "label": "Edited fan image used only as a naming reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T08:53:02.157Z",
+  "updatedAt": "2026-12-20T08:53:02.157Z"
+}

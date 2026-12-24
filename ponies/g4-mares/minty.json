@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "minty",
+  "name": "Minty",
+  "status": "draft",
+  "profile": "### Minty\n\nMinty has a G4 toy release in addition to the same-name pony from G3. Look for her [first-wave mini figure](https://www.strawberryreef.com/Index/Name/mintyFIMmini.html) or the brushable figure pictured in the [Canterlot set packaging](https://www.equestriadaily.com/2013/09/canterlot-set-with-minty-found-at-costco.html). This record covers the G4 toys, not the G3 character’s story.",
+  "aliases": [],
+  "appearance": "First-wave mini figure; Canterlot set brushable",
+  "speakingStatus": "",
+  "appearances": [
+    "First-wave mini figure (Hasbro merchandise)",
+    "Canterlot set brushable (Hasbro merchandise)"
+  ],
+  "namingHistory": "Minty is used in G4 merchandise records.",
+  "sources": [
+    {
+      "url": "https://www.strawberryreef.com/Index/Name/mintyFIMmini.html",
+      "label": "Strawberry Reef mini figure and packaging photos"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/09/canterlot-set-with-minty-found-at-costco.html",
+      "label": "Canterlot set with Minty packaging photographs"
+    },
+    {
+      "url": "https://www.deviantart.com/ecchokat/art/G4-FS-MINTY-791127683",
+      "label": "EcchoKat — G4 FS MINTY, hand-painted custom fashion-style figure from a Pinkie Pie base (creator post)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T17:50:01.652Z",
+  "updatedAt": "2026-12-24T09:56:19.660Z"
+}

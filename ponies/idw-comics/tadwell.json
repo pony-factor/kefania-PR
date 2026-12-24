@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "tadwell",
+  "name": "Tadwell",
+  "status": "draft",
+  "profile": "### Tadwell\n\nApplejack's visit to Ponyville City Hall takes a frustrating turn when she meets Tadwell, the clerk caught up in the town's bureaucracy. The [illustrated review of Friends Forever #15](https://www.equestriadaily.com/2017/11/lets-review-friends-forever-15.html) identifies him at the desk; the [issue listing](https://comicpreviews.com/products/my-little-pony-friends-forever-15) confirms the City Hall setting.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friends Forever #15 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/11/lets-review-friends-forever-15.html",
+      "label": "Illustrated issue review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-15",
+      "label": "IDW issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

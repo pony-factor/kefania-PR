@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "icy-drop",
+  "name": "Icy Drop",
+  "status": "draft",
+  "profile": "### Icy Drop\n\nIcy Drop is a background pony fans identify in a [Ponyville crowd shot](https://twibooru.org/3499434) alongside Bon Bon, Spike, and Twilight Sparkle in [The Ticket Master](https://tv.apple.com/us/episode/the-ticket-master/umc.cmc.2rg4xf8e1msco84hryprlwh92?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "The linked ensemble frame is the visual reference for the identification.",
+  "speakingStatus": "No dialogue or voice credit verified.",
+  "appearances": [
+    "The Ticket Master (Friendship Is Magic; fan-indexed appearance)"
+  ],
+  "namingHistory": "Icy Drop is the fan-indexed name used for the background figure; it is not established by episode dialogue.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-ticket-master/umc.cmc.2rg4xf8e1msco84hryprlwh92?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Ticket Master — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3499434",
+      "label": "Hasbro television frame — fan-indexed Icy Drop appearance"
+    }
+  ],
+  "artwork": []
+}

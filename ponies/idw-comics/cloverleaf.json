@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cloverleaf",
+  "name": "Cloverleaf",
+  "status": "draft",
+  "profile": "### Cloverleaf\n\nCloverleaf is Cherry Blossom’s fellow wrestler and the pony behind the Iron Hock ring persona. She helps train Cheerilee for the championship before the comic reveals that the formidable opponent is Cloverleaf herself. See the [My Little Pony: Friendship Is Magic #29 listing](https://www.keycollectorcomics.com/issue/my-little-pony-29-510720%2C510720/) and the [illustrated issue review discussing the iron hock reveal](https://www.equestriadaily.com/2019/02/lets-review-mlp-29.html).",
+  "aliases": [
+    "Iron Hock"
+  ],
+  "appearance": "",
+  "speakingStatus": "Has dialogue in the comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #29"
+  ],
+  "namingHistory": "Iron Hock is Cloverleaf’s ring identity in the IDW comic, not a separate character.",
+  "sources": [
+    {
+      "url": "https://www.keycollectorcomics.com/issue/my-little-pony-29-510720%2C510720/",
+      "label": "My Little Pony: Friendship Is Magic #29 listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/02/lets-review-mlp-29.html",
+      "label": "Illustrated issue review discussing the Iron Hock reveal"
+    },
+    {
+      "label": "Ponymania XXIX fan synopsis",
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T14:53:01.000Z",
+  "updatedAt": "2026-12-21T14:53:01.000Z"
+}

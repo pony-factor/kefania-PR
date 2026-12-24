@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "mr-pearblossom",
+  "name": "Mr. Pearblossom",
+  "status": "draft",
+  "profile": "### Mr. Pearblossom\n\nMr. Pearblossom is the theatergoer Charity Kindheart worries she has disappointed when she runs out of tickets. Charity mentions that _Trotter on the Roof_ is one of his favorites during the revival’s play in [Made in Manehattan](https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan); see the [fan transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic).",
+  "aliases": [],
+  "appearance": "Named in stage dialogue; no independent screen depiction verified.",
+  "speakingStatus": "No individual speech or voice credit verified.",
+  "appearances": [
+    "Made in Manehattan (Friendship Is Magic, mentioned in stage dialogue)"
+  ],
+  "namingHistory": "Charity calls him Mr. Pearblossom in the stage dialogue. No first name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165248/s05-e16-made-in-manehattan",
+      "label": "Made in Manehattan — licensed episode"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e16&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Made in Manehattan — fan transcript"
+    }
+  ],
+  "artwork": []
+}

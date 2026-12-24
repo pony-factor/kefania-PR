@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "zesty-gourmand",
+  "name": "Zesty Gourmand",
+  "status": "draft",
+  "profile": "### Zesty Gourmand\n\nZesty Gourmand is the choosy Canterlot restaurant critic whose visit puts the Tasty Treat under scrutiny in [Spice Up Your Life](https://tv.apple.com/gb/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [fan-uploaded episode excerpt](https://www.youtube.com/watch?v=NABNAv9fnkE) singles out her visit.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking character; voice credit not independently confirmed.",
+  "appearances": [
+    "Spice Up Your Life"
+  ],
+  "namingHistory": "Zesty Gourmand is the catalog name and the name used in the episode excerpt’s description.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Spice Up Your Life — licensed episode"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NABNAv9fnkE",
+      "label": "Fan-uploaded Friendship Is Magic excerpt about Zesty Gourmand’s visit"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T09:53:53.994Z",
+  "updatedAt": "2026-12-20T09:53:53.994Z"
+}

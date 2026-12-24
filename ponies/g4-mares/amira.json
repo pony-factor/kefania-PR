@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "amira",
+  "name": "Amira",
+  "status": "draft",
+  "profile": "### Amira\n\nAmira is a Saddle Arabian delegate associated with the visit in [Magic Duel](https://tv.apple.com/us/episode/magic-duel/umc.cmc.1jou41xhf9ejr8pnihzlfn8ei?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), when Twilight is asked to entertain the visitors. The name is also used by a [fan-indexed Equestria Games crowd frame](https://ponerpics.org/images/6737779); it is not established here as spoken dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Magic Duel"
+  ],
+  "namingHistory": "Amira is the Sweetiebot catalog name and a fan index label; on-screen use is not confirmed.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/magic-duel/umc.cmc.1jou41xhf9ejr8pnihzlfn8ei?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Magic Duel — licensed episode"
+    },
+    {
+      "url": "https://ponerpics.org/images/6737779",
+      "label": "Friendship Is Magic crowd frame, fan-indexed under Amira"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T09:53:53.994Z",
+  "updatedAt": "2026-12-20T09:53:53.994Z"
+}

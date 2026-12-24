@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunny-rays",
+  "name": "Sunny Rays",
+  "status": "draft",
+  "profile": "### Sunny Rays\n\nSunny Rays is the pony sold with wedding-themed accessories in Hasbro’s G4 Pony Wedding line. The [brushable release photos](https://www.toysisters.com/g4-my-little-pony-sunny-rays/) and the [separate Series 4 figure listing](https://toywiz.com/my-little-pony-series-4-sunny-rays-2-inch-pvc-figure/) document two toy versions; neither establishes a television appearance.",
+  "aliases": [],
+  "appearance": "Released as a brushable pony and as a small PVC figure.",
+  "speakingStatus": "",
+  "appearances": [
+    "Pony Wedding brushable single (2012 merchandise)",
+    "Series 4 PVC figure (Hasbro merchandise)"
+  ],
+  "namingHistory": "Sunny Rays is the name used in the G4 merchandise listings.",
+  "sources": [
+    {
+      "url": "https://www.toysisters.com/g4-my-little-pony-sunny-rays/",
+      "label": "Toy Sisters photos of Hasbro Sunny Rays figures"
+    },
+    {
+      "url": "https://strawberryreef.com/Index/Name/sunnyraysFIM.html",
+      "label": "Strawberry Reef release index for Sunny Rays"
+    },
+    {
+      "url": "https://toywiz.com/my-little-pony-series-4-sunny-rays-2-inch-pvc-figure/",
+      "label": "ToyWiz listing for the Hasbro Series 4 figure"
+    },
+    {
+      "url": "https://www.deviantart.com/oc1024/art/DL-SFM-Gmod-Sunny-Rays-611584036",
+      "label": "OC1024 — Sunny Rays SFM/Gmod fan model, Marry May base acknowledged"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T16:52:14.931Z",
+  "updatedAt": "2026-12-24T02:54:23.029Z"
+}

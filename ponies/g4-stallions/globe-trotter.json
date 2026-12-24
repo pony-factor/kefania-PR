@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "globe-trotter",
+  "name": "Globe Trotter",
+  "status": "draft",
+  "profile": "### Globe Trotter\n\nGlobe Trotter is named on Enterplay’s [Globe Trotter, Sight Seer](https://data.mlpmerch.com/ccg/details/cn42/), Friend card #42 in Canterlot Nights. This is the G4 collectible-card identity, not an earlier-generation toy with a similar name. These details are from the collectible card, and an independently verified television appearance is not established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay Canterlot Nights Friend card #42.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/cn42/",
+      "label": "Canterlot Nights #42 — collector card record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T05:54:02.833Z",
+  "updatedAt": "2026-12-24T05:54:02.833Z"
+}

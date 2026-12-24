@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hacksaw-mccolt",
+  "name": "Hacksaw McColt",
+  "status": "draft",
+  "profile": "### Hacksaw McColt\n\nHacksaw McColt is an earth pony mare from the McColt side of the [family feud](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). A [fan-indexed ensemble frame](https://www.twibooru.org/2912847) identifies her among the family, and a separate [fan scene guide](https://www.equestriadaily.com/2017/03/a-guide-to-pony-tears-season-five.html) associates her with the forgiveness-cake reaction.",
+  "aliases": [],
+  "appearance": "Earth pony mare seen with the McColts.",
+  "speakingStatus": "No individually attributable voice credit was verified under this name.",
+  "appearances": [
+    "The Hooffields and McColts (Friendship Is Magic)"
+  ],
+  "namingHistory": "Hacksaw McColt is a fan-indexed identification.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "The Hooffields and McColts — licensed episode"
+    },
+    {
+      "url": "https://www.twibooru.org/2912847",
+      "label": "Fan-indexed McColt ensemble frame"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/03/a-guide-to-pony-tears-season-five.html",
+      "label": "Equestria Daily’s fan scene guide"
+    }
+  ],
+  "artwork": []
+}

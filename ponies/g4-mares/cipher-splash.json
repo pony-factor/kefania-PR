@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cipher-splash",
+  "name": "Cipher Splash",
+  "status": "draft",
+  "profile": "### Cipher Splash\n\nCipher Splash is named on the G4 collectible card [Cipher Splash, Born Ready](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/cipher-splash-born-ready/aHmTle), uncommon Friend card #10 from Canterlot Nights. The card title establishes the character name and descriptor; a television appearance is not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #10.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/cipher-splash-born-ready/aHmTle",
+      "label": "Canterlot Nights #10 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T07:52:12.074Z",
+  "updatedAt": "2026-12-24T07:52:12.074Z"
+}

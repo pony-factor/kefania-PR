@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "label": "YaruGreat: Random portrait #6 [Bulk Biceps]",
+      "url": "https://www.deviantart.com/yarugreat/art/Random-portrait-6-Bulk-Biceps-810638795"
+    },
+    {
+      "label": "Inspectornills: Transformares Bulk Biceps crossover illustration",
+      "url": "https://www.deviantart.com/inspectornills/art/Transformares-Bulk-Biceps-529732353"
+    },
+    {
+      "label": "captainhoers: Kinda had that one coming (credited archive)",
+      "url": "https://twibooru.org/2120894"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T18:49:41.533Z",
   "updatedAt": "2026-10-18T18:49:41.533Z"

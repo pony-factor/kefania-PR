@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "chief-stablemaker",
+  "name": "Chief Stablemaker",
+  "status": "draft",
+  "profile": "### Chief Stablemaker\n\nChief Stablemaker is the police chief investigating the missing Ostlerheimer Diamond in the IDW Manehattan Mysteries arc. The [arc review](https://pcclsky.wordpress.com/2015/02/16/my-little-pony-friendship-is-magic-reviews-comic-arc-8-idw-my-little-pony-friendship-is-magic-issues-21-22-manehattan-mysteries/) describes the chief’s role in a sting, and a [fan-indexed comic panel](https://twibooru.org/2847568) identifies Stablemaker by name.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No voice credit applies to the cited comic.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #21–22"
+  ],
+  "namingHistory": "Stablemaker is the name associated with the chief in the comic scene index; no television counterpart is claimed.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/16/my-little-pony-friendship-is-magic-reviews-comic-arc-8-idw-my-little-pony-friendship-is-magic-issues-21-22-manehattan-mysteries/",
+      "label": "Illustrated Manehattan Mysteries review"
+    },
+    {
+      "url": "https://twibooru.org/2847568",
+      "label": "Fan-indexed IDW panel, art credited to Agnes Garbowska"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-21T17:53:01.000Z",
+  "updatedAt": "2026-12-21T17:53:01.000Z"
+}

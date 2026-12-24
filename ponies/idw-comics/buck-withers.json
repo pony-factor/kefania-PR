@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "buck-withers",
+  "name": "Buck Withers",
+  "status": "draft",
+  "profile": "### Buck Withers\n\nBuck Withers is Shining Armor’s popular school rival in the IDW comic, not a television character in this profile. The [illustrated review of the school dance story](https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html) identifies him as Cadance’s original date and shows him belittling Shining Armor.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #12 (IDW)"
+  ],
+  "namingHistory": "This entry follows the Sweetiebot IDW catalog and covers the comics portrayal only.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12",
+      "label": "IDW issue #12 solicitation reproduced by Comic Previews"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2014/02/trotting-for-love-neigh-anything-pt-2.html",
+      "label": "Illustrated fan review of Neigh Anything, part two"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T21:49:16.598Z",
+  "updatedAt": "2026-12-20T21:49:16.598Z"
+}

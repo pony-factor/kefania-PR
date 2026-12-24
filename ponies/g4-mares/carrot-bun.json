@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "carrot-bun",
+  "name": "Carrot Bun",
+  "status": "draft",
+  "profile": "### Carrot Bun\n\nCarrot Bun is the apron-wearing unicorn mare associated with a [preserved Gameloft advertisement](https://twibooru.org/2969493). This is evidence of the game portrayal, not a television appearance. See [My Little Pony: Magic Princess](https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM) for the game listing.",
+  "aliases": [],
+  "appearance": "Unicorn mare in an apron in the archived game advertisement.",
+  "speakingStatus": "",
+  "appearances": [
+    "My Little Pony: Magic Princess (archived game advertisement)"
+  ],
+  "namingHistory": "The catalog and archived game material associate the name with this game portrayal.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2969493",
+      "label": "Archive of Gameloft’s game advertisement"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftPOHM",
+      "label": "My Little Pony: Magic Princess, Gameloft publisher listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T14:54:44.379Z",
+  "updatedAt": "2026-12-20T14:54:44.379Z"
+}

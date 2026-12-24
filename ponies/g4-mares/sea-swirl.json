@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/appleneedle/art/Meeting-Friends-811343466",
+      "label": "AppleNeedle — Meeting Friends (underwater fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/darksly-z/art/Sea-Swirl-Sleeping-Commission-809124136",
+      "label": "Darksly-z — Sea Swirl Sleeping Commission (artist-posted fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/etozhexleb/art/Sea-Swirl-899859293",
+      "label": "etozhexleb — Sea Swirl (artist-posted character illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T19:34:20.788Z",
-  "updatedAt": "2026-11-24T19:34:20.788Z"
+  "updatedAt": "2026-12-22T17:53:47Z"
 }

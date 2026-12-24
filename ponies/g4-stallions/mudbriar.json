@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/lupiarts/art/Like-Sticks-and-Stones-969084777",
+      "label": "LupiArts — Like Sticks and Stones (traditional Maud and Mudbriar fan illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-12T15:57:48.027Z",
-  "updatedAt": "2026-11-12T15:57:48.027Z"
+  "updatedAt": "2026-12-23T20:51:22.212Z"
 }

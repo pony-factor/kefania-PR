@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "lofty",
+  "name": "Lofty",
+  "status": "draft",
+  "profile": "### Lofty\n\nLofty is one of the original G1 ponies who helps the Friendship is Magic cast investigate the Smooze in [IDW's _Generations_ #4 solicitation](https://gocollect.com/blog/idw-publishing-january-2022-solicitations). Her [G1 So Soft toy](https://ponylandpress.com/us/sosoft.shtml) is a yellow pegasus with a yellow mane and a hot-air balloon symbol; the merchandise design is distinct evidence from her comic appearance.",
+  "aliases": [],
+  "appearance": "G1 toy: yellow pegasus, yellow hair, balloon symbol.",
+  "speakingStatus": "Comic dialogue and television voice credit not verified for this portrayal.",
+  "appearances": [
+    "Generations #4 (IDW, G1/G4 crossover)"
+  ],
+  "namingHistory": "The name appears in the G1 toy catalog and publisher's crossover solicitation.",
+  "sources": [
+    {
+      "url": "https://gocollect.com/blog/idw-publishing-january-2022-solicitations",
+      "label": "IDW issue #4 solicitation"
+    },
+    {
+      "url": "https://ponylandpress.com/us/sosoft.shtml",
+      "label": "G1 So Soft toy reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T12:52:14.115Z",
+  "updatedAt": "2026-12-22T12:52:14.115Z"
+}

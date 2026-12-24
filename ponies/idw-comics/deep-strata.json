@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "deep-strata",
+  "name": "Deep Strata",
+  "status": "draft",
+  "profile": "### Deep Strata\n\nProfessor Deep Strata is the geologist whose convention lecture sets Maud Pie and Rarity's cave adventure in motion in [IDW's _Friends Forever_ #29](https://pcclsky.wordpress.com/2018/05/07/my-little-pony-friendship-is-magic-reviews-friends-forever-29-my-little-pony-friendship-is-magic-friends-forever-29-rarity-maud-pie/). She announces the unexplored caves beneath the Crystal Mountains and offers recognition to whoever explores them first. Rarity volunteers Maud.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role in the comic; no television voice credit verified.",
+  "appearances": [
+    "Friends Forever #29 (IDW)"
+  ],
+  "namingHistory": "The issue review identifies her as Professor Deep Strata.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2018/05/07/my-little-pony-friendship-is-magic-reviews-friends-forever-29-my-little-pony-friendship-is-magic-friends-forever-29-rarity-maud-pie/",
+      "label": "Named convention lecture and cave discovery"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/06/lets-review-friends-forever-29.html",
+      "label": "Contemporary issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T11:51:55.404Z",
+  "updatedAt": "2026-12-22T11:51:55.404Z"
+}

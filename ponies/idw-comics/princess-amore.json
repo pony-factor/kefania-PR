@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "princess-amore",
+  "name": "Princess Amore",
+  "status": "draft",
+  "profile": "### Princess Amore\n\nPrincess Amore is the Crystal Empire’s former ruler in the G4 IDW comic continuity. In [FIENDship Is Magic #1](https://www.equestriadaily.com/2015/01/fiendship-magic-1-sombra-revealed.html), she encourages Sombra to choose a future other than the one he fears. An [illustrated issue review](https://www.equestriadaily.com/2019/04/lets-review-fiendship-is-magic-1.html) discusses their encounter.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue in the comic; no voice credit established.",
+  "appearances": [
+    "FIENDship Is Magic #1 (IDW)"
+  ],
+  "namingHistory": "Identified by name in discussion of the IDW comic continuity; naming origin beyond the comic reference is not established.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2015/01/fiendship-magic-1-sombra-revealed.html",
+      "label": "Issue announcement and preview"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/04/lets-review-fiendship-is-magic-1.html",
+      "label": "Illustrated issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T02:53:17.547Z",
+  "updatedAt": "2026-12-22T02:53:17.547Z"
+}

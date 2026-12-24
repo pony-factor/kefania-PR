@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "tormand",
+  "name": "Tormand",
+  "status": "draft",
+  "profile": "### Tormand\n\nPrince Rutherford mentions Tormand while trying to identify who called out to him at Snildar Fest in [Best Gift Ever](https://tubitv.com/movies/100032446/my-little-pony-best-gift-ever). Pinkie Pie turns out to be the visitor; the dialogue supplies the name without showing which individual it belongs to.",
+  "aliases": [],
+  "appearance": "Mentioned in dialogue; no on-screen design verified.",
+  "speakingStatus": "No speaking role verified.",
+  "appearances": [
+    "Best Gift Ever (Friendship Is Magic holiday special, dialogue mention)"
+  ],
+  "namingHistory": "The name is spoken by Prince Rutherford during the special, not a fan-assigned visual identity.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/movies/100032446/my-little-pony-best-gift-ever",
+      "label": "Licensed Best Gift Ever episode"
+    },
+    {
+      "url": "https://www.subtitlecat.com/subs/45/My-Little-Pony-Best-Gift-Ever.html",
+      "label": "Best Gift Ever dialogue transcript (secondary corroboration)"
+    }
+  ],
+  "artwork": []
+}

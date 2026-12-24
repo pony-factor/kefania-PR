@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "silver-berry",
+  "name": "Silver Berry",
+  "status": "draft",
+  "profile": "### Silver Berry\n\nSilver Berry is named on a [US Wave 20 blind-bag card](https://data.mlpmerch.com/blind-bag-cards/pony/silver-berry/), archived by MLP Merch. This establishes a G4 merchandise name, rather than a verified named television appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented by a G4 blind-bag card.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/silver-berry/",
+      "label": "US Wave 20 blind-bag card archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T22:50:51.218Z",
+  "updatedAt": "2026-12-23T22:50:51.218Z"
+}

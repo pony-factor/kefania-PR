@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "glitter-drops",
+  "name": "Glitter Drops",
+  "status": "draft",
+  "profile": "### Glitter Drops\n\nGlitter Drops is one of Tempest Shadow’s childhood friends, reunited with her in [IDW’s _Tempest’s Tale_, part one](https://comicbuzz.com/my-little-pony-friendship-is-magic-67-review/). In [part two](https://www.equestriadaily.com/2018/07/lets-review-mlp-68.html), she intervenes when Tempest encounters an Ursa Minor, helping her confront a painful past and repair their friendship. These events are from the comic continuity; the account here does not establish a film or television voice credit.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Dialogue in the IDW comics; film and television voice credit unverified.",
+  "appearances": [
+    "Friendship Is Magic #67 (IDW)",
+    "Friendship Is Magic #68 (IDW)"
+  ],
+  "namingHistory": "Named in contemporaneous reviews of the two-part comic; no separate name origin verified.",
+  "sources": [
+    {
+      "url": "https://comicbuzz.com/my-little-pony-friendship-is-magic-67-review/",
+      "label": "ComicBuzz issue #67 review, Tempest’s Tale part one"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/07/lets-review-mlp-68.html",
+      "label": "Illustrated issue #68 review, Tempest’s Tale part two"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T05:55:00.839Z",
+  "updatedAt": "2026-12-22T05:55:00.839Z"
+}

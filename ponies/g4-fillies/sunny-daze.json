@@ -10,7 +10,20 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/media1997/art/The-Sunny-Lion-and-the-Bear-with-Brown-Peachy-Hair-894574272",
+      "label": "Media1997 — The Sunny Lion and the Bear with Brown Peachy Hair (creator-posted costume illustration)"
+    },
+    {
+      "url": "https://www.twibooru.org/posts/2147943?q=peachydaze",
+      "label": "kukimao — G4 school-age pony ensemble, credited archive"
+    },
+    {
+      "url": "https://www.twibooru.org/3538595?q=boysenberry",
+      "label": "seriousdog — alternate-design G4 school-pony ensemble, credited archive"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T18:31:11.684Z",
   "updatedAt": "2026-11-24T18:31:11.684Z"

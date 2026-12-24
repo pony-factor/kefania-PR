@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "shoeshine",
+  "name": "Shoeshine",
+  "status": "draft",
+  "profile": "### Shoeshine\n\nLook for the pale-blue Earth pony with the periwinkle mane and a pair of horseshoes on her flank. The illustrated [Shoeshine color guide](https://mlpvector.club/cg/pony/v/509-Shoeshine) shows those visual cues. Fan scene indexes place her in the [Ponyville crowd](https://twibooru.org/3417873) in *The Cutie Mark Chronicles* and in the [seated audience](https://twibooru.org/2629182) in *On Your Marks*.",
+  "aliases": [],
+  "appearance": "Pale-blue Earth pony, periwinkle mane, and paired horseshoes for a cutie mark (illustrated fan color guide).",
+  "speakingStatus": "",
+  "appearances": [
+    "The Cutie Mark Chronicles",
+    "On Your Marks"
+  ],
+  "namingHistory": "Shoeshine is a Hasbro mini-figure name, documented in a collector’s catalog. That does not establish that the show used it in dialogue.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198859/s01-e23-the-cutie-mark-chronicles",
+      "label": "The Cutie Mark Chronicles — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3417873",
+      "label": "Fan scene index for the Ponyville crowd in The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165234/s06-e04-on-your-marks",
+      "label": "On Your Marks — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/2629182",
+      "label": "Fan scene index for the seated audience in On Your Marks"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/509-Shoeshine",
+      "label": "Shoeshine — illustrated fan color guide"
+    },
+    {
+      "url": "https://www.strawberryreef.com/Index/Name/shoeshineFIMmini.html",
+      "label": "Collector reference for the 2012 Hasbro Shoeshine figure"
+    },
+    {
+      "url": "https://twibooru.org/3273966",
+      "label": "jakusi — traditional hoof-heart drawing (credited archive)"
+    },
+    {
+      "url": "https://www.twibooru.org/3753693?q=sunbeam",
+      "label": "age3rcm — Shoeshine and G1 Sunbeam crossover animation (credited archive)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:23:24.539Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

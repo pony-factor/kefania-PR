@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "swan-song",
+  "name": "Swan Song",
+  "status": "draft",
+  "profile": "### Swan Song\n\nSwan Song is named in Enterplay’s G4 collectible card game as [Swan Song, Fun-loving Debutante](https://data.mlpmerch.com/ccg/details/cn52/), Friend card #52 in the Canterlot Nights set. The card supplies the character’s name and descriptor; a named television appearance is not verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role.",
+  "appearances": [],
+  "namingHistory": "Name documented on Enterplay Canterlot Nights Friend card #52.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/cn52/",
+      "label": "Enterplay Canterlot Nights card #52 — collector archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T03:50:24.270Z",
+  "updatedAt": "2026-12-24T03:50:24.270Z"
+}

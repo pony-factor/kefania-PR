@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "lugnut",
+  "name": "Lugnut",
+  "status": "draft",
+  "profile": "### Lugnut\n\nLugnut owns the hardware shop Big Macintosh is trying to reach during his search for nails to repair the Apple family gazebo. [The account of issue #10](https://pcclsky.wordpress.com/2015/02/01/my-little-pony-friendship-is-magic-reviews-comic-arc-3-idw-my-little-pony-friendship-is-magic-issues-9-10-zen-and-the-art-of-gazebo-repair/) identifies him in that story; the [issue listing](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-10) confirms the sequel to Big Mac's adventure.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic character; no television voice credit established.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #10 (IDW)"
+  ],
+  "namingHistory": "Identified by name in issue-specific reviews of the IDW comic; naming origin not independently established.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/01/my-little-pony-friendship-is-magic-reviews-comic-arc-3-idw-my-little-pony-friendship-is-magic-issues-9-10-zen-and-the-art-of-gazebo-repair/",
+      "label": "Issue #9–10 illustrated review"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-10",
+      "label": "IDW issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T14:54:19Z",
+  "updatedAt": "2026-12-22T14:54:19Z"
+}

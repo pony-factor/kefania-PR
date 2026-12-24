@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lilac-hearts",
+  "name": "Lilac Hearts",
+  "status": "draft",
+  "profile": "### Lilac Hearts\n\nLilac Hearts is a named G4 blind-bag miniature. Her name appears in the [archived Wave 11 Hasbro card collection](https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_11_Blind_Bag_Cards_-_US), and the [collector catalog](https://data.mlpmerch.com/blind-bags/body/rarity/) lists two 2014 figures using the Rarity mold: Wave 11, code AU, and the UK-exclusive Wave 11B, code AW. No distinct television appearance or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "G4 miniature using the Rarity mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Named in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://mylittlewiki.org/wiki/G4_Pamphlets_and_Media#Wave_11_Blind_Bag_Cards_-_US",
+      "label": "Archived Wave 11 Hasbro cards"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/body/rarity/",
+      "label": "Rarity-mold G4 collector index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T17:54:51.366026Z",
+  "updatedAt": "2026-12-23T17:54:51.366026Z"
+}

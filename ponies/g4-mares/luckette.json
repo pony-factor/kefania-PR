@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "luckette",
+  "name": "Luckette",
+  "status": "draft",
+  "profile": "### Luckette\n\nLuckette’s [G4 blind-bag figures](https://data.mlpmerch.com/blind-bags/pony/luckette/) changed molds between 2014 and 2017: Wave 11 uses the Applejack mold, while Wave 20 uses the Pinkie Pie mold. These are merchandise designs rather than evidence of an alternate identity.",
+  "aliases": [],
+  "appearance": "Two distinct figure molds: Applejack and Pinkie Pie.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/pony/luckette/",
+      "label": "Blind-bag releases"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T02:55:04.407Z",
+  "updatedAt": "2026-12-23T02:55:04.407Z"
+}

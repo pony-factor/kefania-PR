@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "candy-mane",
+  "name": "Candy Mane",
+  "status": "draft",
+  "profile": "### Candy Mane\n\nCandy Mane is a Ponyville background pony that fan indexes pick out in the [talent-show audience](https://twibooru.org/3099365) in [The Show Stoppers](https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers), and again in the [Nightmare Night crowd](https://twibooru.org/106731) in [Luna Eclipsed](https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "The Show Stoppers",
+    "Luna Eclipsed"
+  ],
+  "namingHistory": "Candy Mane is the catalog and fan-index name; no spoken name was verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198851/s01-e18-the-show-stoppers",
+      "label": "The Show Stoppers — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/3334532",
+      "label": "Fan scene index for the Ponyville talent show"
+    },
+    {
+      "url": "https://twibooru.org/3099365",
+      "label": "Second fan scene index for the talent-show audience"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198940/s02-e04-luna-eclipsed",
+      "label": "Luna Eclipsed — licensed episode"
+    },
+    {
+      "url": "https://twibooru.org/106731",
+      "label": "Fan scene index for Ponyville’s Nightmare Night crowd"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T04:50:46.143Z",
+  "updatedAt": "2026-12-20T04:50:46.143Z"
+}

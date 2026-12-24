@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "amethyst-maresbury",
+  "name": "Amethyst Maresbury",
+  "status": "draft",
+  "profile": "### Amethyst Maresbury\n\nAmethyst Maresbury is named on the G4 collectible card [Amethyst Maresbury, Crystal Librarian](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/amethyst-maresbury-crystal-librarian/UvEcal), uncommon card #53 from Canterlot Nights. The card identifies her as a librarian; no specific television role is established here.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #53.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/amethyst-maresbury-crystal-librarian/UvEcal",
+      "label": "Canterlot Nights #53 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T09:56:19.660Z",
+  "updatedAt": "2026-12-24T09:56:19.660Z"
+}

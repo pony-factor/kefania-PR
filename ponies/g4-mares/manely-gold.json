@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "manely-gold",
+  "name": "Manely Gold",
+  "status": "draft",
+  "profile": "### Manely Gold\n\nManely Gold is a G4 merchandise name appearing on [Hasbro’s US Wave 19 blind-bag card](https://data.mlpmerch.com/blind-bag-cards/release/wave-19). No distinct screen appearance or speaking credit has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/release/wave-19",
+      "label": "Archived Wave 19 Hasbro cards"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T02:55:04.407Z",
+  "updatedAt": "2026-12-23T02:55:04.407Z"
+}

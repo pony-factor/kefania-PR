@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "wormer-horsehooves",
+  "name": "Wormer Horsehooves",
+  "status": "draft",
+  "profile": "### Wormer Horsehooves\n\nWormer Horsehooves is the movie director with a black sweater and a theatrical tragedy-mask cutie mark in [the illustrated review of _Friendship Is Magic_ #66](https://www.equestriadaily.com/2018/05/lets-review-mlp-66.html). His production about the Mane Six brings the ponies to Applewood, where he hands directing responsibilities to his untrained guests.",
+  "aliases": [],
+  "appearance": "Black sweater, rings under the eyes, tragedy-mask cutie mark.",
+  "speakingStatus": "Dialogue in the IDW comic; television voice credit unverified.",
+  "appearances": [
+    "Friendship Is Magic #66 (IDW)"
+  ],
+  "namingHistory": "Named in an illustrated issue review; no separate name origin verified.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/05/lets-review-mlp-66.html",
+      "label": "Illustrated issue #66 review and design discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T05:55:00.839Z",
+  "updatedAt": "2026-12-22T05:55:00.839Z"
+}

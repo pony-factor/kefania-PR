@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "millerspoke",
+  "name": "Millerspoke",
+  "status": "draft",
+  "profile": "### Millerspoke\n\nWrongly blamed for the disappearance of a champion racing tortoise, groundskeeper Millerspoke helps Twilight in [IDW’s Silver Blaze mystery](https://www.equestriadaily.com/2019/10/lets-review-mlp-83.html). [Writer Thom Zahler’s notes on issue #83](https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof) identify him as the counterpart to the wrongly accused Fitzroy Simpson and trace his name to the actor who played Sherlock in _Elementary_.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic characterization; no voice credit established.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #83 (IDW)"
+  ],
+  "namingHistory": "The name’s inspiration is explained by writer Thom Zahler.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/10/lets-review-mlp-83.html",
+      "label": "Illustrated #83 review"
+    },
+    {
+      "url": "https://www.thomz.com/thomblog/2020/1/20/the-game-is-ahoof",
+      "label": "Writer Thom Zahler’s issue annotations"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-22T00:53:01.000Z",
+  "updatedAt": "2026-12-22T00:53:01.000Z"
+}

@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "valley-trend",
+  "name": "Valley Trend",
+  "status": "draft",
+  "profile": "### Valley Trend\n\nValley Trend is a pegasus named on the [Like, Whatever card](https://www.ccgdb.com/my-little-pony-ccg/friends-forever/valley-trend-like-whatever/Y872Nb) from Enterplay's G4 Friends Forever collectible card game set (number 56, uncommon). The [card text index](https://vignette.wikia.nocookie.net/mylittleponyccg/images/0/09/MLP_CCG_OCR_10.0.pdf#page=225) identifies her as a Pegasus Friend. This establishes her merchandise name; a distinct television appearance and voice credit have not been verified.",
+  "aliases": [],
+  "appearance": "Pegasus, as classified on the card.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in the Friends Forever G4 collectible card game.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/friends-forever/valley-trend-like-whatever/Y872Nb",
+      "label": "Friends Forever card 56"
+    },
+    {
+      "url": "https://vignette.wikia.nocookie.net/mylittleponyccg/images/0/09/MLP_CCG_OCR_10.0.pdf#page=225",
+      "label": "Card text index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-23T13:54:41.321Z",
+  "updatedAt": "2026-12-23T13:54:41.321Z"
+}

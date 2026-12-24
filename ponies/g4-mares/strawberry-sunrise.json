@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "strawberry-sunrise",
+  "name": "Strawberry Sunrise",
+  "status": "draft",
+  "profile": "### Strawberry Sunrise\n\nStrawberry Sunrise is the strawberry-loving pegasus who tells Applejack exactly what she thinks of apples in [Honest Apple](https://tv.apple.com/us/episode/honest-apple/umc.cmc.330cmiz025ul4d07hjax5wg2x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Rarity introduces her by name, and the fruit debate gives Applejack a taste of how blunt honesty can land.",
+  "aliases": [],
+  "appearance": "A pegasus with a strawberry cutie mark.",
+  "speakingStatus": "Speaks in Honest Apple; the IMDb episode cast lists Maggie Blue O’Hara.",
+  "appearances": [
+    "Honest Apple"
+  ],
+  "namingHistory": "Rarity calls her Strawberry Sunrise in Honest Apple.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/honest-apple/umc.cmc.330cmiz025ul4d07hjax5wg2x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Honest Apple"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aOJqIgRR0Hk",
+      "label": "Fan-uploaded Strawberry Sunrise scene from Honest Apple"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6240444/",
+      "label": "IMDb Honest Apple cast listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/323-Strawberry-Sunrise",
+      "label": "MLP Vector Club fan design reference"
+    },
+    {
+      "url": "https://www.deviantart.com/xbi/art/Strawberry-Sunrise-pony-688746893",
+      "label": "xbi — Strawberry Sunrise pony (artist-posted drawing, CC BY 3.0 listed)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-20T18:51:03.414Z",
+  "updatedAt": "2026-12-24T00:55:43.026Z"
+}

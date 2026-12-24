@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "pinny-lane",
+  "name": "Pinny Lane",
+  "status": "draft",
+  "profile": "### Pinny Lane\n\nPinny Lane is named on the G4 collectible card [Pinny Lane, Bowl'em Over](https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/pinny-lane-bowlem-over/P56guH), rare card #47 from Canterlot Nights. Her distinctive bowling-themed name and subtitle come from the card; no specific television scene is established here.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Canterlot Nights #47.",
+  "sources": [
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/canterlot-nights/pinny-lane-bowlem-over/P56guH",
+      "label": "Canterlot Nights #47 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T09:56:19.660Z",
+  "updatedAt": "2026-12-24T09:56:19.660Z"
+}

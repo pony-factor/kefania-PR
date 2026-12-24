@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cratus",
+  "name": "Cratus",
+  "status": "draft",
+  "profile": "### Cratus\n\nCratus is named on the G4 collectible card [Cratus, Ancient Beast Dealer](https://www.ccgcastle.com/product/my-little-pony/equestrian-odysseys/cratus-ancient-beast-dealer), rare card #106 from Equestrian Odysseys. The descriptor refers to the character as a dealer of ancient beasts; it does not establish a television role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified television speaking role.",
+  "appearances": [],
+  "namingHistory": "Name and descriptor documented on Equestrian Odysseys #106.",
+  "sources": [
+    {
+      "url": "https://www.ccgcastle.com/product/my-little-pony/equestrian-odysseys/cratus-ancient-beast-dealer",
+      "label": "Equestrian Odysseys #106 — card catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T09:56:19.660Z",
+  "updatedAt": "2026-12-24T09:56:19.660Z"
+}
