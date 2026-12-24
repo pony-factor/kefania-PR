@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "prancy-drew",
+  "name": "Prancy Drew",
+  "status": "draft",
+  "profile": "### Prancy Drew\n\nPrancy Drew is a young mystery novelist and detective hired by Filthy Rich to join Diamond Tiara and Silver Spoon in a riddle-based scavenger hunt. The [review of Friends Forever #16](https://www.saturdaymorningsforever.com/2015/05/review-my-little-pony-friends-forever-16.html) describes her role, while the [Grand Comics Database](https://www.comics.org/issue/1357434/?display=list) lists her on the subscription cover and in the story. Reviewers note that her name recalls Nancy Drew and her design resembles Velma from Scooby-Doo; these are pop-culture allusions, not alternate identities.",
+  "aliases": [],
+  "appearance": "Velma-like design according to contemporary reviews.",
+  "speakingStatus": "Comic role; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #16 (2015, IDW)"
+  ],
+  "namingHistory": "Name recorded in the comic index and reviews; allusion to Nancy Drew.",
+  "sources": [
+    {
+      "url": "https://www.saturdaymorningsforever.com/2015/05/review-my-little-pony-friends-forever-16.html",
+      "label": "Contemporary comic review"
+    },
+    {
+      "url": "https://www.comics.org/issue/1357434/?display=list",
+      "label": "Grand Comics Database issue index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/01/lets-review-friends-forever-16.html?variant=gle",
+      "label": "Illustrated issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T18:53:09.976815Z",
+  "updatedAt": "2026-12-24T18:53:09.976815Z"
+}
