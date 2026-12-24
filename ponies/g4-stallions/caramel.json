@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "caramel",
+  "name": "Caramel",
+  "status": "draft",
+  "profile": "### Caramel\n\nCaramel is a G4 earth-pony worker, named by Applejack when she asks about the missing grass seeds in [Winter Wrap Up](https://transcripts.foreverdreaming.org/viewtopic.php?t=51810) (episode transcript). [Absolute Discord card #20](https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/absolute-discord/caramel-cheerful-worker-20) names him Caramel, Cheerful Worker. This stallion's identity is distinct from Caramel Apple.",
+  "aliases": [],
+  "appearance": "Earth pony, as identified by the CCG card.",
+  "speakingStatus": "Named in dialogue; no independently verified voice credit in these references.",
+  "appearances": [
+    "Winter Wrap Up (S1E11; named)"
+  ],
+  "namingHistory": "Named in TV dialogue and on the licensed CCG card.",
+  "sources": [
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51810",
+      "label": "Winter Wrap Up — episode transcript"
+    },
+    {
+      "url": "https://vendortools.net/database/tcg/my-little-pony-ccg/expansions/absolute-discord/caramel-cheerful-worker-20",
+      "label": "Absolute Discord card #20"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:51:15.208945Z",
+  "updatedAt": "2026-12-24T16:51:15.208945Z"
+}
