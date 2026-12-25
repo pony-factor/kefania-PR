@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "brass-blare",
+  "name": "Brass Blare",
+  "profile": "### Brass Blare\n\nBrass Blare is a background trumpet player identified by the [Ride the Ponies musician index](https://ridetheponies.wordpress.com/2015/06/18/musician-ponies/) in [One Bad Apple](https://tv.apple.com/us/episode/one-bad-apple/umc.cmc.3jzfq6mv0rb8rhvh7yfbs0637?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) and [Magical Mystery Cure](https://tubitv.com/tv-shows/200165284/s03-e13-magical-mystery-cure). The index associates him with the latter episode’s A True, True Friend sequence. His musical instrument and appearances help distinguish him, but an official name or spoken role is not established.",
+  "aliases": [],
+  "appearance": "Fan-identified trumpet player.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "One Bad Apple (S3E4; fan-indexed)",
+    "Magical Mystery Cure (S3E13; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://ridetheponies.wordpress.com/2015/06/18/musician-ponies/",
+      "label": "Fan musician index and episode still references"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/one-bad-apple/umc.cmc.3jzfq6mv0rb8rhvh7yfbs0637?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed One Bad Apple listing"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165284/s03-e13-magical-mystery-cure",
+      "label": "Licensed Magical Mystery Cure listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T03:56:43.334Z",
+  "updatedAt": "2026-12-25T03:56:43.334Z"
+}

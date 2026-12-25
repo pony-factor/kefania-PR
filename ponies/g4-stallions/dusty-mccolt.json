@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "dusty-mccolt",
+  "name": "Dusty McColt",
+  "profile": "### Dusty McColt\n\nDusty McColt is a gray-blue pony associated with the McColt family in [The Hooffields and McColts](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). A [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) describes a very pale mane and green eyes; [Equestria Daily featured him in 2021](https://www.equestriadaily.com/2021/09/say-something-nice-about-dusty-mccolt.html) under the same name. An individual role beyond that identification is unverified.",
+  "aliases": [],
+  "appearance": "Fan-indexed gray-blue coat, pale mane, and light green eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Hooffields and McColts (S5E23; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2021/09/say-something-nice-about-dusty-mccolt.html",
+      "label": "Equestria Daily fan character feature"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T03:56:43.334Z",
+  "updatedAt": "2026-12-25T03:56:43.334Z"
+}

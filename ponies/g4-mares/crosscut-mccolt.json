@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "crosscut-mccolt",
+  "name": "Crosscut McColt",
+  "profile": "### Crosscut McColt\n\nCrosscut McColt is a blue-gray earth mare identified among the McColts in a [fan-indexed television screencap](https://twibooru.org/1511601) from [The Hooffields and McColts](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). The [fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a darker slate mane and violet eyes. Her name is a fandom label rather than a verified spoken name.",
+  "aliases": [],
+  "appearance": "Fan-indexed blue-gray coat, slate mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Hooffields and McColts (S5E23; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/1511601",
+      "label": "Hasbro episode still, fan-tagged archive"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T03:56:43.334Z",
+  "updatedAt": "2026-12-25T03:56:43.334Z"
+}
