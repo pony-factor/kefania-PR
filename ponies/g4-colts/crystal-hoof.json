@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "crystal-hoof",
+  "name": "Crystal Hoof",
+  "status": "draft",
+  "profile": "### Crystal Hoof\n\nCrystal Hoof is the temporary crystal-pony disguise of Thorax, not a separate individual. In [The Times They Are a Changeling](https://tv.apple.com/us/episode/the-times-they-are-a-changeling/umc.cmc.3bec2x5nuk2ufnft4luuf348r?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S6E16), Spike introduces the friendly changeling under this invented name. Thorax accompanies Spike in the Crystal Empire, but the love surrounding Flurry Heart makes it difficult to maintain his disguise; Spike ultimately defends him publicly. The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=74204) records the spoken disguise name, and the [cast listing](https://www.imdb.com/title/tt5524276/characters/nm2079911/) credits Kyle Rideout as Thorax. The [fan color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) indexes the disguise with a blue-green coat and dark navy mane.",
+  "aliases": [
+    "Thorax"
+  ],
+  "appearance": "blue-green coat, dark navy mane, teal eyes (fan color archive).",
+  "speakingStatus": "Speaking disguise of Thorax, whose English voice is credited to Kyle Rideout.",
+  "appearances": [
+    "The Times They Are a Changeling (S6E16)"
+  ],
+  "namingHistory": "Spoken disguise name invented by Spike in S6E16; not a distinct pony.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=KmqsYfaBNGM",
+      "label": "Official episode"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-times-they-are-a-changeling/umc.cmc.3bec2x5nuk2ufnft4luuf348r?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74204",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt5524276/characters/nm2079911/",
+      "label": "Thorax cast listing"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T21:50:18.544Z",
+  "updatedAt": "2026-12-25T21:50:18.544Z"
+}

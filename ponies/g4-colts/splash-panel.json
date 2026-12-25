@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "splash-panel",
+  "name": "Splash Panel",
+  "status": "draft",
+  "profile": "### Splash Panel\n\nSplash Panel is the fan-index name for a young pony associated with the Rainbow Falls Traders Exchange in [Trade Ya!](https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E22). The [fan color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) links the design to the Comic Geek Pony label, and the [episode cast listing](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22/credits) credits James Higuchi in that role. The exact aired dialogue or completed trade attributable to this design is not verified.",
+  "aliases": [
+    "Comic Geek Pony"
+  ],
+  "appearance": "pale cyan coat, dark slate-blue mane, muted yellow-brown eyes (fan color archive).",
+  "speakingStatus": "James Higuchi is credited as Comic Geek Pony; aired dialogue attributable to this design not verified.",
+  "appearances": [
+    "Trade Ya! (S4E22 (fan-indexed))"
+  ],
+  "namingHistory": "Splash Panel is a fan-index name; Comic Geek Pony is a cast credit label linked by the archive.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22/credits",
+      "label": "Episode cast listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T21:50:18.544Z",
+  "updatedAt": "2026-12-25T21:50:18.544Z"
+}
