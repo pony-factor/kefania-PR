@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "amaranthine",
+  "name": "Amaranthine",
+  "status": "draft",
+  "profile": "### Amaranthine\n\nAmaranthine is the fan-index name for a pony with a muted yellow-gold coat, dusty reddish mane, and deep magenta eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Hearth's Warming Eve](https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E11); a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the appearance. A [fan-tagged ensemble frame](https://www.twibooru.org/3499534) identifies her alongside Twilight, Fluttershy, Purple Waters, and Written Script, but her individual role in the pageant is not established.",
+  "aliases": [],
+  "appearance": "muted yellow-gold coat, dusty reddish mane, and deep magenta eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Hearth's Warming Eve (S2E11; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Hearth's Warming Eve episode listing"
+    },
+    {
+      "url": "https://www.twibooru.org/3499534",
+      "label": "Fan-tagged G4 ensemble screencap (Hasbro Studios; source-only)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T14:50:54.290Z",
+  "updatedAt": "2026-12-25T14:50:54.290Z"
+}
