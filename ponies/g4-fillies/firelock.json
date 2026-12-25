@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "firelock",
+  "name": "Firelock",
+  "status": "draft",
+  "profile": "### Firelock\n\nFirelock is the fan-index name for a young pony with a golden-tan coat, red-pink mane, and olive-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Ponyville Confidential](https://tv.apple.com/ca/episode/ponyville-confidential/umc.cmc.6xb0tlst4szj4r8g1hmjwz8nl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E23), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also records that appearance. The Crusaders become gossip columnists under their shared Gabby Gums pseudonym in this episode; Firelock's individual involvement is unverified.",
+  "aliases": [],
+  "appearance": "golden-tan coat, red-pink mane, and olive-green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Ponyville Confidential (S2E23; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/ponyville-confidential/umc.cmc.6xb0tlst4szj4r8g1hmjwz8nl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Ponyville Confidential episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T18:56:03.870Z",
+  "updatedAt": "2026-12-25T18:56:03.870Z"
+}

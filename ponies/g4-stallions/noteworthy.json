@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/tytoarts/art/Silent-Notes-Cover-Art-757769430",
+      "label": "TytoArts — Silent Notes fan-story cover, with Noteworthy and Pokey Pierce (fan narrative)"
+    },
+    {
+      "url": "https://www.deviantart.com/the-bitterman/art/Noteworthy-Blues-1-455029839",
+      "label": "the-bitterman — smiling Noteworthy (Blues) fan vector"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-02T20:33:22.719Z",
-  "updatedAt": "2026-12-02T20:33:22.719Z"
+  "updatedAt": "2026-12-25T18:56:22.587Z"
 }

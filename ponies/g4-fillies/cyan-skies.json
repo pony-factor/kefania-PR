@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "cyan-skies",
+  "name": "Cyan Skies",
+  "status": "draft",
+  "profile": "### Cyan Skies\n\nCyan Skies is the fan-index name for a young pony with a pale sea-green coat, muted purple mane, and yellow-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Call of the Cutie](https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E12), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also records that appearance. No personal interaction with Apple Bloom or established talent is verified.",
+  "aliases": [],
+  "appearance": "pale sea-green coat, muted purple mane, and yellow-green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Call of the Cutie (S1E12; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Call of the Cutie episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T18:56:03.870Z",
+  "updatedAt": "2026-12-25T18:56:03.870Z"
+}
