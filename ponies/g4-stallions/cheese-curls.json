@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cheese-curls",
+  "name": "Cheese Curls",
+  "profile": "### Cheese Curls\n\nCheese Curls is a golden background pony identified in a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) with a reddish-orange mane and striking green eyes. The index links the name to a still from [Pinkie Pride](https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the episode in which Cheese Sandwich challenges Pinkie Pie’s status as Ponyville’s party planner. No connection between Cheese Curls and Cheese Sandwich beyond this episode has been established.",
+  "aliases": [],
+  "appearance": "Fan-indexed gold coat, rusty-orange mane, and bright green eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "Pinkie Pride (S4E12; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T04:54:18.380Z",
+  "updatedAt": "2026-12-25T04:54:18.380Z"
+}
