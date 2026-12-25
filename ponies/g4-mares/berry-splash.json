@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "berry-splash",
+  "name": "Berry Splash",
+  "status": "draft",
+  "profile": "### Berry Splash\n\nBerry Splash is the fan-index name for a pale blue crystal pony with blue eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Games Ponies Play](https://tv.apple.com/us/episode/games-ponies-play/umc.cmc.4o4hzz99atqsvsqnu4bt1k1ld?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S3E12), and a [wiki-derived fan episode list](https://www.reddit.com/r/MLPIOS/comments/erk59e) also records that appearance. Her own sporting role in the Crystal Empire's Equestria Games bid remains unverified.",
+  "aliases": [],
+  "appearance": "pale blue crystal pony with blue eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Games Ponies Play (S3E12; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/erk59e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/games-ponies-play/umc.cmc.4o4hzz99atqsvsqnu4bt1k1ld?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Games Ponies Play episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T15:56:55.052Z",
+  "updatedAt": "2026-12-25T15:56:55.052Z"
+}

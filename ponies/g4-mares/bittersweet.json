@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "bittersweet",
+  "name": "Bittersweet",
+  "status": "draft",
+  "profile": "### Bittersweet\n\nBittersweet is the fan-index name for a pony with a bright yellow-green coat, pale yellow mane, and turquoise-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Princess Spike](https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S5E10), and a [wiki-derived fan episode list](https://www.reddit.com/r/MLPIOS/comments/etgmaz) also records that appearance. A [player report](https://www.reddit.com/r/MLPIOS/comments/1bknpv0) identifies Bittersweet as a challenge reward in Gameloft's mobile game in March 2024; this is a player report, not developer confirmation. Her individual role and speech in the television episode remain unverified.",
+  "aliases": [],
+  "appearance": "pony with a bright yellow-green coat, pale yellow mane, and turquoise-green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Princess Spike (S5E10; fan-indexed)",
+    "Gameloft mobile game (player report)"
+  ],
+  "namingHistory": "Fan show index name; player-reported mobile game name, no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Princess Spike episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/1bknpv0",
+      "label": "Player report of a Bittersweet challenge reward"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T15:56:55.052Z",
+  "updatedAt": "2026-12-25T15:56:55.052Z"
+}
