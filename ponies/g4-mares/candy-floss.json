@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "candy-floss",
+  "name": "Candy Floss",
+  "status": "draft",
+  "profile": "### Candy Floss\n\nCandy Floss is the fan-index name for a pastel pink pony with a light blue mane and deep pink eyes. A [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Winter Wrap Up](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E11), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also lists that appearance. Her individual winter-preparation task, spoken name, and voice credit are unverified.",
+  "aliases": [],
+  "appearance": "pastel pink pony with a light blue mane and deep pink eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Winter Wrap Up (S1E11; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season appearance index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Winter Wrap Up episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T13:56:44.777Z",
+  "updatedAt": "2026-12-25T13:56:44.777Z"
+}

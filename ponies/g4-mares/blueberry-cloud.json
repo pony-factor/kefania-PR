@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blueberry-cloud",
+  "name": "Blueberry Cloud",
+  "status": "draft",
+  "profile": "### Blueberry Cloud\n\nBlueberry Cloud is the fan-index name for a sky-blue pony with a deep blue mane and blue-gray eyes. A [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Sonic Rainboom](https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E16), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also lists that appearance. The episode centers on the Cloudsdale competition, but her own role and dialogue are unverified.",
+  "aliases": [],
+  "appearance": "sky-blue pony with a deep blue mane and blue-gray eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Sonic Rainboom (S1E16; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season appearance index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Sonic Rainboom episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T13:56:44.777Z",
+  "updatedAt": "2026-12-25T13:56:44.777Z"
+}
