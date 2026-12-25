@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunshine-splash",
+  "name": "Sunshine Splash",
+  "profile": "### Sunshine Splash\n\nSunshine Splash is a yellow crystal mare identified by fans among the athletes training in [Games Ponies Play](https://tubitv.com/tv-shows/200165288/s03-e12-games-ponies-play). The pink athletic headband and blue-and-yellow mane described in a [2014 fan profile](https://milittleponi.blogspot.com/2014/03/sunshine-splash-una-poni-de-cristal-que.html) distinguish her from other athletes. The [character table](https://en.wikipedia.org/wiki/List_of_My_Little_Pony_characters) also associates her with that episode. An official name, cutie mark, or speaking role is not established.",
+  "appearance": "Yellow crystal pony, blue-and-yellow mane, and pink headband.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "Games Ponies Play (S3E12; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official naming unverified.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165288/s03-e12-games-ponies-play",
+      "label": "Licensed Games Ponies Play episode"
+    },
+    {
+      "url": "https://milittleponi.blogspot.com/2014/03/sunshine-splash-una-poni-de-cristal-que.html",
+      "label": "2014 fan character description"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_characters",
+      "label": "Secondary character table"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T02:52:49.104Z",
+  "updatedAt": "2026-12-25T02:52:49.104Z"
+}

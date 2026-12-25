@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fetter-keys",
+  "name": "Fetter Keys",
+  "profile": "### Fetter Keys\n\nFetter Keys is the fan-indexed name for the senior Appleloosa deputy who appears alongside Star Spur in [Appleoosa's Most Wanted](https://tubitv.com/tv-shows/200165258/s05-e06-appleoosa-s-most-wanted). The [fan reference for Appleloosa's deputies](https://mlp.huijiwiki.com/wiki/Fetter_Keys) distinguishes the two characters and records Senior Deputy as the corresponding licensed mobile-game designation. The name Fetter Keys has not been verified in episode dialogue or as a licensed card name.",
+  "appearance": "Senior deputy, distinct from blue-toned Star Spur.",
+  "speakingStatus": "Brief dialogue attributed by the fan reference; individual voice actor unverified.",
+  "appearances": [
+    "Appleoosa's Most Wanted (S5E6)"
+  ],
+  "namingHistory": "Fetter Keys is a fandom identification; Senior Deputy is the game designation reported by the fan reference.",
+  "aliases": [
+    "Senior Deputy"
+  ],
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165258/s05-e06-appleoosa-s-most-wanted",
+      "label": "Licensed Appleoosa's Most Wanted episode"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Fetter_Keys",
+      "label": "Fan reference for the two deputies"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T02:52:49.104Z",
+  "updatedAt": "2026-12-25T02:52:49.104Z"
+}

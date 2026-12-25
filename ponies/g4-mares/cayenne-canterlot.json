@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cayenne-canterlot",
+  "name": "Cayenne Canterlot",
+  "profile": "### Cayenne Canterlot\n\nCayenne is a fan name for a fashion-conscious unicorn in [Canterlot Boutique](https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique). She is recognizable by her straight crimson mane and chili-pepper cutie mark in a [fan character index](https://www.fimfiction.net/blog/1140376/manual-character-list-canterlot-middle-and-working-class). A [contemporary episode review](https://www.fimfiction.net/blog/537106/spoilers-mariusioannesp-reviews-canterlot-boutique) records the early use of Cayenne as a Derpibooru tag. The longer catalog name is retained here; neither a formal spoken name nor the specific production-role credit has been verified.",
+  "appearance": "Beige unicorn with crimson mane, red eyes, and two chili peppers as her cutie mark, per fan index.",
+  "speakingStatus": "Individual production credit not verified.",
+  "appearances": [
+    "Canterlot Boutique (S5E14)"
+  ],
+  "namingHistory": "Cayenne was used as a fandom tag; Cayenne Canterlot is the catalog designation.",
+  "aliases": [
+    "Cayenne"
+  ],
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165249/s05-e14-canterlot-boutique",
+      "label": "Licensed Canterlot Boutique episode"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1140376/manual-character-list-canterlot-middle-and-working-class",
+      "label": "Fan visual character index"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/537106/spoilers-mariusioannesp-reviews-canterlot-boutique",
+      "label": "2015 episode review documenting fandom tag"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T02:52:49.104Z",
+  "updatedAt": "2026-12-25T02:52:49.104Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tough-nut",
+  "name": "Tough Nut",
+  "profile": "### Tough Nut\n\nTough Nut is a fan-indexed Crystal Empire resident associated with the crowd celebrating Flurry Heart's Crystalling in [The Crystalling, Part 2](https://www.youtube.com/watch?v=SCbeNMoY7xc). The [episode dialogue index](https://en.wikiquote.org/wiki/My_Little_Pony%3A_Friendship_is_Magic_%28season_6%29) attributes a jubilant remark to Tough Nut at the ceremony. That speaker label helps identify the minor character, but does not establish an official spoken name or voice actor.",
+  "appearance": "Crystal Empire resident at the Crystalling ceremony.",
+  "speakingStatus": "A celebratory line is attributed by the fan dialogue index; voice actor unverified.",
+  "appearances": [
+    "The Crystalling, Part 2 (S6E2)"
+  ],
+  "namingHistory": "Fan-indexed speaker label; official naming unverified.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=SCbeNMoY7xc",
+      "label": "Hasbro episode source"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/My_Little_Pony%3A_Friendship_is_Magic_%28season_6%29",
+      "label": "Fan dialogue index for season six"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T02:52:49.104Z",
+  "updatedAt": "2026-12-25T02:52:49.104Z"
+}
