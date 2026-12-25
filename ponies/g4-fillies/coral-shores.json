@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "coral-shores",
+  "name": "Coral Shores",
+  "status": "draft",
+  "profile": "### Coral Shores\n\nCoral Shores is a fan-index name for a crystal foal with a very pale yellow coat, teal mane, and magenta eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates the design with [The Crystalling, Part 1](https://tv.apple.com/ca/episode/the-crystalling-pt-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S6E1). A [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/euuc13) supplies additional context. The color archive pairs Coral Shores with the descriptive label Chiffon Crystal Foal. The season index lists that descriptor among mobile-game characters for The Crystalling. The episode concerns Flurry Heart’s ceremony; no specific relationship or role is verified.",
+  "aliases": [
+    "Chiffon Crystal Foal"
+  ],
+  "appearance": "very pale yellow coat, teal mane, and magenta eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Crystalling, Part 1 (S6E1; fan-indexed)"
+  ],
+  "namingHistory": "Coral Shores is a fan-index name. Chiffon Crystal Foal is a descriptive label reported by the mobile-game fan index, not a verified spoken name or direct game record.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/the-crystalling-pt-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Crystalling, Part 1 episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T20:53:10.204Z",
+  "updatedAt": "2026-12-25T20:53:10.204Z"
+}

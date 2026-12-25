@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "caramel-coffee",
+  "name": "Caramel Coffee",
+  "status": "draft",
+  "profile": "### Caramel Coffee\n\nCaramel Coffee is a fan-index name for a young pony with a pale peach-cream coat and grayish brown mane, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates the design with [Ponyville Confidential](https://tv.apple.com/ca/episode/ponyville-confidential/umc.cmc.6xb0tlst4szj4r8g1hmjwz8nl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E23). A [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) supplies additional context. The episode follows the Cutie Mark Crusaders’ school newspaper. No contribution to the newspaper or relationship to Caramel is verified.",
+  "aliases": [],
+  "appearance": "pale peach-cream coat and grayish brown mane (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Ponyville Confidential (S2E23; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/ponyville-confidential/umc.cmc.6xb0tlst4szj4r8g1hmjwz8nl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Ponyville Confidential episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T20:53:10.204Z",
+  "updatedAt": "2026-12-25T20:53:10.204Z"
+}
