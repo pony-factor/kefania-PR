@@ -1,0 +1,28 @@
+{
+  "packId": "g4-stallions",
+  "slug": "chocolate-sun",
+  "name": "Chocolate Sun",
+  "profile": "### Chocolate Sun\n\nChocolate Sun is a background pony identified by a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) with [The Best Night Ever](https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the Grand Galloping Gala episode. Its palette lists a tan-brown coat and pale yellow-green mane. His exact role and official naming are not verified.",
+  "appearance": "Fan-indexed tan-brown coat and pale yellow-green mane.",
+  "speakingStatus": "Individual dialogue and voice credit not verified.",
+  "appearances": [
+    "The Best Night Ever (S1E26; fan-indexed)"
+  ],
+  "namingHistory": "Fandom index identification; official name not established.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Best Night Ever — licensed episode listing"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}

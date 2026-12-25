@@ -1,0 +1,24 @@
+{
+  "packId": "idw-comics",
+  "slug": "postmaster-buckeye",
+  "name": "Postmaster Buckeye",
+  "profile": "### Postmaster Buckeye\n\nPostmaster Buckeye is the bespectacled pony behind the post office counter in IDW's _Friendship is Magic_ #99. Pinkie Pie asks him whether a package from Cheese Sandwich has arrived, as shown in the [published comic preview](https://bleedingcool.com/comics/postal-problems-in-my-little-pony-friendship-is-magic-99-preview/). He is a speaking character in the comic, rather than a verified named television role.",
+  "appearance": "Light-blue pony wearing glasses and postal uniform.",
+  "speakingStatus": "Dialogue in comic; television voice actor not verified.",
+  "appearances": [
+    "My Little Pony: Friendship is Magic #99 (IDW, July 2021)"
+  ],
+  "namingHistory": "Name used by Pinkie Pie in the comic.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://bleedingcool.com/comics/postal-problems-in-my-little-pony-friendship-is-magic-99-preview/",
+      "label": "IDW comic preview — Friendship is Magic #99"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}

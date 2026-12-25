@@ -1,0 +1,28 @@
+{
+  "packId": "g4-colts",
+  "slug": "perky-prep",
+  "name": "Perky Prep",
+  "profile": "### Perky Prep\n\nPerky Prep is a light-blue background colt with a darker blue mane, identified in a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) for [The Cart Before the Ponies](https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the Applewood Derby episode. The index supports the visual identification, not a specific racing role or dialogue.",
+  "appearance": "Fan-indexed light-blue coat, dark-blue mane, blue eyes.",
+  "speakingStatus": "Individual dialogue and voice actor not verified.",
+  "appearances": [
+    "The Cart Before the Ponies (S6E14; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Cart Before the Ponies — licensed episode listing"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}
