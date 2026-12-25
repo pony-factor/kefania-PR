@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ginger-locks",
+  "name": "Ginger Locks",
+  "status": "draft",
+  "profile": "### Ginger Locks\n\nGinger Locks is a fandom name associated with the Manehattan Escapes staff in [All Bottled Up](https://tv.apple.com/us/episode/all-bottled-up/umc.cmc.2qsqaj6pbe7z5gs5wb8ofmy16), when the Mane Six attempt an escape room during their friendship retreat. A [fan-indexed show capture](https://twibooru.org/1142992) tags Ginger Locks alongside Dave the Intern and the Mane Six; the [fan episode index](https://mlp.huijiwiki.com/wiki/%E7%93%B6%E6%81%AF%E6%80%92%E7%81%AB) supplies story context. The individual appearance and official naming history are not independently established.",
+  "aliases": [],
+  "appearance": "Associated with the Manehattan Escapes scene in the fan index.",
+  "speakingStatus": "Individual dialogue and voice credit not independently verified.",
+  "appearances": [
+    "All Bottled Up (S7E2)"
+  ],
+  "namingHistory": "Fan-indexed name; not verified as spoken or credited.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/all-bottled-up/umc.cmc.2qsqaj6pbe7z5gs5wb8ofmy16",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/1142992",
+      "label": "Fan-indexed television group capture"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E7%93%B6%E6%81%AF%E6%80%92%E7%81%AB",
+      "label": "Fan episode index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T00:53:50.011998Z",
+  "updatedAt": "2026-12-25T00:53:50.011998Z"
+}
