@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "blueberry-swirl",
+  "name": "Blueberry Swirl",
+  "status": "draft",
+  "profile": "### Blueberry Swirl\n\nBlueberry Swirl is a fan-index name for a young pony with a bright light-blue coat, violet-blue mane, and pale green eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) associate the design with [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E23). The episode recounts the Mane Six’s cutie-mark stories; no specific role for this filly is verified.",
+  "aliases": [],
+  "appearance": "bright light-blue coat, violet-blue mane, and pale green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Cutie Mark Chronicles (S1E23; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Cutie Mark Chronicles episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T19:56:01.032Z",
+  "updatedAt": "2026-12-25T19:56:01.032Z"
+}

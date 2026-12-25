@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/o0o-bittersweet-o0o/art/Fleetfoot-743113270",
+      "label": "o0O-BitterSweet-O0o — Fleetfoot digital sketch"
+    },
+    {
+      "url": "https://www.deviantart.com/confetticakez/art/Fleetfoot%27s-Flight-948829440",
+      "label": "ConfettiCakez — Fleetfoot's Flight"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T20:05:10.499Z",
-  "updatedAt": "2026-12-03T20:05:10.499Z"
+  "updatedAt": "2026-12-25T19:56:25.249Z"
 }
