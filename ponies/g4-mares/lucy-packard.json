@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lucy-packard",
+  "name": "Lucy Packard",
+  "profile": "### Lucy Packard\n\nLucy Packard is the bespectacled pegasus associated with the backstage administration of the Best Young Flyer contest in [Sonic Rainboom](https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom). The name is a [fandom identification](https://www.fimfiction.net/group/204531/ponies-with-glasses), not a verified spoken name. A [fan-indexed episode still](https://twibooru.org/2087048) associates her with the contest; IMDb's [cast index](https://www.imdb.com/title/tt1850770/fullcredits/) assigns the speaking role to Kathleen Barr as uncredited.",
+  "appearance": "Pegasus with glasses, identified in the contest scene.",
+  "speakingStatus": "Speaking; Kathleen Barr is listed as uncredited by IMDb.",
+  "appearances": [
+    "Sonic Rainboom (S1E16)"
+  ],
+  "namingHistory": "Fan name used in character indexes; official spoken name not established.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200198848/s01-e16-sonic-rainboom",
+      "label": "Licensed Sonic Rainboom episode"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/204531/ponies-with-glasses",
+      "label": "Fandom naming and stage manager identification"
+    },
+    {
+      "url": "https://twibooru.org/2087048",
+      "label": "Fan-indexed Hasbro episode still"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1850770/fullcredits/",
+      "label": "IMDb cast index (uncredited)"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-25T01:49:59.635Z",
+  "updatedAt": "2026-12-25T01:49:59.635Z"
+}

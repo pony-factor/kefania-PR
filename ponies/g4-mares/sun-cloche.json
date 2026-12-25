@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sun-cloche",
+  "name": "Sun Cloche",
+  "profile": "### Sun Cloche\n\nSun Cloche is a background mare identified by fan indexes in G4 television crowd shots. The [Once Upon a Zeppelin still](https://twibooru.org/1441357) places the tag among the passengers near Cadance, and a separate [Grannies Gone Wild still](https://twibooru.org/1360114) indexes the name among ponies in Las Pegasus. The name and scene identifications are fandom conventions; a distinct speaking role or personal story has not been verified.",
+  "appearance": "Background mare indexed in zeppelin and Las Pegasus crowd scenes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Once Upon a Zeppelin (S7E22; fan-indexed)",
+    "Grannies Gone Wild (S8E5; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no independent official naming found.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165190/s07-e22-once-upon-a-zeppelin",
+      "label": "Licensed Once Upon a Zeppelin episode"
+    },
+    {
+      "url": "https://twibooru.org/1441357",
+      "label": "Fan-indexed Hasbro zeppelin still"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200170433/s08-e05-grannies-gone-wild",
+      "label": "Licensed Grannies Gone Wild episode"
+    },
+    {
+      "url": "https://twibooru.org/1360114",
+      "label": "Fan-indexed Hasbro Las Pegasus group still"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-25T01:49:59.635Z",
+  "updatedAt": "2026-12-25T01:49:59.635Z"
+}
