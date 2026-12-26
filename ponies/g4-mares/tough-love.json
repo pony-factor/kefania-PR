@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tough-love",
+  "name": "Tough Love",
+  "status": "draft",
+  "profile": "### Tough Love\n\nTough Love is a fan-index name for a background mare associated with [“Applejack’s Day Off”](https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q) (Season 6, Episode 10). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Light cyan coat, magenta mane, and deep rose eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Applejack’s Day Off (S6E10; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q",
+      "label": "Applejack’s Day Off — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13/",
+      "label": "Fan episode index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T07:56:47.228Z",
+  "updatedAt": "2026-12-26T07:56:47.228Z"
+}
