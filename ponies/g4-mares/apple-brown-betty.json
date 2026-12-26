@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/faemoona/art/Apple-Belle-Next-Gen-Family-tree-923127327",
+      "label": "FaeMoona: Apple-Belle Next Gen Family tree (alternate-universe family illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T04:46:59.463Z",
-  "updatedAt": "2026-12-04T04:46:59.463Z"
+  "updatedAt": "2026-12-26T05:52:11.056Z"
 }
