@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "chocolate-haze",
+  "name": "Chocolate Haze",
+  "status": "draft",
+  "profile": "### Chocolate Haze\n\nChocolate Haze is a background pony indexed by fans in [“The Ticket Master”](https://tv.apple.com/us/episode/the-ticket-master/umc.cmc.2rg4xf8e1msco84hryprlwh92) (S1E3). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its brown-gray coat, darker brown mane, and muted gray-brown eyes.",
+  "aliases": [],
+  "appearance": "Brown-gray coat, darker brown mane, and muted gray-brown eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Ticket Master (S1E3; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-ticket-master/umc.cmc.2rg4xf8e1msco84hryprlwh92",
+      "label": "The Ticket Master — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

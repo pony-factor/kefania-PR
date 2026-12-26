@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "snowslide",
+  "name": "Snowslide",
+  "status": "draft",
+  "profile": "### Snowslide\n\nSnowslide is a background pony indexed by fans in [“Winter Wrap Up”](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho) (S1E11). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its cyan coat, lavender mane, and gold eyes.",
+  "aliases": [],
+  "appearance": "Cyan coat, lavender mane, and gold eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Winter Wrap Up (S1E11; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho",
+      "label": "Winter Wrap Up — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

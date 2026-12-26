@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sprout-greenhoof",
+  "name": "Sprout Greenhoof",
+  "status": "draft",
+  "profile": "### Sprout Greenhoof\n\nSprout Greenhoof is a background pony indexed by fans in [“Viva Las Pegasus”](https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469) (S6E20). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its pale green coat, dark brown-purple mane, and tan eyes.",
+  "aliases": [],
+  "appearance": "Pale green coat, dark brown-purple mane, and tan eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Viva Las Pegasus (S6E20; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Viva Las Pegasus — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

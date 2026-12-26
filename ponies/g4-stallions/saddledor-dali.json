@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "saddledor-dali",
+  "name": "Saddledor Dali",
+  "status": "draft",
+  "profile": "### Saddledor Dali\n\nSaddledor Dali is a background pony indexed by fans in [“On Your Marks”](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0) (S6E4). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its warm gray coat, dark plum mane, and pale yellow eyes.",
+  "aliases": [],
+  "appearance": "Warm gray coat, dark plum mane, and pale yellow eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — On Your Marks (S6E4; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0",
+      "label": "On Your Marks — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}
