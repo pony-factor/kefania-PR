@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sugarshine",
+  "name": "Sugarshine",
+  "status": "draft",
+  "profile": "### Sugarshine\n\nSugarshine is a fan-index name for a background pony with a pale lilac-pink coat, muted rose-pink mane, and pink-lavender eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Twilight's Kingdom, Part 2](https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E26), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also lists the name in that season. No relationship to other sugar-named ponies or individual role in the finale's confrontation with Tirek is verified.",
+  "aliases": [],
+  "appearance": "pale lilac-pink coat, muted rose-pink mane, and pink-lavender eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Twilight's Kingdom, Part 2 (S4E26; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Twilight's Kingdom, Part 2 episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T01:57:02.979Z",
+  "updatedAt": "2026-12-26T01:57:02.979Z"
+}
