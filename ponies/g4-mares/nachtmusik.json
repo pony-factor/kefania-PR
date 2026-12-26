@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nachtmusik",
+  "name": "Nachtmusik",
+  "status": "draft",
+  "profile": "### Nachtmusik\n\nNachtmusik is a fan-index name for a background mare associated with [“Do Princesses Dream of Magic Sheep?”](https://tv.apple.com/gb/episode/do-princesses-dream-of-magic-sheep/umc.cmc.4k5h0k78hs56ndq7aii1ccpg2) (Season 5, Episode 13). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: periwinkle coat, pink mane, and yellow eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Periwinkle coat, pink mane, and yellow eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Do Princesses Dream of Magic Sheep? (S5E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/do-princesses-dream-of-magic-sheep/umc.cmc.4k5h0k78hs56ndq7aii1ccpg2",
+      "label": "Do Princesses Dream of Magic Sheep? — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T13:58:12.690Z",
+  "updatedAt": "2026-12-26T13:58:12.690Z"
+}
