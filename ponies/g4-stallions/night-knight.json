@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "night-knight",
+  "name": "Night Knight",
+  "status": "draft",
+  "profile": "### Night Knight\n\nNight Knight is a background pony identified in a [fan season index](https://www.reddit.com/r/MLPIOS/comments/erk59e) for [“The Crystal Empire, Part 1”](https://tv.apple.com/us/episode/the-crystal-empire---part-1/umc.cmc.3gxshj0cxjop9quzotru6dcwp) (S3E1). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a light blue coat, muted blue mane, and amber-brown eyes. The episode introduces the returned Crystal Empire; a royal guard role is not established.",
+  "aliases": [],
+  "appearance": "Light blue coat, muted blue mane, and amber-brown eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Crystal Empire, Part 1 (S3E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystal-empire---part-1/umc.cmc.3gxshj0cxjop9quzotru6dcwp",
+      "label": "The Crystal Empire, Part 1 — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/erk59e",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:02.341Z",
+  "updatedAt": "2026-12-26T15:56:02.341Z"
+}

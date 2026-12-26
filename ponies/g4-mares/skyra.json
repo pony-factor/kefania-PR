@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "skyra",
+  "name": "Skyra",
+  "status": "draft",
+  "profile": "### Skyra\n\nSkyra is a background pony identified in a [fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) for [“Sonic Rainboom”](https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a) (S1E16). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a bright mint-turquoise coat, pale cyan mane, and light golden eyes. The episode features Rainbow Dash competing in Cloudsdale; Skyra's participation is not established.",
+  "aliases": [],
+  "appearance": "Bright mint-turquoise coat, pale cyan mane, and light golden eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Sonic Rainboom (S1E16; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Sonic Rainboom — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:02.341Z",
+  "updatedAt": "2026-12-26T15:56:02.341Z"
+}

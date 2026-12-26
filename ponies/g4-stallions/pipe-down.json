@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pipe-down",
+  "name": "Pipe Down",
+  "status": "draft",
+  "profile": "### Pipe Down\n\nPipe Down is a background pony identified in a [fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) for [“A Canterlot Wedding, Part 2”](https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw) (S2E26). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a pale cyan-blue coat and deep teal eyes. No individual profession or instrument is established.",
+  "aliases": [],
+  "appearance": "Pale cyan-blue coat and deep teal eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — A Canterlot Wedding, Part 2 (S2E26; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw",
+      "label": "A Canterlot Wedding, Part 2 — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:02.341Z",
+  "updatedAt": "2026-12-26T15:56:02.341Z"
+}
