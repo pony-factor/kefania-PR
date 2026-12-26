@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "buried-treasure",
+  "name": "Buried Treasure",
+  "status": "draft",
+  "profile": "### Buried Treasure\n\nBuried Treasure is Maud Pie's competitive geology-school rival in [Friends Forever #29](https://www.equestriadaily.com/2016/06/lets-review-friends-forever-29.html?variant=gle). She competes with Maud and Rarity to discover caves beneath the Crystal Mountain range. Her role belongs to the IDW comic continuity rather than a verified television appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #29"
+  ],
+  "namingHistory": "Named in the IDW comic and contemporary issue coverage.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/06/lets-review-friends-forever-29.html?variant=gle",
+      "label": "Friends Forever #29 review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/03/exclusive-first-look-my-little-pony_88.html?hl=en",
+      "label": "Publisher solicitation and preview"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/tag/friends-forever/",
+      "label": "Friends Forever issue reviews"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T21:56:05.415Z",
+  "updatedAt": "2026-12-26T21:56:05.415Z"
+}

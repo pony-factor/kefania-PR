@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "steela-oresdotter",
+  "name": "Steela Oresdotter",
+  "status": "draft",
+  "profile": "### Steela Oresdotter\n\nSteela Oresdotter commands the Mighty Helm guard in Rockhoof's story in [Legends of Magic #2](https://pcclsky.wordpress.com/tag/legends-of-magic/). She inducts him after his feat saves their village, then challenges him to develop the discipline expected of a guard. The [comic panel](https://twibooru.org/2830657) is from Brenda Hickey's artwork. This is the IDW comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Legends of Magic #2"
+  ],
+  "namingHistory": "Named within the IDW comic story.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/tag/legends-of-magic/",
+      "label": "Legends of Magic issue review"
+    },
+    {
+      "url": "https://twibooru.org/2830657",
+      "label": "Brenda Hickey comic panel (archive)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T21:56:05.415Z",
+  "updatedAt": "2026-12-26T21:56:05.415Z"
+}

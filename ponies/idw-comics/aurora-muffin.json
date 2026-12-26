@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "aurora-muffin",
+  "name": "Aurora Muffin",
+  "status": "draft",
+  "profile": "### Aurora Muffin\n\nAurora Muffin is one of the three young ponies who join Pinkie Pie and Cheese Sandwich in [Friends Forever #34](https://www.equestriadaily.com/2016/11/lets-review-friends-forever-34.html?variant=3ps%3A%2Fwwwhumbnail). The group is trapped in a strange, party-loving magical house, and the children help solve the problem. This character is named in contemporary coverage of the IDW comic; a television appearance has not been verified.",
+  "aliases": [],
+  "appearance": "Foal in the IDW comic.",
+  "speakingStatus": "No individual television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #34"
+  ],
+  "namingHistory": "Named in contemporary IDW issue coverage.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/11/lets-review-friends-forever-34.html?variant=3ps%3A%2Fwwwhumbnail",
+      "label": "Friends Forever #34 review"
+    },
+    {
+      "url": "https://comicpreviews.com/series/my-little-pony-friends-forever",
+      "label": "Publisher solicitations for Friends Forever"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T21:56:05.415Z",
+  "updatedAt": "2026-12-26T21:56:05.415Z"
+}

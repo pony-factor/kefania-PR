@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cirrus-cloud",
+  "name": "Cirrus Cloud",
+  "status": "draft",
+  "profile": "### Cirrus Cloud\n\nCirrus Cloud is a punk-styled pegasus from [Friends Forever #18](https://www.equestriadaily.com/2018/02/lets-review-friends-forever-18.html), a comic about Fluttershy's flight-camp reunion. A former camp bully and head of the reunion committee, Cirrus surprises Fluttershy by recognizing her accomplishments and the inspiration she gave other ponies. This characterization is specific to the IDW comic continuity.",
+  "aliases": [],
+  "appearance": "Punk-styled pegasus.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #18"
+  ],
+  "namingHistory": "Named in the licensed IDW comic continuity.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/02/lets-review-friends-forever-18.html",
+      "label": "Friends Forever #18 review"
+    },
+    {
+      "url": "https://www.saturdaymorningsforever.com/2015/07/review-my-little-pony-friends-forever-18.html?m=0",
+      "label": "Contemporary comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T21:56:05.415Z",
+  "updatedAt": "2026-12-26T21:56:05.415Z"
+}
