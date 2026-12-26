@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sapphire-rose",
+  "name": "Sapphire Rose",
+  "status": "draft",
+  "profile": "### Sapphire Rose\n\nSapphire Rose is a fan-index name for a background pony with a rose-pink coat, deep sapphire-blue mane, and dark green eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [The Crystal Empire, Part 2](https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S3E2), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/erk59e) also lists the name in that season. The episode concerns the Crystal Faire and Twilight's search for the Crystal Heart. No individual role or relation to similarly named ponies is verified.",
+  "aliases": [],
+  "appearance": "rose-pink coat, deep sapphire-blue mane, and dark green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Crystal Empire, Part 2 (S3E2; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/erk59e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Crystal Empire, Part 2 episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T00:51:53.431Z",
+  "updatedAt": "2026-12-26T00:51:53.431Z"
+}
