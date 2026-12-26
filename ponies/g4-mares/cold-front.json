@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cold-front",
+  "name": "Cold Front",
+  "status": "draft",
+  "profile": "### Cold Front\n\nCold Front is a fan-index name for a background mare associated with [“Sisterhooves Social”](https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow) (Season 2, Episode 5). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: near-white coat, vivid purple mane, and blue eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Near-white coat, vivid purple mane, and blue eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Sisterhooves Social (S2E5; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow",
+      "label": "Sisterhooves Social — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}
