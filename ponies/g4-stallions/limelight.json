@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "limelight",
+  "name": "Limelight",
+  "status": "draft",
+  "profile": "### Limelight\n\nLimelight is a fan-index name for a background stallion cataloged by fans under the descriptive label Coloratura’s stylist in [“The Mane Attraction”](https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q) (Season 5, Episode 24). The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the fan identification. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Bright blue coat, purple mane, and pinkish-purple eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Mane Attraction (S5E24; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q",
+      "label": "The Mane Attraction — licensed episode listing"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan character and color index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T06:53:57.325Z",
+  "updatedAt": "2026-12-26T06:53:57.325Z"
+}

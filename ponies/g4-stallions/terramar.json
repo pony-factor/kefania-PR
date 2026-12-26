@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/elf-hollow/art/%5Bhvng%5D-on-land-or-sea-889695106",
+      "label": "elf-hollow: On land or sea (Hollowverse AU family illustration featuring Terramar)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-08T07:58:44.006Z",
-  "updatedAt": "2026-11-08T07:58:44.006Z"
+  "updatedAt": "2026-12-26T06:53:24.074Z"
 }

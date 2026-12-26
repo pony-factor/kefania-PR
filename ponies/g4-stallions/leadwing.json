@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "leadwing",
+  "name": "Leadwing",
+  "status": "draft",
+  "profile": "### Leadwing\n\nLeadwing is a fan-index name for a background earth-pony stallion in [“Princess Spike”](https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3) (Season 5, Episode 10). The [fan vector character index](https://mlpvector.club/cg/pony/v/231-Leadwing) records the fan identification. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Blue earth-pony stallion with darker blue mane.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Princess Spike (S5E10; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3",
+      "label": "Princess Spike — licensed episode listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/231-Leadwing",
+      "label": "Fan vector character index"
+    },
+    {
+      "url": "https://ponerpics.org/images/1326678",
+      "label": "Fan-tagged episode screenshot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T06:53:57.325Z",
+  "updatedAt": "2026-12-26T06:53:57.325Z"
+}
