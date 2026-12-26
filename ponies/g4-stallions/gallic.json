@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "gallic",
+  "name": "Gallic",
+  "status": "draft",
+  "profile": "### Gallic\n\nGallic is a fan-index name for a background stallion associated with [“The Crystalling, Part 2”](https://tv.apple.com/us/episode/the-crystalling---part-2/umc.cmc.sccfe7puscm67w1hzhfwa0kp) (Season 6, Episode 2). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: blue coat, dark indigo mane, and mint-green eyes. The fan archive also uses the descriptive label Indigo Crystal Pony. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [
+    "Indigo Crystal Pony"
+  ],
+  "appearance": "Blue coat, dark indigo mane, and mint-green eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Crystalling, Part 2 (S6E2; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling---part-2/umc.cmc.sccfe7puscm67w1hzhfwa0kp",
+      "label": "The Crystalling, Part 2 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

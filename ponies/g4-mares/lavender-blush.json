@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lavender-blush",
+  "name": "Lavender Blush",
+  "status": "draft",
+  "profile": "### Lavender Blush\n\nLavender Blush is a fan-index name for a background mare associated with [“Suited for Success”](https://tv.apple.com/us/episode/suited-for-success/umc.cmc.41kg5o0dzct21d3xofgp2fsby) (Season 1, Episode 14). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: purple coat and violet mane. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Purple coat and violet mane.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Suited for Success (S1E14; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/suited-for-success/umc.cmc.41kg5o0dzct21d3xofgp2fsby",
+      "label": "Suited for Success — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

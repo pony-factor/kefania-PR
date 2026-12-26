@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "miss-hackney",
+  "name": "Miss Hackney",
+  "status": "draft",
+  "profile": "### Miss Hackney\n\nMiss Hackney is a fan-index name for a background mare associated with [“Amending Fences”](https://tv.apple.com/us/episode/amending-fences/umc.cmc.1n5d108b9ea1pp21jdv3y5huu) (Season 5, Episode 12). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: pale pink-white coat, muted lavender mane, and violet eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Pale pink-white coat, muted lavender mane, and violet eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Amending Fences (S5E12; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/amending-fences/umc.cmc.1n5d108b9ea1pp21jdv3y5huu",
+      "label": "Amending Fences — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

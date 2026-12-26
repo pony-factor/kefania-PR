@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rocky-storm",
+  "name": "Rocky Storm",
+  "status": "draft",
+  "profile": "### Rocky Storm\n\nRocky Storm is a fan-index name for a background mare associated with [“To Where and Back Again, Part 1”](https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme) (Season 6, Episode 25). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: light lavender-gray coat, near-white mane, and bright turquoise eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Light lavender-gray coat, near-white mane, and bright turquoise eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — To Where and Back Again, Part 1 (S6E25; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme",
+      "label": "To Where and Back Again, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

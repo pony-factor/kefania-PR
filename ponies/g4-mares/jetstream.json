@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "jetstream",
+  "name": "Jetstream",
+  "status": "draft",
+  "profile": "### Jetstream\n\nJetstream is a fan-index name for a background mare associated with [“Hurricane Fluttershy”](https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7) (Season 2, Episode 22). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: pale pink-lavender coat, copper mane, and pale cyan eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Pale pink-lavender coat, copper mane, and pale cyan eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Hurricane Fluttershy (S2E22; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7",
+      "label": "Hurricane Fluttershy — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

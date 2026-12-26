@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sandstorm",
+  "name": "Sandstorm",
+  "status": "draft",
+  "profile": "### Sandstorm\n\nSandstorm is a fan-index name for a background mare associated with [“Boast Busters”](https://tv.apple.com/us/episode/boast-busters/umc.cmc.40bnfzwa9ud42n78k9eqikp2f) (Season 1, Episode 6). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: tan coat, mauve mane, and amber eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Tan coat, mauve mane, and amber eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Boast Busters (S1E6; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/boast-busters/umc.cmc.40bnfzwa9ud42n78k9eqikp2f",
+      "label": "Boast Busters — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}
