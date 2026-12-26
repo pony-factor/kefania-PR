@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "silver-streak",
+  "name": "Silver Streak",
+  "status": "draft",
+  "profile": "### Silver Streak\n\nSilver Streak is an earth pony racer and former friend and rival of Big Macintosh in the IDW comic [Friendship Is Magic #87–88](https://www.tonyfleecs.com/collections/my-little-pony-pages/products/friendship-is-magic-88-pg-20). Their friendship suffers when Mac surpasses him, and the Draytona Breach 500 race gives them an opportunity to reconcile. This characterization belongs to the comic continuity.",
+  "aliases": [],
+  "appearance": "Earth pony.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #87–88"
+  ],
+  "namingHistory": "Named in the licensed IDW comic solicitation.",
+  "sources": [
+    {
+      "url": "https://www.tonyfleecs.com/collections/my-little-pony-pages/products/friendship-is-magic-88-pg-20",
+      "label": "Tony Fleecs original comic art and synopsis"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/02/lets-review-friendship-is-magic-87.html?variant=3ps%3A%2Fwwwhumbnail",
+      "label": "Issue #87 review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/03/lets-review-friendship-is-magic-88.html?variant=3hy",
+      "label": "Issue #88 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}

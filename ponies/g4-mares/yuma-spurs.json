@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "yuma-spurs",
+  "name": "Yuma Spurs",
+  "status": "draft",
+  "profile": "### Yuma Spurs\n\nYuma Spurs is a fan-index name for a hat-wearing background mare associated with Appleloosa. Fan sources also call her Jangle Spurs or Spurs Pony and identify her in [Appleloosa's Most Wanted](https://www.reddit.com/r/MLPIOS/comments/etgmaz) and a [Princess Spike screenshot](https://twibooru.org/1982969). No official spoken name or individual voice credit has been verified.",
+  "aliases": [
+    "Jangle Spurs",
+    "Spurs Pony"
+  ],
+  "appearance": "Hat-wearing mare.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — S5E6 Appleloosa's Most Wanted (fan-indexed)",
+    "S5E10 Princess Spike (fan-tagged screenshot)"
+  ],
+  "namingHistory": "Fan-index name and aliases; no official naming verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/tags/yuma%2Bspurs",
+      "label": "Fan image tag index"
+    },
+    {
+      "url": "https://twibooru.org/1982969",
+      "label": "Fan-tagged television screenshot"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}

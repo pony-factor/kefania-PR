@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "flank-thrasher",
+  "name": "Flank Thrasher",
+  "status": "draft",
+  "profile": "### Flank Thrasher\n\nFlank Thrasher is the fan-indexed name for a school bully associated with Buck Withers in the IDW story Neigh Anything, [Friendship Is Magic #11–12](https://twibooru.org/332482). The story follows the younger Shining Armor and his schoolmates. The named identification comes from fan indexing of comic material; a spoken television name is not verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #11–12"
+  ],
+  "namingHistory": "Fan-indexed comic name; official in-dialogue naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/332482",
+      "label": "Fan-tagged IDW comic preview"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan wiki relationship index"
+    },
+    {
+      "url": "https://bleedingcool.com/comics/samurai-jack-joins-doctor-who-powerpuff-girls-khan-my-little-pony-as-locke-key-comes-to-an-end-in-idws-october-solicitations-for-2013/",
+      "label": "IDW October 2013 solicitations"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}
