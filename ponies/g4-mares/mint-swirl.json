@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mint-swirl",
+  "name": "Mint Swirl",
+  "status": "draft",
+  "profile": "### Mint Swirl\n\nMint Swirl is a background G4 pony indexed by fans in [“A Canterlot Wedding – Part 2”](https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw) (S2E26), the Canterlot wedding finale. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Green coat, pink mane, and blue eyes. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Green coat, pink mane, and blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — A Canterlot Wedding – Part 2 (S2E26; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw",
+      "label": "A Canterlot Wedding – Part 2 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

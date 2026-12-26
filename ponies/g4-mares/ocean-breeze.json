@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ocean-breeze",
+  "name": "Ocean Breeze",
+  "status": "draft",
+  "profile": "### Ocean Breeze\n\nOcean Breeze is a background G4 pony indexed by fans in [“Sisterhooves Social”](https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow) (S2E5), the episode about Rarity and Sweetie Belle’s relationship. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Aqua coat, blue mane, and blue eyes. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Aqua coat, blue mane, and blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Sisterhooves Social (S2E5; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow",
+      "label": "Sisterhooves Social — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

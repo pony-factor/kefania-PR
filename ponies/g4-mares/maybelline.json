@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "maybelline",
+  "name": "Maybelline",
+  "status": "draft",
+  "profile": "### Maybelline\n\nMaybelline is a background G4 pony indexed by fans in [“The Mysterious Mare Do Well”](https://tv.apple.com/ca/episode/the-mysterious-mare-do-well/umc.cmc.2akjrp8ve5kqpo3sfl5xe9332) (S2E8), the episode about Ponyville’s mysterious masked hero. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Purple coat, pale blonde mane, and violet eyes. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Purple coat, pale blonde mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Mysterious Mare Do Well (S2E8; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/the-mysterious-mare-do-well/umc.cmc.2akjrp8ve5kqpo3sfl5xe9332",
+      "label": "The Mysterious Mare Do Well — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

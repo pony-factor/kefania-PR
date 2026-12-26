@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "burlap",
+  "name": "Burlap",
+  "status": "draft",
+  "profile": "### Burlap\n\nBurlap is the fan-indexed shopkeeper in [“The Cutie Map, Part 1”](https://tv.apple.com/ca/episode/the-cutie-map-part-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9) (S5E1). Fans index him alongside other ponies from the village introduced in this episode. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Cream-tan coat, brown mane, and green eyes. Burlap is a fandom name paired with the indexed descriptive label Shopkeeper; official spoken naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Cream-tan coat, brown mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Cutie Map, Part 1 (S5E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Burlap is a fandom name paired with the indexed descriptive label Shopkeeper; official spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/the-cutie-map-part-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map, Part 1 — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Fan episode character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:58:12.204Z",
+  "updatedAt": "2026-12-26T17:58:12.204Z"
+}
