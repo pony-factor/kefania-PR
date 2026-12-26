@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fresh-coat",
+  "name": "Fresh Coat",
+  "status": "draft",
+  "profile": "### Fresh Coat\n\nFresh Coat is a background G4 pony indexed by fans in [“Spice Up Your Life”](https://tv.apple.com/gb/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h) (S6E12), the Canterlot restaurant episode. A [fan music tribute](https://www.equestriadaily.com/2020/07/painter-background-pony-music-doodled.html) identifies her as the painter pony, but does not establish an official name. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Golden-yellow coat, dark slate-blue mane, and magenta eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Golden-yellow coat, dark slate-blue mane, and magenta eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Spice Up Your Life (S6E12; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h",
+      "label": "Spice Up Your Life — licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/07/painter-background-pony-music-doodled.html",
+      "label": "Equestria Daily — fan tribute to the painter pony"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

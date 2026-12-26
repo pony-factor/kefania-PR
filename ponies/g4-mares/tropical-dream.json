@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tropical-dream",
+  "name": "Tropical Dream",
+  "status": "draft",
+  "profile": "### Tropical Dream\n\nTropical Dream is a background G4 pony indexed by fans in [“Princess Spike”](https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3) (S5E10), the episode where Spike acts in Twilight’s name. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale yellow coat, orange mane, and purple eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Pale yellow coat, orange mane, and purple eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Princess Spike (S5E10; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3",
+      "label": "Princess Spike — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

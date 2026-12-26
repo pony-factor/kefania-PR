@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sky-view",
+  "name": "Sky View",
+  "status": "draft",
+  "profile": "### Sky View\n\nSky View is a background G4 pony indexed by fans in [“A Friend in Deed”](https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk) (S2E18), the episode where Pinkie meets Cranky Doodle. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale blue-gray coat and gray-purple mane. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Pale blue-gray coat and gray-purple mane.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — A Friend in Deed (S2E18; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk",
+      "label": "A Friend in Deed — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

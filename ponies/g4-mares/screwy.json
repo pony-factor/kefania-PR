@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "screwy",
+  "name": "Screwy",
+  "status": "draft",
+  "profile": "### Screwy\n\nScrewy is a background G4 pony indexed by fans in [“Read It and Weep”](https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz) (S2E16), the episode about Rainbow Dash’s hospital stay. Fans recognize her as the barking patient also called Screw Loose or Barking Mad, as discussed in this [contemporary fandom account](https://www.equestriadaily.com/2012/02/animation-on-display-followup.html). The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Blue coat, lighter blue mane, and muted purple eyes. Screwy, Screw Loose, and Barking Mad are fandom labels; official spoken or merchandise naming not verified. Barking vocalizations reported; no individual spoken dialogue or voice credit verified.",
+  "aliases": [
+    "Screw Loose",
+    "Barking Mad"
+  ],
+  "appearance": "Blue coat, lighter blue mane, and muted purple eyes.",
+  "speakingStatus": "Barking vocalizations reported; no individual spoken dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Read It and Weep (S2E16; fan-indexed identity)"
+  ],
+  "namingHistory": "Screwy, Screw Loose, and Barking Mad are fandom labels; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz",
+      "label": "Read It and Weep — licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2012/02/animation-on-display-followup.html",
+      "label": "Contemporary fandom discussion"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nGhWWPJsQB4",
+      "label": "Hasbro — full episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}
