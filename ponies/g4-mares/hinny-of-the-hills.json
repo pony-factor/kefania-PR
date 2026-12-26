@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hinny-of-the-hills",
+  "name": "Hinny of the Hills",
+  "status": "draft",
+  "profile": "### Hinny of the Hills\n\nHinny of the Hills is a background pony identified by the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Rarity Takes Manehattan”](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo) (S4E8). The indexed design has gold coat, pale yellow mane, and green eyes. [Hasbro’s Manehattan guide](https://www.hasbro.com/common/assets/html5/MyLittlePony/Explore-Equestria/manehattan.html?locale=en_US) uses Hinny of the Hills as the title of an in-world musical, not necessarily the official name of this performer.",
+  "aliases": [],
+  "appearance": "Gold coat, pale yellow mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Rarity Takes Manehattan (S4E8; indexed identity)"
+  ],
+  "namingHistory": "Fan-index label shared with the official in-world musical title; individual performer name not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo",
+      "label": "Rarity Takes Manehattan — licensed episode listing"
+    },
+    {
+      "url": "https://www.hasbro.com/common/assets/html5/MyLittlePony/Explore-Equestria/manehattan.html?locale=en_US",
+      "label": "Hasbro Manehattan guide — musical title"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}

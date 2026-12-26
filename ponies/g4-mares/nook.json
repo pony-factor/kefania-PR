@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nook",
+  "name": "Nook",
+  "status": "draft",
+  "profile": "### Nook\n\nNook is a background pony identified by the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Pinkie Pride”](https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431) (S4E12). The indexed design has pale cream coat, dark plum mane, and turquoise eyes.",
+  "aliases": [],
+  "appearance": "Pale cream coat, dark plum mane, and turquoise eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Pinkie Pride (S4E12; indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431",
+      "label": "Pinkie Pride — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}

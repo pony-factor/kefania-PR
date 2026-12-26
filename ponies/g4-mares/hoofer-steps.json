@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hoofer-steps",
+  "name": "Hoofer Steps",
+  "status": "draft",
+  "profile": "### Hoofer Steps\n\nHoofer Steps is the dance instructor Apple Bloom meets in [“On Your Marks”](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0) (S6E4). The [episode cast listing](https://www.imdb.com/title/tt5524242/) identifies Tabitha St. Germain as her voice, and a [contemporary episode recap](https://www.fimfiction.net/blog/617394/on-your-marks-first-impressions) identifies her teaching role. The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records her pale lavender coat, pale yellow mane, and magenta eyes.",
+  "aliases": [],
+  "appearance": "Pale lavender coat, pale yellow mane, and magenta eyes.",
+  "speakingStatus": "Speaking role; Tabitha St. Germain listed in episode cast.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — On Your Marks (S6E4; indexed identity)"
+  ],
+  "namingHistory": "Name listed in episode cast database; spoken or merchandise naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0",
+      "label": "On Your Marks — licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt5524242/",
+      "label": "Episode cast listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/617394/on-your-marks-first-impressions",
+      "label": "Contemporary fan episode recap"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/99-Hoofer-Steps",
+      "label": "Fan color guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}

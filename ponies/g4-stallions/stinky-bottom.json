@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "stinky-bottom",
+  "name": "Stinky Bottom",
+  "status": "draft",
+  "profile": "### Stinky Bottom\n\nStinky Bottom is a background pony identified by the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Made in Manehattan”](https://tv.apple.com/us/episode/made-in-manehattan/umc.cmc.5ibiby5876oaxd68lonxw6nz0) (S5E16). The indexed design has golden yellow coat, dusty blue mane, and dark purple eyes. The archive also uses the descriptive label “Street Merchant,” not a verified official name.",
+  "aliases": [
+    "Street Merchant"
+  ],
+  "appearance": "Golden yellow coat, dusty blue mane, and dark purple eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Made in Manehattan (S5E16; indexed identity)"
+  ],
+  "namingHistory": "Fan-index name and descriptive label Street Merchant; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/made-in-manehattan/umc.cmc.5ibiby5876oaxd68lonxw6nz0",
+      "label": "Made in Manehattan — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}

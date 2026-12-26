@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "betsey-trotson",
+  "name": "Betsey Trotson",
+  "status": "draft",
+  "profile": "### Betsey Trotson\n\nBetsey Trotson is a background pony identified by the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“The Saddle Row Review”](https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0) (S6E9). The indexed design has pink coat, pale yellow-green mane, and blue-gray eyes.",
+  "aliases": [],
+  "appearance": "Pink coat, pale yellow-green mane, and blue-gray eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Saddle Row Review (S6E9; indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0",
+      "label": "The Saddle Row Review — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}

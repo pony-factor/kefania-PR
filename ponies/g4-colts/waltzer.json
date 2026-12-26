@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "waltzer",
+  "name": "Waltzer",
+  "status": "draft",
+  "profile": "### Waltzer\n\nWaltzer is a background pony identified by the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“On Your Marks”](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0) (S6E4). The indexed design has tan cream coat, teal mane, and blue-green eyes. A [dance-class screenshot](https://twibooru.org/873484) is fan-tagged with this name; no individual dialogue established.",
+  "aliases": [],
+  "appearance": "Tan cream coat, teal mane, and blue-green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — On Your Marks (S6E4; indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0",
+      "label": "On Your Marks — licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/873484",
+      "label": "Friendship Is Magic dance class screenshot with fan tags"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T16:57:03.451Z",
+  "updatedAt": "2026-12-26T16:57:03.451Z"
+}
