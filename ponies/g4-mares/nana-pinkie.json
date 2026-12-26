@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nana-pinkie",
+  "name": "Nana Pinkie",
+  "status": "draft",
+  "profile": "### Nana Pinkie\n\nPinkie Pie mentions Nana Pinkie as the elder who taught her the Mirror Pool rhyme in [“Too Many Pinkie Pies”](https://tv.apple.com/us/episode/too-many-pinkie-pies/umc.cmc.a32jy2c90vc7tul0oc24101h) (S3E3). The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=63934) records the reference. Her appearance and voice have not been verified, and the name should not be assumed to identify Granny Pie.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mention-only; no individual voice verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Too Many Pinkie Pies (S3E3; mentioned)"
+  ],
+  "namingHistory": "Name spoken in dialogue referring to Pinkie’s elder relative.",
+  "sources": [
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63934",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/too-many-pinkie-pies/umc.cmc.a32jy2c90vc7tul0oc24101h",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/08/pony-community-soapbox-109-relating-to.html",
+      "label": "Fan discussion of the character"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:58:57.301Z",
+  "updatedAt": "2026-12-26T20:58:57.301Z"
+}

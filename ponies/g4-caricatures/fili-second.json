@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "fili-second",
+  "name": "Fili-Second",
+  "status": "draft",
+  "profile": "### Fili-Second\n\nFili-Second is the super-speed Power Pony persona that Pinkie Pie assumes in [“Power Ponies”](https://tv.apple.com/us/episode/power-ponies/umc.cmc.1zdjqy4flk8w1c4mbh9rtqdhh) (S4E6), not a separate version of Pinkie in ordinary Ponyville continuity. The original comic-book hero is separately depicted in the 2014 annual. The name also appears in [licensed figure merchandise](https://toywiz.com/my-little-pony-friendship-is-magic-power-ponies-pinkie-pie-exclusive-figure-fili-second/).",
+  "aliases": [],
+  "appearance": "Superhero costume; Pinkie Pie’s persona differs from the original comic hero.",
+  "speakingStatus": "Pinkie Pie speaks in the costume; separate comic hero voice not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Power Ponies (S4E6; Pinkie’s persona)",
+    "My Little Pony: Annual 2014 (original comic hero)"
+  ],
+  "namingHistory": "Power Pony identity used in television and licensed merchandise; distinguishing Pinkie’s persona from the original fictional hero.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/power-ponies/umc.cmc.1zdjqy4flk8w1c4mbh9rtqdhh",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://toywiz.com/my-little-pony-friendship-is-magic-power-ponies-pinkie-pie-exclusive-figure-fili-second/",
+      "label": "Licensed toy retailer listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:58:57.301Z",
+  "updatedAt": "2026-12-26T20:58:57.301Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "creme-brulee",
+  "name": "Crème Brûlée",
+  "status": "draft",
+  "profile": "### Crème Brûlée\n\nCrème Brûlée is the fan-index name for a golden-yellow stallion with a brown mane and green eyes, recognizable near an apple cart in the opening credits. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) spells the name Creme Brulee; a [fan discussion of recurring background ponies](https://www.fimfiction.net/blog/951057/first-ponies-who-beat-the-others-to-the-punch) supplies additional context. No spoken name or voice credit is verified.",
+  "aliases": [],
+  "appearance": "Golden-yellow coat, brown mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — opening credits (fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan character and color index"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/951057/first-ponies-who-beat-the-others-to-the-punch",
+      "label": "Fan background pony discussion"
+    },
+    {
+      "url": "https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Analysis/Background_Ponies",
+      "label": "Archived fan background pony analysis"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:58:57.301Z",
+  "updatedAt": "2026-12-26T20:58:57.301Z"
+}

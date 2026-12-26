@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hayscartes",
+  "name": "Hayscartes",
+  "status": "draft",
+  "profile": "### Hayscartes\n\nHayscartes is the scholar referenced in Twilight and Moon Dancer’s discussion of studying in [“Amending Fences”](https://tv.apple.com/us/episode/amending-fences/umc.cmc.1n5d108b9ea1pp21jdv3y5huu) (S5E12). The [episode transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e12&tv-show=my-little-pony-friendship-is-magic) spells the name Haycartes and associates him with a treatise and study technique. The [fan pun index](https://mlp.huijiwiki.com/wiki/%E5%8F%8C%E5%85%B3%E7%94%A8%E8%AF%AD%E5%88%97%E8%A1%A8) lists Hayscartes as a Descartes pun. No visual depiction or voice is verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mention-only; no individual voice verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Amending Fences (S5E12; mentioned)"
+  ],
+  "namingHistory": "Spoken reference transcribed as Haycartes; Hayscartes is the fan-index spelling.",
+  "sources": [
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e12&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%8F%8C%E5%85%B3%E7%94%A8%E8%AF%AD%E5%88%97%E8%A1%A8",
+      "label": "Fan pun index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/amending-fences/umc.cmc.1n5d108b9ea1pp21jdv3y5huu",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:58:57.301Z",
+  "updatedAt": "2026-12-26T20:58:57.301Z"
+}
