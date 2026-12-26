@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "fancy-shmancy",
+  "name": "Fancy Shmancy",
+  "status": "draft",
+  "profile": "### Fancy Shmancy\n\nFancy Shmancy is an elaborately dressed stallion in the Luna and Pinkie Pie story in [Friends Forever #7](https://louderyay.blogspot.com/2014/07/comic-review-mlp-friends-forever-7-luna.html?m=0). A contemporary reviewer likens his design to The New Yorker's Eustace Tilley mascot. He is also identified in a [fan mobile-game discussion](https://www.reddit.com/r/MLPIOS/comments/1522sl5); no television appearance is verified.",
+  "aliases": [],
+  "appearance": "Elaborately dressed stallion.",
+  "speakingStatus": "No individual dialogue or television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #7"
+  ],
+  "namingHistory": "Named in contemporary coverage of the IDW issue.",
+  "sources": [
+    {
+      "url": "https://louderyay.blogspot.com/2014/07/comic-review-mlp-friends-forever-7-luna.html?m=0",
+      "label": "Friends Forever #7 review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/04/lets-review-friends-forever.html?variant=318122595779",
+      "label": "Friends Forever retrospective"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/1522sl5",
+      "label": "Fan mobile-game discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

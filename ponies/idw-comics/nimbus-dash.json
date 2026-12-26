@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "nimbus-dash",
+  "name": "Nimbus Dash",
+  "status": "draft",
+  "profile": "### Nimbus Dash\n\nNimbus Dash is an armored Royal Legion pegasus chosen for the storm mission threatening Cloudsdale in [Legends of Magic #4](https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html). Her resemblance to Rainbow Dash has inspired speculation about ancestry, but that relationship is not established by the comic.",
+  "aliases": [],
+  "appearance": "Purple, dark-maned armored pegasus.",
+  "speakingStatus": "No individual television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Legends of Magic #4"
+  ],
+  "namingHistory": "Named in the IDW comic caption; distinct from Rainbow Dash.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html",
+      "label": "Legends of Magic #4 review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/758513/idw-legends-of-magic-4-review",
+      "label": "Independent fan review of Legends of Magic #4"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "grimhoof",
+  "name": "Grimhoof",
+  "status": "draft",
+  "profile": "### Grimhoof\n\nGrimhoof is a Royal Legion pegasus in the IDW comic [Legends of Magic #4](https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html). Ranked fifth fastest, he is selected by Captain Ironhead to confront the storm threatening Cloudsdale. In [issue #9](https://www.equestriadaily.com/2017/12/lets-review-legends-of-magic-9.html?variant=318122597795), he guards the headquarters and exchanges competitive insults with Rockhoof.",
+  "aliases": [],
+  "appearance": "Royal Legion pegasus.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Legends of Magic #4",
+    "#9"
+  ],
+  "namingHistory": "Named in the IDW comic continuity.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html",
+      "label": "Legends of Magic #4 review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/758513/idw-legends-of-magic-4-review",
+      "label": "Independent fan review of Legends of Magic #4"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/12/lets-review-legends-of-magic-9.html?variant=318122597795",
+      "label": "Legends of Magic #9 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

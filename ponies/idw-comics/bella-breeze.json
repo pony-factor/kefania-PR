@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "bella-breeze",
+  "name": "Bella Breeze",
+  "status": "draft",
+  "profile": "### Bella Breeze\n\nBella Breeze is a Royal Legion pegasus selected alongside Grimhoof and Nimbus Dash for the Cloudsdale storm mission in [Legends of Magic #4](https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html). She is recognizable by her light-blue coat, freckles, and dark mane. The appearance belongs to the IDW comic continuity.",
+  "aliases": [],
+  "appearance": "Light-blue freckled pegasus with dark mane.",
+  "speakingStatus": "No individual television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Legends of Magic #4"
+  ],
+  "namingHistory": "Named in the IDW comic caption.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/07/lets-review-legends-of-magic-4.html",
+      "label": "Legends of Magic #4 review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/758513/idw-legends-of-magic-4-review",
+      "label": "Independent fan review of Legends of Magic #4"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}
