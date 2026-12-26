@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "flower-flight",
+  "name": "Flower Flight",
+  "status": "draft",
+  "profile": "### Flower Flight\n\nFlower Flight is a fan-index name for a background pony with a pink coat, turquoise mane, and magenta eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [The Cutie Map, Part 2](https://tv.apple.com/us/episode/the-cutie-map-pt-2/umc.cmc.5xdhby5x9bao11qybfdlchotu) (S5E2) and [To Where and Back Again, Part 1](https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme) (S6E25). A [fan-tagged show screenshot](https://twibooru.org/3917019) also identifies the pony among ponies associated with Starlight Glimmer's village. No individual role in either story is verified.",
+  "aliases": [],
+  "appearance": "pink coat, turquoise mane, and magenta eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Cutie Map, Part 2 (S5E2; fan-indexed)",
+    "To Where and Back Again, Part 1 (S6E25; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-2/umc.cmc.5xdhby5x9bao11qybfdlchotu",
+      "label": "Licensed The Cutie Map, Part 2 episode listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme",
+      "label": "Licensed To Where and Back Again, Part 1 episode listing"
+    },
+    {
+      "url": "https://twibooru.org/3917019",
+      "label": "Fan-tagged Friendship Is Magic screenshot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T03:50:49.059Z",
+  "updatedAt": "2026-12-26T03:50:49.059Z"
+}
