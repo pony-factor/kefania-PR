@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "jesus-pezuna",
+  "name": "Jesús Pezuña",
+  "status": "draft",
+  "profile": "### Jesús Pezuña\n\nJesús Pezuña is a G4 pony indexed by fans in [“Sisterhooves Social”](https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow) (S2E5), the episode about Rarity and Sweetie Belle’s relationship. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Muted tan coat, dark brown mane, and pale blue-gray eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Muted tan coat, dark brown mane, and pale blue-gray eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Sisterhooves Social (S2E5; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sisterhooves-social/umc.cmc.6ahxy8bx2jl3vpd3gqjh3tsow",
+      "label": "Sisterhooves Social — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:51:57.405Z",
+  "updatedAt": "2026-12-26T19:51:57.405Z"
+}

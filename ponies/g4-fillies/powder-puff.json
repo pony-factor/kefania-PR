@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "powder-puff",
+  "name": "Powder Puff",
+  "status": "draft",
+  "profile": "### Powder Puff\n\nPowder Puff is a G4 filly indexed by fans in [“Brotherhooves Social”](https://tv.apple.com/us/episode/brotherhooves-social/umc.cmc.49qqk62fj68xt6nbeuncprirb) (S5E17), the episode featuring Big McIntosh at the Sisterhooves Social. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale gray-lavender coat, pink mane, and gold eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Pale gray-lavender coat, pink mane, and gold eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Brotherhooves Social (S5E17; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/brotherhooves-social/umc.cmc.49qqk62fj68xt6nbeuncprirb",
+      "label": "Brotherhooves Social — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:52:11.432Z",
+  "updatedAt": "2026-12-26T19:52:11.432Z"
+}

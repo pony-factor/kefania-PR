@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "blade-runner",
+  "name": "Blade Runner",
+  "status": "draft",
+  "profile": "### Blade Runner\n\nBlade Runner is a G4 pony indexed by fans in [“Twilight Time”](https://tv.apple.com/gb/episode/twilight-time/umc.cmc.6tjr1rcu4pks0j140l9uklxi4) (S4E15), the episode in which Twilight tutors the Cutie Mark Crusaders. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: White-cream coat, brown mane, and pale green eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "White-cream coat, brown mane, and pale green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Twilight Time (S4E15; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/twilight-time/umc.cmc.6tjr1rcu4pks0j140l9uklxi4",
+      "label": "Twilight Time — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:51:57.405Z",
+  "updatedAt": "2026-12-26T19:51:57.405Z"
+}

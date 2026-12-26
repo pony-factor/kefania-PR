@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/nemo2d/art/Autumn-Blaze-771509264",
+      "label": "Nemo2D — Autumn Blaze (fan painting of the kirin in an autumn mountain lake)"
+    },
+    {
+      "url": "https://www.deviantart.com/topplush/art/Autumn-Blaze-Kirin-Plush-831488397",
+      "label": "TopPlush — Autumn Blaze Kirin Plush (handmade 20-inch embroidered minky plush)"
+    },
+    {
+      "url": "https://www.deviantart.com/pbdrewthat/art/Autumn-Blaze-with-Socks-797919194",
+      "label": "PBdrewthat (Ponebooth) — Autumn Blaze with Socks (traditional marker fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/shikogo/art/Let-It-Rain-925379019",
+      "label": "Shikogo — Let It Rain (episode-inspired fan illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-17T06:28:08.087Z",
-  "updatedAt": "2026-10-17T06:28:08.087Z"
+  "updatedAt": "2026-12-26T19:50:49.098Z"
 }
