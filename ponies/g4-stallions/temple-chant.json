@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "temple-chant",
+  "name": "Temple Chant",
+  "status": "draft",
+  "profile": "### Temple Chant\n\nTemple Chant is a fan-index name for a background stallion associated with [“Daring Don’t”](https://tv.apple.com/us/episode/daring-dont/umc.cmc.ebh4f6bpj9s84awp5p8ehkbt) (Season 4, Episode 4). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Brown coat, white mane, and blue eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Daring Don’t (S4E4; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/daring-dont/umc.cmc.ebh4f6bpj9s84awp5p8ehkbt",
+      "label": "Daring Don’t — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T10:52:04.135Z",
+  "updatedAt": "2026-12-26T10:52:04.135Z"
+}

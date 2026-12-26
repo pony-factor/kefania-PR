@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "white-marble",
+  "name": "White Marble",
+  "status": "draft",
+  "profile": "### White Marble\n\nWhite Marble is a fan-index name for a background stallion associated with [“The Cutie Map Part 1”](https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9) (Season 5, Episode 1). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Near-white coat, pale lavender-gray mane, and golden eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Cutie Map Part 1 (S5E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T10:52:04.135Z",
+  "updatedAt": "2026-12-26T10:52:04.135Z"
+}

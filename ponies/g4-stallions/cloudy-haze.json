@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cloudy-haze",
+  "name": "Cloudy Haze",
+  "status": "draft",
+  "profile": "### Cloudy Haze\n\nCloudy Haze is a fan-index name for a background stallion associated with [“The Super Speedy Cider Squeezy 6000”](https://tv.apple.com/us/episode/the-super-speedy-cider-squeezy-6000/umc.cmc.s5jz4rbhtkhu19x9y3b8h3w1) (Season 2, Episode 15). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The fan index pairs this name with the alternate fan label Welch. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [
+    "Welch"
+  ],
+  "appearance": "Purple coat, pale pink mane, and blue eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Super Speedy Cider Squeezy 6000 (S2E15; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-super-speedy-cider-squeezy-6000/umc.cmc.s5jz4rbhtkhu19x9y3b8h3w1",
+      "label": "The Super Speedy Cider Squeezy 6000 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T10:52:04.135Z",
+  "updatedAt": "2026-12-26T10:52:04.135Z"
+}

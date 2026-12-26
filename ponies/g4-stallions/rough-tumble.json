@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rough-tumble",
+  "name": "Rough Tumble",
+  "status": "draft",
+  "profile": "### Rough Tumble\n\nRough Tumble is a fan-index name for a background stallion associated with [“Read It and Weep”](https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz) (Season 2, Episode 16). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Lavender-pink coat, magenta mane, and mauve eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Read It and Weep (S2E16; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/read-it-and-weep/umc.cmc.7hoq1vufnjzks4h0omk7hpuzz",
+      "label": "Read It and Weep — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T10:52:04.135Z",
+  "updatedAt": "2026-12-26T10:52:04.135Z"
+}
