@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "dewdrop",
+  "name": "Dewdrop",
+  "status": "draft",
+  "profile": "### Dewdrop\n\nDewdrop is a fan-index name for a background pony with a aqua coat, pale yellow mane, and turquoise eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Tanks for the Memories](https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6) (S5E5). The episode concerns Rainbow Dash coping with Tank's hibernation. No individual role or relationship to similarly named characters is verified.",
+  "aliases": [],
+  "appearance": "aqua coat, pale yellow mane, and turquoise eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Tanks for the Memories (S5E5; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/tanks-for-the-memories/umc.cmc.5hqsw5j4a4m3zahtfr3ahk0r6",
+      "label": "Licensed Tanks for the Memories episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T04:51:40.207Z",
+  "updatedAt": "2026-12-26T04:51:40.207Z"
+}

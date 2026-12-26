@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tracy-flash",
+  "name": "Tracy Flash",
+  "status": "draft",
+  "profile": "### Tracy Flash\n\nTracy Flash is a fan-index name for a background pony with a pale yellow coat, turquoise mane, and yellow eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Green Isn't Your Color](https://tv.apple.com/us/episode/green-isnt-your-color/umc.cmc.3kmxxhp9u00nn4fxj8itz6gh2) (S1E20). The archive labels the design Photographer Pony. An [early fan character directory](https://www.toybytoy.com/figures/My_Little_Pony_a_list_of_characters) also lists Shutterfly as an alternate fan name. Neither is confirmed as an official spoken name.",
+  "aliases": [
+    "Photographer Pony (fan-index descriptor)",
+    "Shutterfly (fan directory)"
+  ],
+  "appearance": "pale yellow coat, turquoise mane, and yellow eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Green Isn't Your Color (S1E20; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/green-isnt-your-color/umc.cmc.3kmxxhp9u00nn4fxj8itz6gh2",
+      "label": "Licensed Green Isn't Your Color episode listing"
+    },
+    {
+      "url": "https://www.toybytoy.com/figures/My_Little_Pony_a_list_of_characters",
+      "label": "Early fan character directory"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T04:51:40.207Z",
+  "updatedAt": "2026-12-26T04:51:40.207Z"
+}

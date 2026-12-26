@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cotton-sky",
+  "name": "Cotton Sky",
+  "status": "draft",
+  "profile": "### Cotton Sky\n\nCotton Sky is a fan-index name for a background pony with a very pale blue coat, pink-purple mane, and magenta eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Brotherhooves Social](https://tubitv.com/tv-shows/200165245/s05-e17-brotherhooves-social) (S5E17). A [Polish fan dubbing index](https://dubbingpedia.pl/wiki/My_Little_Pony%3A_Przyja%C5%BA%C5%84_to_magia) lists Anna Szymańczyk for Cotton Sky. An English dialogue or voice credit is not verified.",
+  "aliases": [],
+  "appearance": "very pale blue coat, pink-purple mane, and magenta eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or English voice credit verified.",
+  "appearances": [
+    "Brotherhooves Social (S5E17; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165245/s05-e17-brotherhooves-social",
+      "label": "Licensed Brotherhooves Social episode listing"
+    },
+    {
+      "url": "https://dubbingpedia.pl/wiki/My_Little_Pony%3A_Przyja%C5%BA%C5%84_to_magia",
+      "label": "Polish fan dubbing index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T04:51:40.207Z",
+  "updatedAt": "2026-12-26T04:51:40.207Z"
+}

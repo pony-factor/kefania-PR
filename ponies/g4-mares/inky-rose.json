@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/anzhyra/art/Inky-Rose-681459361",
+      "label": "Anzhyra — Inky Rose, episode-inspired gothic fan illustration from Honest Apple"
+    },
+    {
+      "url": "https://www.deviantart.com/maytee/art/Inky-Rose-1034054079",
+      "label": "Maytee — Inky Rose, traditional fan drawing"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T22:13:14.348Z",
-  "updatedAt": "2026-12-03T22:13:14.348Z"
+  "updatedAt": "2026-12-26T04:51:40.207Z"
 }
