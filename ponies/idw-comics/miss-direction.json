@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "miss-direction",
+  "name": "Miss Direction",
+  "status": "draft",
+  "profile": "### Miss Direction\n\nMiss Direction is one of Trixie's stage assistants in the Manehattan mystery told in IDW's [Friendship Is Magic #21](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21) and [#22](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22). The [fan relationship index](https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB) and [reader discussion of issue 21](https://www.reddit.com/r/mylittlebrony/comments/1fg40a0) identify Miss Direction alongside Peppers Ghost. In the comic mystery, the assistant is among those considered in connection with the stolen gem; Trixie dismisses the suspicion that the assistants aided Rough Diamond. This is a comic-continuity identity, not a verified animated appearance.",
+  "aliases": [],
+  "appearance": "Stage assistant; visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #21–22"
+  ],
+  "namingHistory": "Name documented by comic reader and fan relationship indexes.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan relationship index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlebrony/comments/1fg40a0",
+      "label": "Reader discussion of issue 21, page 24"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21",
+      "label": "Issue 21 solicitation"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22",
+      "label": "Issue 22 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T09:54:53.857Z",
+  "updatedAt": "2026-12-27T09:54:53.857Z"
+}

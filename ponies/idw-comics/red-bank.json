@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "red-bank",
+  "name": "Red Bank",
+  "status": "draft",
+  "profile": "### Red Bank\n\nRed Bank is the hotshot young pegasus flyer featured in IDW's Friendship Is Magic #81. In [Silver Quill's review with comic panels](https://www.equestriadaily.com/2019/08/lets-review-mlp-81.html), her over-fast formation flying cuts off Rumble during practice, after which Rumble sprains a wing. A [reader panel discussion](https://www.reddit.com/r/mylittlebrony/comments/1orgsb9) and [comic issue index](https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/) corroborate the character's name. Her role belongs to the comic continuity.",
+  "aliases": [],
+  "appearance": "Winged flyer wearing goggles and a Wonderbolt uniform.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #81"
+  ],
+  "namingHistory": "Comic name documented in comic-panel review and reader index.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/08/lets-review-mlp-81.html",
+      "label": "Silver Quill: issue 81 review and panels"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlebrony/comments/1orgsb9",
+      "label": "Reader panel discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/",
+      "label": "Comic character fan issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T09:54:53.857Z",
+  "updatedAt": "2026-12-27T09:54:53.857Z"
+}

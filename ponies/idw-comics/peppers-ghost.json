@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "peppers-ghost",
+  "name": "Peppers Ghost",
+  "status": "draft",
+  "profile": "### Peppers Ghost\n\nPeppers Ghost is one of Trixie's stage assistants, together with Miss Direction, in the IDW Manehattan mystery. The [reader discussion of issue 21](https://www.reddit.com/r/mylittlebrony/comments/1fg40a0) and [fan relationship index](https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB) identify the pair; the [issue 21](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21) and [issue 22](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22) solicitations establish the story context. Trixie dismisses suspicion that her assistants secretly helped Rough Diamond steal the gem in the comic storyline. No television role is established.",
+  "aliases": [],
+  "appearance": "Stage assistant; visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #21–22"
+  ],
+  "namingHistory": "Comic reader and fan-index name; no spoken television name verified.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan relationship index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlebrony/comments/1fg40a0",
+      "label": "Reader discussion of issue 21, page 24"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21",
+      "label": "Issue 21 solicitation"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22",
+      "label": "Issue 22 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T09:54:53.857Z",
+  "updatedAt": "2026-12-27T09:54:53.857Z"
+}
