@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "buttercup",
+  "name": "Buttercup",
+  "status": "draft",
+  "profile": "### Buttercup\n\nButtercup is a filly indexed among the guests at the Canterlot Castle sleepover in IDW's [Friends Forever #28](https://data.mlpmerch.com/comic-covers/issue/friends-forever/28/). The [comic character index](https://www.reddit.com/r/MLPIOS/comments/cuq64w) and [fan synopsis](https://www.youtube.com/watch?v=wDzokPrLSCQ) identify her among the fillies who tease Thestra about her skull-and-bone cutie mark. A [contemporary comic review](https://www.equestriadaily.com/2016/05/lets-review-friends-forever-28.html) describes Thestra's bullying and the sleepover setting. This entry concerns the IDW character only.",
+  "aliases": [],
+  "appearance": "Filly; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friends Forever #28"
+  ],
+  "namingHistory": "Name documented by fan comic index and synopsis.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w",
+      "label": "IDW fan issue index"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=wDzokPrLSCQ",
+      "label": "Fan video description and comic synopsis"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/05/lets-review-friends-forever-28.html",
+      "label": "Contemporary Friends Forever #28 review"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friends-forever/28/",
+      "label": "Friends Forever #28 comic solicitation record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T10:50:55.287Z",
+  "updatedAt": "2026-12-27T10:50:55.287Z"
+}

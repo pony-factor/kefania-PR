@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "september",
+  "name": "September",
+  "status": "draft",
+  "profile": "### September\n\nSeptember is the fan-indexed name for a recurring background pony in the IDW comics, recognizable as an homage to the Observer character from Fringe. A [fan appearance index](https://www.reddit.com/r/mylittlepony/comments/1vuqqnt) and [review of Reflections](https://www.fimfiction.net/blog/697606/friendship-is-card-games-reflections) discuss the cameo phenomenon, and a [2020 comic review](https://ogresfeathers.wordpress.com/2021/01/15/final-reviews-of-2020/) notes an Observer cameo in issue #91. The reference does not establish a literal shared identity with the Fringe character or a canonical time-travel backstory.",
+  "aliases": [],
+  "appearance": "Background Observer homage; specific visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic: Reflections (fan-indexed cameo)",
+    "IDW Friendship Is Magic #91 (fan-indexed cameo)"
+  ],
+  "namingHistory": "Fan name derived from the Fringe character September, not an independently verified spoken name in the MLP comic.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1vuqqnt",
+      "label": "Fan appearances index"
+    },
+    {
+      "url": "https://ogresfeathers.wordpress.com/2021/01/15/final-reviews-of-2020/",
+      "label": "Issue 91 reader review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/697606/friendship-is-card-games-reflections",
+      "label": "Reflections comic review"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w",
+      "label": "IDW fan issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T10:50:55.287Z",
+  "updatedAt": "2026-12-27T10:50:55.287Z"
+}
