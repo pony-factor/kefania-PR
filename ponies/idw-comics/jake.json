@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jake",
+  "name": "Jake",
+  "status": "draft",
+  "profile": "### Jake\n\nJake is one of the two background pony caricatures of the Blues Brothers in IDW’s Friendship Is Magic #1, seen on a balcony alongside Elwood. Artist Andy Price identifies the reference on his [original page-three art post](https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960); a [comic annotation](https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/) identifies the pair. The name refers to the film homage, not independently verified dialogue.",
+  "aliases": [],
+  "appearance": "Blue pony in black suit (comic cameo).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #1, page 3"
+  ],
+  "namingHistory": "Name from the Blues Brothers homage; not verified as spoken in the comic.",
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960",
+      "label": "Andy Price original comic page"
+    },
+    {
+      "url": "https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/",
+      "label": "Comic annotation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T14:53:05.075Z",
+  "updatedAt": "2026-12-27T14:53:05.075Z"
+}

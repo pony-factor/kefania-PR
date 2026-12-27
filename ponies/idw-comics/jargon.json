@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jargon",
+  "name": "Jargon",
+  "status": "draft",
+  "profile": "### Jargon\n\nJargon is an assistant to Mr. Well-To-Do, the amusement-park developer involved in the conflict with Twilight in IDW’s Friendship Is Magic #27–28. He is named in dialogue on page 16 of issue #28. A [contemporary review of the arc](https://pcclsky.wordpress.com/2015/08/14/my-little-pony-friendship-is-magic-reviews-comic-arc-12-idw-my-little-pony-friendship-is-magic-issues-27-28-the-root-of-the-problem/) describes the conflict.",
+  "aliases": [],
+  "appearance": "Comic character associated with the amusement-park development.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #28, page 16"
+  ],
+  "namingHistory": "Named in comic dialogue.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/08/14/my-little-pony-friendship-is-magic-reviews-comic-arc-12-idw-my-little-pony-friendship-is-magic-issues-27-28-the-root-of-the-problem/",
+      "label": "Contemporary review of issues 27–28"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/e3nwfg",
+      "label": "Game fandom reference to the comic character"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T14:53:05.075Z",
+  "updatedAt": "2026-12-27T14:53:05.075Z"
+}

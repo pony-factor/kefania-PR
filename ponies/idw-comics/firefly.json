@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "firefly",
+  "name": "Firefly",
+  "status": "draft",
+  "profile": "### Firefly\n\nFirefly is a G4 comic cameo paying tribute to the G1 pony of the same name. Artist Andy Price identifies the reference in his [page-three artwork post for Friendship Is Magic #1](https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960). This cameo is not established to be General Firefly, nor is it the original G1 individual.",
+  "aliases": [],
+  "appearance": "Comic cameo based on an earlier generation’s design.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #1, page 3"
+  ],
+  "namingHistory": "Creator-identified homage to G1 Firefly.",
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960",
+      "label": "Andy Price original comic page"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1507yfe",
+      "label": "Fan discussion of the homage"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T14:53:05.075Z",
+  "updatedAt": "2026-12-27T14:53:05.075Z"
+}
