@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "the-stranger",
+  "name": "The Stranger",
+  "status": "draft",
+  "profile": "### The Stranger\n\nA stagecoach driver who helps Applejack and Rarity in the comic adventure [Friends Forever #8](https://www.comics.org/issue/1247440/). Contemporary readers [describe the unnamed driver](https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-reins-trains-and.html) as resembling Sam Elliott; the descriptor is not a verified personal name. This is an IDW comic character, not an identified television role.",
+  "aliases": [],
+  "appearance": "Stagecoach driver.",
+  "speakingStatus": "Comic appearance; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #8"
+  ],
+  "namingHistory": "Reader descriptor; no official personal name verified.",
+  "sources": [
+    {
+      "url": "https://www.comics.org/issue/1247440/",
+      "label": "Friends Forever #8 issue index"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-reins-trains-and.html",
+      "label": "Contemporary comic retrospective"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/367082/comic-review-friends-forever-8-applejack-and-rarity",
+      "label": "Contemporary reader review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T15:51:07.982Z",
+  "updatedAt": "2026-12-27T15:51:07.982Z"
+}

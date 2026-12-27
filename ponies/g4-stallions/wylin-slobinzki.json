@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "wylin-slobinzki",
+  "name": "Wylin Slobinzki",
+  "status": "draft",
+  "profile": "### Wylin Slobinzki\n\nWylin Slobinzki is the [fan-indexed name](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan) for a gray Manehattan stallion with a short light-brown mane and heart-and-arrow foreleg tattoo. He is seen at a window looking down at Pinkie Pie in [The Gift of the Maud Pie](https://www.youtube.com/watch?v=0m6WWvzoF6E). No occupation or backstory has been verified from the episode.",
+  "aliases": [],
+  "appearance": "Gray coat, short light-brown mane, heart-and-arrow tattoo.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Gift of the Maud Pie (S6E3)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan",
+      "label": "Fan Manehattan character list"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/614753/points-of-canon-s603",
+      "label": "Contemporary scene observations"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan character name index"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0m6WWvzoF6E",
+      "label": "The Gift of the Maud Pie episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T15:51:07.982Z",
+  "updatedAt": "2026-12-27T15:51:07.982Z"
+}

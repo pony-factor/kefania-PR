@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "copper",
+  "name": "Copper",
+  "status": "draft",
+  "profile": "### Copper\n\nCopper is the police pony in [The Gift of the Maud Pie](https://www.youtube.com/watch?v=0m6WWvzoF6E). The Wave 24 blind-bag release identifies her as [Deputy Copper](https://data.mlpmerch.com/blind-bags/set/wave-24/); the fan color archive indexes the episode character as Copper Top. She has a pale lavender coat, orange mane, and green eyes. No spoken name is confirmed.",
+  "aliases": [
+    "Deputy Copper",
+    "Copper Top",
+    "Police Pony"
+  ],
+  "appearance": "Pale lavender coat, orange mane, green eyes; episode police pony.",
+  "speakingStatus": "Secondary voice-credit listings attribute Copper Top to Tabitha St. Germain; official individual credit not verified.",
+  "appearances": [
+    "The Gift of the Maud Pie (S6E3)"
+  ],
+  "namingHistory": "Deputy Copper is a merchandise name (Wave 24); Copper Top and Police Pony are fan-index labels.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/set/wave-24/",
+      "label": "Wave 24 merchandise index"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/G4_Pamphlets_and_Media",
+      "label": "G4 merchandise card index"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan episode character color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://behindthevoiceactors.inyxception.com/tv-shows/My-Little-Pony-Friendship-is-Magic/",
+      "label": "Secondary voice-credit mirror"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0m6WWvzoF6E",
+      "label": "The Gift of the Maud Pie episode"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T15:51:18.855Z",
+  "updatedAt": "2026-12-27T15:51:18.855Z"
+}
