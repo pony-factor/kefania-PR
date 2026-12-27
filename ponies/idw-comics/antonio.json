@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "antonio",
+  "name": "Antonio",
+  "status": "draft",
+  "profile": "### Antonio\n\nAntonio is Frankie’s evil twin in the storybook romance sequence in IDW’s Friendship Is Magic #15. Rarity identifies him as a rival seeking her affection and jewelry; he belongs to a book-within-the-comic setting, not necessarily the ordinary Equestrian cast.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Named in comic dialogue; no voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #15"
+  ],
+  "namingHistory": "Name appears within the comic’s storybook sequence.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/16/my-little-pony-friendship-is-magic-reviews-comic-arc-6-idw-my-little-pony-friendship-is-magic-issues-15-16-untitled/",
+      "label": "Reader review of IDW issues #15–16"
+    },
+    {
+      "url": "https://comics.lib.msu.edu/rri/irri/idwm.htm",
+      "label": "Michigan State University comics collection catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T17:53:38.421Z",
+  "updatedAt": "2026-12-27T17:53:38.421Z"
+}
