@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "redfeather",
+  "name": "Redfeather",
+  "status": "draft",
+  "profile": "### Redfeather\n\nRedfeather, also called Commander Redfeather in fan indexes, is a background stallion associated with [Equestria Games](https://tubitv.com/tv-shows/200164709/s04-e24-equestria-games). The [fan color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) depicts a gray-blue coat, white mane, and green eyes. The title is a fan convention, not a verified military rank or official name.",
+  "aliases": [
+    "Commander Redfeather"
+  ],
+  "appearance": "Gray-blue coat, white mane, and green eyes in the fan archive.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Equestria Games (season 4)"
+  ],
+  "namingHistory": "Fan index name; no official name or rank verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200164709/s04-e24-equestria-games",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T18:53:31.763Z",
+  "updatedAt": "2026-12-27T18:53:31.763Z"
+}
