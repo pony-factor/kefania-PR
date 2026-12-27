@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/joakaha/art/MLP-FIM---Dance-Pony-Azure-Velour-610532482",
+      "label": "Joakaha — scanned Azure Velour dancer illustration"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-18T20:12:47.394Z",
-  "updatedAt": "2026-11-18T20:12:47.394Z"
+  "updatedAt": "2026-12-27T21:53:28.218Z"
 }
