@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sugar-maple",
+  "name": "Sugar Maple",
+  "status": "draft",
+  "profile": "### Sugar Maple\n\nSugar Maple is the fan-indexed name of a pegasus student at the School of Friendship. A [fan author's class-photo identification](https://www.fimfiction.net/blog/1142532/okie-bronys-mixtape-vol-dcclxi) describes the yellowish pony with orange eyes and distinguishes the appearance from the author's invented Sky Dancer name and backstory. The [season eight fan index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) lists Sugar Maple in [School Daze](https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "aliases": [],
+  "appearance": "Fan-indexed yellowish pegasus with orange eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Daze (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/1142532/okie-bronys-mixtape-vol-dcclxi",
+      "label": "Fan author's class-photo identification"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Daze Part I listing"
+    },
+    {
+      "url": "https://twibooru.org/2434108?q=lemon+crumble",
+      "label": "Fan-tagged finale clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T07:51:55.664Z",
+  "updatedAt": "2026-12-27T07:51:55.664Z"
+}
