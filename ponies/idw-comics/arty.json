@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "arty",
+  "name": "Arty",
+  "status": "draft",
+  "profile": "### Arty\n\nArty is Trade Craft’s son and helps operate the family dry-goods shop in IDW’s [Friendship Is Magic #72](https://www.comics.org/issue/1872012/). He favors a trendier look for the store and disagrees with his father about the change. See the [issue release context](https://www.equestriadaily.com/2018/11/my-little-pony-friendship-is-magic-72.html).",
+  "aliases": [],
+  "appearance": "Son of the spice and herb shop owner.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #72, page 16"
+  ],
+  "namingHistory": "Named in comic dialogue.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/11/my-little-pony-friendship-is-magic-72.html",
+      "label": "Issue 72 solicitation"
+    },
+    {
+      "url": "https://www.comics.org/issue/1872012/",
+      "label": "Issue 72 bibliography"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T13:52:38.541Z",
+  "updatedAt": "2026-12-27T13:52:38.541Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "trade-craft",
+  "name": "Trade Craft",
+  "status": "draft",
+  "profile": "### Trade Craft\n\nTrade Craft is a shopkeeper in IDW’s Friendship Is Magic #72. He sells herbs and spices and remembers Buttercup and Bright Mac as customers whose business helped keep his store afloat. His son Arty wants to update the shop’s style. The issue is listed in the [Grand Comics Database](https://www.comics.org/issue/1872012/) and [release solicitation](https://www.equestriadaily.com/2018/11/my-little-pony-friendship-is-magic-72.html).",
+  "aliases": [],
+  "appearance": "Owner of a spice and herb dry-goods shop.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #72, page 16"
+  ],
+  "namingHistory": "Named in the comic dialogue, not a fan name.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/11/my-little-pony-friendship-is-magic-72.html",
+      "label": "Issue 72 solicitation"
+    },
+    {
+      "url": "https://www.comics.org/issue/1872012/",
+      "label": "Issue 72 bibliography"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T13:52:38.541Z",
+  "updatedAt": "2026-12-27T13:52:38.541Z"
+}

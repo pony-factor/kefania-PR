@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "blue-lily",
+  "name": "Blue Lily",
+  "status": "draft",
+  "profile": "### Blue Lily\n\nBlue Lily is a fan-indexed background filly associated with [The Cart Before the Ponies](https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the episode featuring the Applewood Derby. Her name appears in a [season six fan index](https://www.reddit.com/r/MLPIOS/comments/euuc13) and is attached to Quoterific’s [edited compilation of younger ponies](https://twibooru.org/2310294) from the episode. No individual dialogue or official name has been verified.",
+  "aliases": [],
+  "appearance": "Background filly; individual design details not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship Is Magic S6E14 The Cart Before the Ponies (fan-indexed)"
+  ],
+  "namingHistory": "Fan index label; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Season six fan index"
+    },
+    {
+      "url": "https://twibooru.org/2310294",
+      "label": "Quoterific edited episode-derived compilation"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T13:53:03.474Z",
+  "updatedAt": "2026-12-27T13:53:03.474Z"
+}

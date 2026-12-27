@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sudden-twist",
+  "name": "Sudden Twist",
+  "status": "draft",
+  "profile": "### Sudden Twist\n\nSudden Twist is a character reported in fan discussion of [My Little Pony: The Manga – A Day in the Life of Equestria, volume 3](https://sevenseasentertainment.com/books/my-little-pony-the-manga-a-day-in-the-life-of-equestria-vol-3/). A [reader discussion of the character](https://www.reddit.com/r/mylittlepony/comments/szpplg) describes her as the wealthy Plot Device’s daughter and a rival of Rarity. This is the licensed manga continuity, not a claim about the television series.",
+  "aliases": [],
+  "appearance": "Manga character; visual details not independently verified.",
+  "speakingStatus": "Manga character; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: The Manga – A Day in the Life of Equestria, vol. 3 (reader discussion)"
+  ],
+  "namingHistory": "Name and identity reported in reader discussion; publisher confirms the licensed volume, not individual names.",
+  "sources": [
+    {
+      "url": "https://sevenseasentertainment.com/books/my-little-pony-the-manga-a-day-in-the-life-of-equestria-vol-3/",
+      "label": "Seven Seas volume 3 listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/szpplg",
+      "label": "Manga reader discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T13:52:38.541Z",
+  "updatedAt": "2026-12-27T13:52:38.541Z"
+}
