@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "plumb-bob",
+  "name": "Plumb Bob",
+  "status": "draft",
+  "profile": "### Plumb Bob\n\nPlumb Bob is a pegasus construction worker in the IDW comic [Friendship Is Magic #41](https://www.fimfiction.net/blog/619457/mlpfim-idw-41-commentary). Rainbow Dash's bad day reaches him when she crashes into his cloud-brick wall. [Another detailed issue review](https://pcclsky.wordpress.com/category/my-little-pony-friendship-is-magic-reviews/my-little-pony-friendship-is-magic-idw-comic-main-series/page/2/) recounts the scene. His name is attested by secondary comic commentary.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #41"
+  ],
+  "namingHistory": "Name attested in secondary comic reviews; direct panel naming unverified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/619457/mlpfim-idw-41-commentary",
+      "label": "Issue #41 commentary"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/category/my-little-pony-friendship-is-magic-reviews/my-little-pony-friendship-is-magic-idw-comic-main-series/page/2/",
+      "label": "IDW comic review archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T01:54:23.839Z",
+  "updatedAt": "2026-12-27T01:54:23.839Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jett-glider",
+  "name": "Jett Glider",
+  "status": "draft",
+  "profile": "### Jett Glider\n\nJett Glider is an outpost contact Rainbow Dash visits while looking for Soarin in the IDW comic [Friends Forever #36](https://www.fimfiction.net/blog/715678/idw-friends-forever-36-review). A [fan game-character index](https://www.reddit.com/r/MLPIOS/comments/cuq64w) also associates the name with that comic. Individual panel naming is not directly verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #36"
+  ],
+  "namingHistory": "Name and comic association attested by secondary sources; panel naming unverified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/715678/idw-friends-forever-36-review",
+      "label": "Friends Forever #36 review"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w",
+      "label": "Fan game-character and comic index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T01:54:23.839Z",
+  "updatedAt": "2026-12-27T01:54:23.839Z"
+}

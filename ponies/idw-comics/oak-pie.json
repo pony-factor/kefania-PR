@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "oak-pie",
+  "name": "Oak Pie",
+  "status": "draft",
+  "profile": "### Oak Pie\n\nBirch's twin in the tree-farming branch of the Pie family, Oak likes helping their mother plant trees but is still too young for most of the farm work. Comic artist Robin Easter explains these character designs and names in [the interview in Friendship Is Magic #99](https://mlpfr.ponies.fr/twilight/YP-PDF-COMIC99.pdf#page=25), where the script called for Cheese Sandwich to be surrounded by young Pie cousins. The [issue preview](https://bleedingcool.com/comics/postal-problems-in-my-little-pony-friendship-is-magic-99-preview/) identifies the licensed comic storyline; these are IDW characters rather than confirmed television appearances.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #99"
+  ],
+  "namingHistory": "Given name confirmed by artist Robin Easter in the in-issue interview; Pie identifies the family. Dialogue naming not verified.",
+  "sources": [
+    {
+      "url": "https://mlpfr.ponies.fr/twilight/YP-PDF-COMIC99.pdf#page=25",
+      "label": "Robin Easter character-design interview, issue #99"
+    },
+    {
+      "url": "https://bleedingcool.com/comics/postal-problems-in-my-little-pony-friendship-is-magic-99-preview/",
+      "label": "Publisher-supplied issue #99 preview"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T01:54:23.839Z",
+  "updatedAt": "2026-12-27T01:54:23.839Z"
+}

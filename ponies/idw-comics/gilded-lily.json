@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "gilded-lily",
+  "name": "Gilded Lily",
+  "status": "draft",
+  "profile": "### Gilded Lily\n\nGilded Lily is Fancy Pants's niece in the IDW comic [Friendship Is Magic #60](https://mlp.huijiwiki.com/wiki/%E5%8F%A6%E8%BE%9F%E8%B9%8A%E5%BE%84). At the Cutie Mark Crusaders' overnight camp she struggles with expectations of high social status while wanting to study the stars. A [comic review](https://pcclsky.wordpress.com/tag/gilded-lily/) describes her interest in astronomy and the Canterlot Observatory.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue reported in fan-transcribed comic; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #60"
+  ],
+  "namingHistory": "Named in fan-transcribed comic dialogue; no television naming verified.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%8F%A6%E8%BE%9F%E8%B9%8A%E5%BE%84",
+      "label": "Bilingual fan transcript of issue #60"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/tag/gilded-lily/",
+      "label": "Gilded Lily comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T01:54:23.839Z",
+  "updatedAt": "2026-12-27T01:54:23.839Z"
+}
