@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "port-wine",
+  "name": "Port Wine",
+  "status": "draft",
+  "profile": "### Port Wine\n\nPort Wine is the fandom name of a Manehattan restaurant waiter identified in [The Gift of the Maud Pie](https://tubitv.com/tv-shows/200165233/s06-e03-the-gift-of-the-maud-pie) by the [fan character index](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan). The index describes a unicorn with slicked-back reddish-brown hair and a pencil moustache. An [Equestria Daily character feature](https://www.equestriadaily.com/2021/06/say-something-nice-about-port-wine.html) also uses the name; an official spoken name or individual voice credit has not been verified.",
+  "aliases": [],
+  "appearance": "Fan-indexed unicorn with pastel orange coat, slick reddish-brown mane, red eyes, pencil moustache, and grapes-and-ice emblem.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Gift of the Maud Pie (S6E3)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165233/s06-e03-the-gift-of-the-maud-pie",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=0m6WWvzoF6E",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan",
+      "label": "Fan Manehattan character index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2021/06/say-something-nice-about-port-wine.html",
+      "label": "Equestria Daily character feature"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T20:54:27.897Z",
+  "updatedAt": "2026-12-27T20:54:27.897Z"
+}
