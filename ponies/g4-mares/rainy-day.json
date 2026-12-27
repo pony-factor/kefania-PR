@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rainy-day",
+  "name": "Rainy Day",
+  "status": "draft",
+  "profile": "### Rainy Day\n\nRainy Day is the fan name for the blue mailpony design discussed alongside purple Snow Violet in a [fan still discussion](https://www.reddit.com/r/mylittlepony/comments/ym45w0/). The [season eight fan episode index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) identifies both characters in [The Break Up Break Down](https://www.youtube.com/watch?v=SSX4Uq7OqJI). Fandom identification is not evidence of a spoken name or personal backstory.",
+  "aliases": [],
+  "appearance": "Fan-indexed blue mailpony mare.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E10: The Break Up Break Down (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=SSX4Uq7OqJI",
+      "label": "Official episode video"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/ym45w0/",
+      "label": "Fan discussion identifying the two mailpony designs"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-the-road-to-friendship/umc.cmc.6ypp3tsbtpyiko0yh2jg4zm26?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed On the Road to Friendship listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T08:54:59.784Z",
+  "updatedAt": "2026-12-27T08:54:59.784Z"
+}
