@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "vellum-codex",
+  "name": "Vellum Codex",
+  "status": "draft",
+  "profile": "### Vellum Codex\n\nVellum Codex is a fan-indexed background student associated with the School of Friendship in [School Daze](https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [season index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) lists him among the episode's characters. A [fan author's explanation](https://www.fimfiction.net/blog/1010455/the-writing-of-the-bonds-of-love-chapter-three-expression) identifies the name as coming from a wiki list and describes a scroll cutie mark; another [author's note](https://www.fimfiction.net/story/428203/3/high-seas-of-adventure/chapter-2-chase-through-the-mists) describes the gray-indigo earth pony design. The stories' invented characterization should not be treated as television canon.",
+  "aliases": [],
+  "appearance": "Fan-indexed gray-indigo earth pony with scroll cutie mark.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Daze (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Daze Part I listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/428203/3/high-seas-of-adventure/chapter-2-chase-through-the-mists",
+      "label": "Fan author's note identifying background pony"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/467104/3/the-bonds-of-love/chapter-three-expression",
+      "label": "Fan author's note on background screenshot references"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1010455/the-writing-of-the-bonds-of-love-chapter-three-expression",
+      "label": "Fan author's explanation of Vellum Codex name"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T06:56:20.736Z",
+  "updatedAt": "2026-12-27T06:56:20.736Z"
+}
