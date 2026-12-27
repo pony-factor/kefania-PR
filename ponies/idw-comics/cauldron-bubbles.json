@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cauldron-bubbles",
+  "name": "Cauldron Bubbles",
+  "status": "draft",
+  "profile": "### Cauldron Bubbles\n\nCauldron Bubbles is a potion-shop proprietor whom Twilight and her friends encounter while investigating stolen books in [Friendship Is Magic #51](https://comicbuzz.com/my-little-pony-friendship-is-magic-51-review/). The character is also catalogued in the [licensed mobile game's fan index](https://seesaawiki.jp/proc/d/Ponies). The comic identity is distinct from any unverified television appearance.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #51",
+    "My Little Pony: Magic Princess (fan game index)"
+  ],
+  "namingHistory": "Named in contemporary comic coverage and fan-indexed mobile game.",
+  "sources": [
+    {
+      "url": "https://comicbuzz.com/my-little-pony-friendship-is-magic-51-review/",
+      "label": "Friendship Is Magic #51 review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/733512/points-of-canon-my-little-pony-51-53-from-the-shadows",
+      "label": "Fan comic arc analysis"
+    },
+    {
+      "url": "https://seesaawiki.jp/proc/d/Ponies",
+      "label": "Fan mobile-game character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T00:51:08.467Z",
+  "updatedAt": "2026-12-27T00:51:08.467Z"
+}

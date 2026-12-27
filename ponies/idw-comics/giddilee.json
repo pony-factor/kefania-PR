@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "giddilee",
+  "name": "Giddilee",
+  "status": "draft",
+  "profile": "### Giddilee\n\nGiddilee is a unicorn teacher at Celestia's School for Gifted Unicorns who appears during the Royal High Tea mishap in [Micro-Series #8](https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/). A [fan-tagged IDW promotional panel](https://twibooru.org/306203) identifies the comic character. No confirmed relationship to Cheerilee or television appearance is known.",
+  "aliases": [],
+  "appearance": "Unicorn.",
+  "speakingStatus": "No individual television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #8"
+  ],
+  "namingHistory": "Named in fan coverage of the IDW comic.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/",
+      "label": "Micro-Series #8 review"
+    },
+    {
+      "url": "https://twibooru.org/306203",
+      "label": "Fan-tagged IDW promotional panel"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T00:51:08.467Z",
+  "updatedAt": "2026-12-27T00:51:08.467Z"
+}
