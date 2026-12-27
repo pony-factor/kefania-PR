@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "yksler",
+  "name": "Yksler",
+  "status": "draft",
+  "profile": "### Yksler\n\nYksler is the legendary yak warrior whose helmet figures in the School of Friendship's artifact hunt in [A Matter of Principals](https://tv.apple.com/ca/episode/a-matter-of-principals/umc.cmc.4cmk9vwi0r8ql7plicqkscdc4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). In the [episode subtitles](https://www.subtitlecat.com/subs/929/My%20Little%20Pony%20Friendship%20Is%20Magic%20S08%20E14%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D9%82%D9%88%D9%82%D9%84.html), Ocellus describes him as an honorable warrior whose reputation persuaded enemies to lay down their weapons. The helmet appears on a suit of armor rather than a verified depiction of Yksler himself.",
+  "aliases": [],
+  "appearance": "Mentioned historical yak; helmet shown separately.",
+  "speakingStatus": "Mentioned only; no individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E14: A Matter of Principals"
+  ],
+  "namingHistory": "Spoken name in episode dialogue; not an independently verified on-screen character depiction.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/a-matter-of-principals/umc.cmc.4cmk9vwi0r8ql7plicqkscdc4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.subtitlecat.com/subs/929/My%20Little%20Pony%20Friendship%20Is%20Magic%20S08%20E14%20%D8%AA%D8%B1%D8%AC%D9%85%D8%A9%20%D9%82%D9%88%D9%82%D9%84.html",
+      "label": "Episode subtitle transcript"
+    },
+    {
+      "url": "https://www.neoseeker.com/forums/54588/t2370864-season-8-episode-14-master-of-principals/",
+      "label": "Contemporary episode discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:30.903Z",
+  "updatedAt": "2026-12-27T05:53:30.903Z"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "blue-dream",
+  "name": "Prince Blue Dream",
+  "status": "draft",
+  "profile": "### Prince Blue Dream\n\nPrince Blue Dream is the name a [fan relationship index](https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB) applies to the prince in Sweetie Belle's story in [Hearts and Hooves Day](https://tv.apple.com/gb/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [episode dialogue](https://transcripts.foreverdreaming.org/viewtopic.php?t=63922) describes how he gives a princess a love potion and their resulting obsession leaves the kingdom neglected. The same name appears in [G2 merchandise](https://mylittlewiki.org/wiki/Princess_Golden_Dream_and_Prince_Blue_Dream); that does not establish shared continuity or a spoken G4 name.",
+  "aliases": [],
+  "appearance": "Illustrated prince in a storybook.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S2E17: Hearts and Hooves Day"
+  ],
+  "namingHistory": "Fandom index name; also a G2 merchandise name, not spoken in the G4 episode.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63922",
+      "label": "Episode dialogue transcript"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan relationship index"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Princess_Golden_Dream_and_Prince_Blue_Dream",
+      "label": "G2 toy reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:30.903Z",
+  "updatedAt": "2026-12-27T05:53:30.903Z"
+}

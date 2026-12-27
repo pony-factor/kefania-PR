@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hors-doeuvre",
+  "name": "Hors D’Oeuvre",
+  "status": "draft",
+  "profile": "### Hors D’Oeuvre\n\nHors D’Oeuvre is the fan-indexed name for a unicorn with a covered silver serving-dish cutie mark in a [fan character guide](https://secretagentspuffles.weebly.com/unicorn-ponies.html). A [Savoir Fare appearance index](https://mlp.huijiwiki.com/wiki/Savoir_Fare) identifies the two similar-looking characters walking together at the market in [Trade Ya!](https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Neither the fan name nor a profession is established by dialogue.",
+  "aliases": [],
+  "appearance": "Fan-indexed unicorn with covered serving-dish cutie mark.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S4E22: Trade Ya!"
+  ],
+  "namingHistory": "Fan-index name; distinct from Savoir Fare in the cited appearance index.",
+  "sources": [
+    {
+      "label": "Unicorn pony fan index",
+      "url": "https://secretagentspuffles.weebly.com/unicorn-ponies.html"
+    },
+    {
+      "label": "Savoir Fare appearance index",
+      "url": "https://mlp.huijiwiki.com/wiki/Savoir_Fare"
+    },
+    {
+      "label": "Licensed episode listing",
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:45.291Z",
+  "updatedAt": "2026-12-27T05:53:45.291Z"
+}
