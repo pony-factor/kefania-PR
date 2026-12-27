@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "trollo-lollo",
+  "name": "Trollo Lollo",
+  "status": "draft",
+  "profile": "### Trollo Lollo\n\nTrollo Lollo is one of the clown pupils associated with Ponyacci in [Micro-Series #5](https://www.comics.org/issue/1120926/). The name plays on the Trololo internet meme, as documented by [a contemporary comic review](https://sonic-tales.blogspot.com/2014/09/my-little-pony-micro-series-pinkie-pie.html) and [a fan comic reference index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB); the character is not literally Eduard Khil. The [fan-indexed panel](https://twibooru.org/2919030) places Trollo Lollo second from the left in the group. This is an IDW comic character.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #5"
+  ],
+  "namingHistory": "Name attested by secondary comic sources; direct panel naming unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2919030",
+      "label": "Fan-indexed comic panel"
+    },
+    {
+      "url": "https://www.comics.org/issue/1120926/",
+      "label": "Grand Comics Database issue #5"
+    },
+    {
+      "url": "https://sonic-tales.blogspot.com/2014/09/my-little-pony-micro-series-pinkie-pie.html",
+      "label": "Micro-Series #5 review"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Fan comic reference index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T03:53:41.980Z",
+  "updatedAt": "2026-12-27T03:53:41.980Z"
+}

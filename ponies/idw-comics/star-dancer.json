@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "star-dancer",
+  "name": "Star Dancer",
+  "status": "draft",
+  "profile": "### Star Dancer\n\nStar Dancer works with Professor What in the time-loop story and rescues Pinkie Pie from danger in an alternate Prance; later, the Doctor and companion arrest Star Dancer. These details are described in [a chapter review](https://www.fimfiction.net/blog/912914/friendship-is-card-games-my-little-pony-the-manga-ch-2-5-2-6) and [a second manga review](https://popgoesthedarkeraven.wordpress.com/2020/12/07/seven-seas-mlp-manga-2020-volume-2-review-part-8/). Although cataloged with IDW names, this character appears in [the licensed Seven Seas manga, volume 2](https://sevenseasentertainment.com/books/my-little-pony-the-manga-a-day-in-the-life-of-equestria-vol-2/), not an IDW comic or a verified television episode.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: The Manga – A Day in the Life of Equestria Vol. 2"
+  ],
+  "namingHistory": "Name attested by manga reviews; Seven Seas manga continuity.",
+  "sources": [
+    {
+      "url": "https://sevenseasentertainment.com/books/my-little-pony-the-manga-a-day-in-the-life-of-equestria-vol-2/",
+      "label": "Seven Seas publisher page"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/912914/friendship-is-card-games-my-little-pony-the-manga-ch-2-5-2-6",
+      "label": "Manga chapters 2.5–2.6 review"
+    },
+    {
+      "url": "https://popgoesthedarkeraven.wordpress.com/2020/12/07/seven-seas-mlp-manga-2020-volume-2-review-part-8/",
+      "label": "Volume 2 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T03:53:41.980Z",
+  "updatedAt": "2026-12-27T03:53:41.980Z"
+}
