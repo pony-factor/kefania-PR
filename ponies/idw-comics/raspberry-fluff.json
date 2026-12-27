@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "raspberry-fluff",
+  "name": "Raspberry Fluff",
+  "status": "draft",
+  "profile": "### Raspberry Fluff\n\nRaspberry Fluff is a pony musician identified in a [fan index of the Pony Pickers](https://mlp.huijiwiki.com/wiki/Pony_Pickers), alongside Strawberry Gem and Blueberry Pie. A [contemporary comic recap](https://sonic-tales.blogspot.com/2015/09/?m=0) places the band on the last page of IDW’s Friends Forever #16. This is the comic-continuity pony, not the human counterpart.",
+  "aliases": [],
+  "appearance": "Pony member of a musical trio; individual appearance details not independently verified.",
+  "speakingStatus": "Comic character; no television voice credit verified.",
+  "appearances": [
+    "IDW Friends Forever #16 (band appearance)"
+  ],
+  "namingHistory": "Name attached in a fan character index; official dialogue or production naming not verified.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Pony_Pickers",
+      "label": "Pony Pickers fan index"
+    },
+    {
+      "url": "https://sonic-tales.blogspot.com/2015/09/?m=0",
+      "label": "Contemporary Friends Forever #16 recap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T12:50:39.542Z",
+  "updatedAt": "2026-12-27T12:50:39.542Z"
+}

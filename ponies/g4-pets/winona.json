@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/doodle-mark/art/Aj-and-Winona-1099261003",
+      "label": "Doodle-Mark — Applejack and Winona (original fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/estrellasombria/art/Applejack-y-Winona-1342374511",
+      "label": "Estrellasombria — Applejack and Winona traditional drawing"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T04:58:35.244Z",
-  "updatedAt": "2026-10-23T04:58:35.244Z"
+  "updatedAt": "2026-12-27T12:50:22.369Z"
 }

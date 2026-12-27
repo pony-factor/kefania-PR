@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mango-juice",
+  "name": "Mango Juice",
+  "status": "draft",
+  "profile": "### Mango Juice\n\nMango Juice is a fan-indexed background mare with a pale yellow-green coat, pink mane, and green eyes, as described in a [fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). A [fan-tagged still from Boast Busters](https://twibooru.org/2880398) places her among the audience. Her individual dialogue and official name have not been verified.",
+  "aliases": [],
+  "appearance": "Pale yellow-green coat, pink mane, green eyes (fan color index).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship Is Magic S1E6 Boast Busters (fan-indexed still)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan color index"
+    },
+    {
+      "url": "https://twibooru.org/2880398",
+      "label": "Fan-tagged Boast Busters still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T12:51:05.723Z",
+  "updatedAt": "2026-12-27T12:51:05.723Z"
+}

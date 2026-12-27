@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "heidi-hay",
+  "name": "Heidi Hay",
+  "status": "draft",
+  "profile": "### Heidi Hay\n\nHeidi Hay is a fan name attached to a background filly in [Twilight Time](https://twibooru.org/410943) (Friendship Is Magic, season 4, episode 15). [NintendoPonies’ fan interpretation](https://twibooru.org/3293146) uses the name as a placeholder and depicts her with braided pigtails and a horseshoe mark. Neither the name nor these design details are independently established as official by that artwork.",
+  "aliases": [],
+  "appearance": "Background filly identified in a fan-tagged episode still.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship Is Magic S4E15 Twilight Time (fan-indexed still)"
+  ],
+  "namingHistory": "Fan label, explicitly described as a placeholder by NintendoPonies; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/410943",
+      "label": "Fan-indexed Twilight Time still"
+    },
+    {
+      "url": "https://twibooru.org/3293146",
+      "label": "NintendoPonies fan character interpretation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T12:50:39.542Z",
+  "updatedAt": "2026-12-27T12:50:39.542Z"
+}

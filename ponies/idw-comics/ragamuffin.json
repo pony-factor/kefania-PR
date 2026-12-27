@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "ragamuffin",
+  "name": "Ragamuffin",
+  "status": "draft",
+  "profile": "### Ragamuffin\n\nRagamuffin is the pony first mate aboard Cranky Doodle Donkey’s ship in the IDW comic continuity. A [contemporary issue discussion](https://www.tfw2005.com/boards/threads/my-little-pony.331928/page-2133) describes his accent as difficult for Applejack to understand in [Friendship Is Magic #89](https://www.equestriadaily.com/2020/08/my-little-pony-friendship-is-magic-89.html). This comic portrayal is distinct from the human character in Spring Breakdown.",
+  "aliases": [],
+  "appearance": "Pony sailor and first mate; specific visual details not independently verified.",
+  "speakingStatus": "Comic dialogue reported; no television voice credit verified for this pony portrayal.",
+  "appearances": [
+    "IDW Friendship Is Magic #89"
+  ],
+  "namingHistory": "Comic name reported in a contemporary issue discussion; separate continuity from the human counterpart.",
+  "sources": [
+    {
+      "url": "https://www.tfw2005.com/boards/threads/my-little-pony.331928/page-2133",
+      "label": "Contemporary issue 89 discussion"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/08/my-little-pony-friendship-is-magic-89.html",
+      "label": "Issue 89 release and solicitation context"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T12:50:39.542Z",
+  "updatedAt": "2026-12-27T12:50:39.542Z"
+}
