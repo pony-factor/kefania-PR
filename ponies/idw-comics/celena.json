@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "celena",
+  "name": "Celena",
+  "status": "draft",
+  "profile": "### Celena\n\nCelena is a fan-indexed name for a Sailor Moon-inspired pony cameo associated with IDW’s Friendship Is Magic #5. She is a comic visual homage, not the magical girl herself. Players also report a Celena entry in the licensed mobile game, distinct from the similarly inspired Magical Pony; this is not evidence that both are the same character. No official comic personal name is verified.",
+  "aliases": [],
+  "appearance": "Comic cameo inspired by Sailor Moon.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #5 (fan identification)"
+  ],
+  "namingHistory": "Fan-indexed comic name; same name reported by mobile game players, but official comic naming and cross-continuity identity unverified.",
+  "sources": [
+    {
+      "url": "https://sequentialsmart.wordpress.com/2013/04/01/the-weekly-pull-32713-my-little-pony-friendship-is-magic-5/",
+      "label": "Contemporary reader review of Friendship Is Magic #5"
+    },
+    {
+      "url": "https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html",
+      "label": "Compiled fan character index"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/1uepas9",
+      "label": "Gameloft players’ discussion of Celena and Magical Pony"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T16:56:04.782Z",
+  "updatedAt": "2026-12-27T16:56:04.782Z"
+}
