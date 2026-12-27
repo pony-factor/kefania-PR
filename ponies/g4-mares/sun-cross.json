@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sun-cross",
+  "name": "Sun Cross",
+  "status": "draft",
+  "profile": "### Sun Cross\n\nSun Cross is a helmeted earth mare identified in the [fan episode index](https://mlpvector.club/episode/S7E16-Campfire-Tales) for [Campfire Tales](https://www.youtube.com/watch?v=h2DIcANXtTY). Fan depictions such as [Sun Cross of the Mighty Helm](https://www.deviantart.com/harwicks-art/art/Sun-Cross-of-the-Mighty-Helm-815225191) associate her with Rockhoof’s ancient guard; the name and precise affiliation are not independently verified as spoken canon.",
+  "aliases": [],
+  "appearance": "Helmeted earth pony in fan-indexed imagery.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Campfire Tales (S7E16)"
+  ],
+  "namingHistory": "Fan index name; official spoken name and rank unverified.",
+  "sources": [
+    {
+      "url": "https://mlpvector.club/episode/S7E16-Campfire-Tales",
+      "label": "Fan episode character index"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=h2DIcANXtTY",
+      "label": "Campfire Tales episode"
+    },
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/Sun-Cross-of-the-Mighty-Helm-815225191",
+      "label": "harwicks-art — Sun Cross of the Mighty Helm fan illustration"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T19:50:18.729Z",
+  "updatedAt": "2026-12-27T19:50:18.729Z"
+}
