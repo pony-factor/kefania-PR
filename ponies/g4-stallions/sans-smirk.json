@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sans-smirk",
+  "name": "Sans Smirk",
+  "status": "draft",
+  "profile": "### Sans Smirk\n\nSans Smirk is Cheese Sandwich's assistant in [The Last Laugh](https://www.equestriadaily.com/2019/08/followup-last-laugh.html?variant=%3D), a pony associated with the novelty factory. A [convention guest announcement](https://www.equestriadaily.com/2020/12/jesse-inocalla-is-coming-to-trotcon.html?variant=gle) identifies him as a character voiced by Jesse Inocalla, and the [fan color guide](https://mlpvector.club/cg/pony/v/502-Sans-Smirk) illustrates his design.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role voiced by Jesse Inocalla, as reported in convention guest announcement.",
+  "appearances": [
+    "Friendship is Magic S9: The Last Laugh"
+  ],
+  "namingHistory": "Name and voice actor identified in convention announcement.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2020/12/jesse-inocalla-is-coming-to-trotcon.html?variant=gle",
+      "label": "Jesse Inocalla convention guest announcement"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/08/followup-last-laugh.html?variant=%3D",
+      "label": "The Last Laugh episode follow-up"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/502-Sans-Smirk",
+      "label": "Fan color guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T04:55:15.921Z",
+  "updatedAt": "2026-12-27T04:55:15.921Z"
+}
