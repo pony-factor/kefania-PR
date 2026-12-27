@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "slendermane",
+  "name": "Slendermane",
+  "status": "draft",
+  "aliases": [
+    "Slenderpony"
+  ],
+  "profile": "### Slendermane\n\nSlendermane is the fandom nickname for a fleeting suited figure resembling the Internet horror character Slender Man, concealed behind trees in [Pinkie Apple Pie](https://www.youtube.com/watch?v=tPJp1vNIss0). Fans noticed it shortly after broadcast, and [Equestria Daily’s reference roundup](https://www.equestriadaily.com/2014/05/top-20-pop-culture-and-movie-references.html) identifies the visual homage. The nickname and figure do not establish the supernatural backstory of separate fan stories.",
+  "appearance": "Fleeting pale-faced, suited figure behind trees.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Pinkie Apple Pie (S4E9; fleeting background appearance)"
+  ],
+  "namingHistory": "Fandom nickname; no spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=tPJp1vNIss0",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/05/top-20-pop-culture-and-movie-references.html",
+      "label": "Fandom reference roundup"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=PFoJ_rGTIE0",
+      "label": "Contemporary fan clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T23:51:06.873Z",
+  "updatedAt": "2026-12-27T23:51:06.873Z"
+}
