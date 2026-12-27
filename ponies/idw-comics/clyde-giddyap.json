@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "clyde-giddyap",
+  "name": "Clyde Giddyap",
+  "status": "draft",
+  "profile": "### Clyde Giddyap\n\nDirector Clyde Giddyap runs the Manehattan music hall where Trixie performs in IDW's [Friendship Is Magic #21](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21). The [issue review](https://www.fimfiction.net/blog/624159/idws-my-little-pony-friendship-is-magic-21-manehattan-mysteries-part-1) identifies him as the director who notices tampering by his office and helps the police as they investigate the missing diamond. A [Manehattan fan location index](https://mlp.huijiwiki.com/wiki/%E9%A9%AC%E5%93%88%E9%A1%BF) also names him in the comic context.",
+  "aliases": [],
+  "appearance": "Music hall director; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #21"
+  ],
+  "namingHistory": "Comic name reported by issue review and fan location index.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/624159/idws-my-little-pony-friendship-is-magic-21-manehattan-mysteries-part-1",
+      "label": "Issue 21 reader review"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E9%A9%AC%E5%93%88%E9%A1%BF",
+      "label": "Manehattan fan location index"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21",
+      "label": "Issue 21 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T11:55:34.732Z",
+  "updatedAt": "2026-12-27T11:55:34.732Z"
+}

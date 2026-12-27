@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "chiffon-ruffles",
+  "name": "Chiffon Ruffles",
+  "status": "draft",
+  "profile": "### Chiffon Ruffles\n\nChiffon Ruffles is an up-and-coming designer and admirer of Rarity's work, whom Rarity meets at a Manehattan Hearth's Warming party in the [2019 IDW Holiday Special](https://www.g-mart.com/static/f185084.html). A [fan plot synopsis](https://www.youtube.com/watch?v=yVey1FybzSc) describes Rarity wishing she had spent more time talking with Chiffon while Spike is frustrated about missing his own plans. A [licensed-game fan discussion](https://www.reddit.com/r/MLPIOS/comments/1y9quut/who_is_the_best_pony_of_the_month/) separately identifies the name. The comic role is distinct from an independently verified television portrayal.",
+  "aliases": [],
+  "appearance": "Fashion designer; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW My Little Pony Holiday Special (2019)"
+  ],
+  "namingHistory": "Name reported in comic synopsis and recognized in licensed game fandom.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=yVey1FybzSc",
+      "label": "Fan video description and comic plot synopsis"
+    },
+    {
+      "url": "https://www.g-mart.com/static/f185084.html",
+      "label": "2019 Holiday Special solicitation"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/1y9quut/who_is_the_best_pony_of_the_month/",
+      "label": "Licensed game fan naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T11:55:34.732Z",
+  "updatedAt": "2026-12-27T11:55:34.732Z"
+}
