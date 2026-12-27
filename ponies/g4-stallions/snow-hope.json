@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "snow-hope",
+  "name": "Snow Hope",
+  "status": "draft",
+  "profile": "### Snow Hope\n\nSnow Hope is the fan-indexed goth-styled earth pony in [Fake It ’Til You Make It](https://tubitv.com/tv-shows/200165185/s08-e04-fake-it-til-you-make-it). A [fan-tagged show still](https://twibooru.org/2001550) identifies him by his dark jacket and sculpted, spiky hairstyle. The name is also used in [fan discussion](https://www.fimfiction.net/group/214925/season-9-never-happened/thread/435611/why-do-you-think-season-9-was-bad-how-would-you-improve-it); an official spoken name has not been verified.",
+  "aliases": [],
+  "appearance": "Goth-styled earth stallion with a dark jacket and spiky hairstyle.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Fake It ’Til You Make It (S8E4)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165185/s08-e04-fake-it-til-you-make-it",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LeixCyoTlQc",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://twibooru.org/2001550",
+      "label": "Friendship is Magic show still, fan-tagged"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/214925/season-9-never-happened/thread/435611/why-do-you-think-season-9-was-bad-how-would-you-improve-it",
+      "label": "Fan naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T22:55:09.683Z",
+  "updatedAt": "2026-12-27T22:55:09.683Z"
+}
