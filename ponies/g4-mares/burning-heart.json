@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "burning-heart",
+  "name": "Burning Heart",
+  "profile": "### Burning Heart\n\nBurning Heart is a fan-indexed unicorn mare recognizable as a visual homage to Sailor Mars, rather than the actual Sailor Moon character. A [fan design discussion](https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/whats_your_fav_reference_to_other_media_in_mlp/) and [fan group chart](https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html) associate the name with that design. The [season-five reference index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E7%AC%AC%E4%BA%94%E5%AD%A3) identifies the group of Sailor Moon-inspired unicorns in Starlight's hometown during [The Cutie Re-Mark, Part 2](https://tv.apple.com/us/episode/the-cutie-re-mark-part-2/umc.cmc.3cc40orsk2bxbfmtmvbnzeo05). The episode listing establishes the television context, not a spoken name. The catalog also contains Burning Passion; no verified alternate identity relationship has been established.",
+  "aliases": [],
+  "appearance": "Unicorn mare; fan-identified visual homage to Sailor Mars.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Cutie Re-Mark, Part 2 (S5E26; fan-indexed visual homage)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html",
+      "label": "Fan group chart"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/whats_your_fav_reference_to_other_media_in_mlp/",
+      "label": "Fan discussion identifying individual visual homages"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E7%AC%AC%E4%BA%94%E5%AD%A3",
+      "label": "Fan season-five reference index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-re-mark-part-2/umc.cmc.3cc40orsk2bxbfmtmvbnzeo05",
+      "label": "The Cutie Re-Mark, Part 2 — licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T15:52:42.410Z",
+  "updatedAt": "2026-12-28T15:52:42.410Z"
+}
