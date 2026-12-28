@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "teeny-steps",
+  "name": "Teeny Steps",
+  "profile": "### Teeny Steps\n\nTeeny Steps is a fan-indexed filly in Hoofer Steps' dance-studio ensemble in [On Your Marks](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The fan tag registry maps this name to Shining Passion, which identifies a filly in the [indexed ballet-studio still](https://twibooru.org/873484). These are fandom names for the same indexed character, not independently verified spoken names.",
+  "aliases": [
+    "Shining Passion"
+  ],
+  "appearance": "Filly in a dance-studio ensemble (fan-indexed).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "On Your Marks (S6E4; fan-indexed studio scene)"
+  ],
+  "namingHistory": "Fan-indexed Teeny Steps and Shining Passion; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan season-six index"
+    },
+    {
+      "url": "https://www.twibooru.org/tags/aliases?page=277",
+      "label": "Fan tag alias registry"
+    },
+    {
+      "url": "https://twibooru.org/873484",
+      "label": "Fan-indexed Friendship is Magic studio still"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T19:54:48.589Z",
+  "updatedAt": "2026-12-28T19:54:48.589Z"
+}

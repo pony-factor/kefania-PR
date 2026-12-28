@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "prince-ulysses",
+  "name": "Prince Ulysses",
+  "profile": "### Prince Ulysses\n\nPrince Ulysses is an ancient yak ruler in the licensed IDW Friendship Is Magic comic continuity. In the history recounted in Wings Over Yakyakistan, his agreement with Dragon Lord Scintilla ends an old conflict and makes Scintilla an honorary yak; a modern disagreement about that bond draws Spike into the dispute. The [issue synopsis](https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing#Main_series) names Ulysses, and an [issue review](https://www.equestriadaily.com/2017/07/lets-review-mlp-56.html) discusses the historical scroll. This identification is specific to the comic.",
+  "aliases": [],
+  "appearance": "Yak ruler depicted in the comic's historical account.",
+  "speakingStatus": "No television dialogue or voice credit verified; comic continuity.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #56 (IDW; Wings Over Yakyakistan)"
+  ],
+  "namingHistory": "Named in the detailed comic synopsis; no television naming verified.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing#Main_series",
+      "label": "Detailed issue synopsis (secondary)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/07/lets-review-mlp-56.html",
+      "label": "Contemporary issue review and historical scroll discussion"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/07/my-little-pony-friendship-is-magic-56.html",
+      "label": "Issue preview announcement"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T19:54:48.589Z",
+  "updatedAt": "2026-12-28T19:54:48.589Z"
+}
