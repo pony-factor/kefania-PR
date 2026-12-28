@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T07:51:48.124Z",
+  "updatedAt": "2026-12-28T07:51:48.124Z",
+  "packId": "g4-colts",
+  "slug": "mocha-berry",
+  "name": "Mocha Berry",
+  "profile": "### Mocha Berry\n\nMocha Berry is a background colt associated with the Cutie Mark Crusaders' camp in *Marks and Recreation* (S7E21). A [fan-indexed camp still](https://twibooru.org/1225296) places the name among the campers, and the [The Last Crusade episode followup](https://www.equestriadaily.com/2019/06/the-last-crusade-episode-followup.html) identifies him among the ponies the Crusaders have helped, returning in S9E12. The name is fan-indexed; no official spoken or merchandise naming is verified.",
+  "appearance": "Background colt; specific individual colors unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "appearances": [
+    "Marks and Recreation (S7E21; fan-indexed)",
+    "The Last Crusade (S9E12; fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/06/the-last-crusade-episode-followup.html",
+      "label": "The Last Crusade episode followup"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/860763/the-last-crusade-review-cutie-mark-crusader-appreciation-day",
+      "label": "Contemporary episode review"
+    },
+    {
+      "url": "https://twibooru.org/1225296",
+      "label": "Fan-indexed camp still"
+    }
+  ]
+}

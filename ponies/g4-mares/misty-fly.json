@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/leapingriver/art/Misty-Fly-387997396",
+      "label": "Leapingriver — Misty Fly (2013 fan vector of the Wonderbolt out of uniform; artist-improvised details, cutie mark by Greywander87)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-27T18:33:59.021Z",
-  "updatedAt": "2026-11-27T18:33:59.021Z"
+  "updatedAt": "2026-12-28T07:51:48.124Z"
 }

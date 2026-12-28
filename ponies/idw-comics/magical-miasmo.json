@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T07:51:48.124Z",
+  "updatedAt": "2026-12-28T07:51:48.124Z",
+  "packId": "idw-comics",
+  "slug": "magical-miasmo",
+  "name": "Magical Miasmo",
+  "profile": "### Magical Miasmo\n\nMagical Miasmo is a star-cloaked unicorn in the G4 IDW *Friends Forever* #34 story featuring Pinkie Pie and Cheese Sandwich. A [comic review](https://pcclsky.wordpress.com/2018/06/) identifies him as the magician who casts a protective spell on a family's home; the spell combines with their love and the house becomes sentient. The [issue preview](https://www.equestriadaily.com/2016/11/exclusive-my-little-pony-friends.html) and [Grand Comics Database entry](https://www.comics.org/issue/1653758/) establish the story's licensed comic context. No individual television appearance or relationship to Trixie has been verified.",
+  "appearance": "Unicorn in a star cloak, as reported in the comic review.",
+  "speakingStatus": "No individual dialogue or screen voice verified.",
+  "namingHistory": "Named as Magical Miasmo in a contemporary comic review.",
+  "appearances": [
+    "IDW Friends Forever #34"
+  ],
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2018/06/",
+      "label": "June 2018 comic review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/11/exclusive-my-little-pony-friends.html",
+      "label": "Friends Forever #34 extended preview"
+    },
+    {
+      "url": "https://www.comics.org/issue/1653758/",
+      "label": "Grand Comics Database issue entry"
+    }
+  ]
+}
