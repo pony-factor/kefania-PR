@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ray-stinger",
+  "name": "Ray Stinger",
+  "profile": "### Ray Stinger\n\nRay Stinger is a fan-indexed Pegasus stallion associated with Sky Stinger’s childhood family scene in [Top Bolt](https://tv.apple.com/ca/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [fan-indexed television still](https://twibooru.org/1373831) places him with Sky Stinger’s family; the [season-six fan index](https://www.reddit.com/r/MLPIOS/comments/euuc13) also lists him. His precise family relationship and spoken name are not independently verified.",
+  "aliases": [],
+  "appearance": "Pegasus stallion (fan-indexed).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Top Bolt (S6E24; fan-indexed family scene)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1373831",
+      "label": "Fan-indexed Friendship is Magic television still"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan season-six index"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T18:50:41.836Z",
+  "updatedAt": "2026-12-28T18:50:41.836Z"
+}
