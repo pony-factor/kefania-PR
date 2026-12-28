@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "oak-nut",
+  "name": "Oak Nut",
+  "status": "draft",
+  "profile": "### Oak Nut\n\nOak Nut is the farmer at Sweet Acorn Orchard who, with Butternut, is the parent of aspiring fashion designer Pistachio in the [Best Gift Ever](https://www.youtube.com/watch?v=mlse5mkmYC0) holiday special. Rarity visits their orchard while tracking down a misdelivered hat and ultimately lets Pistachio keep it. His name is spoken in the special, as recorded in the [subtitle transcript](https://www.subtitlecat.com/subs/45/My-Little-Pony-Best-Gift-Ever.html), and [cast listings](https://watch.plex.tv/en-GB/movie/my-little-pony-best-gift-ever-2018/credits) credit Garry Chalk as Oak Nut.",
+  "speakingStatus": "Speaking role; Garry Chalk is credited.",
+  "aliases": [],
+  "appearance": "Earth pony farmer.",
+  "appearances": [
+    "My Little Pony: Best Gift Ever (2018 television special)"
+  ],
+  "namingHistory": "Name spoken in the special and listed in cast credits.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=mlse5mkmYC0",
+      "label": "Official holiday special"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/11/episode-followup-best-gift-ever.html",
+      "label": "Contemporary episode follow-up"
+    },
+    {
+      "url": "https://www.subtitlecat.com/subs/45/My-Little-Pony-Best-Gift-Ever.html",
+      "label": "Subtitle transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt8734822/fullcredits/",
+      "label": "Cast listing"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/movie/my-little-pony-best-gift-ever-2018/credits",
+      "label": "Plex cast listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T03:56:03.647Z",
+  "updatedAt": "2026-12-28T03:56:03.647Z"
+}
