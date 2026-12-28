@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T09:57:32.361Z",
+  "updatedAt": "2026-12-28T09:57:32.361Z",
+  "packId": "g4-colts",
+  "slug": "tangerine-glamour",
+  "name": "Tangerine Glamour",
+  "profile": "### Tangerine Glamour\n\nTangerine Glamour, also fan-tagged as Citrus Bit, is a young School of Friendship attendee. The [fan-tagged episode still](https://www.twibooru.org/posts/1435146?q=colt) and [review of She's All Yak](https://www.fimfiction.net/blog/856700/shes-all-yak-review-late-night-foals) provide the appearance context; the [Twibooru alias index](https://www.twibooru.org/tags/aliases?page=276) connects the two fandom names. No official spoken name or individual voice credit is verified.",
+  "appearance": "Young colt.",
+  "appearances": [
+    "Friendship is Magic S8E14: A Matter of Principals",
+    "Friendship is Magic S9E7: She's All Yak"
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Catalog name and Citrus Bit are linked by fan tagging; official naming unverified.",
+  "aliases": [
+    "Citrus Bit"
+  ],
+  "sources": [
+    {
+      "url": "https://www.twibooru.org/tags/aliases?page=276",
+      "label": "Fan tag alias index"
+    },
+    {
+      "url": "https://www.twibooru.org/posts/1435146?q=colt",
+      "label": "Fan-tagged episode still"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/856700/shes-all-yak-review-late-night-foals",
+      "label": "Episode review"
+    }
+  ]
+}
