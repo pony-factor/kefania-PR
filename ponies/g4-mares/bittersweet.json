@@ -4,13 +4,14 @@
   "slug": "bittersweet",
   "name": "Bittersweet",
   "status": "draft",
-  "profile": "### Bittersweet\n\nBittersweet is the fan-index name for a pony with a bright yellow-green coat, pale yellow mane, and turquoise-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Princess Spike](https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S5E10), and a [wiki-derived fan episode list](https://www.reddit.com/r/MLPIOS/comments/etgmaz) also records that appearance. A [player report](https://www.reddit.com/r/MLPIOS/comments/1bknpv0) identifies Bittersweet as a challenge reward in Gameloft's mobile game in March 2024; this is a player report, not developer confirmation. Her individual role and speech in the television episode remain unverified.",
+  "profile": "### Bittersweet\n\nBittersweet is the fan-index name for a pony with a bright yellow-green coat, pale yellow mane, and turquoise-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Princess Spike](https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S5E10), and a [wiki-derived fan episode list](https://www.reddit.com/r/MLPIOS/comments/etgmaz) also records that appearance. A [player report](https://www.reddit.com/r/MLPIOS/comments/1bknpv0) identifies Bittersweet as a challenge reward in Gameloft's mobile game in March 2024; this is a player report, not developer confirmation. Her individual role and speech in the television episode remain unverified.\n\nFan artwork also associates Bittersweet with Katie Cook's ponysona, not a separate in-universe writer. The [publisher author biography](https://www.penguinrandomhouse.com/authors/2150166/katie-cook/) confirms that Cook received a pony cameo on the show. The [annotated comic volume](https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/) identifies a green pony as Cook's cameo in issue #1, page 3, while [fan-tagged artwork](https://twibooru.org/2051517?q=draconequus) associates the two creator ponysonas with the fan names Leadwing and Bittersweet. The association is fandom identification, not verified spoken naming.",
   "aliases": [],
   "appearance": "pony with a bright yellow-green coat, pale yellow mane, and turquoise-green eyes (fan color archive).",
   "speakingStatus": "No individual dialogue or voice credit verified.",
   "appearances": [
     "Princess Spike (S5E10; fan-indexed)",
-    "Gameloft mobile game (player report)"
+    "Gameloft mobile game (player report)",
+    "IDW Friendship is Magic #1 (reported creator ponysona cameo)"
   ],
   "namingHistory": "Fan show index name; player-reported mobile game name, no official spoken name verified.",
   "sources": [
@@ -29,9 +30,21 @@
     {
       "url": "https://www.reddit.com/r/MLPIOS/comments/1bknpv0",
       "label": "Player report of a Bittersweet challenge reward"
+    },
+    {
+      "url": "https://www.penguinrandomhouse.com/authors/2150166/katie-cook/",
+      "label": "Publisher author biography"
+    },
+    {
+      "url": "https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/",
+      "label": "Annotated comic volume"
+    },
+    {
+      "url": "https://twibooru.org/2051517?q=draconequus",
+      "label": "Fan-tagged creator ponysona artwork"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-25T15:56:55.052Z",
-  "updatedAt": "2026-12-25T15:56:55.052Z"
+  "updatedAt": "2026-12-28T11:55:52.391Z"
 }
