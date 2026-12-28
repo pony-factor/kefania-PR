@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "whinnyfield",
+  "name": "Whinnyfield",
+  "status": "draft",
+  "profile": "### Whinnyfield\n\nWhinnyfield is a fan-indexed name for the other suited bodyguard accompanying Songbird Serenade in [My Little Pony: The Movie](https://www.equestriadaily.com/2017/09/songbird-serenade-clip-released-from.html) (2017). He and Vinny clean frosting from her shirt. A [fan transcription](https://www.quotev.com/story/13876086/Movie-whole-scripts/56) assigns Whinnyfield the confirming response in the cleanup scene, while [IMDb’s dialogue listing](https://www.imdb.com/title/tt4131800/quotes/?item=qt3628249) labels the guards generically. A [fan reference](https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB) reports both guards' appearances in Pinkie Pie Steps Up and Ponyville Mysteries #5, and the [official Gameloft update](https://in-game-news.gameloft.com/v2/?param1=post&param2=1&param3=9&param4=1&param5=666&param6=3293) features Songbird and her guards.",
+  "aliases": [],
+  "appearance": "Suited unicorn bodyguard wearing sunglasses.",
+  "speakingStatus": "Speaking role, individual voice credit not verified.",
+  "appearances": [
+    "My Little Pony: The Movie (2017)",
+    "Beyond Equestria: Pinkie Pie Steps Up (fan-reference reported)",
+    "Ponyville Mysteries #5 (fan-reference reported)"
+  ],
+  "namingHistory": "Name used in fan indexes and retellings and reported in tie-in works; not verified as a spoken film name.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/09/songbird-serenade-clip-released-from.html",
+      "label": "Contemporary movie clip release"
+    },
+    {
+      "url": "https://in-game-news.gameloft.com/v2/?param1=post&param2=1&param3=9&param4=1&param5=666&param6=3293",
+      "label": "Gameloft’s official game update"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan-indexed names and tie-in appearances"
+    },
+    {
+      "url": "https://www.quotev.com/story/13876086/Movie-whole-scripts/56",
+      "label": "Fan transcription of movie dialogue"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4131800/quotes/?item=qt3628249",
+      "label": "Film dialogue listing with generic guard labels"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T02:55:45.689Z",
+  "updatedAt": "2026-12-28T02:55:45.689Z"
+}
