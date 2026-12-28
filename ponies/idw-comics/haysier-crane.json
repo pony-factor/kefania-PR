@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "haysier-crane",
+  "name": "Haysier Crane",
+  "status": "draft",
+  "profile": "### Haysier Crane\n\nHaysier Crane is a fictional radio psychiatrist advertised on a Seaddle billboard in [Friendship Is Magic #65](https://pcclsky.wordpress.com/2020/08/09/my-little-pony-friendship-is-magic-reviews-comic-arc-35-idw-my-little-pony-friendship-is-magic-issue-65-queen-for-one-less-day/). The name is a pun on Frasier Crane; the advertisement, not an independently verified television appearance, is the source of this identity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #65"
+  ],
+  "namingHistory": "Name printed in a comic advertisement.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2020/08/09/my-little-pony-friendship-is-magic-reviews-comic-arc-35-idw-my-little-pony-friendship-is-magic-issue-65-queen-for-one-less-day/",
+      "label": "Issue #65 review"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Fan wiki index of comic references"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

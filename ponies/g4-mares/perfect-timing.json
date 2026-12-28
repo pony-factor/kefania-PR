@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "perfect-timing",
+  "name": "Perfect Timing",
+  "status": "draft",
+  "profile": "### Perfect Timing\n\nPerfect Timing is a fan-index name for a background mare associated with [“Winter Wrap Up”](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho) (Season 1, Episode 11). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: pale cream coat, lemon-yellow mane, and green eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Pale cream coat, lemon-yellow mane, and green eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Winter Wrap Up (S1E11; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho",
+      "label": "Winter Wrap Up — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}

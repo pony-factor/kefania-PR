@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "scarlet-heart",
+  "name": "Scarlet Heart",
+  "status": "draft",
+  "profile": "### Scarlet Heart\n\nScarlet Heart is a background pony indexed by fans in [“The Crystalling, Part 1”](https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4) (S6E1). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its pale yellow coat, pink mane, and dark magenta eyes. The same index uses the descriptive label “Yellow Crystal Pony.” This is a fan index label, not a verified official name.",
+  "aliases": [
+    "Yellow Crystal Pony"
+  ],
+  "appearance": "Pale yellow coat, pink mane, and dark magenta eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Crystalling, Part 1 (S6E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name and descriptive label Yellow Crystal Pony; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4",
+      "label": "The Crystalling, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

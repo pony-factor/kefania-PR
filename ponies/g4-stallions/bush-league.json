@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "bush-league",
+  "name": "Bush League",
+  "status": "draft",
+  "profile": "### Bush League\n\nBush League is a fan-index name attached to an earth pony stallion in the rodeo spectators shown in a flashback in [Appleloosa's Most Wanted](https://twibooru.org/3347330). Another [fan-tagged screenshot](https://twibooru.org/3688736) and a season character index identify the same background character. No official name, dialogue, or voice credit is verified.",
+  "aliases": [],
+  "appearance": "Earth pony stallion.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — S5E6 Appleloosa's Most Wanted (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/3347330",
+      "label": "Fan-tagged television screenshot"
+    },
+    {
+      "url": "https://twibooru.org/3688736",
+      "label": "Second fan-tagged screenshot"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}

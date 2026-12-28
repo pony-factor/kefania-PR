@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "praiser-pan",
+  "name": "Praiser Pan",
+  "status": "draft",
+  "profile": "### Praiser Pan\n\nPraiser Pan is the demanding art critic whose dismissal of Fluttershy's knitted sculpture and other entries troubles her in [Micro-Series #4](https://louderyay.blogspot.com/2013/05/comic-review-mlpfim-micro-series-issue.html?m=1). He also appears in [Friends Forever #7](https://louderyay.blogspot.com/2014/07/comic-review-mlp-friends-forever-7-luna.html?m=0). His role is documented in IDW comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #4",
+    "My Little Pony: Friends Forever #7"
+  ],
+  "namingHistory": "Named in the IDW comic.",
+  "sources": [
+    {
+      "url": "https://louderyay.blogspot.com/2013/05/comic-review-mlpfim-micro-series-issue.html?m=1",
+      "label": "Micro-Series #4 review"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/",
+      "label": "Comic review archive"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2014/07/comic-review-mlp-friends-forever-7-luna.html?m=0",
+      "label": "Friends Forever #7 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

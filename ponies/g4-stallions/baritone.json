@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "baritone",
+  "name": "Baritone",
+  "status": "draft",
+  "profile": "### Baritone\n\nBaritone is the fan-index name for a pony with a gray coat, dark slate mane, and golden-brown eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Winter Wrap Up](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E11), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also records that appearance. The episode concerns seasonal preparations in Ponyville; the name does not establish a musical profession, and no individual work team or action is verified.",
+  "aliases": [],
+  "appearance": "gray coat, dark slate mane, and golden-brown eyes (fan visual sources).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Winter Wrap Up (S1E11; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Winter Wrap Up episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T17:55:49.487Z",
+  "updatedAt": "2026-12-25T17:55:49.487Z"
+}

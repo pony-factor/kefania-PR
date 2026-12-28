@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "mama-biceps",
+  "name": "Mama Biceps",
+  "status": "draft",
+  "profile": "### Mama Biceps\n\nMama Biceps is a fan-index name for a background pony with a light gray coat, pale blue-gray mane, and pink eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Equestria Games](https://tv.apple.com/us/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E24), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also lists the name in that season. The fan name suggests a connection with Bulk Biceps, but a family relationship or sporting role is not verified.",
+  "aliases": [],
+  "appearance": "light gray coat, pale blue-gray mane, and pink eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Equestria Games (S4E24; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Equestria Games episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T00:51:53.431Z",
+  "updatedAt": "2026-12-26T00:51:53.431Z"
+}

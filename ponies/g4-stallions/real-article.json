@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "real-article",
+  "name": "Real Article",
+  "status": "draft",
+  "profile": "### Real Article\n\nReal Article is a fan-index name for a background stallion associated with [“Hearthbreakers”](https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05) (Season 5, Episode 20). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The fan index also uses the descriptive label Traveling Pony, not verified as an official name. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Warm tan coat, dark brown mane, and dark slate eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Hearthbreakers (S5E20; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hearthbreakers/umc.cmc.4qzafsgrt26ywy9cd4dy6sz05",
+      "label": "Hearthbreakers — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T09:54:28.275Z",
+  "updatedAt": "2026-12-26T09:54:28.275Z"
+}

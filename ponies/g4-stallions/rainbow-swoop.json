@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rainbow-swoop",
+  "name": "Rainbow Swoop",
+  "status": "draft",
+  "profile": "### Rainbow Swoop\n\nRainbow Swoop is a G4 blind-bag pony documented in the [March 2014 collector-card photographs and code guide](https://www.mlpmerch.com/2014/03/wave-10-blind-bag-codes-found.html), which identifies him as Wave 10 figure 18, code AT. The name is established in merchandise; no distinct television appearance or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "G4 Wave 10 miniature.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://www.mlpmerch.com/2014/03/wave-10-blind-bag-codes-found.html",
+      "label": "Wave 10 collector cards and code guide"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T12:59:08.467354Z",
+  "updatedAt": "2026-12-24T12:59:08.467354Z"
+}

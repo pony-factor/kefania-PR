@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "indiana-pones",
+  "name": "Indiana Pones",
+  "status": "draft",
+  "profile": "### Indiana Pones\n\nIndiana Pones is the fan name for an Indiana Jones-style background cameo in the season seven finale, Shadow Play. A [contemporary episode follow-up](https://www.equestriadaily.com/2017/10/shadow-play-parts-i-ii-episode-followup.html?variant=318122595779ltr) identifies the visual reference, and a [fan episode discussion](https://www.fimfiction.net/blog/766926/dont-meet-your-idols-finale-spoilers) independently uses the name. The cameo is distinct from Professor Fossil and is not literally the film character.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S7: Shadow Play"
+  ],
+  "namingHistory": "Fan name referring to Indiana Jones; no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2017/10/shadow-play-parts-i-ii-episode-followup.html?variant=318122595779ltr",
+      "label": "Shadow Play episode follow-up"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/766926/dont-meet-your-idols-finale-spoilers",
+      "label": "Contemporary finale discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T03:53:41.980Z",
+  "updatedAt": "2026-12-27T03:53:41.980Z"
+}

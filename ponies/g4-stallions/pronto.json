@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pronto",
+  "name": "Pronto",
+  "status": "draft",
+  "profile": "### Pronto\n\nPronto is the fan-index name for Cabbie, a taxi-cart driver in [Rarity Takes Manehattan](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E8) with a golden-tan earth pony with a bluish mane, blue eyes, and cabbie uniform. The [fan color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) pairs the two names. A [fan visual guide](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan) describes his checkered shield mark. The Hub's [contemporary guest-cast press release](https://www.equestriadaily.com/2013/12/full-synopsis-for-rarity-takes.html), reproduced by Equestria Daily, names Brian Drummond as Cabbie.",
+  "aliases": [
+    "Cabbie"
+  ],
+  "appearance": "golden-tan earth pony with a bluish mane, blue eyes, and cabbie uniform (fan visual sources).",
+  "speakingStatus": "Speaking role; Brian Drummond credited as Cabbie.",
+  "appearances": [
+    "Rarity Takes Manehattan (S4E8; credited role)"
+  ],
+  "namingHistory": "Credited role Cabbie; Pronto is the fan-index name.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Rarity Takes Manehattan episode listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan",
+      "label": "Fan visual character guide to Manehattan"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/12/full-synopsis-for-rarity-takes.html",
+      "label": "The Hub guest-cast press release reproduced by Equestria Daily"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T17:55:49.487Z",
+  "updatedAt": "2026-12-25T17:55:49.487Z"
+}

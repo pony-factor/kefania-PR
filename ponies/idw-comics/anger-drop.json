@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "anger-drop",
+  "name": "Anger Drop",
+  "status": "draft",
+  "profile": "### Anger Drop\n\nAnger Drop is a fan-indexed cameo pony based on comic artist Andy Price’s wife Alice. Price identifies his wife’s appearance in his [original artwork commentary](https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960), also discussed in a [comic annotation](https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/). The [fan-tagged panel](https://twibooru.org/3579371) and [comic appearance index](https://www.findmecomics.com/character/anger-drop) associate the cameo with the name Anger Drop. The creator confirms the cameo, not an independently verified spoken name.",
+  "aliases": [],
+  "appearance": "Background comic cameo based on Andy Price’s wife.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #1, page 3"
+  ],
+  "namingHistory": "Fan-indexed name; creator confirms the cameo identity but not the spoken name.",
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/andypriceart/art/MLP%3AFIM-Page-3-issue-1-332168960",
+      "label": "Andy Price original comic page"
+    },
+    {
+      "url": "https://comicsalliance.com/annotated-my-little-pony-friendship-is-magic-volume-one/",
+      "label": "Comic annotation"
+    },
+    {
+      "url": "https://twibooru.org/3579371",
+      "label": "Fan-tagged panel"
+    },
+    {
+      "url": "https://www.findmecomics.com/character/anger-drop",
+      "label": "Comic appearance index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T14:53:21.385Z",
+  "updatedAt": "2026-12-27T14:53:21.385Z"
+}

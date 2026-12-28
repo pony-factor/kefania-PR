@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sacks-roamer",
+  "name": "Sacks Roamer",
+  "status": "draft",
+  "profile": "### Sacks Roamer\n\nDoctor Sacks Roamer is an antiquities thief and dealer in the IDW comic [Friendship Is Magic #87–88](https://www.tonyfleecs.com/collections/my-little-pony-pages/products/friendship-is-magic-88-pg-20). He uses the Draytona Breach 500 race as cover for smuggling a stolen artifact across the Yakyakistani border. His role is documented in the publisher solicitation and contemporary issue coverage.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #87–88"
+  ],
+  "namingHistory": "Named in the licensed IDW comic.",
+  "sources": [
+    {
+      "url": "https://www.tonyfleecs.com/collections/my-little-pony-pages/products/friendship-is-magic-88-pg-20",
+      "label": "Tony Fleecs original comic art and publisher synopsis"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/11/my-little-pony-friendship-is-magic-87.html?variant=318122590%29",
+      "label": "Issue #87 solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/03/lets-review-friendship-is-magic-88.html?variant=3hy",
+      "label": "Issue #88 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}

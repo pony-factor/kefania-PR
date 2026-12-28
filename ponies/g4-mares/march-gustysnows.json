@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "march-gustysnows",
+  "name": "March Gustysnows",
+  "status": "draft",
+  "profile": "### March Gustysnows\n\nMarch Gustysnows is the fandom name for the Whinnyapolis Delegate who speaks in Princess Spike. An [Equestria Daily character feature](https://www.equestriadaily.com/2019/03/15-under-appreciated-background-ponies_10.html) describes her bundled-up outfit, coffee-cup cutie mark, regional accent, and Tabitha St. Germain’s voice performance. A [fan naming profile](https://mlp.huijiwiki.com/wiki/March_Gustysnows) distinguishes the fandom name from the delegate role.",
+  "aliases": [
+    "Whinnyapolis Delegate"
+  ],
+  "appearance": "Warm hat and clothing, coffee-cup cutie mark.",
+  "speakingStatus": "Speaking role; Tabitha St. Germain according to the character feature.",
+  "appearances": [
+    "Princess Spike (S5E10)"
+  ],
+  "namingHistory": "Fandom name, not an established spoken name; Whinnyapolis Delegate is the role designation.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2019/03/15-under-appreciated-background-ponies_10.html",
+      "label": "Fandom character feature"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/March_Gustysnows",
+      "label": "Fan naming profile"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T21:52:18.016003Z",
+  "updatedAt": "2026-12-24T21:52:18.016003Z"
+}

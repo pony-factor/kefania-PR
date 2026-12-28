@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fly-wishes",
+  "name": "Fly Wishes",
+  "status": "draft",
+  "profile": "### Fly Wishes\n\nFly Wishes is a fan-index name for a background pony with a golden-tan coat, light teal-blue mane, and dark blue-violet eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [A Friend in Deed](https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E18), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the name in that season. Pinkie tries to befriend Cranky Doodle Donkey in this episode. No individual interaction or occupation is documented.",
+  "aliases": [],
+  "appearance": "golden-tan coat, light teal-blue mane, and dark blue-violet eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "A Friend in Deed (S2E18; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed A Friend in Deed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T02:51:11.470Z",
+  "updatedAt": "2026-12-26T02:51:11.470Z"
+}

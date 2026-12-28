@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "sunset-dawn",
+  "name": "Sunset Dawn",
+  "status": "draft",
+  "profile": "### Sunset Dawn\n\nSunset Dawn is a background pony identified in the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Where the Apple Lies”](https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a) (S6E23). The indexed design has rose-red coat, golden-yellow mane, and teal eyes. The episode features Applejack recalling her earlier dishonesty; no individual scene role is verified. The [fan season index](https://www.reddit.com/r/MLPIOS/comments/euuc13) also lists the name.",
+  "aliases": [],
+  "appearance": "Rose-red coat, golden-yellow mane, and teal eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Where the Apple Lies (S6E23; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Where the Apple Lies — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:47.196Z",
+  "updatedAt": "2026-12-26T15:56:47.196Z"
+}

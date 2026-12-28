@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "linked-hearts",
+  "name": "Linked Hearts",
+  "status": "draft",
+  "aliases": [],
+  "profile": "### Linked Hearts\n\nLinked Hearts is a fan-indexed background mare associated with [Lesson Zero](https://www.youtube.com/watch?v=Kyh1hja1ts0) in the [season-two fan character index](https://www.reddit.com/r/MLPIOS/comments/eqmct9). The [wiki-derived color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a white coat and blue mane. A [fan wiki comparison of Éclair Crème](https://mlp.huijiwiki.com/wiki/Eclair_Cr%C3%A8me) also refers to Linked Hearts’ cutie mark. Neither the name nor any individual dialogue or voice credit is verified in official sources.",
+  "appearance": "White coat, sky-blue mane (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Lesson Zero (S2E3; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Kyh1hja1ts0",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Season-two fan character index"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived fan color archive"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Eclair_Cr%C3%A8me",
+      "label": "Fan wiki cutie mark comparison"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T01:53:52.549Z",
+  "updatedAt": "2026-12-28T01:53:52.549Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lilac-blossom",
+  "name": "Lilac Blossom",
+  "status": "draft",
+  "profile": "### Lilac Blossom\n\nLilac Blossom is a fan-index name for a background mare with a pale lilac coat, vivid violet mane, and light gray-lilac eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [A Canterlot Wedding, Part 2](https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E26), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the name under the wedding story. The finale follows Twilight rescuing Cadance and confronting Chrysalis; no individual role for this design is verified. No verified connection with similarly named Lilac characters.",
+  "aliases": [],
+  "appearance": "pale lilac coat, vivid violet mane, and light gray-lilac eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "A Canterlot Wedding, Part 2 (S2E26; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-canterlot-wedding---part-2/umc.cmc.3pdm92fv7nvevfzbfjfr199hw?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed A Canterlot Wedding, Part 2 episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T23:51:06.401Z",
+  "updatedAt": "2026-12-25T23:51:06.401Z"
+}

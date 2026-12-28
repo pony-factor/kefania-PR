@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "bella-brella",
+  "name": "Bella Brella",
+  "status": "draft",
+  "profile": "### Bella Brella\n\nBella Brella is the fan-index name for a pony with a pale pink coat, vivid purple mane, and turquoise eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Filli Vanilli](https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E14); a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also lists the appearance. The episode concerns the Ponytones, but the fan sources do not establish her membership or singing role.",
+  "aliases": [],
+  "appearance": "pale pink coat, vivid purple mane, and turquoise eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Filli Vanilli (S4E14; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Filli Vanilli episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T14:50:54.290Z",
+  "updatedAt": "2026-12-25T14:50:54.290Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "marcie-pan",
+  "name": "Marcie Pan",
+  "status": "draft",
+  "profile": "### Marcie Pan\n\nMarcie Pan sells irresistible sweets with Fawn Doo in Friends Forever #12. The [IDW solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-12) explains why Pinkie Pie needs Twilight’s help resisting the snacks; an [illustrated character review](https://www.equestriadaily.com/2018/05/lets-review-comic-ocs.html) identifies both sellers and their paired red-and-yellow costumes, noting Marcie’s prominent bow and their lack of dialogue in this issue. The [licensed mobile game profile transcription](https://all-the-ponies.com/en/pony/Pony_Marcie_Pan) separately identifies Marcie as responsible for the cart’s turnovers.",
+  "aliases": [],
+  "appearance": "Frilly costume, bow, red-and-yellow palette.",
+  "speakingStatus": "Silent in Friends Forever #12 according to the review; no verified television voice.",
+  "appearances": [
+    "Friends Forever #12 (2014, IDW)",
+    "My Little Pony mobile game"
+  ],
+  "namingHistory": "Name confirmed in the licensed game profile transcription and comic character review.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-12",
+      "label": "IDW solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/05/lets-review-comic-ocs.html",
+      "label": "Illustrated character review"
+    },
+    {
+      "url": "https://all-the-ponies.com/en/pony/Pony_Marcie_Pan",
+      "label": "Mobile game profile transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T18:53:09.976815Z",
+  "updatedAt": "2026-12-24T18:53:09.976815Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "commander-ironhead",
+  "name": "Commander Ironhead",
+  "profile": "### Commander Ironhead\n\nCommander Ironhead commands the Royal Legion in Rainbow Dash's retelling of Flash Magnus's legend in [Campfire Tales](https://tubitv.com/en-gb/tv-shows/200165196/s07-e16-campfire-tales). When dragons capture several cadets, he entrusts Magnus with the fireproof shield Netitus, then retrieves the missing soldiers while Magnus distracts the dragons. The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=68367) names him in dialogue; the [cast index](https://pro.imdb.com/title/tt6574078/) lists Paul Dobson as his voice. His role belongs to the ancient legend narrated in the G4 television continuity, rather than to the modern Wonderbolts.",
+  "appearance": "Royal Legion commander in Flash Magnus's legend.",
+  "speakingStatus": "Speaking; Paul Dobson is listed in the cast index.",
+  "appearances": [
+    "Campfire Tales (S7E16)"
+  ],
+  "namingHistory": "Named in episode dialogue and the cast index.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/en-gb/tv-shows/200165196/s07-e16-campfire-tales",
+      "label": "Licensed Campfire Tales episode"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68367",
+      "label": "Episode transcript: Flash Magnus's legend"
+    },
+    {
+      "url": "https://pro.imdb.com/title/tt6574078/",
+      "label": "IMDbPro cast index"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-25T01:49:59.635Z",
+  "updatedAt": "2026-12-25T01:49:59.635Z"
+}

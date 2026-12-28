@@ -1,0 +1,28 @@
+{
+  "packId": "g4-stallions",
+  "slug": "check-mate",
+  "name": "Check Mate",
+  "profile": "### Check Mate\n\nCheck Mate is a Crystal Empire background pony indexed in [The Crystal Empire, Part 2](https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies a lavender-coated design with muted yellow-brown mane in that episode. No particular role at the Crystal Faire or spoken name has been verified.",
+  "appearance": "Fan-indexed lavender coat, muted yellow-brown mane.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Crystal Empire, Part 2 (S3E2; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystal-empire---part-2/umc.cmc.4o21p5bnb9af10d7gedd84rtm?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "The Crystal Empire, Part 2 — licensed episode listing"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "loose-tracks",
+  "name": "Loose Tracks",
+  "status": "draft",
+  "profile": "### Loose Tracks\n\nLoose Tracks is the elderly stationmaster who encounters the magically grown Cutie Mark Crusaders in [Growing Up Is Hard to Do](https://tubitv.com/tv-shows/200165143/s09-e22-growing-up-is-hard-to-do). He talks with them during their railway journey, as noted in this [season-nine character guide](https://www.equestriadaily.com/2019/12/a-guide-to-pony-tears-season-nine.html). The [fan color guide](https://mlpvector.club/cg/pony/v/518-Loose-Tracks) identifies him by his teal coat and pale yellow mane.",
+  "aliases": [],
+  "appearance": "Teal coat, pale yellow mane, and gold eyes in the fan color guide.",
+  "speakingStatus": "Speaking stationmaster; individual voice credit not independently verified.",
+  "appearances": [
+    "Growing Up Is Hard to Do (S9E22)"
+  ],
+  "namingHistory": "Name used by fan character indexes; spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165143/s09-e22-growing-up-is-hard-to-do",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/12/a-guide-to-pony-tears-season-nine.html",
+      "label": "Season-nine character guide"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/518-Loose-Tracks",
+      "label": "Fan color reference"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Growing_Up_is_Hard_to_Do",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T18:53:31.763Z",
+  "updatedAt": "2026-12-27T18:53:31.763Z"
+}

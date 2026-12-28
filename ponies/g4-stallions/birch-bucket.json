@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "birch-bucket",
+  "name": "Birch Bucket",
+  "status": "draft",
+  "profile": "### Birch Bucket\n\nBirch Bucket is a G4 pony indexed by fans in [“Applejack’s Day Off”](https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q) (S6E10), the episode featuring the Ponyville spa. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale mint coat, pale blue mane, and green eyes. Fan-index name paired with the descriptive index label Spa Worker; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Pale mint coat, pale blue mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Applejack’s Day Off (S6E10; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name paired with the descriptive index label Spa Worker; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q",
+      "label": "Applejack’s Day Off — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:51:57.405Z",
+  "updatedAt": "2026-12-26T19:51:57.405Z"
+}

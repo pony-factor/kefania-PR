@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "strawberry-lime",
+  "name": "Strawberry Lime",
+  "status": "draft",
+  "profile": "### Strawberry Lime\n\nStrawberry Lime is a background pony identified in a [fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) for [“The Best Night Ever”](https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf) (S1E26). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a pale mint-green coat, bright pink mane, and violet eyes. No occupation or relationship to other Strawberry ponies is established.",
+  "aliases": [],
+  "appearance": "Pale mint-green coat, bright pink mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Best Night Ever (S1E26; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf",
+      "label": "The Best Night Ever — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:02.341Z",
+  "updatedAt": "2026-12-26T15:56:02.341Z"
+}

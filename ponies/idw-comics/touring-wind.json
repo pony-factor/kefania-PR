@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "touring-wind",
+  "name": "Touring Wind",
+  "status": "draft",
+  "profile": "### Touring Wind\n\nTouring Wind is the Modern Mare fashion magazine editor whose interest in the wedding venture puts Rarity under pressure in [Friends Forever #19](https://comicpreviews.com/products/my-little-pony-friends-forever-19). Her planned visit accelerates the preparations, as the [story review](https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-my-little-pony_23.html) describes. An [illustrated review](https://www.equestriadaily.com/2018/03/lets-review-friends-forever-19.html) identifies her by her striking glasses and feather boa.",
+  "aliases": [],
+  "appearance": "Thick glasses and a feather boa in the comic.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #19 (IDW, 2015)"
+  ],
+  "namingHistory": "Name and occupation identified in the secondary comic reviews; no television identity established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-19",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-my-little-pony_23.html",
+      "label": "Contemporary story review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/03/lets-review-friends-forever-19.html",
+      "label": "Illustrated comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T19:56:17.842450Z",
+  "updatedAt": "2026-12-24T19:56:17.842450Z"
+}

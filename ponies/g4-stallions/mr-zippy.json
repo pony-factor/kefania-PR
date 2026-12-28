@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-zippy",
+  "name": "Mr. Zippy",
+  "status": "draft",
+  "profile": "### Mr. Zippy\n\nMr. Zippy is the fan-named mailpony who accidentally hands Fluttershy the wrong letters in Putting Your Hoof Down. He returns with the correct delivery, but Fluttershy reacts harshly to the mistake. The [fan-maintained transcript](https://mylittlepony.neoseeker.com/wiki/Putting_Your_Hoof_Down/Transcript) identifies the role as Mailpony, and the [fan naming index](https://www.fimfiction.net/group/204531/ponies-with-glasses) supplies the name. IMDbPro attributes the uncredited voice to Trevor Devall.",
+  "aliases": [
+    "Mailpony"
+  ],
+  "appearance": "Bespectacled mail carrier according to the fandom list.",
+  "speakingStatus": "Speaks in Putting Your Hoof Down; Trevor Devall listed as uncredited by IMDbPro.",
+  "appearances": [
+    "Putting Your Hoof Down (S2E19)"
+  ],
+  "namingHistory": "Fandom name; transcript gives the role designation Mailpony.",
+  "sources": [
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Putting_Your_Hoof_Down/Transcript",
+      "label": "Fan-maintained episode transcript"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/204531/ponies-with-glasses",
+      "label": "Fan naming index"
+    },
+    {
+      "url": "https://pro.imdb.com/title/tt2230279/",
+      "label": "IMDbPro cast index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T22:53:05.615021Z",
+  "updatedAt": "2026-12-24T22:53:05.615021Z"
+}

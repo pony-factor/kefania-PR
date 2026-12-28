@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "inky-quills",
+  "name": "Inky Quills",
+  "status": "draft",
+  "profile": "### Inky Quills\n\nInky Quills is a Maretopolis Gazette reporter in the Power Ponies' comic-book world. In [IDW's 2014 annual](https://mlpfr.ponies.fr/spike/YP-PDF-ANNUAL2014.pdf#page=13), the reporter interviews Miss Matter-Horn about the superhero team's success. The name and occupation are given in the comic, not established as a television character.",
+  "aliases": [],
+  "appearance": "Brown journalist hat and notepad.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony Annual 2014"
+  ],
+  "namingHistory": "Named in the licensed IDW comic.",
+  "sources": [
+    {
+      "url": "https://mlpfr.ponies.fr/spike/YP-PDF-ANNUAL2014.pdf#page=13",
+      "label": "Annual 2014, reporter introduction"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T02:51:05.415Z",
+  "updatedAt": "2026-12-27T02:51:05.415Z"
+}

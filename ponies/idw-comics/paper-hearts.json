@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T05:56:01.872Z",
+  "updatedAt": "2026-12-28T05:56:01.872Z",
+  "slug": "paper-hearts",
+  "name": "Paper Hearts",
+  "profile": "### Paper Hearts\n\nPaper Hearts is artist Mary Bellamy's original alicorn character, not an established television-continuity royal. Bellamy explains the chosen name in her [June 2014 blog](https://zorilita.blogspot.com/2014/06/), connecting it to her writing and drawing. The [fan alicorn appearance index](https://mlp.huijiwiki.com/wiki/%E5%A4%A9%E8%A7%92%E5%85%BD) identifies a silhouette and a partial figure on Bellamy's licensed IDW *Friendship Is Magic* #36 and #43 variant covers, respectively; the [#36 cover credit](https://www.comics.org/issue/1498232/) and [#43 cover credit](https://www.comics.org/issue/1777025/?display=grid) corroborate the artist, not the individual character identification. These are cover-art appearances, not verified narrative roles.",
+  "appearance": "Alicorn original character; fan index identifies silhouette and partial cover appearances.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Creator-chosen original character name, established in Bellamy's own blog.",
+  "appearances": [
+    "IDW Friendship Is Magic #36 variant cover (fan-identified)",
+    "IDW Friendship Is Magic #43 variant cover (fan-identified)"
+  ],
+  "sources": [
+    {
+      "url": "https://zorilita.blogspot.com/2014/06/",
+      "label": "Mary Bellamy's June 2014 creator blog"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%A4%A9%E8%A7%92%E5%85%BD",
+      "label": "Fan alicorn appearance index"
+    },
+    {
+      "url": "https://www.comics.org/issue/1498232/",
+      "label": "Grand Comics Database #36 cover credit"
+    },
+    {
+      "url": "https://www.comics.org/issue/1777025/?display=grid",
+      "label": "Grand Comics Database #43 variant credit"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/11/exclusive-mlp-friendship-is-magic-36.html",
+      "label": "IDW issue #36 preview and variant credit"
+    }
+  ]
+}

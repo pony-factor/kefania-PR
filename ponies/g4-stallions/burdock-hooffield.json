@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "burdock-hooffield",
+  "name": "Burdock Hooffield",
+  "profile": "### Burdock Hooffield\n\nBurdock Hooffield is the tan pony with reddish mane identified in a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) among the Hooffields in [The Hooffields and McColts](https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts). The episode concerns Twilight and Fluttershy helping two families settle their feud. His individual actions and name in dialogue have not been established.",
+  "aliases": [],
+  "appearance": "Fan-indexed tan coat, reddish mane, and teal eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Hooffields and McColts (S5E23; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165240/s05-e23-the-hooffields-and-mccolts",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T03:56:43.334Z",
+  "updatedAt": "2026-12-25T03:56:43.334Z"
+}

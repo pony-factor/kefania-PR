@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "egon",
+  "name": "Egon",
+  "status": "draft",
+  "profile": "### Egon\n\nEgon is the fan-indexed pest control pony in [“Bloom and Gloom”](https://tv.apple.com/us/episode/bloom-and-gloom/umc.cmc.3ofdy9c0rbp9su1dl1qwfl2o6) (S5E4). The fan gallery connects this character with Twittermites. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Olive coat, off-white mane, and green eyes. Egon is a fandom nickname associated with the indexed label Pest Control Pony; official spoken naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Olive coat, off-white mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Bloom and Gloom (S5E4; fan-indexed identity)"
+  ],
+  "namingHistory": "Egon is a fandom nickname associated with the indexed label Pest Control Pony; official spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/bloom-and-gloom/umc.cmc.3ofdy9c0rbp9su1dl1qwfl2o6",
+      "label": "Bloom and Gloom — licensed episode listing"
+    },
+    {
+      "url": "https://www.deviantart.com/mlp-unappreciated/posts",
+      "label": "Fan character gallery index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:58:12.204Z",
+  "updatedAt": "2026-12-26T17:58:12.204Z"
+}

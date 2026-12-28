@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "starry-eyed",
+  "name": "Starry Eyed",
+  "status": "draft",
+  "profile": "### Starry Eyed\n\nStarry Eyed is the Canterlot telescope maker in [Friends Forever #3](https://www.g-mart.com/static/f127997.html). As described by the [contemporary comic review](https://www.fimfiction.net/blog/296947/comic-review-friends-forever-3), Spike wants a telescope for Twilight's birthday, but Starry Eyed needs lenses, prompting Spike and Celestia's trip to Crystal Mountain. A [second comic review](https://pcclsky.wordpress.com/2015/04/) and the [comic issue index](https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/) identify the character. This is an IDW comic role rather than a television credit.",
+  "aliases": [],
+  "appearance": "Telescope maker; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friends Forever #3"
+  ],
+  "namingHistory": "Name reported in reviews and comic issue index.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/296947/comic-review-friends-forever-3",
+      "label": "Contemporary Friends Forever #3 comic review"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/04/",
+      "label": "Comic review archive, April 2015"
+    },
+    {
+      "url": "https://www.g-mart.com/static/f127997.html",
+      "label": "Friends Forever #3 solicitation"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/",
+      "label": "Comic character fan issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T09:54:53.857Z",
+  "updatedAt": "2026-12-27T09:54:53.857Z"
+}

@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "nightjar",
+  "name": "Nightjar",
+  "status": "draft",
+  "profile": "### Nightjar\n\nNightjar is a background pony indexed by fans in [“Filli Vanilli”](https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u) (S4E14). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its near-white coat, charcoal mane, and green eyes. The same index uses the descriptive label “Pegasus Dad.” This is a fan index label, not a verified official name.",
+  "aliases": [
+    "Pegasus Dad"
+  ],
+  "appearance": "Near-white coat, charcoal mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Filli Vanilli (S4E14; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name and descriptive label Pegasus Dad; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u",
+      "label": "Filli Vanilli — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

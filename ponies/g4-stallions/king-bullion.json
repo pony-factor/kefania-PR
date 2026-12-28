@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "king-bullion",
+  "name": "King Bullion",
+  "status": "draft",
+  "profile": "### King Bullion\n\nKing Bullion is the unicorn king and Princess Platinum’s father in Amy Keating Rogers’s licensed 2014 companion book [The Journal of the Two Sisters](https://books.google.com/books/about/My_Little_Pony_The_Journal_of_the_Two_Si.html?id=KI2ADwAAQBAJ). This is a book-continuity character; a television appearance, visual depiction, or voice actor has not been verified.",
+  "aliases": [],
+  "appearance": "Unicorn; colors unverified.",
+  "speakingStatus": "No television speaking role or voice credit verified.",
+  "appearances": [
+    "The Journal of the Two Sisters (2014; licensed companion book)"
+  ],
+  "namingHistory": "Named in the licensed companion book.",
+  "sources": [
+    {
+      "url": "https://share.libbyapp.com/title/1759625",
+      "label": "Library edition of The Journal of the Two Sisters"
+    },
+    {
+      "url": "https://books.google.com/books/about/My_Little_Pony_The_Journal_of_the_Two_Si.html?id=KI2ADwAAQBAJ",
+      "label": "Publisher metadata and book listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:58:57.301Z",
+  "updatedAt": "2026-12-26T20:58:57.301Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "affero",
+  "name": "Affero",
+  "status": "draft",
+  "profile": "### Affero\n\nAffero is the fan-index name for a pony with a strong blue coat, vivid orange mane, and golden eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [The Best Night Ever](https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E26), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also records that appearance. The episode depicts the Grand Galloping Gala, but a personal social or professional role is not established.",
+  "aliases": [],
+  "appearance": "strong blue coat, vivid orange mane, and golden eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Best Night Ever (S1E26; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Best Night Ever episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T16:54:54.336Z",
+  "updatedAt": "2026-12-25T16:54:54.336Z"
+}

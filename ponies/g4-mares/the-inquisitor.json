@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "the-inquisitor",
+  "name": "The Inquisitor",
+  "status": "draft",
+  "profile": "### The Inquisitor\n\nThe Inquisitor is a background G4 pony indexed by fans in [“Winter Wrap Up”](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho) (S1E11), Ponyville’s seasonal preparations. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Muted olive-beige coat, brown mane, and pink eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Muted olive-beige coat, brown mane, and pink eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Winter Wrap Up (S1E11; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho",
+      "label": "Winter Wrap Up — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

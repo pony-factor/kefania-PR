@@ -1,0 +1,41 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "water-spout",
+  "name": "Water Spout",
+  "status": "draft",
+  "profile": "### Water Spout\n\nWater Spout is a fan-indexed young pony associated with the School of Friendship. A [contemporary episode review](https://www.fimfiction.net/blog/856700/shes-all-yak-review-late-night-foals) identifies him at the school dance in [She's All Yak](https://tv.apple.com/ca/episode/elle-est-toute-yak/umc.cmc.3d0yv6ueezm0q4jz0ki2sb1tj?l=fr&showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), while the [season eight fan index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) also lists him in [School Daze](https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The large [fan-tagged finale clip](https://twibooru.org/2434108?q=lemon+crumble) likewise indexes his name among the students. No independent character dialogue or romance is established by those sources.",
+  "aliases": [],
+  "appearance": "Young pony indexed among School of Friendship students.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Daze (fan-indexed)",
+    "Friendship is Magic S9E7: She's All Yak (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/856700/shes-all-yak-review-late-night-foals",
+      "label": "Contemporary episode review"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/elle-est-toute-yak/umc.cmc.3d0yv6ueezm0q4jz0ki2sb1tj?l=fr&showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed She's All Yak episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Daze Part I listing"
+    },
+    {
+      "url": "https://twibooru.org/2434108?q=lemon+crumble",
+      "label": "Fan-tagged finale clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T07:51:55.664Z",
+  "updatedAt": "2026-12-27T07:51:55.664Z"
+}

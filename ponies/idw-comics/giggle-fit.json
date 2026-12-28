@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "giggle-fit",
+  "name": "Giggle Fit",
+  "status": "draft",
+  "profile": "### Giggle Fit\n\nGiggle Fit is the fan-indexed name of the third from the left figure in [this group of clown pupils](https://twibooru.org/2919030) in Pinkie Pie's [Micro-Series #5](https://www.comics.org/issue/1120926/). The [licensed issue preview](https://comicsalliance.com/my-little-pony-friendship-is-magic-micro-series-pinkie-pie-preview-idw/) establishes Ponyacci's clown-story context. The indexed panel supports the character's appearance in this IDW comic, but does not establish official naming, dialogue, or individual acts.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #5"
+  ],
+  "namingHistory": "Fan-indexed comic name; official dialogue or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2919030",
+      "label": "Fan-indexed comic panel"
+    },
+    {
+      "url": "https://www.comics.org/issue/1120926/",
+      "label": "Grand Comics Database issue #5"
+    },
+    {
+      "url": "https://comicsalliance.com/my-little-pony-friendship-is-magic-micro-series-pinkie-pie-preview-idw/",
+      "label": "Publisher-supplied Micro-Series #5 preview"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T03:53:41.980Z",
+  "updatedAt": "2026-12-27T03:53:41.980Z"
+}

@@ -1,0 +1,24 @@
+{
+  "packId": "g4-colts",
+  "slug": "pop-fly",
+  "name": "Pop Fly",
+  "profile": "### Pop Fly\n\nPop Fly is a credited character performer on the official 2015 Friendship is Magic holiday album _A Pony Kind of Christmas_. [Hasbro's album announcement](https://newsroom.hasbro.com/news-releases/news-release-details/hasbro-studios-and-sony-musiclegacy-recordings-release-my-little) lists him as the performer of “Last Year I Got Coal for Christmas.” The credit establishes his name in the album's context, but does not establish a particular illustrated colt or a television appearance.",
+  "appearance": "No verified design.",
+  "speakingStatus": "Credited album vocalist; individual voice actor and television dialogue not verified.",
+  "appearances": [
+    "A Pony Kind of Christmas (2015; album performer)"
+  ],
+  "namingHistory": "Official Hasbro and Sony album announcement. No confirmed link to a television character.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://newsroom.hasbro.com/news-releases/news-release-details/hasbro-studios-and-sony-musiclegacy-recordings-release-my-little",
+      "label": "Hasbro and Sony Music — official album announcement"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}

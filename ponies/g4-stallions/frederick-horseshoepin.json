@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "frederick-horseshoepin",
+  "name": "Frederick Horseshoepin",
+  "status": "draft",
+  "profile": "### Frederick Horseshoepin\n\nFrederick Horseshoepin is identified by a [fan character profile](https://archive.baltosource.org/little_pony/en/chars/52990.html) as the gala ensemble pianist in [“The Best Night Ever”](https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf) (S1E26). His formal collar and red bow tie distinguish him; the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records his tan coat, white mane, and green eyes. A [2013 report on the licensed Gameloft mobile game](https://www.equestriadaily.com/2013/06/gamelofty-pony-game-update-on-android.html) names Frederick Horseshoepin, although this does not establish that the name is spoken in the television series.",
+  "aliases": [],
+  "appearance": "Tan coat, white mane, bright green eyes, and formal collar and red bow tie.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Best Night Ever (S1E26; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name also reported in a 2013 Gameloft game update; no spoken TV name or direct game record independently verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf",
+      "label": "The Best Night Ever — licensed episode listing"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/52990.html",
+      "label": "Fan profile of the gala ensemble pianist"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/06/gamelofty-pony-game-update-on-android.html",
+      "label": "2013 report on the Gameloft mobile game update"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

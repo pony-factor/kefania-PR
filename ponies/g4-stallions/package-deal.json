@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "package-deal",
+  "name": "Package Deal",
+  "status": "draft",
+  "profile": "### Package Deal\n\nPackage Deal is a fan name attributed to the delivery pony in [Rarity Investigates!](https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates). The scene involves a delivery of the wrong rhinestones to Rarity and a request for another delivery, as recorded in the [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64643). The [episode cast listing](https://www.imdb.com/title/tt4534326/fullcredits/) reports Brian Drummond as Delivery Pony. A [fan retelling](https://www.fanfiction.net/s/12594666/111/Friendship-is-Magic-The-Seventh-Element) attaches the name Package Deal to the pony; the retelling is a separate fan-created continuity, not evidence of official naming.",
+  "aliases": [
+    "Delivery Pony"
+  ],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Brian Drummond is reported as Delivery Pony.",
+  "appearances": [
+    "Rarity Investigates! (S5E15)"
+  ],
+  "namingHistory": "Delivery Pony is the reported episode role credit. Package Deal is a name used in a fan retelling; official name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165250/s05-e15-rarity-investigates",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mEnt0IAXUBA",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64643",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4534326/fullcredits/",
+      "label": "Reported episode cast listing"
+    },
+    {
+      "url": "https://www.fanfiction.net/s/12594666/111/Friendship-is-Magic-The-Seventh-Element",
+      "label": "Fan retelling naming the delivery character"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/09/02/cookie-fonster-reviews-every-mlp-episode-part-51-rarity-investigates/",
+      "label": "Episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T21:53:43.202Z",
+  "updatedAt": "2026-12-27T21:53:43.202Z"
+}

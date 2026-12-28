@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "buried-lede",
+  "name": "Buried Lede",
+  "status": "draft",
+  "profile": "### Buried Lede\n\nBuried Lede is the newspaper reporter who interviews characters about Rarity’s new shop in [“The Saddle Row Review”](https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0) (Season 6, Episode 9). The [episode credits](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/9/credits) list Alan Marriott under Buried Lede and Mr. Stripes. A [contemporary fan article](https://henchman4hire.com/2016/09/07/6-more-great-cameos-on-my-little-pony-friendship-is-magic/) discusses the reporter’s resemblance to J. Jonah Jameson; that resemblance is a fan interpretation, not a confirmed production reference. The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records his orange coat, brown mane, and gold eyes.",
+  "aliases": [],
+  "appearance": "Orange coat, brown mane, and gold eyes.",
+  "speakingStatus": "Speaking role; Alan Marriott is listed in episode cast credits.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Saddle Row Review (S6E9; credited identity)"
+  ],
+  "namingHistory": "Name appears in episode cast credits; spoken or merchandise naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0",
+      "label": "The Saddle Row Review — licensed episode listing"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/9/credits",
+      "label": "Episode cast credits on Plex"
+    },
+    {
+      "url": "https://henchman4hire.com/2016/09/07/6-more-great-cameos-on-my-little-pony-friendship-is-magic/",
+      "label": "Contemporary fan article on the reporter"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T13:58:12.690Z",
+  "updatedAt": "2026-12-26T13:58:12.690Z"
+}

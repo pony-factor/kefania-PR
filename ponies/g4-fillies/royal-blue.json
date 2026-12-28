@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "royal-blue",
+  "name": "Royal Blue",
+  "status": "draft",
+  "profile": "### Royal Blue\n\nRoyal Blue is a background pony identified in the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Call of the Cutie”](https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk) (S1E12). The indexed design has light gray coat, light blue mane, and pale lavender eyes. The episode concerns Apple Bloom seeking her cutie mark; no royal connection is verified. The [fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also lists the name.",
+  "aliases": [],
+  "appearance": "Light gray coat, light blue mane, and pale lavender eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Call of the Cutie (S1E12; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk",
+      "label": "Call of the Cutie — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:47.196Z",
+  "updatedAt": "2026-12-26T15:56:47.196Z"
+}

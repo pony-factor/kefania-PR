@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "barber-groomsby",
+  "name": "Barber Groomsby",
+  "status": "draft",
+  "profile": "### Barber Groomsby\n\nBarber Groomsby is a G4 blind-bag miniature whose Wave 7 US collector-card description says he helps ponies keep their manes looking good, as transcribed by [Strawberry Reef](https://www.strawberryreef.com/Index/g4characters.html). The card establishes his name and grooming theme, not a confirmed television occupation or role.",
+  "aliases": [],
+  "appearance": "G4 Wave 7 miniature.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://www.strawberryreef.com/Index/g4characters.html",
+      "label": "Transcribed Wave 7 collector-card text"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T13:54:22.610044Z",
+  "updatedAt": "2026-12-24T13:54:22.610044Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pigpen",
+  "name": "Pigpen",
+  "status": "draft",
+  "profile": "### Pigpen\n\nPigpen is a fan-index name for a disheveled stallion passed over during the Cutie Mark Crusaders’ search for a prospective partner for Cheerilee in [“Hearts and Hooves Day”](https://tubitv.com/tv-shows/200198947/s02-e17-hearts-and-hooves-day) (Season 2, Episode 17). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Beige coat and a brown-gray mane obscuring the eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Hearts and Hooves Day (S2E17; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200198947/s02-e17-hearts-and-hooves-day",
+      "label": "Hearts and Hooves Day — licensed episode listing"
+    },
+    {
+      "url": "https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies",
+      "label": "Fan character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T05:52:03.707Z",
+  "updatedAt": "2026-12-26T05:52:03.707Z"
+}

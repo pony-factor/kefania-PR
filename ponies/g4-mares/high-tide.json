@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "high-tide",
+  "name": "High Tide",
+  "status": "draft",
+  "profile": "### High Tide\n\nHigh Tide is a fan-indexed background earth pony from Friendship is Magic, distinguishable by her shell-themed accessories and warm-colored mane. The [fan color guide](https://mlpvector.club/cg/pony/v/535-High-Tide) identifies her in [The Hearth’s Warming Club](https://tubitv.com/tv-shows/200165177/s08-e15-the-hearth-s-warming-club) and The Ending of the End. She is distinct from the G1 character of the same name.",
+  "aliases": [],
+  "appearance": "Pale yellow coat, pink-peach striped mane, green eyes, shell necklace and shell-themed cutie mark in fan color guide.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Hearth’s Warming Club (S8E15)",
+    "The Ending of the End (season 9; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise name unverified.",
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/535-High-Tide",
+      "label": "Fan color reference"
+    },
+    {
+      "url": "https://mlpvector.club/episode/S8E15-The-Hearth-s-Warming-Club",
+      "label": "Fan episode character index"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165177/s08-e15-the-hearth-s-warming-club",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T19:50:18.729Z",
+  "updatedAt": "2026-12-27T19:50:18.729Z"
+}

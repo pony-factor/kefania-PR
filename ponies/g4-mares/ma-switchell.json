@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T10:54:58.417Z",
+  "updatedAt": "2026-12-28T10:54:58.417Z",
+  "packId": "g4-mares",
+  "slug": "ma-switchell",
+  "name": "Ma Switchell",
+  "profile": "### Ma Switchell\n\nMa Switchell is a fandom name associated with the mother of the Cajun pie customer fan-indexed as Duce or Deuce Switchell. In [Somepony to Watch Over Me](https://www.youtube.com/watch?v=mCUMoLB8ifM), the stallion compares an apple pie favorably to his mother's swamp-water casserole, then reassures her. The [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=64023) confirms the exchange, and the [fan tag](https://twibooru.org/tags/ma%2Bswitchell) supplies her name. No individual official naming or voice credit is verified.",
+  "appearance": "",
+  "appearances": [
+    "Friendship is Magic S4E17: Somepony to Watch Over Me"
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-tagged name associated with the Cajun pie customer’s mother.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=mCUMoLB8ifM",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64023",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://twibooru.org/tags/ma%2Bswitchell",
+      "label": "Fan tag"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunstone",
+  "name": "Sunstone",
+  "status": "draft",
+  "profile": "### Sunstone\n\nSunstone is a background G4 pony indexed by fans in [“Hearth’s Warming Eve”](https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh) (S2E11), the episode with the Equestrian founding play; no specific role is verified. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Orange coat, teal mane, and violet eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Orange coat, teal mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Hearth’s Warming Eve (S2E11; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh",
+      "label": "Hearth’s Warming Eve — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

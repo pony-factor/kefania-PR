@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "swoon-song",
+  "name": "Swoon Song",
+  "status": "draft",
+  "profile": "### Swoon Song\n\nSwoon Song is the fan-indexed name of a red-toned earth pony among Feather Bangs's admirers in [Hard to Say Anything](https://tv.apple.com/au/episode/hard-to-say-anything/umc.cmc.4bp7mc1i8nd0mn4hvbvrjku25?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [fan color guide](https://mlpvector.club/cg/pony/v/264-Swoon-Song) identifies the design and [fan discussion](https://www.reddit.com/r/mylittlepony/comments/1tpdr17) uses the name. A spoken name or individual voice credit has not been verified.",
+  "aliases": [],
+  "appearance": "Red-toned earth pony mare.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S7E8: Hard to Say Anything"
+  ],
+  "namingHistory": "Fan-indexed name; official naming unverified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/au/episode/hard-to-say-anything/umc.cmc.4bp7mc1i8nd0mn4hvbvrjku25?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/264-Swoon-Song",
+      "label": "Fan color guide"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1tpdr17",
+      "label": "Fan character discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T04:55:15.921Z",
+  "updatedAt": "2026-12-27T04:55:15.921Z"
+}

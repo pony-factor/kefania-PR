@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "treasure",
+  "name": "Treasure",
+  "status": "draft",
+  "profile": "### Treasure\n\nTreasure is a background pony identified in a [fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) for [“Baby Cakes”](https://tv.apple.com/us/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz) (S2E13). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records a very pale blue-white coat and purple mane. The episode concerns Pinkie Pie babysitting; no relation to the Cake twins is established.",
+  "aliases": [],
+  "appearance": "Very pale blue-white coat and purple mane.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Baby Cakes (S2E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz",
+      "label": "Baby Cakes — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:02.341Z",
+  "updatedAt": "2026-12-26T15:56:02.341Z"
+}

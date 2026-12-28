@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "feather-flatterfly",
+  "name": "Feather Flatterfly",
+  "status": "draft",
+  "profile": "### Feather Flatterfly\n\nFeather Flatterfly is the anxious pegasus coordinating the weather for the celebration in The Summer Sun Setback. Rainbow Dash and Fluttershy bring last-minute weather adjustments, and Cozy Glow exploits his anxiety, as shown in the [episode transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=51972). The [episode credit listing](https://watch.plex.tv/cs/show/my-little-pony-friendship-is-magic/season/9/episode/17/credits) credits Sam Vincent as Feather Flatterfly and Palace Guard 2; a [contemporary review](https://www.fimfiction.net/blog/868803/friendship-is-card-games-the-summer-sun-setback) also identifies his credited name.",
+  "aliases": [],
+  "appearance": "Pegasus; rainbow-patterned tie in fan-indexed imagery.",
+  "speakingStatus": "Speaking role credited to Sam Vincent.",
+  "appearances": [
+    "Friendship is Magic S9E17: The Summer Sun Setback"
+  ],
+  "namingHistory": "Name documented in episode credits; spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51972",
+      "label": "Episode transcript"
+    },
+    {
+      "url": "https://watch.plex.tv/cs/show/my-little-pony-friendship-is-magic/season/9/episode/17/credits",
+      "label": "Plex episode credit listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/868803/friendship-is-card-games-the-summer-sun-setback",
+      "label": "Contemporary episode review"
+    },
+    {
+      "url": "https://www.tumgik.com/tag/Feather%20Flatterfly",
+      "label": "Fan image discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T07:51:55.664Z",
+  "updatedAt": "2026-12-27T07:51:55.664Z"
+}

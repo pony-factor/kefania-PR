@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T05:56:01.872Z",
+  "updatedAt": "2026-12-28T05:56:01.872Z",
+  "slug": "pete-canterbell",
+  "name": "Pete Canterbell",
+  "profile": "### Pete Canterbell\n\nPete Canterbell is a background unicorn in IDW's G4 *Micro-Series* #8, appearing in a group of characters visually inspired by *Mad Men*, alongside Bronco Benson and the unicorn version of Pegasus Olsen. The [Mad Men ponies character index](https://mlp.fandom.com/wiki/Mad_Men_ponies) identifies the comic cameo and treats the names as fan placeholders rather than names spoken in the comic or established by merchandise. No individual television role or dialogue has been verified.",
+  "appearance": "Unicorn, as identified in the comic cameo index.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan placeholder name linked to the Mad Men-inspired comic cameo.",
+  "appearances": [
+    "IDW Micro-Series #8"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.fandom.com/wiki/Mad_Men_ponies",
+      "label": "Mad Men ponies character index"
+    }
+  ]
+}

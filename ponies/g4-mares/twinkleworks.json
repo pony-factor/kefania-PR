@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "twinkleworks",
+  "name": "Twinkleworks",
+  "status": "draft",
+  "profile": "### Twinkleworks\n\nTwinkleworks is a fan-index name for a background mare associated with [“Crusaders of the Lost Mark”](https://tv.apple.com/us/episode/crusaders-of-the-lost-mark/umc.cmc.2u2q1ok8pm5edgwjmrul7k3s1) (Season 5, Episode 18). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Golden coat, pink mane, and violet eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Crusaders of the Lost Mark (S5E18; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/crusaders-of-the-lost-mark/umc.cmc.2u2q1ok8pm5edgwjmrul7k3s1",
+      "label": "Crusaders of the Lost Mark — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T07:56:47.228Z",
+  "updatedAt": "2026-12-26T07:56:47.228Z"
+}

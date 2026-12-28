@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T08:52:59.860Z",
+  "updatedAt": "2026-12-28T08:52:59.860Z",
+  "packId": "g4-mares",
+  "slug": "foxxy-trot",
+  "name": "Foxxy Trot",
+  "profile": "### Foxxy Trot\n\nFoxxy Trot is a fan-indexed mare seen near Sapphire Shores and Sweetie Belle in *For Whom the Sweetie Belle Toils*. A [fan-tagged broadcast still](https://twibooru.org/428887) identifies her in the scene; the [licensed episode listing](https://tv.apple.com/us/episode/for-whom-the-sweetie-belle-toils/umc.cmc.5hberbgcq81o386cong7j2n9x) supplies the costume sabotage story context. The identifying name has not been confirmed in dialogue.",
+  "appearance": "Background mare.",
+  "appearances": [
+    "Friendship is Magic S4E19: For Whom the Sweetie Belle Toils"
+  ],
+  "sources": [
+    {
+      "url": "https://twibooru.org/428887",
+      "label": "Fan-tagged episode still"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/for-whom-the-sweetie-belle-toils/umc.cmc.5hberbgcq81o386cong7j2n9x",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Season four fan index"
+    }
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified."
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "tag-a-long",
+  "name": "Tag-A-Long",
+  "status": "draft",
+  "profile": "### Tag-A-Long\n\nTag-A-Long is a G4 filly indexed by fans in [“Just for Sidekicks”](https://tv.apple.com/us/episode/just-for-sidekicks/umc.cmc.lwagw8fv8rdes0a19i0x2eo0) (S3E11), the episode about Spike caring for the friends’ pets. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale yellow coat, light pink mane, and green eyes. Fan-index name paired with descriptive index label Little Pony; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Pale yellow coat, light pink mane, and green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Just for Sidekicks (S3E11; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name paired with descriptive index label Little Pony; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/just-for-sidekicks/umc.cmc.lwagw8fv8rdes0a19i0x2eo0",
+      "label": "Just for Sidekicks — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:52:11.432Z",
+  "updatedAt": "2026-12-26T19:52:11.432Z"
+}

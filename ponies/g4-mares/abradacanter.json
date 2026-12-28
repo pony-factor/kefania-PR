@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "abradacanter",
+  "name": "Abradacanter",
+  "status": "draft",
+  "profile": "### Abradacanter\n\nAbradacanter is the fan-index name for a pony with a pink coat, purple mane, and muted pink eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Rainbow Falls](https://tv.apple.com/us/episode/rainbow-falls/umc.cmc.66t9lvpgqnll3u0bqesepp0q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E10); a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also lists the appearance. No team affiliation, race result, or speech is established.",
+  "aliases": [],
+  "appearance": "pink coat, purple mane, and muted pink eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Rainbow Falls (S4E10; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/rainbow-falls/umc.cmc.66t9lvpgqnll3u0bqesepp0q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Rainbow Falls episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T14:50:54.290Z",
+  "updatedAt": "2026-12-25T14:50:54.290Z"
+}

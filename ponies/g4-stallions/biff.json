@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "biff",
+  "name": "Biff",
+  "status": "draft",
+  "profile": "### Biff\n\nBiff is the name used by the [Friendship is Magic fan color guide](https://mlpvector.club/cg/pony/v/512-Biff) for a male earth pony in Stranger Than Fan Fiction and Daring Doubt. The guide identifies his dark mane, stubble, hat, collar, and punctuation-themed cutie mark. A [Crystal Games card #156](https://www.ccgdb.com/my-little-pony-ccg/the-crystal-games/biff/K9bGFK) is also named Biff; the relationship between that card and the fan-indexed television pony has not been established.",
+  "aliases": [],
+  "appearance": "Male earth pony with dark mane, stubble, hat, collar, and exclamation/question-mark motif (fan guide).",
+  "speakingStatus": "No verified speaking role or voice credit.",
+  "appearances": [
+    "Stranger Than Fan Fiction (fan color guide)",
+    "Daring Doubt (fan color guide)"
+  ],
+  "namingHistory": "Fan-index label for TV character; a same-named CCG card is separately documented.",
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/512-Biff",
+      "label": "Fan color guide and episode index"
+    },
+    {
+      "url": "https://www.ccgdb.com/my-little-pony-ccg/the-crystal-games/biff/K9bGFK",
+      "label": "Same-named Crystal Games card #156"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:51:15.208945Z",
+  "updatedAt": "2026-12-24T16:51:15.208945Z"
+}

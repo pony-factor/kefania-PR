@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sassy-parilla",
+  "name": "Sassy-Parilla",
+  "status": "draft",
+  "profile": "### Sassy-Parilla\n\nSassy-Parilla is a Canter Creek resident in the IDW comic Friendship Is Magic #25, concerned about Longhorn's gang threatening the ranch on which the town depends. The [mobile-game character catalog](https://all-the-ponies.com/en/pony/Pony_Sassy_Parilla/) separately describes her as running the drinks counter at Canter Creek Saloon. Her name also appears in [discussion of the comic](https://www.reddit.com/r/mylittlebrony/comments/1g1si65).",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #25",
+    "My Little Pony: Magic Princess (fan game catalog)"
+  ],
+  "namingHistory": "Character name in the IDW comic and fan-indexed mobile game; not a verified television identity.",
+  "sources": [
+    {
+      "url": "https://all-the-ponies.com/en/pony/Pony_Sassy_Parilla/",
+      "label": "Fan mobile-game character catalog"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlebrony/comments/1g1si65",
+      "label": "Fan discussion of issue #25"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "crescendo",
+  "name": "Crescendo",
+  "status": "draft",
+  "profile": "### Crescendo\n\nCrescendo is a background G4 pony indexed by fans in [“Magical Mystery Cure”](https://tv.apple.com/us/episode/magical-mystery-cure/umc.cmc.riwk5kavofpx1txif9nbvjcg) (S3E13), the episode in which Twilight’s friends have their destinies switched. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Yellow mane. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Yellow mane.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Magical Mystery Cure (S3E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/magical-mystery-cure/umc.cmc.riwk5kavofpx1txif9nbvjcg",
+      "label": "Magical Mystery Cure — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

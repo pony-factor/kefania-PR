@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/whitedove-creations/art/RoseLuck-636176817",
+      "label": "WhiteDove-Creations — Roseluck commissioned plush (2016)"
+    },
+    {
+      "url": "https://www.deviantart.com/flutterguy317/art/A-Falling-Rose-334904889",
+      "label": "flutterguy317 — A Falling Rose, Roseluck fan vector (2012)"
+    },
+    {
+      "url": "https://www.deviantart.com/fleecefriendship/art/Roseluck-Plush-923919058",
+      "label": "FleeceFriendship — Roseluck, 10.5-inch hand-sewn fleece plush (2022)"
+    },
+    {
+      "url": "https://www.deviantart.com/little-broy-peep/art/MLP-Roseluck-Plush-617754844",
+      "label": "Little-Broy-Peep — Roseluck, 15-inch minky plush with embroidered details (2016)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-07T17:52:50.875Z",
-  "updatedAt": "2026-12-07T17:52:50.875Z"
+  "updatedAt": "2026-12-28T03:56:03.647Z"
 }

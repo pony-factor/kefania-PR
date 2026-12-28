@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/skodadav/art/Skywatch-640453303",
+      "label": "skodadav — Skywatch (Sky Stinger and Vapor Trail flying in goggles)"
+    },
+    {
+      "url": "https://www.deviantart.com/assasinmonkey/art/Vapor-Trailing-640390011",
+      "label": "AssasinMonkey — Vapor Trailing (Top Bolt episode-inspired fan painting)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-28T16:16:49.067Z",
-  "updatedAt": "2026-11-28T16:16:49.067Z"
+  "updatedAt": "2026-12-26T17:56:35.098Z"
 }

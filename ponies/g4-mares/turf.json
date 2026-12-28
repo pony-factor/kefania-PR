@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "turf",
+  "name": "Turf",
+  "status": "draft",
+  "profile": "### Turf\n\nTurf is one of the two rude ponies who cut ahead of Fluttershy at a market stall in Putting Your Hoof Down. Turf asks Fluttershy to step back instead of acknowledging the queue-cutting. The [episode character index](https://www.imdb.com/title/tt2230279/characters/nm0508877/) identifies the other pony as Surf and credits Andrea Libman as Turf.",
+  "aliases": [],
+  "appearance": "One of the paired market ponies; individual colors not independently verified.",
+  "speakingStatus": "Speaking role; Andrea Libman in IMDb’s cast index.",
+  "appearances": [
+    "Putting Your Hoof Down (S2E19)"
+  ],
+  "namingHistory": "Turf appears as a role name in the cast index, not as a verified spoken name.",
+  "sources": [
+    {
+      "url": "https://www.imdb.com/title/tt2230279/characters/nm0508877/",
+      "label": "Episode character and dialogue index"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2230279/fullcredits/",
+      "label": "Cast index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T22:53:05.615021Z",
+  "updatedAt": "2026-12-24T22:53:05.615021Z"
+}

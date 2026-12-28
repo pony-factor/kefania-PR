@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "wing-wishes",
+  "name": "Wing Wishes",
+  "status": "draft",
+  "profile": "### Wing Wishes\n\nWing Wishes is a fan-index name for a background pony with a pink coat, purple mane, and orange eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Sonic Rainboom](https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a) (S1E16). The episode concerns the Best Young Flyer competition; no individual competition result or role is verified.",
+  "aliases": [],
+  "appearance": "pink coat, purple mane, and orange eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Sonic Rainboom (S1E16; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Licensed Sonic Rainboom episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T04:51:40.207Z",
+  "updatedAt": "2026-12-26T04:51:40.207Z"
+}

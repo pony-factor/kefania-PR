@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "crystal-ball",
+  "name": "Crystal Ball",
+  "status": "draft",
+  "profile": "### Crystal Ball\n\nCrystal Ball is a fortune teller in the IDW comic [Friends Forever #38](https://www.fimfiction.net/blog/766766/idw-friends-forever-38-review). Kibitz asks her to make a potion as part of the story about Princess Celestia and Princess Luna's pets; [another review](https://pcclsky.wordpress.com/tag/kibitz/) describes how she hypnotizes the fighting animals. This is a character of the licensed comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #38"
+  ],
+  "namingHistory": "Name attested in detailed secondary comic reviews; direct panel naming unverified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/766766/idw-friends-forever-38-review",
+      "label": "Friends Forever #38 review"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/tag/kibitz/",
+      "label": "Kibitz comic review archive"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T02:51:05.415Z",
+  "updatedAt": "2026-12-27T02:51:05.415Z"
+}

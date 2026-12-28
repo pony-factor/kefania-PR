@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "starke-kragen",
+  "name": "Stärke Kragen",
+  "status": "draft",
+  "profile": "### Stärke Kragen\n\nStärke Kragen is a background pony indexed by fans in [“The Saddle Row Review”](https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0) (S6E9). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its orange-brown coat, very pale blue mane, and teal eyes.",
+  "aliases": [],
+  "appearance": "Orange-brown coat, very pale blue mane, and teal eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Saddle Row Review (S6E9; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0",
+      "label": "The Saddle Row Review — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

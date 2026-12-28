@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "natural-deduction",
+  "name": "Natural Deduction",
+  "status": "draft",
+  "profile": "### Natural Deduction\n\nNatural Deduction is a background pony indexed by fans in [“A Hearth's Warming Tail”](https://tv.apple.com/us/episode/a-hearths-warming-tail/umc.cmc.39fljtizssz92g5mnopgcx63o) (S6E8). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the design by its pale pink-lavender coat, dark plum mane, and cyan eyes.",
+  "aliases": [],
+  "appearance": "Pale pink-lavender coat, dark plum mane, and cyan eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — A Hearth's Warming Tail (S6E8; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming has not been verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-hearths-warming-tail/umc.cmc.39fljtizssz92g5mnopgcx63o",
+      "label": "A Hearth's Warming Tail — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T14:58:31.168Z",
+  "updatedAt": "2026-12-26T14:58:31.168Z"
+}

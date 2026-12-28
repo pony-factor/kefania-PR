@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "sugar-plum",
+  "name": "Sugar Plum",
+  "status": "draft",
+  "profile": "### Sugar Plum\n\nSugar Plum is a G4 filly indexed by fans in [“Baby Cakes”](https://tv.apple.com/us/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz) (S2E13), the episode about Pinkie babysitting the Cake twins. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Light lavender coat and pale cyan mane. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Light lavender coat and pale cyan mane.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Baby Cakes (S2E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz",
+      "label": "Baby Cakes — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:52:11.432Z",
+  "updatedAt": "2026-12-26T19:52:11.432Z"
+}

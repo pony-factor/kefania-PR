@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sweet-service",
+  "name": "Sweet Service",
+  "status": "draft",
+  "profile": "### Sweet Service\n\nSweet Service is a fan name for a background unicorn associated with the diner in [The Saddle Row Review](https://tv.apple.com/au/episode/the-saddle-row-review/umc.cmc.735k67a01cv13cjscxs8xhwz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [Manehattan fan character index](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan) describes her as a green-gray unicorn with purple hair, red glasses, and a cake-slice cutie mark; [handgunboi’s fan art](https://www.deviantart.com/handgunboi/art/Sweet-Service-background-character-943508544) depicts the same named background design. The fan index associates her with waitress work, but no individual dialogue or official occupation credit was verified.",
+  "aliases": [],
+  "appearance": "Fan-indexed green-gray unicorn with purple updo, red glasses, and cake-slice cutie mark.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S6E9: The Saddle Row Review"
+  ],
+  "namingHistory": "Fan-index name, not verified as an official spoken name.",
+  "sources": [
+    {
+      "label": "Licensed episode listing",
+      "url": "https://tv.apple.com/au/episode/the-saddle-row-review/umc.cmc.735k67a01cv13cjscxs8xhwz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j"
+    },
+    {
+      "label": "Manehattan fan character index",
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan"
+    },
+    {
+      "label": "handgunboi: Sweet Service (fan art)",
+      "url": "https://www.deviantart.com/handgunboi/art/Sweet-Service-background-character-943508544"
+    },
+    {
+      "label": "Fan season index",
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:45.291Z",
+  "updatedAt": "2026-12-27T05:53:45.291Z"
+}

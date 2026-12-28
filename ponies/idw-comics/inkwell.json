@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "inkwell",
+  "name": "Professor Inkwell",
+  "status": "draft",
+  "profile": "### Professor Inkwell\n\nProfessor Inkwell is an elderly unicorn teacher and Celestia's longtime friend in [Micro-Series #8](https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/). When an accident prompts parents to petition for her removal, the story recalls the students she helped and her earlier defense of Canterlot, in which she lost an eye. The parents reconsider and she remains a teacher. She is not Raven Inkwell, the television character.",
+  "aliases": [],
+  "appearance": "Elderly unicorn with one eye.",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #8",
+    "My Little Pony: Friendship Is Magic #40"
+  ],
+  "namingHistory": "Named in the IDW comic; distinct from Raven Inkwell.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/",
+      "label": "Micro-Series #8 review"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing",
+      "label": "IDW comic issue index"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/609902/idw-comic-issue-40-rambles",
+      "label": "Friendship Is Magic #40 fan analysis"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T00:51:08.467Z",
+  "updatedAt": "2026-12-27T00:51:08.467Z"
+}

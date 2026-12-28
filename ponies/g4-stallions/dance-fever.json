@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "dance-fever",
+  "name": "Dance Fever",
+  "status": "draft",
+  "profile": "### Dance Fever\n\nDance Fever is a disco-styled earth pony whose flashy presentation stands out during the Crusaders’ search for Cheerilee’s date in [Hearts and Hooves Day](https://tv.apple.com/ca/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg), as identified by a [fan character index](https://www.fimfiction.net/group/204531/ponies-with-glasses). Enterplay’s [official card reference](https://enter-play.com/mlpccgocr/mlpccg_ocr_v2.pdf#page=11) names him Dance Fever, Disco King, on Premiere common card 40.",
+  "aliases": [],
+  "appearance": "Disco-styled earth pony.",
+  "speakingStatus": "No verified speaking role or voice actor.",
+  "appearances": [
+    "Hearts and Hooves Day (S2E17); fan-indexed identification",
+    "Enterplay Premiere card 40 (licensed merchandise)"
+  ],
+  "namingHistory": "Dance Fever is the licensed card name; Disco King is its subtitle, not a verified spoken alias.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/204531/ponies-with-glasses",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://enter-play.com/mlpccgocr/mlpccg_ocr_v2.pdf#page=11",
+      "label": "Enterplay official card reference, p. 11"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T23:54:43.988450Z",
+  "updatedAt": "2026-12-24T23:54:43.988450Z"
+}

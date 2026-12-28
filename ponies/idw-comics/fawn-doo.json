@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "fawn-doo",
+  "name": "Fawn Doo",
+  "status": "draft",
+  "profile": "### Fawn Doo\n\nFawn Doo is Marcie Pan’s fellow confection seller in Friends Forever #12. Their cart’s snacks are so tempting that Pinkie Pie enlists Twilight, according to the [IDW solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-12). The [illustrated character review](https://www.equestriadaily.com/2018/05/lets-review-comic-ocs.html) identifies the two distinct characters, describes their inversely emphasized red-and-yellow palettes, curled manes, frilled clothing, and silent presence in the issue. Fawn is a licensed comic character; the name is attested here by the reviewer, not an independently inspected naming panel.",
+  "aliases": [],
+  "appearance": "Red-and-yellow palette paired with Marcie Pan; curled mane and frilled clothing.",
+  "speakingStatus": "Silent in Friends Forever #12 according to the review; no verified television voice.",
+  "appearances": [
+    "Friends Forever #12 (2014, IDW)"
+  ],
+  "namingHistory": "Named in the illustrated character review; exact naming panel unverified.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-12",
+      "label": "IDW solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/05/lets-review-comic-ocs.html",
+      "label": "Illustrated character review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T18:53:09.976815Z",
+  "updatedAt": "2026-12-24T18:53:09.976815Z"
+}

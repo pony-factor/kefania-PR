@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "luggage-cart",
+  "name": "Luggage Cart",
+  "profile": "### Luggage Cart\n\nLuggage Cart is the fan name used for the Manefair Hotel bellhop in [Rarity Takes Manehattan](https://tubitv.com/tv-shows/200165278/s04-e08-rarity-takes-manehattan). During Rarity's tour of the city, he offers to carry her luggage upstairs and she gives him a generous tip. The interaction is identified under this name in an [unofficial song-dialogue index](https://lyricstranslate.com/en/my-little-pony-friendship-magic-ost-generosity-lyrics.html). The dialogue index is not evidence that the hotel worker's name is spoken on screen.",
+  "appearance": "Hotel bellhop in Manehattan.",
+  "speakingStatus": "Speaking; voice actor not verified.",
+  "appearances": [
+    "Rarity Takes Manehattan (S4E8)"
+  ],
+  "namingHistory": "Fandom speaker label in unofficial dialogue indexes, not a verified in-show name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165278/s04-e08-rarity-takes-manehattan",
+      "label": "Licensed Rarity Takes Manehattan episode"
+    },
+    {
+      "url": "https://lyricstranslate.com/en/my-little-pony-friendship-magic-ost-generosity-lyrics.html",
+      "label": "Unofficial dialogue index for the hotel scene"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-25T01:49:59.635Z",
+  "updatedAt": "2026-12-25T01:49:59.635Z"
+}

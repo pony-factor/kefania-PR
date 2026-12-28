@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "icy-shanks",
+  "name": "Icy Shanks",
+  "status": "draft",
+  "profile": "### Icy Shanks\n\nIcy Shanks is an irritable homeowner in the IDW comic story [Tempest's Tale](https://mlp.huijiwiki.com/wiki/Tempest%27s_Tale). A damaged fence leads to an argument with Tempest Shadow and her encounter with Glitter Drops. The name and dialogue are documented in a fan transcription of the comic; no television portrayal is verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Tempest's Tale"
+  ],
+  "namingHistory": "Named in the comic dialogue as transcribed by fans.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Tempest%27s_Tale",
+      "label": "Fan bilingual comic transcript"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing",
+      "label": "IDW comic issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T00:51:08.467Z",
+  "updatedAt": "2026-12-27T00:51:08.467Z"
+}

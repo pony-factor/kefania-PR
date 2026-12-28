@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "fern-flare",
+  "name": "Fern Flare",
+  "status": "draft",
+  "profile": "### Fern Flare\n\nFern Flare is a kirin from the village that gave up speaking and laughing to suppress its anger in [Sounds of Silence](https://tv.apple.com/ca/episode/sounds-of-silence/umc.cmc.180t9rv78oyj9mb5pnhk5y8b0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Autumn Blaze addresses her by name and reminds her how much she once enjoyed laughter, as recorded in the [episode dialogue transcript](https://transcripts.foreverdreaming.org/viewtopic.php?t=72299). [CloudyGlow's fan vector](https://www.deviantart.com/cloudyglow/art/Fern-Flare-786016816) depicts the individual character.",
+  "aliases": [],
+  "appearance": "Kirin villager.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E23: Sounds of Silence"
+  ],
+  "namingHistory": "Fern Flare is spoken in episode dialogue.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/sounds-of-silence/umc.cmc.180t9rv78oyj9mb5pnhk5y8b0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72299",
+      "label": "Episode dialogue transcript"
+    },
+    {
+      "url": "https://mlpvector.club/episode/S8E23-Sounds-of-Silence",
+      "label": "Episode vector index"
+    },
+    {
+      "url": "https://www.deviantart.com/cloudyglow/art/Fern-Flare-786016816",
+      "label": "CloudyGlow: Fern Flare (fan vector)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:30.903Z",
+  "updatedAt": "2026-12-27T05:53:30.903Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-caricatures",
+  "slug": "chimney-dust",
+  "name": "Chimney Dust",
+  "status": "draft",
+  "profile": "### Chimney Dust\n\nChimney Dust is a pony indexed by fans within the storybook setting of [“A Hearth’s Warming Tail”](https://tv.apple.com/us/episode/a-hearths-warming-tail/umc.cmc.39fljtizssz92g5mnopgcx63o) (S6E8). The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and appearance: Pale aqua coat, muted purple mane, and violet eyes. Fan-index name for a storybook character; no identity equivalence with another pony or official naming verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Pale aqua coat, muted purple mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — A Hearth’s Warming Tail (S6E8; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name for a storybook character; no identity equivalence with another pony or official naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-hearths-warming-tail/umc.cmc.39fljtizssz92g5mnopgcx63o",
+      "label": "A Hearth’s Warming Tail — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan episode character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:57:34.365Z",
+  "updatedAt": "2026-12-26T20:57:34.365Z"
+}

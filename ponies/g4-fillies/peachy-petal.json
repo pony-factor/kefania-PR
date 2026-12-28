@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "peachy-petal",
+  "name": "Peachy Petal",
+  "status": "draft",
+  "profile": "### Peachy Petal\n\nPeachy Petal is a G4 filly indexed by fans in [“Friendship Is Magic, Part 2”](https://tv.apple.com/us/episode/friendship-is-magic-part-2/umc.cmc.2kcmi16a6pcvzljw9qgcx7dm2) (S1E2), the second part of the series premiere. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Peach coat, cyan mane, and pale blue eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Peach coat, cyan mane, and pale blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Friendship Is Magic, Part 2 (S1E2; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/friendship-is-magic-part-2/umc.cmc.2kcmi16a6pcvzljw9qgcx7dm2",
+      "label": "Friendship Is Magic, Part 2 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:52:11.432Z",
+  "updatedAt": "2026-12-26T19:52:11.432Z"
+}

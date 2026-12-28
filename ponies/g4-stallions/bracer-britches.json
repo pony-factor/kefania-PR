@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "bracer-britches",
+  "name": "Bracer Britches",
+  "status": "draft",
+  "profile": "### Bracer Britches\n\nBracer Britches is one of the demanding customers Fluttershy encounters while minding Rarity’s Manehattan boutique in [Fake It ’Til You Make It](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/8/episode/4). A [contemporary episode review](https://www.fimfiction.net/blog/805055/friendship-is-card-games-fake-it-til-you-make-it) identifies him as the stallion asking about the thread count of a garment. The [episode cast index](https://www.bcdb.com/cartoon/188903-fake-it-til-you-make-it) lists Ian Hanlin for the role.",
+  "aliases": [],
+  "appearance": "Manehattan boutique customer.",
+  "speakingStatus": "Speaking role; Ian Hanlin according to the cast index.",
+  "appearances": [
+    "Fake It ’Til You Make It (S8E4)"
+  ],
+  "namingHistory": "Name used in episode cast listings; not verified as spoken.",
+  "sources": [
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/8/episode/4",
+      "label": "Licensed episode and cast listing"
+    },
+    {
+      "url": "https://www.bcdb.com/cartoon/188903-fake-it-til-you-make-it",
+      "label": "Animation production and cast index"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/805055/friendship-is-card-games-fake-it-til-you-make-it",
+      "label": "Contemporary fan episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T00:53:50.011998Z",
+  "updatedAt": "2026-12-25T00:53:50.011998Z"
+}

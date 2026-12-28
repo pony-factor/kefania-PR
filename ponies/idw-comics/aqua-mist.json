@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "aqua-mist",
+  "name": "Aqua Mist",
+  "status": "draft",
+  "profile": "### Aqua Mist\n\nAqua Mist is a fan name attached to a Sailor Mercury-inspired background pony in the G4 IDW comics. Readers associate the homage with the Nightmare Rarity storyline; the pony should not be treated as Sailor Mercury herself or assumed to possess her powers. No official personal name has been verified.",
+  "aliases": [],
+  "appearance": "Background comic pony identified by fans as a Sailor Mercury homage.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Nightmare Rarity storyline (fan identification)"
+  ],
+  "namingHistory": "Fan name for the visual homage; no official personal name verified.",
+  "sources": [
+    {
+      "url": "https://www.tumgik.com/tag/aqua%20mist",
+      "label": "Fandom identification of Aqua Mist"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/11/equestria-daily-interview-series.html",
+      "label": "Amy Mebberson interview on comic Easter eggs"
+    },
+    {
+      "url": "https://www.neogaf.com/threads/my-little-pony-fim-community-ot3-surely-you-saw-this-coming.819103/page-46",
+      "label": "Reader discussion of Sailor Mercury homage"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T16:55:37.165Z",
+  "updatedAt": "2026-12-27T16:55:37.165Z"
+}

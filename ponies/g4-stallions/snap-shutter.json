@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/faedeedraws/art/The-Dash-Family-Chart-865279857",
+      "label": "FaeDeeDraws: The Dash Family Chart (next-generation fan family illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T21:38:24.001Z",
-  "updatedAt": "2026-12-04T21:38:24.001Z"
+  "updatedAt": "2026-12-26T06:53:24.074Z"
 }

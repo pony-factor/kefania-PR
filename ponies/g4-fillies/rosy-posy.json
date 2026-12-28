@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "rosy-posy",
+  "name": "Rosy Posy",
+  "status": "draft",
+  "profile": "### Rosy Posy\n\nRosy Posy is a G4 filly indexed by fans in [“The One Where Pinkie Pie Knows”](https://tv.apple.com/us/episode/the-one-where-pinky-pie-knows/umc.cmc.5o2dy4p2w156cbx9q22byq0du) (S5E19), the episode about Pinkie keeping a secret. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Lavender-pink coat, peach mane, and pale yellow-green eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Lavender-pink coat, peach mane, and pale yellow-green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The One Where Pinkie Pie Knows (S5E19; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-one-where-pinky-pie-knows/umc.cmc.5o2dy4p2w156cbx9q22byq0du",
+      "label": "The One Where Pinkie Pie Knows — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T19:52:11.432Z",
+  "updatedAt": "2026-12-26T19:52:11.432Z"
+}

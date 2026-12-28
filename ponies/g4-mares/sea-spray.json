@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sea-spray",
+  "name": "Sea Spray",
+  "status": "draft",
+  "profile": "### Sea Spray\n\nSea Spray is a background G4 pony indexed by fans in [“Magic Duel”](https://tv.apple.com/us/episode/magic-duel/umc.cmc.1jou41xhf9ejr8pnihzlfn8ei) (S3E5), Trixie’s duel with Twilight. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Aqua coat, pale yellow mane, and blue eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Aqua coat, pale yellow mane, and blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Magic Duel (S3E5; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/magic-duel/umc.cmc.1jou41xhf9ejr8pnihzlfn8ei",
+      "label": "Magic Duel — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

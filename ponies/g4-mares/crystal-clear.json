@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "crystal-clear",
+  "name": "Crystal Clear",
+  "status": "draft",
+  "profile": "### Crystal Clear\n\nCrystal Clear is the name attached to an examiner during young Twilight’s entrance examination for Celestia’s School for Gifted Unicorns in [The Cutie Mark Chronicles](https://watch.plex.tv/no/show/my-little-pony-friendship-is-magic/season/1/episode/23). A [fan character index](https://www.fimfiction.net/group/204531/ponies-with-glasses) associates the name with that scene, and the [episode cast index](https://www.imdb.com/title/tt1862911/fullcredits/) lists Tabitha St. Germain for Crystal Clear. The individual examiner’s dialogue has not been independently established.",
+  "aliases": [],
+  "appearance": "One of the examiners in Twilight’s school-entry flashback, according to the fan index.",
+  "speakingStatus": "Cast index lists Tabitha St. Germain; individual dialogue attribution uncertain.",
+  "appearances": [
+    "The Cutie Mark Chronicles (S1E23)"
+  ],
+  "namingHistory": "Fandom name also used in the cast index; not verified as spoken.",
+  "sources": [
+    {
+      "url": "https://watch.plex.tv/no/show/my-little-pony-friendship-is-magic/season/1/episode/23",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1862911/fullcredits/",
+      "label": "Episode cast index"
+    },
+    {
+      "url": "https://www.fimfiction.net/group/204531/ponies-with-glasses",
+      "label": "Fan character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T00:53:50.011998Z",
+  "updatedAt": "2026-12-25T00:53:50.011998Z"
+}

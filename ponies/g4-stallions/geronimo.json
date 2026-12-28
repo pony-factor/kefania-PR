@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "geronimo",
+  "name": "Geronimo",
+  "status": "draft",
+  "profile": "### Geronimo\n\nGeronimo is a fan-index name for a background pony with a green coat, dark blue-purple mane, and teal eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [On Your Marks](https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0) (S6E4). The episode follows the Cutie Mark Crusaders exploring their interests; no individual role is verified.",
+  "aliases": [],
+  "appearance": "green coat, dark blue-purple mane, and teal eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "On Your Marks (S6E4; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/on-your-marks/umc.cmc.1t1xli0v44ewyjxa51qy9axs0",
+      "label": "Licensed On Your Marks episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T04:51:40.207Z",
+  "updatedAt": "2026-12-26T04:51:40.207Z"
+}

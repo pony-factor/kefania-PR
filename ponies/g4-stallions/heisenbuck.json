@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "heisenbuck",
+  "name": "Heisenbuck",
+  "status": "draft",
+  "profile": "### Heisenbuck\n\nHeisenbuck is a fan name for a background stallion in Las Pegasus whose look references Walter White's Heisenberg persona from Breaking Bad. He waits in line for the Wild Blue Yonder coaster in Grannies Gone Wild, as documented in [contemporary screenshot coverage](https://www.cinemablend.com/television/2406092/rick-and-morty-and-breaking-bad-got-awesome-shoutouts-on-my-little-pony) and [a cameo analysis](https://henchman4hire.com/2020/03/04/6-even-more-great-cameos-on-my-little-pony-friendship-is-magic/). The [fan naming discussion](https://www.reddit.com/r/mylittlepony/comments/17ltntg) attributes the name to fandom; he is a visual homage, not the actual character from Breaking Bad.",
+  "aliases": [],
+  "appearance": "Black brimmed hat, green shirt, goatee, and blue crystal cutie mark.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E5: Grannies Gone Wild"
+  ],
+  "namingHistory": "Fan name based on Heisenberg homage; no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.cinemablend.com/television/2406092/rick-and-morty-and-breaking-bad-got-awesome-shoutouts-on-my-little-pony",
+      "label": "Contemporary screenshot reporting"
+    },
+    {
+      "url": "https://henchman4hire.com/2020/03/04/6-even-more-great-cameos-on-my-little-pony-friendship-is-magic/",
+      "label": "Cameo analysis"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/17ltntg",
+      "label": "Fan naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T02:51:05.415Z",
+  "updatedAt": "2026-12-27T02:51:05.415Z"
+}

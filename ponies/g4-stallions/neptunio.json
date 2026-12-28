@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "neptunio",
+  "name": "Neptunio",
+  "status": "draft",
+  "profile": "### Neptunio\n\nNeptunio is the fan-index name for a pony with a light blue coat, dark blue mane, and golden eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Simple Ways](https://tv.apple.com/us/episode/simple-ways/umc.cmc.5m5iu88rtsfaf2q7mntofyykj?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E13), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also records that appearance. The archive pairs Neptunio with Astro Pony, and the fan season list reports Astro Pony as a Gameloft character. Official spoken name, game attribution, occupation, and voice credit remain unconfirmed.",
+  "aliases": [
+    "Astro Pony"
+  ],
+  "appearance": "light blue coat, dark blue mane, and golden eyes (fan visual sources).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Simple Ways (S4E13; fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; the archive pairs it with Astro Pony; game appearance reported by fan index, no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/simple-ways/umc.cmc.5m5iu88rtsfaf2q7mntofyykj?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Simple Ways episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T17:55:49.487Z",
+  "updatedAt": "2026-12-25T17:55:49.487Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "record-high",
+  "name": "Record High",
+  "status": "draft",
+  "profile": "### Record High\n\nRecord High is a fan-index name for a background mare associated with [“Appleoosa’s Most Wanted”](https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4) (Season 5, Episode 6). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: yellow coat, orange-red mane, and purple eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Yellow coat, orange-red mane, and purple eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Appleoosa’s Most Wanted (S5E6; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Appleoosa’s Most Wanted — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}

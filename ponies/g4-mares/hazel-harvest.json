@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hazel-harvest",
+  "name": "Hazel Harvest",
+  "status": "draft",
+  "profile": "### Hazel Harvest\n\nHazel Harvest is a fan-index name for a background mare described by fans as wearing a hazmat suit associated with [“The Cutie Pox”](https://tv.apple.com/us/episode/the-cutie-pox/umc.cmc.1z4npe3uwvq8ic8ufylxtajo4) (Season 2, Episode 6). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Near-white cream coat, orange mane, and turquoise eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Cutie Pox (S2E6; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-pox/umc.cmc.1z4npe3uwvq8ic8ufylxtajo4",
+      "label": "The Cutie Pox — licensed episode listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/273991/pony-planet-side-stories-chapters-1-and-2",
+      "label": "Fan discussion of the hazmat-suited character"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T07:56:47.228Z",
+  "updatedAt": "2026-12-26T07:56:47.228Z"
+}

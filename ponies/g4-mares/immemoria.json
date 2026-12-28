@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "immemoria",
+  "name": "Immemoria",
+  "status": "draft",
+  "profile": "### Immemoria\n\nImmemoria is a background G4 pony indexed by fans in [“Twilight’s Kingdom, Part 1”](https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3) (S4E25), the first part of the season-four finale. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Pale cyan coat, ivory mane, and amber eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Pale cyan coat, ivory mane, and amber eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Twilight’s Kingdom, Part 1 (S4E25; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3",
+      "label": "Twilight’s Kingdom, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

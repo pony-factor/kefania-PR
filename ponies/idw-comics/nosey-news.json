@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "nosey-news",
+  "name": "Nosey News",
+  "status": "draft",
+  "profile": "### Nosey News\n\nNosey News is a reporter whose search for the legendary flying pig spoils Applejack and Fluttershy’s camping trip in Friends Forever #23. A [contemporary issue review](https://www.fimfiction.net/blog/570312/comic-review-friends-forever-23) identifies her as a reporter for Canterlot Daily and describes how she eventually admits her photograph was faked. [Equestria Daily’s comic review](https://www.equestriadaily.com/2018/05/lets-review-friends-forever-23.html?variant=gle) includes visual context: businesslike attire and a black mane with blue highlights. This is her licensed G4 comic portrayal, not a verified television role.",
+  "aliases": [],
+  "appearance": "Black mane with blue highlights; businesslike attire.",
+  "speakingStatus": "Dialogue role in comic; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #23 (IDW)"
+  ],
+  "namingHistory": "Named in independently written reviews of her comic appearance.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/570312/comic-review-friends-forever-23",
+      "label": "Contemporary issue review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/05/lets-review-friends-forever-23.html?variant=gle",
+      "label": "Illustrated comic review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/09/my-little-pony-friends-forever.html?hl=en",
+      "label": "IDW issue announcement"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T17:53:14.493503Z",
+  "updatedAt": "2026-12-24T17:53:14.493503Z"
+}

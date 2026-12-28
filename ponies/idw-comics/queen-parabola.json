@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "queen-parabola",
+  "name": "Queen Parabola",
+  "status": "draft",
+  "profile": "### Queen Parabola\n\nQueen Parabola is a legendary monarch in the IDW comic continuity. Her hidden treasure and the castle associated with her legend motivate Daring Do and Fluttershy's adventure in [Friends Forever #32](https://www.comics.org/issue/1625551/?display=list). She is depicted as a zebra-striped figure with wings and a horn in the story's legend; that depiction does not establish a living zebra alicorn in the television continuity.",
+  "aliases": [],
+  "appearance": "Zebra-striped figure with wings and a horn in the illustrated legend.",
+  "speakingStatus": "No television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #32"
+  ],
+  "namingHistory": "Named in the licensed IDW comic continuity; not a verified television name.",
+  "sources": [
+    {
+      "url": "https://www.comics.org/issue/1625551/?display=list",
+      "label": "Grand Comics Database issue and character index"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-32",
+      "label": "Friends Forever #32 publisher synopsis"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/675614/points-of-canon-friends-forever-32",
+      "label": "Fan analysis of the comic's legend"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T21:56:05.415Z",
+  "updatedAt": "2026-12-26T21:56:05.415Z"
+}

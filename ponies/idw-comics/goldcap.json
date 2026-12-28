@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "goldcap",
+  "name": "Goldcap",
+  "status": "draft",
+  "profile": "### Goldcap\n\nGoldcap is one of the three unicorns who take Rainbow Dash’s wings in an attempt to become alicorns. Distinctive eye styling and a jagged, electrified-looking mane set Goldcap apart from the other two. The [IDW issue solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-25) establishes the story premise; the name and character details come from the [comic review](https://www.equestriadaily.com/2018/06/lets-review-friends-forever-25.html).",
+  "aliases": [],
+  "appearance": "Spiked mane and distinctive eye styling in the illustrated review.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #25 (IDW, 2016)"
+  ],
+  "namingHistory": "Named in the review of the licensed G4 comic; television identity not established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-25",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/06/lets-review-friends-forever-25.html",
+      "label": "Comic story and character review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T20:56:18.269101Z",
+  "updatedAt": "2026-12-24T20:56:18.269101Z"
+}

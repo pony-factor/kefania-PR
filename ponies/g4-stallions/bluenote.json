@@ -1,0 +1,30 @@
+{
+  "packId": "g4-stallions",
+  "slug": "bluenote",
+  "name": "Bluenote",
+  "profile": "### Bluenote\n\nBluenote, also styled Blue Note, is a light-blue unicorn in _The Fault in Our Cutie Marks_, recognizable by his striped dark-blue mane, purple shirt, tie, and music-themed cutie mark. An [episode follow-up](https://www.equestriadaily.com/2016/09/the-fault-in-our-cutie-marks-episode.html) identifies him and recounts designer Charmaine Verhagen confirming that she designed the pony. The [fan color guide](https://mlpvector.club/cg/pony/v/197-Blue-Note) uses the spaced name.",
+  "appearance": "Light-blue unicorn, blue mane with magenta stripe, purple shirt and dark tie, music-themed cutie mark.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Fault in Our Cutie Marks (S6E19)"
+  ],
+  "namingHistory": "Contemporary fandom coverage uses Bluenote; character design credited to Charmaine Verhagen by Equestria Daily. Spoken or official name not confirmed.",
+  "aliases": [
+    "Blue Note"
+  ],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/09/the-fault-in-our-cutie-marks-episode.html",
+      "label": "Equestria Daily — contemporary episode follow-up"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/197-Blue-Note",
+      "label": "MLP Vector Club — fan color and design guide"
+    }
+  ],
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T12:56:53.777Z",
+  "updatedAt": "2026-12-25T12:56:53.777Z"
+}

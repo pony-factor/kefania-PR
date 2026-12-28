@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "top-notch",
+  "name": "Top Notch",
+  "status": "draft",
+  "profile": "### Top Notch\n\nTop Notch is a background pony identified in the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Trade Ya!”](https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij) (S4E22). The indexed design has pale cyan coat, charcoal mane, and vivid blue eyes. The fan color archive identifies a Traders Exchange frame, while the [season-two fan index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists Top Notch under [“Family Appreciation Day”](https://tv.apple.com/us/episode/family-appreciation-day/umc.cmc.okjcrx8q5c7ypzqhc95tot0m); neither attribution independently establishes an action or first appearance.",
+  "aliases": [],
+  "appearance": "Pale cyan coat, charcoal mane, and vivid blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Trade Ya! (S4E22; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij",
+      "label": "Trade Ya! — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Fan season character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/family-appreciation-day/umc.cmc.okjcrx8q5c7ypzqhc95tot0m",
+      "label": "Family Appreciation Day — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:47.196Z",
+  "updatedAt": "2026-12-26T15:56:47.196Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T08:52:59.860Z",
+  "updatedAt": "2026-12-28T08:52:59.860Z",
+  "packId": "g4-stallions",
+  "slug": "josehoof-teller",
+  "name": "Josehoof Teller",
+  "profile": "### Josehoof Teller\n\nJosehoof Teller is a fan-indexed Las Pegasus background stallion identified as a visual homage to magician Teller, next to a Penn Jillette counterpart. A [contemporary episode followup](https://www.equestriadaily.com/2016/09/viva-las-pegasus-episode-followup.html) identifies the duo, while the [fan name discussion](https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/) maps Josehoof Teller to Teller. No official naming or spoken role is verified.",
+  "appearance": "Las Pegasus crowd character.",
+  "appearances": [
+    "Friendship is Magic S6E20: Viva Las Pegasus"
+  ],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/09/viva-las-pegasus-episode-followup.html",
+      "label": "Episode screencap followup"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Season six fan index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/",
+      "label": "Fan name and homage discussion"
+    }
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified."
+}

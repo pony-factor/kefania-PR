@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "wave-chill",
+  "name": "Wave Chill",
+  "status": "draft",
+  "profile": "### Wave Chill\n\nWave Chill is a Wonderbolt named in the [2016 Hasbro Cloudsdale miniature collection](https://toywiz.com/my-little-pony-friendship-is-magic-wonderbolts-cloudsdale-mini-collection-exclusive-2-inch-mini-figure-10-pack/), where he appears alongside Fleetfoot, Spitfire, and Rainbow Dash. The [fan color guide](https://mlpvector.club/cg/pony/v/571-Wave-Chill) associates him with a uniformed pegasus in Sonic Rainboom (S1E16), noting that the underlying coloration is not securely known. The merchandise title is documented, but that television identification is fan-indexed and no voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Wonderbolt-uniformed pegasus; underlying colors uncertain.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [
+    "Sonic Rainboom (S1E16), fan-indexed identification"
+  ],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://toywiz.com/my-little-pony-friendship-is-magic-wonderbolts-cloudsdale-mini-collection-exclusive-2-inch-mini-figure-10-pack/",
+      "label": "Licensed Wonderbolts miniature collection listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/571-Wave-Chill",
+      "label": "Fan index of Sonic Rainboom uniformed appearance"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T13:54:22.610044Z",
+  "updatedAt": "2026-12-24T13:54:22.610044Z"
+}

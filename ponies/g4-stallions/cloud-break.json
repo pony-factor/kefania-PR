@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cloud-break",
+  "name": "Cloud Break",
+  "status": "draft",
+  "profile": "### Cloud Break\n\nCloud Break is a fan-index name for a background pony with a lavender-gray coat, pale yellow mane, and violet eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Sonic Rainboom](https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a) (S1E16). The episode follows the Best Young Flyer competition; no individual participation is verified.",
+  "aliases": [],
+  "appearance": "lavender-gray coat, pale yellow mane, and violet eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Sonic Rainboom (S1E16; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/sonic-rainboom/umc.cmc.4gd7g7ian0svmkt7kfvw6hr7a",
+      "label": "Licensed Sonic Rainboom episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T03:50:49.059Z",
+  "updatedAt": "2026-12-26T03:50:49.059Z"
+}

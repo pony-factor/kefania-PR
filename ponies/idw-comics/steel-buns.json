@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "steel-buns",
+  "name": "Steel Buns",
+  "status": "draft",
+  "profile": "### Steel Buns\n\nSteel Buns is the name used in fan coverage for Iron Hock's large tag-team wrestling partner in [Friendship Is Magic #29](https://ogresfeathers.wordpress.com/2015/04/19/reading-notes-for-4-19-15/). The team faces Cheerilee and Rarity, the latter performing as Diamonde Elegante. This is a comic character, not a verified television role.",
+  "aliases": [],
+  "appearance": "Large wrestler.",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #29"
+  ],
+  "namingHistory": "Named in separate fan accounts of the comic; official spoken naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://ogresfeathers.wordpress.com/2015/04/19/reading-notes-for-4-19-15/",
+      "label": "Contemporary issue review"
+    },
+    {
+      "url": "https://forums.spacebattles.com/threads/mlp-fim-brainstorming-thread-20-revenge-of-the-uninspired-name.286206/page-150",
+      "label": "Contemporary fan discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlebrony/comments/1gn3067",
+      "label": "Later fan discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T23:53:50.142Z",
+  "updatedAt": "2026-12-26T23:53:50.142Z"
+}

@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "twisty-pop",
+  "name": "Twisty Pop",
+  "status": "draft",
+  "profile": "### Twisty Pop\n\nTwisty Pop is the fandom name for the balloon bouquet vendor in [Forever Filly](https://tubitv.com/tv-shows/200165208/s07-e06-forever-filly), where Rarity takes Sweetie Belle on a sisterly outing. Two [contemporary episode reviews](https://www.fimfiction.net/blog/737014/mariusioannesp-reviews-forever-filly) identify the vendor, and the [fan episode character list](https://mlpvector.club/episode/S7E6-Forever-Filly) uses the name Twisty Pop. No official spoken name has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit independently verified.",
+  "appearances": [
+    "Forever Filly (S7E6)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165208/s07-e06-forever-filly",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HrGN70hZyx4",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/737014/mariusioannesp-reviews-forever-filly",
+      "label": "Contemporary episode review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/735823/miss-koi-reviews-forever-filly",
+      "label": "Second contemporary episode review"
+    },
+    {
+      "url": "https://mlpvector.club/episode/S7E6-Forever-Filly",
+      "label": "Fan episode character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T22:55:09.683Z",
+  "updatedAt": "2026-12-27T22:55:09.683Z"
+}

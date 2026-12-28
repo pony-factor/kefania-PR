@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pokey-oaks",
+  "name": "Pokey Oaks",
+  "status": "draft",
+  "profile": "### Pokey Oaks\n\nPokey Oaks is a background pony identified in the [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [“Family Appreciation Day”](https://tv.apple.com/us/episode/family-appreciation-day/umc.cmc.okjcrx8q5c7ypzqhc95tot0m) (S2E12). The indexed design has tan-gold coat, charcoal mane, and pale blue eyes. The fan archive identifies him as Granny Smith's father in her account of Ponyville's beginnings; this attribution and the name are not independently verified from the episode. The [fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the name.",
+  "aliases": [],
+  "appearance": "Tan-gold coat, charcoal mane, and pale blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Family Appreciation Day (S2E12; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/family-appreciation-day/umc.cmc.okjcrx8q5c7ypzqhc95tot0m",
+      "label": "Family Appreciation Day — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Fan season character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T15:56:47.196Z",
+  "updatedAt": "2026-12-26T15:56:47.196Z"
+}

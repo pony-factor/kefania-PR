@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "dipsy",
+  "name": "Dipsy",
+  "status": "draft",
+  "profile": "### Dipsy\n\nDipsy is the fan-index name for a young pony with a pale blue-gray coat and pale yellow mane. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [Baby Cakes](https://tv.apple.com/ie/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E13), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also records that appearance. The episode concerns the Cake twins and Pinkie's babysitting difficulties; no family relationship or individual scene action is established.",
+  "aliases": [],
+  "appearance": "pale blue-gray coat and pale yellow mane (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Baby Cakes (S2E13; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/ie/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Baby Cakes episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T18:56:03.870Z",
+  "updatedAt": "2026-12-25T18:56:03.870Z"
+}

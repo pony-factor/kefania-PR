@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rosy-riveter",
+  "name": "Rosy Riveter",
+  "status": "draft",
+  "profile": "### Rosy Riveter\n\nRosy Riveter is a background G4 pony indexed by fans in [“The Hooffields and McColts”](https://tv.apple.com/us/episode/the-hooffields-and-mccolts/umc.cmc.8ven9s222p8yyfd2oi13pkj1) (S5E23), the episode about two feuding families; her family membership is not verified. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Purple coat, blue mane, and blue eyes. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Purple coat, blue mane, and blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Hooffields and McColts (S5E23; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hooffields-and-mccolts/umc.cmc.8ven9s222p8yyfd2oi13pkj1",
+      "label": "The Hooffields and McColts — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

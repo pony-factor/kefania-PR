@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "loop-de-loop",
+  "name": "Loop de Loop",
+  "status": "draft",
+  "profile": "### Loop de Loop\n\nLoop de Loop is a timid young pegasus filly in the flight camp story in [Friends Forever #11](https://www.comics.org/issue/1279772/). Rainbow Dash helps her learn to fly, as described in [this issue review](https://www.equestriadaily.com/2017/06/lets-review-friends-forever-11.html). The appearance belongs to the IDW comics.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #11"
+  ],
+  "namingHistory": "Name attested by the comics index and issue review.",
+  "sources": [
+    {
+      "url": "https://www.comics.org/issue/1279772/",
+      "label": "Grand Comics Database issue #11"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/06/lets-review-friends-forever-11.html",
+      "label": "Friends Forever #11 review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T01:54:23.839Z",
+  "updatedAt": "2026-12-27T01:54:23.839Z"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mossy-rock",
+  "name": "Mossy Rock",
+  "status": "draft",
+  "profile": "### Mossy Rock\n\nMossy Rock is a fan-indexed background unicorn associated with [Once Upon a Zeppelin](https://tubitv.com/tv-shows/200165190/s07-e22-once-upon-a-zeppelin) and Grannies Gone Wild. In the [fan-tagged Zeppelin screen capture](https://twibooru.org/3901863?q=screencap), his gray coat, glasses, receding pale-green mane, and striped shirt distinguish him from the other passengers. A [later fan-tagged still](https://twibooru.org/3371970) associates him with Grannies Gone Wild.",
+  "aliases": [],
+  "appearance": "Gray coat, receding pale-green mane, glasses, and striped shirt in fan-indexed show stills.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Once Upon a Zeppelin (S7E22)",
+    "Grannies Gone Wild (S8E5; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165190/s07-e22-once-upon-a-zeppelin",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/3901863?q=screencap",
+      "label": "Friendship is Magic show still, fan-tagged"
+    },
+    {
+      "url": "https://twibooru.org/3371970",
+      "label": "Grannies Gone Wild show still, fan-tagged"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T22:55:09.683Z",
+  "updatedAt": "2026-12-27T22:55:09.683Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "crafty-crate",
+  "name": "Crafty Crate",
+  "status": "draft",
+  "profile": "### Crafty Crate\n\nCrafty Crate is a G4 pony whose name appears on [GenCon CCG Friend card #10](https://data.mlpmerch.com/ccg/details/gc10/), cataloged by MLP Merch. The [Macintosh & Maud season-one still index](https://www.macintoshandmaud.com/randopony-of-the-week) identifies him in Feeling Pinkie Keen (S1E15). That is a fan-index attribution to a show appearance, not evidence that his name is spoken in the episode.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No verified speaking role or voice credit.",
+  "appearances": [
+    "Feeling Pinkie Keen (fan still index)"
+  ],
+  "namingHistory": "GenCon card names the character; television identification is fan-indexed.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/gc10/",
+      "label": "GenCon CCG card #10"
+    },
+    {
+      "url": "https://www.macintoshandmaud.com/randopony-of-the-week",
+      "label": "Macintosh & Maud — season-one still index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T14:50:09.894125Z",
+  "updatedAt": "2026-12-24T14:50:09.894125Z"
+}

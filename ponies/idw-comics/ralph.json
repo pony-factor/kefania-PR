@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T06:56:54.317Z",
+  "updatedAt": "2026-12-28T06:56:54.317Z",
+  "slug": "ralph",
+  "name": "Ralph",
+  "profile": "### Ralph\n\nRalph is one of Princess Luna's bat-winged night guards in the G4 IDW *Micro-Series* #10, which follows Princess Luna. Ralph greets Sam during the changing of the guard, a playful reference to Ralph Wolf and Sam Sheepdog, as noted in the [contemporary issue review](https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-10-idw-my-little-pony-friendship-is-magic-micro-series-10-princess-luna/) and [comic allusions index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB). This is the royal guard from the comic, not a same-named Storm Guard from the film prequel.",
+  "appearance": "Bat-winged night guard; colors not verified.",
+  "speakingStatus": "Speaking comic character; no individual screen voice verified.",
+  "namingHistory": "Name used in the changing-of-the-guard dialogue in Micro-Series #10.",
+  "appearances": [
+    "IDW Micro-Series #10 (Princess Luna)"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E7%9A%87%E5%AE%B6%E5%AE%88%E5%8D%AB",
+      "label": "Royal Guard character index"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-10-idw-my-little-pony-friendship-is-magic-micro-series-10-princess-luna/",
+      "label": "Contemporary issue review with shift dialogue"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Comic allusions index"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "offbeat",
+  "name": "Offbeat",
+  "status": "draft",
+  "profile": "### Offbeat\n\nOffbeat is a fan-index name for a background unicorn mare associated with [“The Cutie Map, Part 1”](https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9) (Season 5, Episode 1). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: beige coat, pale blond mane, and magenta eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Beige coat, pale blond mane, and magenta eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Cutie Map, Part 1 (S5E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T12:59:06.329Z",
+  "updatedAt": "2026-12-26T12:59:06.329Z"
+}

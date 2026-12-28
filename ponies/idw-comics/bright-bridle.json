@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "bright-bridle",
+  "name": "Bright Bridle",
+  "status": "draft",
+  "profile": "### Bright Bridle\n\nBright Bridle is Touring Wind’s assistant in IDW’s [Friends Forever #19](https://comicpreviews.com/products/my-little-pony-friends-forever-19). An [illustrated review](https://www.equestriadaily.com/2018/03/lets-review-friends-forever-19.html) identifies her practical saddlebags and beaded necklace, contrasting her outfit with the editor’s more flamboyant appearance.",
+  "aliases": [],
+  "appearance": "Saddlebags and beaded necklace in the comic.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #19 (IDW, 2015)"
+  ],
+  "namingHistory": "Name and role identified in the illustrated comic review; no television identity established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-19",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://trottingthroughlifemlp.blogspot.com/2015/08/rarity-retrospective-my-little-pony_23.html",
+      "label": "Contemporary story review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/03/lets-review-friends-forever-19.html",
+      "label": "Illustrated comic review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T19:56:17.842450Z",
+  "updatedAt": "2026-12-24T19:56:17.842450Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "verity-lucky",
+  "name": "Verity Lucky",
+  "status": "draft",
+  "profile": "### Verity Lucky\n\nVerity Lucky is a fan-index name for a background mare associated with [“The Crystalling, Part 1”](https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4) (Season 6, Episode 1). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records the following colors: coral coat, deep magenta mane, and light green eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Coral coat, deep magenta mane, and light green eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Crystalling, Part 1 (S6E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling-part-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4",
+      "label": "The Crystalling, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T13:58:12.690Z",
+  "updatedAt": "2026-12-26T13:58:12.690Z"
+}

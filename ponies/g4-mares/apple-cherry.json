@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "apple-cherry",
+  "name": "Apple Cherry",
+  "status": "draft",
+  "profile": "### Apple Cherry\n\nApple Cherry is a background G4 pony indexed by fans in [“Twilight’s Kingdom, Part 2”](https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la) (S4E26), the season-four finale; Apple family relations are not verified. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Golden-brown coat, reddish-pink mane, and violet eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Golden-brown coat, reddish-pink mane, and violet eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Twilight’s Kingdom, Part 2 (S4E26; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la",
+      "label": "Twilight’s Kingdom, Part 2 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

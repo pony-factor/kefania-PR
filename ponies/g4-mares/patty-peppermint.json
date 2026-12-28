@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "patty-peppermint",
+  "name": "Patty Peppermint",
+  "status": "draft",
+  "profile": "### Patty Peppermint\n\nPatty Peppermint is a School of Friendship student associated with the second part of [School Raze](https://www.youtube.com/watch?v=Tq1XDOT8Q3k). The [episode quote listing](https://www.imdb.com/title/tt8074594/quotes/) identifies Patty among the students who object when Cozy Glow tries to escape. The character name is documented by that secondary transcription; an official spoken introduction has not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking student; individual voice credit not independently verified.",
+  "appearances": [
+    "School Raze, Part 2 (S8E26)"
+  ],
+  "namingHistory": "Name reported by secondary dialogue indexes; spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=Tq1XDOT8Q3k",
+      "label": "School Raze episode"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt8074594/quotes/",
+      "label": "Secondary episode dialogue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T18:53:31.763Z",
+  "updatedAt": "2026-12-27T18:53:31.763Z"
+}

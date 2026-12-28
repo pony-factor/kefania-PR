@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "rainbow-harmony",
+  "name": "Rainbow Harmony",
+  "status": "draft",
+  "profile": "### Rainbow Harmony\n\nRainbow Harmony is a multicolored-maned filly whose design originated through a HasCon raffle and subsequently appeared in the television series. The [winners' reveal](https://www.equestriadaily.com/2018/08/the-two-ocs-from-hascons-raffle-were.html?variant=31riptr%3D) and [announcement follow-up](https://www.equestriadaily.com/2018/10/comicbookcom-posts-article-about-season.html?variant=gle) document the two characters associated with [School Raze](https://tv.apple.com/ca/episode/school-raze-pt-1/umc.cmc.4am5ngrfrgc90148eaqqlrsn7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [December 2018 report](https://www.equestriadaily.com/2018/12/hascon-oc-added-to-gameloft-app.html?variant=318122590%29) identifies Rainbow Harmony as the name used by the licensed Gameloft game, while [ShootingStarSentry's fan vector](https://www.deviantart.com/shootingstarsentry/art/Rainbow-Harmony-776184829) depicts the game design. The convention origin and later television and game appearances are distinct forms of provenance; a spoken television name is not verified.",
+  "aliases": [],
+  "appearance": "Multicolored-maned filly.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Raze",
+    "Gameloft My Little Pony game"
+  ],
+  "namingHistory": "HasCon raffle character; reported name from the licensed Gameloft game, not a verified spoken TV name.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/08/the-two-ocs-from-hascons-raffle-were.html?variant=31riptr%3D",
+      "label": "HasCon winners' character reveal"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/10/comicbookcom-posts-article-about-season.html?variant=gle",
+      "label": "Contemporary HasCon character announcement follow-up"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/school-raze-pt-1/umc.cmc.4am5ngrfrgc90148eaqqlrsn7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Raze Part I listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/12/hascon-oc-added-to-gameloft-app.html?variant=318122590%29",
+      "label": "Contemporary report of licensed Gameloft app naming"
+    },
+    {
+      "url": "https://www.deviantart.com/shootingstarsentry/art/Rainbow-Harmony-776184829",
+      "label": "ShootingStarSentry: Rainbow Harmony (fan vector)"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T06:56:20.736Z",
+  "updatedAt": "2026-12-27T06:56:20.736Z"
+}

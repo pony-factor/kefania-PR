@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "viola",
+  "name": "Viola",
+  "status": "draft",
+  "profile": "### Viola\n\nViola is a fan-index name for a background mare fan-tagged alongside Uptown Clover in [“Made in Manehattan”](https://www.philo.com/player/episode/RXBpc29kZTo2MDg1NDg4OTk2NDg4OTc0OTY) (Season 5, Episode 16). The [fan-tagged friendship is magic screenshot](https://twibooru.org/1300358) records the fan identification. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Tall, slender earth-pony mare wearing a dress with a rose at the chest.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Made in Manehattan (S5E16; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.philo.com/player/episode/RXBpc29kZTo2MDg1NDg4OTk2NDg4OTc0OTY",
+      "label": "Made in Manehattan — licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/1300358",
+      "label": "Fan-tagged Friendship Is Magic screenshot"
+    },
+    {
+      "url": "https://twibooru.org/posts/758342",
+      "label": "Additional fan-tagged screenshot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T06:53:57.325Z",
+  "updatedAt": "2026-12-26T06:53:57.325Z"
+}

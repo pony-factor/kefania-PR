@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blossom-delight",
+  "name": "Blossom Delight",
+  "status": "draft",
+  "profile": "### Blossom Delight\n\nBlossom Delight is the fan-index name for a pony with a pale lavender coat and creamy pale-yellow mane. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [The One Where Pinkie Pie Knows](https://tv.apple.com/us/episode/the-one-where-pinkie-pie-knows/umc.cmc.5o2dy4p2w156cbx9q22byq0du?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S5E19), and a [wiki-derived fan episode list](https://www.reddit.com/r/MLPIOS/comments/etgmaz) also records that appearance. The episode concerns Pinkie keeping Cadance and Shining Armor's secret; Blossom Delight's individual involvement is not established.",
+  "aliases": [],
+  "appearance": "pony with a pale lavender coat and creamy pale-yellow mane (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The One Where Pinkie Pie Knows (S5E19; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/etgmaz",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-one-where-pinkie-pie-knows/umc.cmc.5o2dy4p2w156cbx9q22byq0du?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The One Where Pinkie Pie Knows episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T15:56:55.052Z",
+  "updatedAt": "2026-12-25T15:56:55.052Z"
+}

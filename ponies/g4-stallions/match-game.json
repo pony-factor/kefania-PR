@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "match-game",
+  "name": "Match Game",
+  "status": "draft",
+  "profile": "### Match Game\n\nMatch Game is the fandom name attached to the antique-chicken vendor at the traders’ exchange in Trade Ya. A [fan-indexed television capture](https://twibooru.org/446923) identifies him by both names and shows his neckerchief and shirt. The [episode cast listing](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22/credits) calls the character Antique Chicken Stand Pony and lists Michael Daingerfield for the voice.",
+  "aliases": [
+    "Antique Chicken Stand Pony"
+  ],
+  "appearance": "Earth pony stallion wearing a shirt and neckerchief, as indexed in the television capture.",
+  "speakingStatus": "Speaking role; Michael Daingerfield according to the cast listing.",
+  "appearances": [
+    "Trade Ya (S4E22 in Plex)"
+  ],
+  "namingHistory": "Match Game is the fan-indexed name; Antique Chicken Stand Pony is the cast role label.",
+  "sources": [
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22/credits",
+      "label": "Licensed episode cast listing"
+    },
+    {
+      "url": "https://twibooru.org/446923",
+      "label": "Fan-indexed television capture"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T00:53:50.011998Z",
+  "updatedAt": "2026-12-25T00:53:50.011998Z"
+}

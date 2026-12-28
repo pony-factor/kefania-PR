@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cortland",
+  "name": "Cortland",
+  "status": "draft",
+  "aliases": [
+    "Elder Stallion"
+  ],
+  "profile": "### Cortland\n\nCortland is the fan-indexed name for the Elder Stallion, a resident of Somnambula who explains the legendary Somnambula to Rainbow Dash and her companions in [Daring Done?](https://www.youtube.com/watch?v=m8rayZndu68). [Episode cast listings](https://www.imdb.com/title/tt6574076/fullcredits/) credit Jay Brazeau as Elder Stallion; the [wiki-derived character index](https://scitwi.gitlab.io/color-matcher/) attaches the personal name Cortland to that design. A [fan retelling](https://www.fimfiction.net/story/513954/6/eric-sparkle-and-the-pillars-of-equestria/chapter-6-daring-done) also uses Cortland, but is separate from the television continuity.",
+  "appearance": "Older earth stallion; apple and flower cutie mark (fan-indexed).",
+  "speakingStatus": "Speaking role; Jay Brazeau is credited as Elder Stallion.",
+  "appearances": [
+    "Daring Done? (S7E18)",
+    "Road to Friendship (fan-indexed)",
+    "The Point of No Return (fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed personal name; production credit Elder Stallion; no spoken personal name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=m8rayZndu68",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6574076/fullcredits/",
+      "label": "Episode cast listing"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Wiki-derived character index"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/513954/6/eric-sparkle-and-the-pillars-of-equestria/chapter-6-daring-done",
+      "label": "Separate fan retelling"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T03:56:03.647Z",
+  "updatedAt": "2026-12-28T03:56:03.647Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lavender-essence",
+  "name": "Lavender Essence",
+  "status": "draft",
+  "profile": "### Lavender Essence\n\nLavender Essence is a fan-index name for a background mare associated with [“Applejack’s ‘Day’ Off”](https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q) (Season 6, Episode 10). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: lavender coat, pink mane, and turquoise eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Lavender coat, pink mane, and turquoise eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Applejack’s ‘Day’ Off (S6E10; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q",
+      "label": "Applejack’s ‘Day’ Off — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}

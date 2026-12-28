@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "floribunda",
+  "name": "Floribunda",
+  "status": "draft",
+  "profile": "### Floribunda\n\nFloribunda leads the parent-teacher committee at Celestia's School for Gifted Unicorns in [Micro-Series #8](https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/). She initially petitions to remove Professor Inkwell, but remembers that the teacher helped her feel confident when she wore braces as a filly and withdraws her objection. Her story is specific to the IDW comic continuity.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic dialogue; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #8"
+  ],
+  "namingHistory": "Named in the IDW comic.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2015/02/24/my-little-pony-friendship-is-magic-reviews-micro-series-8-idw-my-little-pony-friendship-is-magic-micro-series-8-princess-celestia/",
+      "label": "Micro-Series #8 review"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony_comics_issued_by_IDW_Publishing",
+      "label": "IDW comic issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T00:51:08.467Z",
+  "updatedAt": "2026-12-27T00:51:08.467Z"
+}

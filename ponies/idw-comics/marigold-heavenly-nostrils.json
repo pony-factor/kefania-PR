@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T06:56:54.317Z",
+  "updatedAt": "2026-12-28T06:56:54.317Z",
+  "slug": "marigold-heavenly-nostrils",
+  "name": "Marigold Heavenly Nostrils",
+  "profile": "### Marigold Heavenly Nostrils\n\nMarigold Heavenly Nostrils is the vain, magical unicorn who befriends Phoebe in Dana Simpson's independent comic *Phoebe and Her Unicorn*. The [comic allusions index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB) identifies a reference to the two on the exclusive Phoenix Comics & Games/Everfree Northwest cover of G4 IDW *Friendship Is Magic* #20, drawn by Simpson according to the [Grand Comics Database](https://www.comics.org/series/70212/creator_name/26344/issues/) and [contemporary cover preview](https://www.mlpmerch.com/2014/06/exclusive-fim-20-cover-for-phoenix.html). This is a cover-art reference to a character from another continuity, not evidence that she lives in Equestria. In an [interview with Simpson](https://www.deseret.com/2015/3/28/20561568/unicorns-are-everywhere-cartoonist-dana-simpson-shares-lessons-on-friendship-in-comic-strip-phoebe-a/), the creator explained that the name originated in an online generator and that she chose Heavenly instead of Celestial to avoid confusion with Princess Celestia.",
+  "appearance": "Unicorn; visual details of the specific MLP cover not verified.",
+  "speakingStatus": "Speaking character in her own comic; no MLP dialogue or screen voice verified.",
+  "namingHistory": "Creator-selected name in the original Phoebe and Her Unicorn continuity.",
+  "appearances": [
+    "IDW Friendship Is Magic #20 exclusive variant cover (fan-indexed reference)"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Comic allusions index"
+    },
+    {
+      "url": "https://www.comics.org/series/70212/creator_name/26344/issues/",
+      "label": "Grand Comics Database creator issue listing"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2014/06/exclusive-fim-20-cover-for-phoenix.html",
+      "label": "Contemporary cover preview"
+    },
+    {
+      "url": "https://www.deseret.com/2015/3/28/20561568/unicorns-are-everywhere-cartoonist-dana-simpson-shares-lessons-on-friendship-in-comic-strip-phoebe-a/",
+      "label": "Dana Simpson interview"
+    }
+  ]
+}

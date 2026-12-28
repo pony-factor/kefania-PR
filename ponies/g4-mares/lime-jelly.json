@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lime-jelly",
+  "name": "Lime Jelly",
+  "status": "draft",
+  "profile": "### Lime Jelly\n\nLime Jelly is a fan-index name for a background mare associated with [“Wonderbolts Academy”](https://tv.apple.com/us/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y) (Season 3, Episode 7). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: light lime-green coat and mauve mane. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Light lime-green coat and mauve mane.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Wonderbolts Academy (S3E7; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/wonderbolts-academy/umc.cmc.1pxpz5958tkbugvflmj8l8l4y",
+      "label": "Wonderbolts Academy — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}

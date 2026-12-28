@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "star-spur",
+  "name": "Star Spur",
+  "profile": "### Star Spur\n\nStar Spur is the Appleloosa deputy associated with Sheriff Silverstar in [Appleoosa's Most Wanted](https://tubitv.com/tv-shows/200165258/s05-e06-appleoosa-s-most-wanted). His name is supported by licensed merchandise: Enterplay's [Equestrian Odysseys card 33](https://data.mlpmerch.com/ccg/details/eo33/) identifies him as Star Spur, Appleoosan Deputy. A [fan reference for the two deputies](https://mlp.huijiwiki.com/wiki/Fetter_Keys) distinguishes him from Fetter Keys and identifies his licensed mobile-game role as Junior Deputy.",
+  "appearance": "Blue-toned earth pony deputy, distinct from his senior colleague.",
+  "speakingStatus": "Brief dialogue attributed by the fan reference; individual voice actor unverified.",
+  "appearances": [
+    "Appleoosa's Most Wanted (S5E6)",
+    "Equestrian Odysseys card 33 (Enterplay)"
+  ],
+  "namingHistory": "Star Spur is a licensed card name; Junior Deputy is a mobile-game designation reported by the fan reference.",
+  "aliases": [
+    "Junior Deputy"
+  ],
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165258/s05-e06-appleoosa-s-most-wanted",
+      "label": "Licensed Appleoosa's Most Wanted episode"
+    },
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/eo33/",
+      "label": "Enterplay Equestrian Odysseys card 33 collector listing"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Fetter_Keys",
+      "label": "Fan reference for the two deputies and game designations"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T02:52:49.104Z",
+  "updatedAt": "2026-12-25T02:52:49.104Z"
+}

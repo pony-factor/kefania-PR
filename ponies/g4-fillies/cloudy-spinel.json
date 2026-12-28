@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "cloudy-spinel",
+  "name": "Cloudy Spinel",
+  "status": "draft",
+  "profile": "### Cloudy Spinel\n\nCloudy Spinel is a fan-index name for a crystal foal with a pink coat, purple mane, and vivid turquoise eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) pairs the design with the descriptive label Pink Crystal Foal and [The Crystalling, Part 1](https://tv.apple.com/ca/episode/the-crystalling-pt-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S6E1). A [wiki-derived mobile-game fan index](https://www.reddit.com/r/MLPIOS/comments/euuc13) also lists that descriptor under The Crystalling, the story of Flurry Heart’s ceremony and the Crystal Empire crisis. No individual action or relationship is verified.",
+  "aliases": [
+    "Pink Crystal Foal"
+  ],
+  "appearance": "pink coat, purple mane, and vivid turquoise eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Crystalling, Part 1 (S6E1; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; Pink Crystal Foal is a descriptive label reported by a mobile-game fan index. Official spoken name or direct game record not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Wiki-derived mobile-game fan index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/the-crystalling-pt-1/umc.cmc.1f9g06y50isl8eknep2wnwiw4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T21:50:18.544Z",
+  "updatedAt": "2026-12-25T21:50:18.544Z"
+}

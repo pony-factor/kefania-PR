@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "crimson-skate",
+  "name": "Crimson Skate",
+  "profile": "### Crimson Skate\n\nCrimson Skate is the gray mare with crimson mane and green-blue eyes identified by a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) in [The Cart Before the Ponies](https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-tagged television still](https://twibooru.org/1370065) places her among the characters at the Applewood Derby. Her exact individual actions and official naming are unverified.",
+  "aliases": [],
+  "appearance": "Fan-indexed gray coat, crimson mane, and green-blue eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "The Cart Before the Ponies (S6E14; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cart-before-the-ponies/umc.cmc.kekn9n74087ueak97tgnzj1o?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/1370065",
+      "label": "Hasbro episode still, fan-tagged archive"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T04:54:18.380Z",
+  "updatedAt": "2026-12-25T04:54:18.380Z"
+}

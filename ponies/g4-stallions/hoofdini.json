@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hoofdini",
+  "name": "Hoofdini",
+  "status": "draft",
+  "profile": "### Hoofdini\n\nHoofdini is the legendary stage magician admired by Trixie in [No Second Prances](https://tv.apple.com/us/episode/no-second-prances/umc.cmc.tmzpr9mfnhkbbtp0vosc4hze?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). She describes him as the only magician to have previously accomplished her desired manticore escape trick, as recorded in the [episode transcript](https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s06e06&tv-show=my-little-pony-friendship-is-magic). In the G4 television continuity, this is a name and achievement mentioned in dialogue; no appearance or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Mentioned; no verified speaking appearance.",
+  "appearances": [
+    "No Second Prances (S6E6; mentioned)"
+  ],
+  "namingHistory": "Name spoken by Trixie; no separate G5 identity inferred.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/no-second-prances/umc.cmc.tmzpr9mfnhkbbtp0vosc4hze?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "No Second Prances — official episode listing"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s06e06&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:51:15.208945Z",
+  "updatedAt": "2026-12-24T16:51:15.208945Z"
+}

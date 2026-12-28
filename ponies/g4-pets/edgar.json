@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-pets",
+  "slug": "edgar",
+  "name": "Edgar",
+  "status": "draft",
+  "profile": "### Edgar\n\nEdgar is a named raven at Fluttershy's animal shelter in a flashback in the IDW comic [Friendship Is Magic #64](https://pcclsky.wordpress.com/tag/review/). The name may allude to Edgar Allan Poe's raven. A [fan discussion of the panel](https://www.reddit.com/r/mylittlepony/comments/10618qi) also identifies him. No corresponding television appearance has been verified.",
+  "aliases": [],
+  "appearance": "Raven.",
+  "speakingStatus": "No speech or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #64"
+  ],
+  "namingHistory": "Named in IDW comic coverage; no television naming verified.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/tag/review/",
+      "label": "Comic issue review archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/10618qi",
+      "label": "Fan discussion of the comic panel"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T22:55:45.899Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

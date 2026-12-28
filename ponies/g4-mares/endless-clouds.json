@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/starryshineviolet/art/Endless-Clouds-1007230882",
+      "label": "StarryshineViolet — Endless Clouds (2024 fan vector traced from Sonic Rainboom, with reconstructed colors)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-29T20:33:41.049Z",
-  "updatedAt": "2026-11-29T20:33:41.049Z"
+  "updatedAt": "2026-12-28T07:51:48.124Z"
 }

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "blue-nile",
+  "name": "Blue Nile",
+  "status": "draft",
+  "profile": "### Blue Nile\n\nBlue Nile is the fan-index name for a fashion-week background mare associated with [Rarity Takes Manehattan](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S4E8). A [fan visual guide to Manehattan characters](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan) describes a cyan coat, dark bob-like mane, purple eyes, and Egyptian-inspired styling; an older [fan image index](https://gist.github.com/phantamanta44/9f2d882c6560b5662dda) also associates the design with that episode. Her own occupation, spoken name, and voice credit remain unverified.",
+  "aliases": [],
+  "appearance": "Cyan coat, dark bob-like mane, purple eyes, Egyptian-inspired styling (fan visual guide).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Rarity Takes Manehattan (S4E8; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan",
+      "label": "Fan visual guide to Manehattan characters"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/9f2d882c6560b5662dda",
+      "label": "Archived fan image index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Rarity Takes Manehattan listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T13:56:44.777Z",
+  "updatedAt": "2026-12-25T13:56:44.777Z"
+}

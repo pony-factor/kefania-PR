@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "duce-switchell",
+  "name": "Duce Switchell",
+  "status": "draft",
+  "aliases": [
+    "Deuce Switchell"
+  ],
+  "profile": "### Duce Switchell\n\nDuce Switchell (also indexed as Deuce Switchell) is a fan name associated with one of the Cajun ponies who receive Applejack and Apple Bloom’s pies in [Somepony to Watch Over Me](https://www.youtube.com/watch?v=mCUMoLB8ifM). [Twibooru’s character index](https://twibooru.org/tags/deuce%2Bswitchell) aliases the spellings and groups the character among the Cajun ponies; a [contemporary episode follow-up](https://www.equestriadaily.com/2014/03/somepony-to-watch-over-me-episode_9.html) discusses the pie scene. [The Seventh Element fan retelling](https://www.fanfiction.net/s/12594666/86/Friendship-is-Magic-The-Seventh-Element) assigns Duce dialogue, but its name and added story details are not evidence of an official name or voice credit.",
+  "appearance": "",
+  "speakingStatus": "Fan retelling associates him with a speaking customer; individual credit not verified.",
+  "appearances": [
+    "Somepony to Watch Over Me (S4E17; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name and spelling alias; no spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=mCUMoLB8ifM",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://twibooru.org/tags/deuce%2Bswitchell",
+      "label": "Fan character index and spelling alias"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/03/somepony-to-watch-over-me-episode_9.html",
+      "label": "Contemporary episode follow-up"
+    },
+    {
+      "url": "https://www.fanfiction.net/s/12594666/86/Friendship-is-Magic-The-Seventh-Element",
+      "label": "Separate fan retelling"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T23:51:06.873Z",
+  "updatedAt": "2026-12-27T23:51:06.873Z"
+}

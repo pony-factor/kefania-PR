@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T09:57:32.361Z",
+  "updatedAt": "2026-12-28T09:57:32.361Z",
+  "packId": "g4-fillies",
+  "slug": "rasberry-dazzle",
+  "name": "Raspberry Dazzle",
+  "profile": "### Raspberry Dazzle\n\nRaspberry Dazzle is a young unicorn student who urges other unicorns to help in *The Ending of the End – Part 2*. The [contemporary finale review](https://www.fimfiction.net/blog/878552/mlp-fim-finale-review-where-the-magic-happens) identifies her former fandom name Candy Grapes. [IMDb's episode credits](https://www.imdb.com/title/tt10084494/fullcredits/) and [Behind The Voice Actors profile](https://www.behindthevoiceactors.inyxception.com/tv-shows/My-Little-Pony-Friendship-is-Magic/Raspberry-Dazzle/) report Shannon Chan-Kent as her voice. The spelling Raspberry is retained in display text while the catalog key remains unchanged.",
+  "appearance": "Young unicorn.",
+  "appearances": [
+    "Friendship is Magic S9E25: The Ending of the End – Part 2"
+  ],
+  "speakingStatus": "Speaking role; Shannon Chan-Kent credited by secondary cast listings.",
+  "namingHistory": "Raspberry Dazzle is the reported credit name; Candy Grapes is the earlier fandom name.",
+  "aliases": [
+    "Candy Grapes"
+  ],
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/878552/mlp-fim-finale-review-where-the-magic-happens",
+      "label": "Contemporary finale review"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt10084494/fullcredits/",
+      "label": "Episode cast listing"
+    },
+    {
+      "url": "https://www.behindthevoiceactors.inyxception.com/tv-shows/My-Little-Pony-Friendship-is-Magic/Raspberry-Dazzle/",
+      "label": "Voice actor profile"
+    }
+  ]
+}

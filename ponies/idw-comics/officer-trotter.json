@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "officer-trotter",
+  "name": "Officer Trotter",
+  "status": "draft",
+  "profile": "### Officer Trotter\n\nOfficer Trotter is one of the Manehattan police officers investigating the diamond mystery in IDW's [Friendship Is Magic #21](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21) and [#22](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22). The [issue 21 review](https://www.fimfiction.net/blog/624159/idws-my-little-pony-friendship-is-magic-21-manehattan-mysteries-part-1) identifies him among the officers, while the [issue 22 review](https://www.fimfiction.net/blog/624987/idws-my-little-pony-friendship-is-magic-22-manehattan-mysteries-part-2) describes his museum guard role. The [Manehattan fan location index](https://mlp.huijiwiki.com/wiki/%E9%A9%AC%E5%93%88%E9%A1%BF) corroborates the comic identity.",
+  "aliases": [],
+  "appearance": "Police officer; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #21–22"
+  ],
+  "namingHistory": "Name reported in comic issue reviews and fan index.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/624159/idws-my-little-pony-friendship-is-magic-21-manehattan-mysteries-part-1",
+      "label": "Issue 21 reader review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/624987/idws-my-little-pony-friendship-is-magic-22-manehattan-mysteries-part-2",
+      "label": "Issue 22 reader review"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E9%A9%AC%E5%93%88%E9%A1%BF",
+      "label": "Manehattan fan location index"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-21",
+      "label": "Issue 21 solicitation"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-22",
+      "label": "Issue 22 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T11:55:34.732Z",
+  "updatedAt": "2026-12-27T11:55:34.732Z"
+}

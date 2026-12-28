@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "obscurity",
+  "name": "Obscurity",
+  "status": "draft",
+  "profile": "### Obscurity\n\nObscurity is a background G4 pony indexed by fans in [“Suited for Success”](https://tv.apple.com/us/episode/suited-for-success/umc.cmc.41kg5o0dzct21d3xofgp2fsby) (S1E14), the episode where Rarity prepares gala outfits. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and visual features: Slate-blue coat, lavender-blue mane, and blue eyes. Fan-index name; official spoken or merchandise naming not verified. No individual dialogue or voice credit verified.",
+  "aliases": [],
+  "appearance": "Slate-blue coat, lavender-blue mane, and blue eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Suited for Success (S1E14; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/suited-for-success/umc.cmc.41kg5o0dzct21d3xofgp2fsby",
+      "label": "Suited for Success — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T18:52:17.806Z",
+  "updatedAt": "2026-12-26T18:52:17.806Z"
+}

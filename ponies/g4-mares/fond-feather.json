@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "fond-feather",
+  "name": "Fond Feather",
+  "status": "draft",
+  "profile": "### Fond Feather\n\nFond Feather is the fan name of a purple pegasus who appears with Feather Bangs's admirers in [Hard to Say Anything](https://tv.apple.com/au/episode/hard-to-say-anything/umc.cmc.4bp7mc1i8nd0mn4hvbvrjku25?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Her [fan color guide](https://mlpvector.club/cg/pony/v/263-Fond-Feather) identifies the design, and [StarryShineViolet's fan art post](https://www.deviantart.com/starryshineviolet/art/Fond-Feather-960755488) attributes the name to Derpibooru fandom rather than dialogue.",
+  "aliases": [],
+  "appearance": "Purple pegasus with blue mane.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S7E8: Hard to Say Anything"
+  ],
+  "namingHistory": "Fan name attributed to Derpibooru by artist; official spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/au/episode/hard-to-say-anything/umc.cmc.4bp7mc1i8nd0mn4hvbvrjku25?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/263-Fond-Feather",
+      "label": "Fan color guide"
+    },
+    {
+      "url": "https://www.deviantart.com/starryshineviolet/art/Fond-Feather-960755488",
+      "label": "StarryShineViolet: Fond Feather (fan art and naming context)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T04:55:15.921Z",
+  "updatedAt": "2026-12-27T04:55:15.921Z"
+}

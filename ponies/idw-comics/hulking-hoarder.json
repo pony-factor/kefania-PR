@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "hulking-hoarder",
+  "name": "Hulking Hoarder",
+  "status": "draft",
+  "profile": "### Hulking Hoarder\n\nHulking Hoarder is a Canterlot collector whom the Cutie Mark Crusaders seek out while investigating a missing family keepsake belonging to Songbird Serenade. The [Ponyville Mysteries #5 story review](https://popgoesthedarkeraven.wordpress.com/2020/11/03/idw-mlpfim-ponyville-mysteries-2018-5-review/) names the collector as a lead, not the person ultimately responsible. The [release coverage](https://www.equestriadaily.com/2018/09/my-little-pony-ponyville-mysteries-5.html) identifies the licensed 2018 issue.",
+  "aliases": [],
+  "appearance": "No independently verified visual description.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Ponyville Mysteries #5 (IDW, 2018)"
+  ],
+  "namingHistory": "Named in the secondary comic review; television identity not established.",
+  "sources": [
+    {
+      "url": "https://popgoesthedarkeraven.wordpress.com/2020/11/03/idw-mlpfim-ponyville-mysteries-2018-5-review/",
+      "label": "Story review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/09/my-little-pony-ponyville-mysteries-5.html",
+      "label": "Comic release coverage"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T21:52:18.016003Z",
+  "updatedAt": "2026-12-24T21:52:18.016003Z"
+}

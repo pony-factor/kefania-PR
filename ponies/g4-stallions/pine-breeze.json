@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pine-breeze",
+  "name": "Pine Breeze",
+  "status": "draft",
+  "profile": "### Pine Breeze\n\nPine Breeze is a fan-index name for a background stallion associated with [“The Mysterious Mare Do Well”](https://tv.apple.com/gb/episode/the-mysterious-mare-do-well/umc.cmc.2akjrp8ve5kqpo3sfl5xe9332) (Season 2, Episode 8). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the character’s name and appearance. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Pale gray-violet coat, charcoal mane, and blue eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Mysterious Mare Do Well (S2E8; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/the-mysterious-mare-do-well/umc.cmc.2akjrp8ve5kqpo3sfl5xe9332",
+      "label": "The Mysterious Mare Do Well — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T09:54:28.275Z",
+  "updatedAt": "2026-12-26T09:54:28.275Z"
+}

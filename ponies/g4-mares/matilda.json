@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/andoanimalia/art/Younger-Cranky-Doodle-Donkey-x-Matilda-879962764",
+      "label": "AndoAnimalia — younger Cranky and Matilda, fan vector"
+    },
+    {
+      "url": "https://www.deviantart.com/thebosscamacho/art/Matilda-536217001",
+      "label": "thebosscamacho — Matilda, side-facing show-style vector"
+    },
+    {
+      "url": "https://www.deviantart.com/cloudyglow/art/Matilda-830535779",
+      "label": "CloudyGlow — Matilda, episode-traced vector from A Friend in Deed"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-12T22:42:38.741Z",
-  "updatedAt": "2026-12-12T22:42:38.741Z"
+  "updatedAt": "2026-12-26T23:53:50.142Z"
 }

@@ -1,0 +1,42 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "back-stage",
+  "name": "Back Stage",
+  "status": "draft",
+  "profile": "### Back Stage\n\nBack Stage is a fandom name for the stage manager of Ponet Fantastique in [Viva Las Pegasus](https://tubitv.com/tv-shows/200165219/s06-e20-viva-las-pegasus). He provides backstage information, and his design recalls Scooter from The Muppet Show, as noted in the [episode follow-up](https://www.equestriadaily.com/2016/09/viva-las-pegasus-episode-followup.html?variant=3181225977953). The [episode cast listing](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/20/credits) credits Peter Kelamis as Stage Manager. Back Stage is the fan name, not a verified spoken name or the identity of Scooter himself.",
+  "aliases": [
+    "Stage Manager"
+  ],
+  "appearance": "Stage manager design resembles Scooter from The Muppet Show.",
+  "speakingStatus": "Speaking role credited to Peter Kelamis as Stage Manager.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20)"
+  ],
+  "namingHistory": "Stage Manager is the role credit; Back Stage is a fan name.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165219/s06-e20-viva-las-pegasus",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5aKZfFDL3R8",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/6/episode/20/credits",
+      "label": "Plex cast listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/09/viva-las-pegasus-episode-followup.html?variant=3181225977953",
+      "label": "Episode follow-up"
+    },
+    {
+      "url": "https://www.tumgik.com/fifteensecs-blog",
+      "label": "Fan character name reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T21:53:28.218Z",
+  "updatedAt": "2026-12-27T21:53:28.218Z"
+}

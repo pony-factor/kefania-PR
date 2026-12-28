@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "orchid-dew",
+  "name": "Orchid Dew",
+  "status": "draft",
+  "profile": "### Orchid Dew\n\nOrchid Dew is a fan-index name for a background mare associated with [“Fall Weather Friends”](https://tv.apple.com/us/episode/fall-weather-friends/umc.cmc.6ud2cy3w1p5jm985kjaht2hy1) (Season 1, Episode 13). The [historical fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the character and records her colors: sky-blue coat, periwinkle mane, and purple eyes. The name is not verified as an official spoken or merchandise name, and no individual English dialogue or voice credit has been established.",
+  "aliases": [],
+  "appearance": "Sky-blue coat, periwinkle mane, and purple eyes.",
+  "speakingStatus": "No individual English dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Fall Weather Friends (S1E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical fan color and character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/fall-weather-friends/umc.cmc.6ud2cy3w1p5jm985kjaht2hy1",
+      "label": "Fall Weather Friends — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T11:52:42.211Z",
+  "updatedAt": "2026-12-26T11:52:42.211Z"
+}

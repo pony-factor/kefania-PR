@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "golden-dream",
+  "name": "Princess Golden Dream",
+  "status": "draft",
+  "profile": "### Princess Golden Dream\n\nPrincess Golden Dream is the name a [fan relationship index](https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB) applies to the princess from Sweetie Belle's cautionary tale in [Hearts and Hooves Day](https://tv.apple.com/gb/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). In the [episode's story](https://transcripts.foreverdreaming.org/viewtopic.php?t=63922), she and a prince become so absorbed in each other after consuming a love potion that their kingdom suffers from neglect. A [G2 toy](https://mylittlewiki.org/wiki/Princess_Golden_Dream_and_Prince_Blue_Dream) also bears this name, but that does not establish that the storybook character shares the toy's continuity or that the name was spoken in G4.",
+  "aliases": [],
+  "appearance": "Illustrated princess in a storybook.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S2E17: Hearts and Hooves Day"
+  ],
+  "namingHistory": "Fandom index name; also appears in G2 merchandise, but no G4 spoken name verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/hearts-and-hooves-day/umc.cmc.4isvm2dzt5o6kd3u6i0pyeiyg?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63922",
+      "label": "Episode dialogue transcript"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Fan relationship index"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Princess_Golden_Dream_and_Prince_Blue_Dream",
+      "label": "G2 toy reference"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T05:53:30.903Z",
+  "updatedAt": "2026-12-27T05:53:30.903Z"
+}

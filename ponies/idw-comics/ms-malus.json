@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T09:57:32.361Z",
+  "updatedAt": "2026-12-28T09:57:32.361Z",
+  "packId": "idw-comics",
+  "slug": "ms-malus",
+  "name": "Ms. Malus",
+  "profile": "### Ms. Malus\n\nMs. Malus is an elderly villager in Stygian's backstory in the G4 IDW *Legends of Magic* #7. According to the [comic arc review](https://pcclsky.wordpress.com/2018/12/08/my-little-pony-friendship-is-magic-reviews-idw-my-little-pony-legends-of-magic-7-12-untitled/) and [issue synopsis](https://www.youtube.com/watch?v=Jss-a-K6JHI), Stygian helps with her chores before investigating what has happened to the village under the Dazzlings' spell. No family relationship to the Apples or television counterpart is established.",
+  "appearance": "Elderly mare, as described in the comic review.",
+  "appearances": [
+    "IDW Legends of Magic #7"
+  ],
+  "speakingStatus": "No screen voice or individual dialogue verified.",
+  "namingHistory": "Named Ms. Malus in secondary coverage of the licensed comic.",
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/2018/12/08/my-little-pony-friendship-is-magic-reviews-idw-my-little-pony-legends-of-magic-7-12-untitled/",
+      "label": "Comic arc review"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Jss-a-K6JHI",
+      "label": "Issue #7 synopsis"
+    }
+  ]
+}

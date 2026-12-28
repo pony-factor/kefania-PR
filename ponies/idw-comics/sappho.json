@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sappho",
+  "name": "Sappho",
+  "status": "draft",
+  "profile": "### Sappho\n\nSappho is comic artist Jenn Blake’s own pony character. A contemporary [review of Friends Forever #16](https://louderyay.blogspot.com/2015/05/comic-review-friends-forever-16-diamond.html) identifies an unnamed cameo of her ponysona in the Diamond Tiara and Silver Spoon issue. Blake discusses Sappho in her [interview](https://www.equestriadaily.com/2015/10/equestria-daily-interview-series.html); the name is creator usage rather than a spoken name in the story.",
+  "aliases": [],
+  "appearance": "Dark teal coat and long dark mane in the labeled convention illustration.",
+  "speakingStatus": "Unnamed comic cameo; no voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #16"
+  ],
+  "namingHistory": "Creator’s ponysona name, not verified as a personal name spoken in the comic.",
+  "sources": [
+    {
+      "url": "https://louderyay.blogspot.com/2015/05/comic-review-friends-forever-16-diamond.html",
+      "label": "Contemporary issue review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/10/equestria-daily-interview-series.html",
+      "label": "Jenn Blake interview"
+    },
+    {
+      "url": "https://ponyvilleciderfest.com/wp-content/uploads/2022/09/PVCF15-Con-Book.pdf#page=11",
+      "label": "Convention program featuring Sappho"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T17:53:29.505Z",
+  "updatedAt": "2026-12-27T17:53:29.505Z"
+}

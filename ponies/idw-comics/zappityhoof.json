@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "zappityhoof",
+  "name": "Zappityhoof",
+  "status": "draft",
+  "profile": "### Zappityhoof\n\nZappityhoof is a unicorn antagonist in the story where Rainbow Dash loses her wings. With Goldcap and Decepticolt, Zappityhoof hopes to become an alicorn through stolen magic. The [IDW issue solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-25) establishes the story premise; the name and character details come from the [comic review](https://www.equestriadaily.com/2018/06/lets-review-friends-forever-25.html).",
+  "aliases": [],
+  "appearance": "Red coat contrasting with a white mane, according to the illustrated review.",
+  "speakingStatus": "Comic character; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #25 (IDW, 2016)"
+  ],
+  "namingHistory": "Named in the review of the licensed G4 comic; television identity not established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-25",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/06/lets-review-friends-forever-25.html",
+      "label": "Comic story and character review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T20:56:18.269101Z",
+  "updatedAt": "2026-12-24T20:56:18.269101Z"
+}

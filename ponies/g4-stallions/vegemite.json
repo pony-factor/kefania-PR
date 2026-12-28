@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "vegemite",
+  "name": "Vegemite",
+  "status": "draft",
+  "profile": "### Vegemite\n\nVegemite is a fan-indexed name for a Manehattan background stallion in the opening of [The Gift of the Maud Pie](https://www.youtube.com/watch?v=0m6WWvzoF6E). His cutie mark resembles a jar of yeast-extract spread, noted by [contemporary viewers](https://www.fimfiction.net/blog/614753/points-of-canon-s603). The exact brand and any official character name remain unverified.",
+  "aliases": [],
+  "appearance": "Cutie mark resembling a jar of spread.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Gift of the Maud Pie (S6E3)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=0m6WWvzoF6E",
+      "label": "The Gift of the Maud Pie episode"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/614753/points-of-canon-s603",
+      "label": "Contemporary scene observations"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/04/the-gift-of-maud-pie-episode-followup.html",
+      "label": "Episode follow-up"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan character name index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T15:51:07.982Z",
+  "updatedAt": "2026-12-27T15:51:07.982Z"
+}

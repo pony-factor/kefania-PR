@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "harriet-pinto",
+  "name": "Harriet Pinto",
+  "status": "draft",
+  "profile": "### Harriet Pinto\n\nHarriet Pinto is a briefly depicted filly associated with the royal sleepover in Friends Forever #28, where Luna mentors a group of young ponies. A [reader’s review](https://pcclsky.wordpress.com/tag/friends-forever/page/2/) describes a one-panel cameo and a star-shaped forehead mark as a Harry Potter visual homage; [another review](https://www.fimfiction.net/blog/644328/present-perfect-vs-idw-round-14) also identifies the pony as Harriet Pinto. The name and appearance are reported by these comic readers; the original naming panel has not been independently inspected. No television identity or voice is established.",
+  "aliases": [],
+  "appearance": "Star-shaped forehead mark according to a comic review.",
+  "speakingStatus": "Brief comic appearance; dialogue unverified.",
+  "appearances": [
+    "Friends Forever #28 (IDW)"
+  ],
+  "namingHistory": "Name attested in two reviews of the issue; original naming panel not independently checked.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/tag/friends-forever/page/2/",
+      "label": "Issue review and cameo context"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/644328/present-perfect-vs-idw-round-14",
+      "label": "Independent issue review"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/02/exclusive-first-look-my-little-pony.html?variant=318122595779lterarchy",
+      "label": "IDW issue announcement"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T17:53:14.493503Z",
+  "updatedAt": "2026-12-24T17:53:14.493503Z"
+}

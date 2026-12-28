@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "jasmine-leaf",
+  "name": "Jasmine Leaf",
+  "status": "draft",
+  "profile": "### Jasmine Leaf\n\nJasmine Leaf is the fandom name for the tea shop proprietor in [Discordant Harmony](https://tubitv.com/tv-shows/200165200/s07-e12-discordant-harmony), where Discord shops for Fluttershy’s tea party. Her association with tea is reflected in her [fan-indexed design](https://mlpvector.club/cg/pony/v/324-Jasmine-Leaf), which includes a cup-and-leaves emblem. The [Equestria Daily character feature](https://www.equestriadaily.com/2019/10/jasmine-leaf-twilight-marble-pie-kirin.html) also uses this name.",
+  "aliases": [],
+  "appearance": "Purple coat, pale lavender mane, blue eyes and ascot, tea cup and leaves emblem in fan color guide.",
+  "speakingStatus": "Speaking role; voice credit not independently verified.",
+  "appearances": [
+    "Discordant Harmony (S7E12)"
+  ],
+  "namingHistory": "Fandom name used in contemporary fan discussion; no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165200/s07-e12-discordant-harmony",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/10/jasmine-leaf-twilight-marble-pie-kirin.html",
+      "label": "Equestria Daily character feature"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/324-Jasmine-Leaf",
+      "label": "Fan color reference"
+    },
+    {
+      "url": "https://www.neogaf.com/threads/my-little-pony-friendship-is-magic-season-7-ot-is-this-still-a-fad.1360665/page-18",
+      "label": "Contemporary fan naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T19:50:18.729Z",
+  "updatedAt": "2026-12-27T19:50:18.729Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunny-delivery",
+  "name": "Sunny Delivery",
+  "status": "draft",
+  "profile": "### Sunny Delivery\n\nSunny Delivery is a fan-indexed background mare listed in [The Break Up Break Down](https://www.youtube.com/watch?v=SSX4Uq7OqJI) by the [season eight fan episode index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/). A [fan author's illustrated post](https://www.fimfiction.net/blog/1068110/tape-decks-mixtape-track-326) independently labels the pony by this name and episode. The available sources do not establish an occupation, dialogue, or official spoken name.",
+  "aliases": [],
+  "appearance": "Background mare; individual appearance details unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E10: The Break Up Break Down (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=SSX4Uq7OqJI",
+      "label": "Official episode video"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1068110/tape-decks-mixtape-track-326",
+      "label": "Fan author's illustrated naming post"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T08:54:59.784Z",
+  "updatedAt": "2026-12-27T08:54:59.784Z"
+}

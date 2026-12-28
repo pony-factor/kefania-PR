@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "slate-sentiments",
+  "name": "Slate Sentiments",
+  "status": "draft",
+  "profile": "### Slate Sentiments\n\nSlate Sentiments is the fan-indexed name of a background School of Friendship student listed in [School Daze](https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) by the [season eight fan episode index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/). A [fan author's explanation](https://www.fimfiction.net/blog/1012619/the-writing-of-the-bonds-of-love-chapter-seven-pride) identifies Slate Sentiments as the source name and differentiates the invented Slate Sediments characterization, including the story's geology backstory. Neither occupation nor an individual speaking role is established in the television series.",
+  "aliases": [],
+  "appearance": "Background student; individual visual details unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Daze (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name, distinct from a fan story's invented Slate Sediments name.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Daze Part I listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1012619/the-writing-of-the-bonds-of-love-chapter-seven-pride",
+      "label": "Fan author's explanation of name"
+    },
+    {
+      "url": "https://twibooru.org/2434108?q=lemon+crumble",
+      "label": "Fan-tagged finale clip"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T07:51:55.664Z",
+  "updatedAt": "2026-12-27T07:51:55.664Z"
+}

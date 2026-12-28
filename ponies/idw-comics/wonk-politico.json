@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "wonk-politico",
+  "name": "Wonk Politico",
+  "status": "draft",
+  "profile": "### Wonk Politico\n\nWonk Politico is the Ponyville Chronicle’s politics writer, identified in a [contemporary review of My Little Pony #46](https://www.fimfiction.net/blog/677263/points-of-canon-my-little-pony-46), an issue about the town’s mayoral election. His [licensed mobile game profile transcription](https://all-the-ponies.com/en/pony/Pony_Wonk_Politico) also describes him as the election debate moderator. These are G4 comic and game portrayals; no separate television appearance or voice credit is established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Comic and game role; exact dialogue and television voice unverified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #46 (IDW)",
+    "My Little Pony mobile game"
+  ],
+  "namingHistory": "Name appears in the comic review and licensed game profile transcription.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/677263/points-of-canon-my-little-pony-46",
+      "label": "Contemporary comic issue review"
+    },
+    {
+      "url": "https://all-the-ponies.com/en/pony/Pony_Wonk_Politico",
+      "label": "Mobile game profile transcription"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T18:53:09.976815Z",
+  "updatedAt": "2026-12-24T18:53:09.976815Z"
+}

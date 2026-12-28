@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "elphaba-trot",
+  "name": "Elphaba Trot",
+  "profile": "### Elphaba Trot\n\nElphaba Trot is a background mare distinguished by a light green coat and vivid purple mane in a [fan character color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The index associates the character with [A Friend in Deed](https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), Pinkie Pie’s attempt to befriend Cranky Doodle Donkey. The origin of the name and a particular speaking role have not been confirmed.",
+  "aliases": [],
+  "appearance": "Fan-indexed pale green coat, purple mane, and muted blue eyes.",
+  "speakingStatus": "No individual dialogue or voice actor verified.",
+  "appearances": [
+    "A Friend in Deed (S2E18; fan-indexed)"
+  ],
+  "namingHistory": "Fandom identification; official or spoken naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character color and scene index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-25T04:54:18.380Z",
+  "updatedAt": "2026-12-25T04:54:18.380Z"
+}

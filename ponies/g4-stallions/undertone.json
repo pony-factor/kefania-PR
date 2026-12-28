@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "undertone",
+  "name": "Undertone",
+  "profile": "### Undertone\n\nUndertone is the Prince-inspired unicorn seen during Countess Coloratura's flashy stage performance in [The Mane Attraction](https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q). A [contemporary Equestria Daily episode follow-up](https://www.equestriadaily.com/2015/11/the-mane-attraction-episode-followup.html) identifies the visual homage in the magical musical effects. A [fan vector labeled Prance/Undertone](https://www.deviantart.com/f2u-mlp-vectors/art/Prance-Undertone-Vector-713269897) uses both fan names and notes that its cutie mark was invented because the flank was not visible.",
+  "aliases": [
+    "Prance"
+  ],
+  "appearance": "Prince-inspired unicorn in stage performance; cutie mark not established.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Mane Attraction (S5E24)"
+  ],
+  "namingHistory": "Undertone and Prance are fan names, not verified spoken or production names. Distinct from Prance Jillette.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q",
+      "label": "The Mane Attraction — licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/11/the-mane-attraction-episode-followup.html",
+      "label": "Equestria Daily — contemporary episode follow-up"
+    },
+    {
+      "url": "https://www.deviantart.com/f2u-mlp-vectors/art/Prance-Undertone-Vector-713269897",
+      "label": "f2u-Mlp-vectors — Prance/Undertone fan vector with invented cutie mark"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T12:56:16.416Z",
+  "updatedAt": "2026-12-28T12:56:16.416Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "twirly-whirly",
+  "name": "Twirly Whirly",
+  "status": "draft",
+  "profile": "### Twirly Whirly\n\nTwirly Whirly is the fan-indexed name for Vapor Trail's mother, seen in her childhood flashback in Top Bolt. A [fan-tagged show capture](https://twibooru.org/1968204) identifies the parents, and [a contemporary episode review](https://reviewersunite.com/2016/10/17/super-recaps-my-little-pony-season-6-top-bolt/) recounts their doting behavior. The individual name is not verified as an official spoken one.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S6E24: Top Bolt"
+  ],
+  "namingHistory": "Fan-indexed name for Vapor Trail's parent; official spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1968204",
+      "label": "Fan-indexed Top Bolt capture"
+    },
+    {
+      "url": "https://reviewersunite.com/2016/10/17/super-recaps-my-little-pony-season-6-top-bolt/",
+      "label": "Top Bolt contemporary episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T04:55:15.921Z",
+  "updatedAt": "2026-12-27T04:55:15.921Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "heather-harp",
+  "name": "Heather Harp",
+  "profile": "### Heather Harp\n\nHeather Harp is a fan-indexed background unicorn associated with the Rainbow Falls Traders Exchange in [Trade Ya!](https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij). A [season-four fan character index](https://www.reddit.com/r/MLPIOS/comments/esj58e) places her in that episode, and a [Chinese-language fan reference](https://mlp.huijiwiki.com/wiki/Electric_Sky) compares her design to Electric Sky and other background unicorns. That comparison does not establish they are the same pony. No individual trade or musical performance is verified.",
+  "aliases": [],
+  "appearance": "Fan reference compares her unicorn design to Electric Sky; specific colors unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Trade Ya! (S4E22; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken name verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij",
+      "label": "Trade Ya! — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Season-four fan character index"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Electric_Sky",
+      "label": "Chinese-language fan reference comparing background character designs"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T13:56:10.825Z",
+  "updatedAt": "2026-12-28T13:56:10.825Z"
+}

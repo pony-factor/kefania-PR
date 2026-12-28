@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "play-write",
+  "name": "Play Write",
+  "status": "draft",
+  "profile": "### Play Write\n\nPlay Write is the teacher seen backstage with filly Rarity in her cutie-mark story in [The Cutie Mark Chronicles](https://watch.plex.tv/no/show/my-little-pony-friendship-is-magic/season/1/episode/23). The [fan-indexed scene](https://twibooru.org/421463) identifies the earth pony beside Rarity at the stage curtain. An [episode transcript](https://mylittlepony.neoseeker.com/wiki/The_Cutie_Mark_Chronicles/Transcript) contextualizes the teacher’s encouragement about Rarity’s costumes, while the [cast index](https://www.imdb.com/title/tt1862911/fullcredits/) lists Tabitha St. Germain as Play Write.",
+  "aliases": [],
+  "appearance": "Earth pony teacher depicted with young Rarity backstage.",
+  "speakingStatus": "Speaking role; Tabitha St. Germain according to the cast index.",
+  "appearances": [
+    "The Cutie Mark Chronicles (S1E23)"
+  ],
+  "namingHistory": "Play Write appears in the cast index, but the exact name is not verified as spoken.",
+  "sources": [
+    {
+      "url": "https://watch.plex.tv/no/show/my-little-pony-friendship-is-magic/season/1/episode/23",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1862911/fullcredits/",
+      "label": "Episode cast index"
+    },
+    {
+      "url": "https://twibooru.org/421463",
+      "label": "Fan-indexed television capture"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/The_Cutie_Mark_Chronicles/Transcript",
+      "label": "Fan episode transcript"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T00:53:50.011998Z",
+  "updatedAt": "2026-12-25T00:53:50.011998Z"
+}

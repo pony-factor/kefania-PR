@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "berry-frost",
+  "name": "Berry Frost",
+  "status": "draft",
+  "profile": "### Berry Frost\n\nBerry Frost is the fan-index name for a pony with a lavender coat, blue mane, and blue-green eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [A Friend in Deed](https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E18); a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the appearance. The episode follows Pinkie Pie and Cranky Doodle Donkey; her individual role and relationship to other Berry-named ponies are unverified.",
+  "aliases": [],
+  "appearance": "lavender coat, blue mane, and blue-green eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "A Friend in Deed (S2E18; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-friend-in-deed/umc.cmc.71fxehcv7o34w88m8z2hc6luk?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed A Friend in Deed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T14:50:54.290Z",
+  "updatedAt": "2026-12-25T14:50:54.290Z"
+}

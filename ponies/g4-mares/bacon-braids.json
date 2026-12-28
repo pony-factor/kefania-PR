@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "bacon-braids",
+  "name": "Bacon Braids",
+  "status": "draft",
+  "profile": "### Bacon Braids\n\nBacon Braids is a background G4 pony indexed by fans in [“The Cutie Map, Part 1”](https://tv.apple.com/ca/episode/the-cutie-map-part-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9) (S5E1), the episode in which the friends discover Starlight Glimmer’s village. The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies the pony by that name and records these visual features: Pink coat, dusky-purple mane, magenta eyes. No official spoken name, individual dialogue, or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Pink coat, dusky-purple mane, magenta eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — The Cutie Map, Part 1 (S5E1; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/the-cutie-map-part-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "The Cutie Map, Part 1 — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T17:57:56.403Z",
+  "updatedAt": "2026-12-26T17:57:56.403Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "golden-glory",
+  "name": "Golden Glory",
+  "status": "draft",
+  "profile": "### Golden Glory\n\nGolden Glory is a fan-index name for a background pony with a yellow-green coat, deep red mane, and magenta-violet eyes, according to the [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010). The archive associates this design with [Hurricane Fluttershy](https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S2E22), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/eqmct9) also lists the name in that season. The episode concerns the pegasi lifting water to Cloudsdale by tornado; no individual wing-power measurement or flying feat is verified.",
+  "aliases": [],
+  "appearance": "yellow-green coat, deep red mane, and magenta-violet eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Hurricane Fluttershy (S2E22; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Hurricane Fluttershy episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T02:51:11.470Z",
+  "updatedAt": "2026-12-26T02:51:11.470Z"
+}

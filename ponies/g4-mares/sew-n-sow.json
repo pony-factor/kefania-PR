@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sew-n-sow",
+  "name": "Sew 'n Sow",
+  "status": "draft",
+  "profile": "### Sew 'n Sow\n\nSew 'n Sow is the pony that the fan character index identifies as Granny Smith’s mother in [“Apple Family Reunion”](https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs) (S3E8). The [historical fan character and color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) records the name and appearance: Cream coat, reddish-pink mane, and aqua-green eyes. Fan-index name paired with the descriptive label Granny Smith’s mother; no official spoken or merchandise naming verified. No individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Cream coat, reddish-pink mane, and aqua-green eyes.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Apple Family Reunion (S3E8; fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-index name paired with the descriptive label Granny Smith’s mother; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Historical wiki-derived fan visual and naming index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs",
+      "label": "Apple Family Reunion — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-26T20:57:34.365Z",
+  "updatedAt": "2026-12-26T20:57:34.365Z"
+}

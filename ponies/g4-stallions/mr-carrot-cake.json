@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mr-carrot-cake",
+  "name": "Mr. Carrot Cake",
+  "status": "draft",
+  "profile": "### Mr. Carrot Cake\n\nMr. Carrot Cake, also credited as Mr. Cake, is the father of Pound Cake and Pumpkin Cake. In [Baby Cakes](https://tv.apple.com/ie/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the Cakes ask Pinkie Pie to babysit their twins while they cater an event. Brian Drummond is listed as Mr. Cake's voice in [Trade Ya!](https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22). The full Mr. Carrot Cake name is also recorded by the [G4 miniature collector checklist](https://data.mlpmerch.com/checklist/1521/) for the 2014 Wave 9 figure.",
+  "aliases": [
+    "Mr. Cake"
+  ],
+  "appearance": "",
+  "speakingStatus": "Speaking; Brian Drummond.",
+  "appearances": [
+    "Baby Cakes (S2E13)",
+    "Trade Ya! (S4E22)"
+  ],
+  "namingHistory": "Mr. Cake in episode cast listing; Mr. Carrot Cake on the G4 miniature checklist.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ie/episode/baby-cakes/umc.cmc.1rsa7guct0mtbcfsvkxjp9mbz?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Baby Cakes — official episode synopsis"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/4/episode/22",
+      "label": "Trade Ya! — cast listing"
+    },
+    {
+      "url": "https://data.mlpmerch.com/checklist/1521/",
+      "label": "G4 Wave 9 collector checklist"
+    },
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/Carrot-Cake-411554556",
+      "label": "Harwicks-art — Carrot Cake portrait (CC BY-NC-SA 3.0)"
+    },
+    {
+      "url": "https://www.deviantart.com/mlpflor/art/Cakes-family-981693346",
+      "label": "MLPFlor — Cake family portrait with Pound and Pumpkin"
+    },
+    {
+      "url": "https://www.deviantart.com/mlpflor/art/Cup-Cake-and-Carrot-Cake%3A-Love-981687929",
+      "label": "MLPFlor — Carrot Cake and Cup Cake affectionate couple portrait"
+    },
+    {
+      "url": "https://www.deviantart.com/craftyvampire7/art/the-cakes-1002545295",
+      "label": "craftyvampire7 — stylized Cake family ensemble with Pinkie Pie and Li’l Cheese"
+    },
+    {
+      "url": "https://www.deviantart.com/aztrial/art/MLP-Day-Out-with-the-Missus-1314610282",
+      "label": "aztrial — Day Out with the Missus, tea with Cup Cake"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:00:03.519115Z",
+  "updatedAt": "2026-12-26T22:55:45.899Z"
+}

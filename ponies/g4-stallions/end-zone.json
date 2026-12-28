@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "end-zone",
+  "name": "End Zone",
+  "status": "draft",
+  "profile": "### End Zone\n\nEnd Zone is a fan-indexed earth pony student at the School of Friendship. A [season eight fan index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) lists him in [School Daze](https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), and a [fan story author's note](https://www.fimfiction.net/story/467104/3/the-bonds-of-love/chapter-three-expression) identifies the named background ponies as drawn from wiki screenshots. The [Bluebird fan story](https://www.fimfiction.net/story/486992/10/bluebird/tryouts-part-1) also uses the name, but its characterization does not establish his television role, interests, or spoken name.",
+  "aliases": [],
+  "appearance": "Fan-indexed earth pony student.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8: School Daze (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/school-daze-part-i/umc.cmc.t0utq9g4a1gfwd7d9kvb75x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Daze Part I listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/467104/3/the-bonds-of-love/chapter-three-expression",
+      "label": "Fan author's note on background screenshot references"
+    },
+    {
+      "url": "https://www.fimfiction.net/story/486992/10/bluebird/tryouts-part-1",
+      "label": "Fan story using the indexed background character"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T06:56:20.736Z",
+  "updatedAt": "2026-12-27T06:56:20.736Z"
+}

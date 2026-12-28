@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/leapingriver/art/Sweet-Tooth-and-Apple-Flora-444577997",
+      "label": "Leapingriver — Sweet Tooth and Apple Flora (2014 fan vector of two Apple Family Reunion fillies; artist identifies yellow filly as Apple Flora)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T05:21:50.623Z",
-  "updatedAt": "2026-11-25T05:21:50.623Z"
+  "updatedAt": "2026-12-28T07:51:48.124Z"
 }

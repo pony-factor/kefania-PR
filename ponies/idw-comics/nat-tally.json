@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "nat-tally",
+  "name": "Nat Tally",
+  "status": "draft",
+  "profile": "### Nat Tally\n\nNat Tally, also written Nat-Tally, is identified as a Ponyville accountant in a [contemporary illustrated fan note](https://www.fimfiction.net/blog/532971/apple-honeys-perfectly-ordinary-day-dramaturge) about a character from IDW's Friendship Is Magic #32. A [separate author's note](https://www.fanfiction.net/s/12384856/10/discovery) associates her with that issue, [Night of the Living Apples, Part 1](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-32). Her role is documented for the comic story, not a verified television appearance; fan-fiction characterization should not be treated as canon.",
+  "aliases": [
+    "Nat-Tally"
+  ],
+  "appearance": "Accountant mare; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #32"
+  ],
+  "namingHistory": "Comic fan notes use Nat Tally and Nat-Tally; no verified spoken television name.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/532971/apple-honeys-perfectly-ordinary-day-dramaturge",
+      "label": "Contemporary fan author's illustrated character note"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/725604/thoughts-on-names-in-eg",
+      "label": "Fan naming discussion"
+    },
+    {
+      "url": "https://www.fanfiction.net/s/12384856/10/discovery",
+      "label": "Fan author note identifying comic issue"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-32",
+      "label": "Issue 32 solicitation"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T10:50:55.287Z",
+  "updatedAt": "2026-12-27T10:50:55.287Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "trusty-splendor",
+  "name": "Trusty Splendor",
+  "status": "draft",
+  "profile": "### Trusty Splendor\n\nTrusty Splendor is a pony design based on a HasCon raffle winner who was incorporated into the television show alongside the other winning character, Rainbow Harmony. The [participant's contemporary reveal](https://www.equestriadaily.com/2018/08/the-two-ocs-from-hascons-raffle-were.html?variant=31riptr%3D) identifies him by name and includes the certificate and character images; an [October 2018 follow-up](https://www.equestriadaily.com/2018/10/comicbookcom-posts-article-about-season.html?variant=gle) connects both characters with the season eight finale, [School Raze](https://tv.apple.com/ca/episode/school-raze-pt-1/umc.cmc.4am5ngrfrgc90148eaqqlrsn7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The name is documented in the participant report rather than verified as spoken dialogue.",
+  "aliases": [],
+  "appearance": "Stallion design documented in the HasCon winner reveal.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E25: School Raze Part I"
+  ],
+  "namingHistory": "Name disclosed in first-hand HasCon participant report; no spoken TV name verified.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2018/08/the-two-ocs-from-hascons-raffle-were.html?variant=31riptr%3D",
+      "label": "HasCon winners' character reveal"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/10/comicbookcom-posts-article-about-season.html?variant=gle",
+      "label": "Contemporary HasCon character announcement follow-up"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/school-raze-pt-1/umc.cmc.4am5ngrfrgc90148eaqqlrsn7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed School Raze Part I listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T06:56:20.736Z",
+  "updatedAt": "2026-12-27T06:56:20.736Z"
+}

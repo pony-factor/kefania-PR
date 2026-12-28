@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "fruitbasket",
+  "name": "Fruitbasket",
+  "status": "draft",
+  "profile": "### Fruitbasket\n\nFruitbasket is the fan-index name for a young pony with a light pink coat, darker pink-magenta mane, and blue eyes. The [fan character-color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) associates the design with [The Cutie Mark Chronicles](https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S1E23), and a [wiki-derived fan season index](https://www.reddit.com/r/MLPIOS/comments/epfzrl) also records that appearance. The Crusaders hear the Mane Six's cutie-mark stories. No precise personal role or family relationship to those characters is independently verified.",
+  "aliases": [],
+  "appearance": "light pink coat, darker pink-magenta mane, and blue eyes (fan color archive).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Cutie Mark Chronicles (S1E23; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Fan character-color archive"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Wiki-derived fan season index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Cutie Mark Chronicles episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T18:56:03.870Z",
+  "updatedAt": "2026-12-25T18:56:03.870Z"
+}

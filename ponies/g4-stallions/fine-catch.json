@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fine-catch",
+  "name": "Fine Catch",
+  "status": "draft",
+  "profile": "### Fine Catch\n\nFine Catch is the fan-indexed name of a background student at the School of Friendship. The [school character index](https://mlp.huijiwiki.com/wiki/%E5%8F%8B%E8%B0%8A%E5%AD%A6%E5%9B%AD) lists him among the students, and the [season eight fan episode index](https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/) associates him with [A Rockhoof and a Hard Place](https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A specific speaking role or individual episode action has not been verified.",
+  "aliases": [],
+  "appearance": "Background School of Friendship student.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Friendship is Magic S8E21: A Rockhoof and a Hard Place (fan-indexed)"
+  ],
+  "namingHistory": "Fan-index name; no official spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%8F%8B%E8%B0%8A%E5%AD%A6%E5%9B%AD",
+      "label": "School of Friendship fan character index"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eye9f6/characters_from_the_show_season_eight/",
+      "label": "Season 8 fan episode index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed A Rockhoof and a Hard Place listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T08:54:59.784Z",
+  "updatedAt": "2026-12-27T08:54:59.784Z"
+}

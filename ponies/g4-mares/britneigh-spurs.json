@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "britneigh-spurs",
+  "name": "Britneigh Spurs",
+  "profile": "### Britneigh Spurs\n\nBritneigh Spurs is a fan name for an illustrated celebrity reference in [Viva Las Pegasus](https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469). A [contemporary episode review](https://www.fimfiction.net/blog/674837/spoilers-mariusioannesp-reviews-viva-las-pegasus) recognizes the poster behind Gladmane as a nod to Britney Spears' Las Vegas residency, and a later [fan character index](https://www.reddit.com/r/MLPIOS/comments/euuc13) associates the pony name with this episode. The poster is not evidence of a speaking visitor or an in-person performance.",
+  "aliases": [],
+  "appearance": "Poster illustration; individual design details unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20; poster)"
+  ],
+  "namingHistory": "Fan-indexed name; no spoken name or official credit verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Viva Las Pegasus — licensed episode listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/674837/spoilers-mariusioannesp-reviews-viva-las-pegasus",
+      "label": "Contemporary fan episode review identifying the poster homage"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan character index associating the name with the episode"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T12:56:16.416Z",
+  "updatedAt": "2026-12-28T12:56:16.416Z"
+}

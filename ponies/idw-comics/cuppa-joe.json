@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cuppa-joe",
+  "name": "Cuppa Joe",
+  "status": "draft",
+  "profile": "### Cuppa Joe\n\nCuppa Joe is the coffee-stall clerk at the snowed-in train station in the 2015 [IDW Holiday Special](https://www.comics.org/issue/1514190/). The [archived comic synopsis](https://ipfs.basearchive.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/My_Little_Pony%3A_Friendship_Is_Magic_%28comic_book%29.html) describes Twilight and Spike being stranded en route from Canterlot and the books at his stall leading to storytime. The [comic fan index](https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/) records his name in that story; no television identity or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "Coffee-stall clerk; individual visual details unverified.",
+  "speakingStatus": "Comic character; no television appearance or voice credit verified.",
+  "appearances": [
+    "IDW My Little Pony Holiday Special (2015)"
+  ],
+  "namingHistory": "Name documented by comic synopsis and fan issue index.",
+  "sources": [
+    {
+      "url": "https://ipfs.basearchive.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/My_Little_Pony%3A_Friendship_Is_Magic_%28comic_book%29.html",
+      "label": "Archived holiday special synopsis"
+    },
+    {
+      "url": "https://www.comics.org/issue/1514190/",
+      "label": "Grand Comics Database issue record"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/cuq64w/idw_characters_not_in_the_game/",
+      "label": "Comic character fan issue index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T09:54:53.857Z",
+  "updatedAt": "2026-12-27T09:54:53.857Z"
+}

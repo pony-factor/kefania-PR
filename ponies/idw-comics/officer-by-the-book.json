@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "officer-by-the-book",
+  "name": "Officer By the Book",
+  "status": "draft",
+  "profile": "### Officer By the Book\n\nOfficer By the Book is one of the Fillydelphia officers encountered when Princess Luna asks Spike to investigate a series of fires. The reviewer describes an argument between Luna and the officer, and suggests a visual resemblance to Commissioner Gordon from Batman. That resemblance is a reviewer’s interpretation, not an alternate identity. The [IDW issue solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-14) establishes the story premise; the name and character details come from the [comic review](https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-14-idw-my-little-pony-friendship-is-magic-friends-forever-14-princess-luna-spike/).",
+  "aliases": [],
+  "appearance": "Reviewer compares the design to Commissioner Gordon.",
+  "speakingStatus": "Dialogue in the comic described by the reviewer; no verified television voice credit.",
+  "appearances": [
+    "Friends Forever #14 (IDW, 2015)"
+  ],
+  "namingHistory": "Named in the review of the licensed G4 comic; television identity not established.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-14",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2015/10/11/my-little-pony-friendship-is-magic-reviews-friends-forever-14-idw-my-little-pony-friendship-is-magic-friends-forever-14-princess-luna-spike/",
+      "label": "Comic story and character review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T20:56:18.269101Z",
+  "updatedAt": "2026-12-24T20:56:18.269101Z"
+}

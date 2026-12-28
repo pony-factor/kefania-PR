@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "barbara-banter",
+  "name": "Barbara Banter",
+  "status": "draft",
+  "profile": "### Barbara Banter\n\nBarbara Banter is a fan-indexed earth pony with a reddish-pink coat, very dark purple mane, and open-book cutie mark. A [fan visual guide to Manehattan characters](https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan) associates her with [Made in Manehattan](https://tv.apple.com/gb/episode/made-in-manehattan/umc.cmc.5ibiby5876oaxd68lonxw6nz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S5E16), the episode about Rarity, Applejack, and Coco Pommel's neighborhood project. Her individual occupation, actions, spoken name, and voice credit remain unverified.",
+  "aliases": [],
+  "appearance": "Reddish-pink coat, very dark purple short styled mane, and open-book cutie mark (fan visual guide).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Made in Manehattan (S5E16; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.fimfiction.net/blog/1140574/manual-character-listmanehattan",
+      "label": "Fan visual guide to Manehattan characters"
+    },
+    {
+      "url": "https://tv.apple.com/gb/episode/made-in-manehattan/umc.cmc.5ibiby5876oaxd68lonxw6nz0?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Made in Manehattan episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-25T14:50:54.290Z",
+  "updatedAt": "2026-12-25T14:50:54.290Z"
+}

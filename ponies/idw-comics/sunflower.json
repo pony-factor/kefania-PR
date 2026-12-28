@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sunflower",
+  "name": "Sunflower",
+  "status": "draft",
+  "profile": "### Sunflower\n\nSunflower is associated with Babs Seed’s older sister in the G4 comics. A [reader review of Annual 2013](https://pcclsky.wordpress.com/tag/annual-1/) discusses the older sister in the Equestria Girls human continuity; fandom identifies a pony counterpart in the comics, including Friendship Is Magic #32. The television sister is mentioned, but no television name or voice is verified. The human and pony depictions belong to different continuities.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #9 (fan identification)",
+    "My Little Pony: Friendship Is Magic #32 (fan identification)"
+  ],
+  "namingHistory": "Sunflower and Sunny Seed are fandom labels for the pony counterpart; the human comic name does not establish an official pony name.",
+  "sources": [
+    {
+      "url": "https://pcclsky.wordpress.com/tag/annual-1/",
+      "label": "Annual 2013 reader review"
+    },
+    {
+      "url": "https://sonic-tales.blogspot.com/2015/10/?m=0",
+      "label": "Contemporary fan discussion of comic portrayal"
+    },
+    {
+      "url": "https://twibooru.org/2156147",
+      "label": "Fan artwork referencing both sisters and issue #32"
+    },
+    {
+      "url": "https://www.planetminecraft.com/skin/sunflower-sunny-seed/",
+      "label": "Fan identification of Sunny Seed synonym"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T17:53:29.505Z",
+  "updatedAt": "2026-12-27T17:53:29.505Z"
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mountain-haze",
+  "name": "Mountain Haze",
+  "status": "draft",
+  "profile": "### Mountain Haze\n\nMountain Haze is a fan-indexed background stallion associated with [Top Bolt](https://tubitv.com/tv-shows/200165215/s06-e24-top-bolt), the Wonderbolt Academy episode in season six. A [fan screenshot identification](https://www.reddit.com/r/MLPLounge/comments/1mfvy2f) uses the name, but no official name, specific academy role, or individual dialogue has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Top Bolt (S6E24)"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165215/s06-e24-top-bolt",
+      "label": "Licensed Top Bolt listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=oTWH1fR9EwQ",
+      "label": "Top Bolt episode"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPLounge/comments/1mfvy2f",
+      "label": "Fan screenshot identification"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan character index"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T17:53:53.931Z",
+  "updatedAt": "2026-12-27T17:53:53.931Z"
+}

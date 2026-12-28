@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "big-bucks",
+  "name": "Big Bucks",
+  "status": "draft",
+  "profile": "### Big Bucks\n\nBig Bucks is a Las Pegasus stage magician who works alongside Jack Pot in [Grannies Gone Wild](https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Their stage performance invites Granny Smith's group to take part in an escape act, according to a [fan episode review](https://www.fimfiction.net/blog/1038628/episode-re-review-grannies-gone-wild). The [Big Cartoon DataBase cast listing](https://www.bcdb.com/cartoon/188904-grannies-gone-wild) credits Tariq Leslie as Big Bucks.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking; Tariq Leslie.",
+  "appearances": [
+    "Grannies Gone Wild (S8E5)"
+  ],
+  "namingHistory": "Character name recorded in episode credits.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Grannies Gone Wild — official episode listing"
+    },
+    {
+      "url": "https://www.bcdb.com/cartoon/188904-grannies-gone-wild",
+      "label": "Big Cartoon DataBase cast listing"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/1038628/episode-re-review-grannies-gone-wild",
+      "label": "Fan episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T16:51:15.208945Z",
+  "updatedAt": "2026-12-24T16:51:15.208945Z"
+}

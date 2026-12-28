@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lady-gaval",
+  "name": "Lady Gaval",
+  "status": "draft",
+  "profile": "### Lady Gaval\n\nLady Gaval is a named G4 miniature from the August 2017 movie-themed Wave 22 assortment, listed in the [Hasbro product listing at ToyWiz](https://toywiz.com/my-little-pony-the-movie-2017-wave-4-series-22-mystery-box-24-packs/). The [Granny Smith mold catalog](https://data.mlpmerch.com/blind-bags/body/granny-smith/) identifies her figure as Wave 22 AZ. This merchandise name does not by itself establish a movie appearance or an identity with Golden Gavel.",
+  "aliases": [],
+  "appearance": "G4 miniature using the Granny Smith mold.",
+  "speakingStatus": "No verified speaking appearance or voice credit.",
+  "appearances": [],
+  "namingHistory": "Name documented in G4 merchandise.",
+  "sources": [
+    {
+      "url": "https://toywiz.com/my-little-pony-the-movie-2017-wave-4-series-22-mystery-box-24-packs/",
+      "label": "Wave 22 licensed merchandise listing"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/body/granny-smith/",
+      "label": "Granny Smith mold collector catalog"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-24T12:59:08.467354Z",
+  "updatedAt": "2026-12-24T12:59:08.467354Z"
+}

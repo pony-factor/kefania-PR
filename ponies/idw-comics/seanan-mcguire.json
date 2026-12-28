@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T11:55:52.391Z",
+  "updatedAt": "2026-12-28T11:55:52.391Z",
+  "packId": "idw-comics",
+  "slug": "seanan-mcguire",
+  "name": "Seanan McGuire",
+  "profile": "### Seanan McGuire\n\nThis catalog name refers to Seanan McGuire's G4 ponysona, rather than the real-world writer as an in-universe character. [Bear and Bun Customs](https://www.patreon.com/bearandbun/posts/harvest-time-18330529), the commissioned figure maker, describes an original G4 design by Amy Mebberson and reports that it had a small *Friendship is Magic* comic cameo. The pictured commission is a G1-style remake, not a G4 screen capture. The exact comic issue and publisher of the cameo remain unverified. A [publisher listing](https://prhcomics.com/book/?isbn=84428401386401011) separately establishes McGuire and Mebberson's licensed G4 comic credits.",
+  "appearance": "The maker describes Halloween orange and green coloring with a chainsaw cutie mark.",
+  "speakingStatus": "No verified dialogue or screen voice.",
+  "namingHistory": "Creator ponysona identified by a commissioned figure maker; no in-universe spoken name verified.",
+  "appearances": [
+    "Friendship is Magic comic cameo (maker-reported; issue unverified)"
+  ],
+  "aliases": [],
+  "sources": [
+    {
+      "url": "https://www.patreon.com/bearandbun/posts/harvest-time-18330529",
+      "label": "Bear and Bun Customs commission description"
+    },
+    {
+      "url": "https://prhcomics.com/book/?isbn=84428401386401011",
+      "label": "Licensed comic publisher listing"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "rusty-tenure",
+  "name": "Rusty Tenure",
+  "status": "draft",
+  "profile": "### Rusty Tenure\n\nRusty Tenure is the professor associated with Maud Pie’s geology graduation in [Rock Solid Friendship](https://tubitv.com/tv-shows/200165209/s07-e04-rock-solid-friendship). The [episode cast listing](https://www.imdb.com/title/tt6240434/fullcredits/) reports Russell Roberts in the role. The name is a reported credit rather than a verified spoken introduction.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Speaking role; Russell Roberts is reported in the episode cast listing.",
+  "appearances": [
+    "Rock Solid Friendship (S7E4)"
+  ],
+  "namingHistory": "Reported episode cast name; spoken name unverified.",
+  "sources": [
+    {
+      "url": "https://tubitv.com/tv-shows/200165209/s07-e04-rock-solid-friendship",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=X71D0gv3OFY",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6240434/fullcredits/",
+      "label": "Reported episode cast credits"
+    },
+    {
+      "url": "https://pcclsky.wordpress.com/2017/11/05/my-little-pony-friendship-is-magic-reviews-season-seven-episode-four-rock-solid-friendship/",
+      "label": "Episode review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-27T18:53:31.763Z",
+  "updatedAt": "2026-12-27T18:53:31.763Z"
+}
