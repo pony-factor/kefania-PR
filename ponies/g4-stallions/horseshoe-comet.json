@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "horseshoe-comet",
+  "name": "Horseshoe Comet",
+  "profile": "### Horseshoe Comet\n\nHorseshoe Comet is a fan-indexed background pony associated with the Las Pegasus arcade crowd in [Grannies Gone Wild](https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-indexed screencap](https://twibooru.org/2904153) associates the name with that scene. A [separate fan index](https://www.reddit.com/r/MLPIOS/comments/euuc13/characters_from_the_show_season_six/) also lists the name under [Viva Las Pegasus](https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469); the licensed listings establish the episodes, not the individual identity.",
+  "appearances": [
+    "Grannies Gone Wild (S8E5; fan-indexed)",
+    "Viva Las Pegasus (S6E20; fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing: Grannies Gone Wild"
+    },
+    {
+      "url": "https://twibooru.org/2904153",
+      "label": "Fan-indexed arcade scene"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13/characters_from_the_show_season_six/",
+      "label": "Wiki-derived Season Six fan index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Licensed episode listing: Viva Las Pegasus"
+    }
+  ],
+  "aliases": [],
+  "appearance": "Individual appearance details not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T23:53:40.843Z",
+  "updatedAt": "2026-12-28T23:53:40.843Z"
+}
