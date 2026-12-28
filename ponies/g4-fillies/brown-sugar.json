@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "brown-sugar",
+  "name": "Brown Sugar",
+  "profile": "### Brown Sugar\n\nBrown Sugar is a fan-indexed golden-brown filly with a light mane associated with [Apple Family Reunion](https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan family list](https://mylittleponytimes.weebly.com/applejack.html) includes her among Applejack’s extended family, and the [archived fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) identifies her with that episode. Her exact familial relationship is not established by those sources.",
+  "aliases": [],
+  "appearance": "Golden-brown coat and light mane (fan-indexed).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Apple Family Reunion (S3E8; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Archived fan color index"
+    },
+    {
+      "url": "https://mylittleponytimes.weebly.com/applejack.html",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T16:55:03.432Z",
+  "updatedAt": "2026-12-28T16:55:03.432Z"
+}
