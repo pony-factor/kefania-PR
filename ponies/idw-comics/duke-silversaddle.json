@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "appearance": "",
+  "artwork": [],
+  "createdAt": "2026-12-28T04:55:31.619Z",
+  "updatedAt": "2026-12-28T04:55:31.619Z",
+  "slug": "duke-silversaddle",
+  "name": "Duke Silversaddle",
+  "profile": "### Duke Silversaddle\n\nDuke Silversaddle is the Duke of Appleloosa in the G4 IDW *Friends Forever* comics. He introduces himself in issue #3 and personally delivers census reports, making him an unusually hands-on noble in the [comic's account of Equestrian nobility](https://www.fimfiction.net/blog/584354/random-thoughts-about-canon-2-the-nobility-of-equestria). The [comic allusion index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB) associates his name with the fictional Prince Silversaddle from *Hot in Cleveland*; this is a fan-noted reference, not a verified creator explanation.",
+  "namingHistory": "Introduces himself by his title and name in Friends Forever #3, according to comic references.",
+  "speakingStatus": "Speaking character in the comic; no individual screen voice verified.",
+  "appearances": [
+    "IDW Friends Forever #3"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Comic allusions, Friends Forever #3"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/584354/random-thoughts-about-canon-2-the-nobility-of-equestria",
+      "label": "Contemporary analysis of Equestrian nobility"
+    }
+  ]
+}

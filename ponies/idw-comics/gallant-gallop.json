@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "appearance": "",
+  "artwork": [],
+  "createdAt": "2026-12-28T04:55:31.619Z",
+  "updatedAt": "2026-12-28T04:55:31.619Z",
+  "slug": "gallant-gallop",
+  "name": "Gallant Gallop",
+  "profile": "### Gallant Gallop\n\nGallant Gallop is a Crystal Empire guard in G4 IDW *Friends Forever* #30, alongside Charming Cavalier. The issue follows Twilight's visit to Cadance, and the [royal guard appearance index](https://mlp.huijiwiki.com/wiki/Royal_guards) identifies the pair among the comic's speaking guards. The [issue summary and covers](https://data.mlpmerch.com/comic-covers/issue/friends-forever/30/) establish the comic context; no separate television appearance or distinctive individual visual details have been verified.",
+  "namingHistory": "Named in the comic according to the fan royal guard appearance index; exact dialogue not independently verified.",
+  "speakingStatus": "Listed as speaking in the comic; no individual screen voice verified.",
+  "appearances": [
+    "IDW Friends Forever #30"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Royal_guards",
+      "label": "Royal guard appearance index"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friends-forever/30/",
+      "label": "Friends Forever #30 summary and covers"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/06/mlp-friends-forever-30-released-today.html",
+      "label": "Contemporary issue release"
+    }
+  ]
+}

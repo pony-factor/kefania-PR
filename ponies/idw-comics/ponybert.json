@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "status": "draft",
+  "aliases": [],
+  "appearance": "",
+  "artwork": [],
+  "createdAt": "2026-12-28T04:55:31.619Z",
+  "updatedAt": "2026-12-28T04:55:31.619Z",
+  "slug": "ponybert",
+  "name": "Ponybert",
+  "profile": "### Ponybert\n\nPonybert is a comic-strip character or title within the world of the G4 IDW *Friendship Is Magic* comics, rather than a verified ordinary Ponyville resident. The strip parodies *Dilbert* and is attributed in-universe to cartoonist Trot Adams. It appears in issue #52, page 10, according to the [comic allusions index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB) and [contemporary issue analysis](https://www.fimfiction.net/blog/733512/points-of-canon-my-little-pony-51-53-from-the-shadows).",
+  "namingHistory": "Printed in-universe comic-strip name, according to contemporary reviews; not an established television name.",
+  "speakingStatus": "No individual voice or television dialogue verified.",
+  "appearances": [
+    "IDW Friendship Is Magic #52"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Comic allusions, issue #52"
+    },
+    {
+      "url": "https://ogresfeathers.wordpress.com/2017/05/16/reviews-for-first-half-of-april/",
+      "label": "Contemporary issue review"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/733512/points-of-canon-my-little-pony-51-53-from-the-shadows",
+      "label": "Issue analysis identifying Trot Adams"
+    }
+  ]
+}
