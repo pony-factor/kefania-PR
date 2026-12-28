@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T08:52:59.860Z",
+  "updatedAt": "2026-12-28T08:52:59.860Z",
+  "packId": "g4-mares",
+  "slug": "burning-passion",
+  "name": "Burning Passion",
+  "profile": "### Burning Passion\n\nBurning Passion is a background mare with a short mane. [cheezedoodle96's fan vector](https://www.deviantart.com/cheezedoodle96/art/Background-Pony---Burning-Passion-706261664) identifies her and reports appearances in *Stranger than Fan Fiction*, *Viva Las Pegasus*, and *A Health of Information*. The fan name is also listed in the [season six index](https://www.reddit.com/r/MLPIOS/comments/euuc13). No confirmed connection to Burning Heart.",
+  "appearance": "Short mane, as depicted in fan vector.",
+  "appearances": [
+    "Friendship is Magic S6E13: Stranger than Fan Fiction",
+    "Friendship is Magic S6E20: Viva Las Pegasus",
+    "Friendship is Magic S7E20: A Health of Information"
+  ],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/cheezedoodle96/art/Background-Pony---Burning-Passion-706261664",
+      "label": "cheezedoodle96’s fan vector and episode notes"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Season six fan index"
+    }
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified."
+}

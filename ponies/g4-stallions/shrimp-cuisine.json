@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T08:52:59.860Z",
+  "updatedAt": "2026-12-28T08:52:59.860Z",
+  "packId": "g4-stallions",
+  "slug": "shrimp-cuisine",
+  "name": "Shrimp Cuisine",
+  "profile": "### Shrimp Cuisine\n\nShrimp Cuisine is a fan-indexed unicorn stallion from *Spice Up Your Life*. The [fan reference guide](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E7%AC%AC%E5%85%AD%E5%AD%A3) identifies an unnamed unicorn stallion as a visual homage to chef Jamie Oliver, and the [fan name discussion](https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/) maps Shrimp Cuisine to Oliver. The association is fan identification, not proof of a speaking role or occupation.",
+  "appearance": "Unicorn stallion, according to fan reference guide.",
+  "appearances": [
+    "Friendship is Magic S6E12: Spice Up Your Life"
+  ],
+  "sources": [
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E7%AC%AC%E5%85%AD%E5%AD%A3",
+      "label": "Season six fan reference guide"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1x1uxc0/",
+      "label": "Fan name and homage discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Season six fan index"
+    }
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified."
+}

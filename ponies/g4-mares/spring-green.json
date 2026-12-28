@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-28T08:52:59.860Z",
+  "updatedAt": "2026-12-28T08:52:59.860Z",
+  "packId": "g4-mares",
+  "slug": "spring-green",
+  "name": "Spring Green",
+  "profile": "### Spring Green\n\nSpring Green is a fan-indexed background pony associated with the Cajun ponies receiving apple pies in *Somepony to Watch Over Me*. The [Macintosh & Maud episode discussion](https://www.macintoshandmaud.com/mlpepisodes/2018/10/21/mlp-s4e17-somepony-to-watch-over-me-pshf8) tags Spring Green, while the [season-four fan index](https://www.reddit.com/r/MLPIOS/comments/esj58e) also lists the name. Individual naming and exact physical details remain unverified.",
+  "appearance": "",
+  "appearances": [
+    "Friendship is Magic S4E17: Somepony to Watch Over Me"
+  ],
+  "sources": [
+    {
+      "url": "https://www.macintoshandmaud.com/mlpepisodes/2018/10/21/mlp-s4e17-somepony-to-watch-over-me-pshf8",
+      "label": "Episode discussion and fan tag"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Season four fan index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/03/somepony-to-watch-over-me-episode_9.html",
+      "label": "Contemporary episode review"
+    }
+  ],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified."
+}
