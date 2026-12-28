@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "windfall",
+  "name": "Windfall",
+  "status": "draft",
+  "aliases": [],
+  "profile": "### Windfall\n\nWindfall is one of the Breezies from [It Ain’t Easy Being Breezies](https://www.youtube.com/watch?v=pETJvZjbvOg), in which Fluttershy helps a stranded flock continue its migration. [IMDb’s episode credits](https://www.imdb.com/title/tt3099894/fullcredits/) list Windfall and attribute the role to Andrea Libman; the name and individual credit are reported there, rather than independently verified in final-cut dialogue. A [production-draft discussion](https://louderyay.blogspot.com/2021/06/my-little-repeats-91-it-aint-easy-being.html) describes dialogue for individual Breezies being reduced during development.",
+  "appearance": "",
+  "speakingStatus": "Andrea Libman is reported in IMDb's episode credits; no specific final-cut dialogue verified.",
+  "appearances": [
+    "It Ain’t Easy Being Breezies (S4E16)"
+  ],
+  "namingHistory": "Reported production/credit name; no spoken name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=pETJvZjbvOg",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt3099894/fullcredits/",
+      "label": "Reported episode cast listing"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2021/06/my-little-repeats-91-it-aint-easy-being.html",
+      "label": "Production-draft discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T00:52:16.718Z",
+  "updatedAt": "2026-12-28T00:52:16.718Z"
+}

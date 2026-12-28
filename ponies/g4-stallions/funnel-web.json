@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "funnel-web",
+  "name": "Funnel Web",
+  "status": "draft",
+  "aliases": [],
+  "profile": "### Funnel Web\n\nFunnel Web is the fan-index name for a goth-styled earth pony who models Inky Rose’s outfit in Rarity’s fashion show in [Honest Apple](https://www.youtube.com/watch?v=iEkCTSUZFb0). His distinctive spider cutie mark is discussed in [fan commentary](https://www.reddit.com/r/mylittlepony/comments/1v86ijj/are_certain_cutie_marks_decorative_or_fake/), and the name appears in the [fan character index](https://twibooru.org/tags/funnel%2Bweb). No official spoken name or individual voice credit has been verified.",
+  "appearance": "Goth-styled earth stallion with a spider cutie mark.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Honest Apple (S7E9)"
+  ],
+  "namingHistory": "Fan index name; no spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=iEkCTSUZFb0",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://twibooru.org/tags/funnel%2Bweb",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/jjdzdk",
+      "label": "Fan-art discussion"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1v86ijj/are_certain_cutie_marks_decorative_or_fake/",
+      "label": "Fan discussion of visual design"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T00:52:16.718Z",
+  "updatedAt": "2026-12-28T00:52:16.718Z"
+}
