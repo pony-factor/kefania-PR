@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/remul-lemlem/art/Vector-745---Bright-Mac---Pear-Butter-697851844",
+      "label": "Remul-Lemlem — Vector #745: Bright Mac and Pear Butter (show-based vector from The Perfect Pear, 2017)"
+    },
+    {
+      "url": "https://www.deviantart.com/ganashiashaka/art/Dawnverse-Headcanon%3A-Apple-Memories-895108569",
+      "label": "GanashiAshaka — Dawnverse Headcanon: Apple Memories (2021 fan-continuity photo-album illustration of Bright Mac, Pear Butter, and the Apple family)"
+    },
+    {
+      "url": "https://www.deviantart.com/baylard/art/Lil-Baby-Abbles-1336287270",
+      "label": "Baylard — Lil Baby Abbles (2026 Apple family sketches including the artist's fan headcanon)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T19:28:04.738Z",
-  "updatedAt": "2026-12-03T19:28:04.738Z"
+  "updatedAt": "2026-12-28T06:56:54.317Z"
 }
