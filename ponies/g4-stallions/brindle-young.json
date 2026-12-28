@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "brindle-young",
+  "name": "Brindle Young",
+  "status": "draft",
+  "aliases": [],
+  "profile": "### Brindle Young\n\nBrindle Young is a fan-indexed background stallion associated with [Family Appreciation Day](https://www.youtube.com/watch?v=vaSivR8A2x4), the episode in which Granny Smith tells the story of Ponyville’s early days. The [season-two fan index](https://www.reddit.com/r/MLPIOS/comments/eqmct9/) lists him under the episode, and the [wiki-derived color archive](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) retains an indexed character image. A [fan wiki entry for Tall Order](https://mlp.huijiwiki.com/wiki/Tall_Order) compares their designs, but does not establish a shared identity. No official spoken name or individual voice credit has been verified.",
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Family Appreciation Day (S2E12; fan-indexed)"
+  ],
+  "namingHistory": "Fan index name; no spoken or merchandise name verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=vaSivR8A2x4",
+      "label": "Episode video"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/eqmct9/",
+      "label": "Season-two fan character index"
+    },
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Wiki-derived fan archive"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Tall_Order",
+      "label": "Fan wiki design comparison"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-28T03:27:56.150Z",
+  "updatedAt": "2026-12-28T03:27:56.150Z"
+}
