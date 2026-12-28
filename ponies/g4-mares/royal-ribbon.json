@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/dashin-stallion/art/Rose-Diamonte-354276023",
+      "label": "Dashin-Stallion — Royal Ribbon vector titled Rose Diamonte (artist's alternative fan name, not canon)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-28T23:02:45.108Z",
-  "updatedAt": "2026-10-28T23:02:45.108Z"
+  "updatedAt": "2026-12-28T22:55:15.765Z"
 }
