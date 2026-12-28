@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "impossibly-rich",
+  "name": "Impossibly Rich",
+  "profile": "### Impossibly Rich\n\nImpossibly Rich is the fan-indexed name for Fluttershy's wealthy-pony disguise in Viva Las Pegasus (S6E20), not a separate pony. The [episode's writer-posted locked script](https://artfullygrateful.com/wp-content/uploads/2018/11/mlp_620_viva_las_pegasus_locked_polish.pdf#page=23) describes the imposing visitor dressed in an expensive gown, glasses, and wig before revealing Fluttershy behind the disguise. A [fan design reference](https://mlpvector.club/cg/pony/v/200-Impossibly-Rich) associates the catalog name with that portrayal. The disguise helps Fluttershy participate in the scheme to expose Gladmane; it does not establish a separate member of the Rich family.",
+  "aliases": [],
+  "appearance": "Fluttershy disguised in an elaborate gown, wig, and glasses; not a separate character.",
+  "speakingStatus": "Portrayed by Fluttershy in disguise; no separate character voice credit verified.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20; Fluttershy's disguise)"
+  ],
+  "namingHistory": "Fan-indexed persona label; the episode's script identifies Fluttershy as the performer.",
+  "sources": [
+    {
+      "url": "https://artfullygrateful.com/wp-content/uploads/2018/11/mlp_620_viva_las_pegasus_locked_polish.pdf#page=23",
+      "label": "Writer-posted Viva Las Pegasus locked script, disguise reveal"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/200-Impossibly-Rich",
+      "label": "Fan design reference identifying Impossibly Rich"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T15:00:29.238Z",
+  "updatedAt": "2026-12-28T15:00:29.238Z"
+}

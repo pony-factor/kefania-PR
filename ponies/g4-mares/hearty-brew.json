@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hearty-brew",
+  "name": "Hearty Brew",
+  "profile": "### Hearty Brew\n\nHearty Brew is a fan-indexed elderly background pony associated with [Once Upon a Zeppelin](https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l), the episode in which Twilight's family holiday becomes a cruise filled with fans. A [season-seven fan index](https://www.reddit.com/r/MLPIOS/comments/ewg98f) associates the name with the episode; [Ghostly-NightOwl's fan illustration and accompanying notes](https://www.deviantart.com/ghostly-nightowl/art/%5BLightVerse%5D-Baby-boy-and-his-Mama%27s-903357709) identify the older pony and a partly visible teacup cutie mark. The artist's younger redesign and family relationships belong to their alternate continuity rather than the show.",
+  "aliases": [],
+  "appearance": "Elderly mare; a partly visible teacup cutie mark is reported by a fan artist. Colors not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Once Upon a Zeppelin (S7E22; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l",
+      "label": "Once Upon a Zeppelin — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/ewg98f",
+      "label": "Season-seven fan character index"
+    },
+    {
+      "url": "https://www.deviantart.com/ghostly-nightowl/art/%5BLightVerse%5D-Baby-boy-and-his-Mama%27s-903357709",
+      "label": "Ghostly-NightOwl — alternate-continuity art and note about the older character"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T15:00:29.238Z",
+  "updatedAt": "2026-12-28T15:00:29.238Z"
+}
