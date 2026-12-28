@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "creamcup",
+  "name": "Creamcup",
+  "profile": "### Creamcup\n\nCreamcup is a fan-identified background pony associated with [Trade Ya!](https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij), the episode where the Mane Six visit the Rainbow Falls Traders Exchange. A [season-four fan character index](https://www.reddit.com/r/MLPIOS/comments/esj58e) associates the name with the episode, and a [separate fan discussion](https://www.reddit.com/r/mylittleponytakes/comments/1v7ley6) identifies Creamcup as one of its background ponies. Individual role and design remain unverified.",
+  "aliases": [],
+  "appearance": "Background pony; individual visual details unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Trade Ya! (S4E22; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official dialogue or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij",
+      "label": "Trade Ya! — licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Season-four fan character index"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittleponytakes/comments/1v7ley6",
+      "label": "Separate fan discussion identifying Creamcup"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T13:56:10.825Z",
+  "updatedAt": "2026-12-28T13:56:10.825Z"
+}
