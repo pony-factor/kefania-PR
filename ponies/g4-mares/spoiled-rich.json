@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/Spoiled-Rich-630480021",
+      "label": "harwicks-art — Spoiled Rich, creator-posted painted portrait (2016; CC BY-NC-SA 3.0)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T15:09:45.186Z",
-  "updatedAt": "2026-12-03T15:09:45.186Z"
+  "updatedAt": "2026-12-29T18:53:27.775Z"
 }
