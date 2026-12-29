@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "peachy-plume",
+  "name": "Peachy Plume",
+  "status": "draft",
+  "profile": "### Peachy Plume\n\nPeachy Plume is a fan-indexed background pony associated with the hospital scenes in [Where the Apple Lies](https://tv.apple.com/gb/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [group screencap index](https://twibooru.org/3364280) identifies the character by name, but does not independently establish individual dialogue or actions.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Where the Apple Lies"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Where the Apple Lies"
+    },
+    {
+      "url": "https://twibooru.org/3364280",
+      "label": "Fan-indexed G4 hospital ensemble still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T03:58:24.033Z",
+  "updatedAt": "2026-12-29T03:58:24.033Z"
+}
