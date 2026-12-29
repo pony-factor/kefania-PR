@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pink-drink",
+  "name": "Pink Drink",
+  "profile": "### Pink Drink\n\nPink Drink is a fan-indexed background pony associated with [Equestria Games](https://tv.apple.com/us/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [cropped fan-indexed group screencap](https://twibooru.org/2148027) and [Season Four fan index](https://www.reddit.com/r/MLPIOS/comments/esj58e) associate the name with that episode. A [Canterlot crowd scene](https://twibooru.org/3491474) also indexes the pony in Twilight's Kingdom; the exact part is unverified.",
+  "appearance": "Individual appearance details not independently verified.",
+  "appearances": [
+    "Equestria Games (S4E24; fan-indexed)",
+    "Twilight's Kingdom (S4; exact part unverified, fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/equestria-games/umc.cmc.5ssbqlq4qltzwq2hsn5gr0r35?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/2148027",
+      "label": "Fan-indexed group screencap crop"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived Season Four fan index"
+    },
+    {
+      "url": "https://twibooru.org/3491474",
+      "label": "Fan-indexed Canterlot crowd scene"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing: Part One"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing: Part Two"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T00:50:29.566Z",
+  "updatedAt": "2026-12-29T00:50:29.566Z"
+}
