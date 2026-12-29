@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "derpy-hooves",
+  "name": "Derpy Hooves",
+  "aliases": [
+    "Muffins"
+  ],
+  "profile": "### Derpy Hooves\n\nDerpy Hooves is a gray pegasus first seen as a background pony in the Friendship Is Magic series premiere. Her distinctive eye alignment inspired a fan name that the show adopted in the original broadcast of The Last Roundup. In Slice of Life she mistakenly distributes invitations with the wrong wedding date and helps resolve the confusion. The end credits name her Muffins; Tabitha St. Germain provides her voice. [Character history](https://en.wikipedia.org/wiki/Derpy_Hooves) · [Contemporary credit coverage](https://www.equestriadaily.com/2015/06/the-voices-behind-todays-episode-100.html).",
+  "appearance": "Gray pegasus with pale yellow mane and tail and distinctive eye alignment.",
+  "speakingStatus": "Tabitha St. Germain credited as Muffins in Slice of Life.",
+  "appearances": [
+    "Friendship Is Magic, part 1",
+    "The Last Roundup",
+    "Slice of Life"
+  ],
+  "namingHistory": "Derpy Hooves originated as a fan name; Derpy was used in the original The Last Roundup broadcast, and Muffins in the Slice of Life credits. No separate Muffins character.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Derpy_Hooves",
+      "label": "Character history and appearance"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/06/the-voices-behind-todays-episode-100.html",
+      "label": "Contemporary report of episode credits"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T13:53:39.628Z",
+  "updatedAt": "2026-12-29T13:53:39.628Z"
+}
