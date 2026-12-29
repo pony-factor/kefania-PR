@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "little-violet",
+  "name": "Little Violet",
+  "profile": "### Little Violet\n\nLittle Violet is the fan-indexed name for a background unicorn filly in Shadow Play. A cropped episode still shows her wearing a blue garment, with a violet-pink coat, braided blue mane and tail, and yellow hair ties. [Fan-indexed still](https://twibooru.org/1564352) · [Licensed episode listing](https://tv.apple.com/us/episode/shadow-play-part-ii/umc.cmc.3vk26cshfk21nyomf6ov1lywl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The image index identifies the two-part episode, not a specific part; her normal eye color is unverified.",
+  "appearance": "Violet-pink unicorn filly, dark blue braided mane and tail with lighter streaks and yellow ties, blue garment; normal eye color unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Shadow Play (S7E25–26; fan-indexed, part unverified)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1564352",
+      "label": "Fan-indexed G4 episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-i/umc.cmc.1j5unyerzsoa2zd1ij9656mvv?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Shadow Play Part I listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-ii/umc.cmc.3vk26cshfk21nyomf6ov1lywl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Shadow Play Part II listing"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-29T08:52:14.983Z",
+  "updatedAt": "2026-12-29T08:52:14.983Z"
+}
