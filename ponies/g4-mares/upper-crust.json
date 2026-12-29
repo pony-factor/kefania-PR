@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/cyber-murph/art/Jet-Set-and-Upper-Crust-594183387",
+      "label": "Cyber-murph — Jet Set and Upper Crust paired fan illustration"
+    },
+    {
+      "url": "https://www.deviantart.com/stimpower/art/A-Beary-Big-Present-1102540904",
+      "label": "stimpower — A Beary Big Present, alternate-continuity family illustration"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-22T05:31:29.491Z",
-  "updatedAt": "2026-10-22T05:31:29.491Z"
+  "updatedAt": "2026-12-29T15:53:36.816Z"
 }
