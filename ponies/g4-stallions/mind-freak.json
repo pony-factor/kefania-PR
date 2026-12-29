@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "mind-freak",
+  "name": "Mind Freak",
+  "status": "draft",
+  "profile": "### Mind Freak\n\nMind Freak is a fan-indexed pony in Viva Las Pegasus. The [solo episode screencap](https://twibooru.org/1300369) is indexed as a visual reference to illusionist Criss Angel. No spoken name or voice credit is verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No independently verified dialogue or voice credit.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1300369",
+      "label": "Fan-indexed solo episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Licensed episode listing: Viva Las Pegasus (S6E20)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T22:53:36.481Z",
+  "updatedAt": "2026-12-29T22:53:36.481Z"
+}

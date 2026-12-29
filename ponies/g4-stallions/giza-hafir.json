@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "giza-hafir",
+  "name": "Giza Hafir",
+  "status": "draft",
+  "profile": "### Giza Hafir\n\nGiza Hafir is a fan-indexed unicorn stallion in Daring Done? A [solo cropped episode still](https://twibooru.org/2024829) identifies him, but individual role, dialogue, and official name remain unverified.",
+  "aliases": [],
+  "appearance": "Unicorn stallion, based on fan-indexed still.",
+  "speakingStatus": "No independently verified dialogue or voice credit.",
+  "appearances": [
+    "Daring Done? (S7E18)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2024829",
+      "label": "Fan-indexed solo episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Licensed episode listing: Daring Done? (S7E18)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T22:53:36.481Z",
+  "updatedAt": "2026-12-29T22:53:36.481Z"
+}
