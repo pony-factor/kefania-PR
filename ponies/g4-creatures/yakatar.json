@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-creatures",
+  "slug": "yakatar",
+  "name": "Yakatar",
+  "status": "draft",
+  "profile": "### Yakatar\n\nYakatar is named in the G4 IDW comic Friends Forever #26. In [Prince Blueblood’s Guide to Diplomacy](https://twibooru.org/858648), Blueblood tells Yakmina that he has praised her spa service to Prince Rutherford, Yakatar, and Leroy. Individual placement in the panel and dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "Individual dialogue and television voice credit not verified.",
+  "appearances": [
+    "Friends Forever #26 (IDW comic; Prince Blueblood’s Guide to Diplomacy)"
+  ],
+  "namingHistory": "Named in the printed comic.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/858648",
+      "label": "Scanned printed Prince Blueblood’s Guide to Diplomacy page (Friends Forever #26; fan-hosted)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/12/exclusive-first-lookmy-little-pony.html",
+      "label": "IDW solicitation context"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friends-forever/26/",
+      "label": "Issue catalog: Friends Forever #26"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T19:56:53.965Z",
+  "updatedAt": "2026-12-29T19:56:53.965Z"
+}
