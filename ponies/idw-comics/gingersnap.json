@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "gingersnap",
+  "name": "Gingersnap",
+  "profile": "### Gingersnap\n\nGingersnap is identified as a teacher at Princess Celestia’s School for Gifted Unicorns in IDW’s My Little Pony Micro-Series #8 (2013) by Silver Quill’s comic review. The review describes her as a more established member of the faculty than the newly arrived Giddilee, whose enthusiasm contrasts with Gingersnap’s jaded humor. The issue concerns Celestia supporting an aging teacher, Professor Inkwell. [Comic review](https://www.equestriadaily.com/2016/03/lets-review-princess-celestias-micro.html) · [Issue listing](https://www.comics.org/issue/1140909/?display=list).",
+  "appearance": "",
+  "speakingStatus": "Comic review describes her humor; original dialogue panels and any screen voice are unverified.",
+  "appearances": [
+    "My Little Pony Micro-Series #8: Celestia (IDW, 2013)"
+  ],
+  "namingHistory": "Named Gingersnap in the character-specific published comic review; printed spelling not independently inspected.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/03/lets-review-princess-celestias-micro.html",
+      "label": "Silver Quill character-specific comic review"
+    },
+    {
+      "url": "https://www.comics.org/issue/1140909/?display=list",
+      "label": "GCD issue and publication data"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/06/comic-11-and-celestia-micro-series.html",
+      "label": "IDW solicitation reproduced in Equestria Daily"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-29T10:53:29.538Z",
+  "updatedAt": "2026-12-29T10:53:29.538Z"
+}
