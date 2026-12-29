@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "cloud-chaser",
+  "name": "Cloud Chaser",
+  "aliases": [],
+  "profile": "### Cloud Chaser\n\nCloud Chaser is a male Pegasus figure in the 2014 G4 Wave 11 blind-bag assortment, numbered 14 with bag code AO. The merchandise record identifies the colt mold and shows a dark gray figure with blue mane and tail. He is distinct from the similarly named female Cloudchaser; the pictured male figure is verified, but his reported television appearance is not independently verified here. [Wave 11 figure](https://data.mlpmerch.com/blind-bags/details/11w14/) · [Contemporary product announcement](https://www.mlpmerch.com/2014/08/mlp-wave-11-blind-bag-codes-wave-11.html).",
+  "appearance": "Dark gray male Pegasus toy with bright blue mane and tail, pale blue eyes.",
+  "speakingStatus": "No verified individual dialogue or voice credit.",
+  "appearances": [
+    "G4 Wave 11 blind bag figure 14 (2014)"
+  ],
+  "namingHistory": "Cloud Chaser is the merchandise name; the female Cloudchaser is a different character/design.",
+  "sources": [
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/11w14/",
+      "label": "Individual merchandise listing and photographed figure"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2014/08/mlp-wave-11-blind-bag-codes-wave-11.html",
+      "label": "Contemporary Wave 11 merchandise announcement"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/G4_Blind_Bag_Ponies",
+      "label": "Independent collector guide, Wave XI"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T14:54:38.742Z",
+  "updatedAt": "2026-12-29T14:54:38.742Z"
+}

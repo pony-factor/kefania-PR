@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "run-around",
+  "name": "Run-Around",
+  "aliases": [],
+  "profile": "### Run-Around\n\nRun-Around is a Ponyville Department of Building Management employee in Friends Forever #15. She moves a supply of paper clips to a location she believes everyone can reach, prompting a dispute with Wooly. Mayor Mare settles the matter experimentally by dividing the supply between both locations. [Comic panel](https://twibooru.org/652813) · [Issue solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-15).",
+  "appearance": "Blue pony with straight black mane, green eyes, small gold-rimmed glasses, and green hair clip.",
+  "speakingStatus": "Named and speaking in the printed comic; no voice credit applicable.",
+  "appearances": [
+    "My Little Pony: Friends Forever #15 (IDW, 2015)"
+  ],
+  "namingHistory": "Mayor Mare names Run-Around; Wooly uses the same hyphenated name in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/652813",
+      "label": "Comic panel with printed names and dialogue"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-15",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/11/lets-review-friends-forever-15.html",
+      "label": "Independent review of the issue"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T14:54:19.091Z",
+  "updatedAt": "2026-12-29T14:54:19.091Z"
+}
