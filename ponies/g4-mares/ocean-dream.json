@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ocean-dream",
+  "name": "Ocean Dream",
+  "profile": "### Ocean Dream\n\nOcean Dream is the fan-indexed name of a pale yellow pony seen in [Filli Vanilli](https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) and [Applejack's “Day” Off](https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [cropped scene still](https://twibooru.org/2423696) shows her orange mane and palm-tree cutie mark; she is also pictured wearing a white towel in a [fan-captioned spa scene](https://twibooru.org/1960072). Individual role or dialogue is unverified.",
+  "appearance": "Pale yellow coat, orange mane and tail, green eyes, and palm-tree cutie mark.",
+  "appearances": [
+    "Filli Vanilli (Season 4, Episode 14)",
+    "Applejack's “Day” Off (Season 6, Episode 10)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/filli-vanilli/umc.cmc.5r086r5752k9cga7ped9dz0u?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing, Filli Vanilli"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/applejacks-day-off/umc.cmc.3503el6qgk3moh89cla01wi6q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing, Applejack's Day Off"
+    },
+    {
+      "url": "https://twibooru.org/2423696",
+      "label": "Fan-indexed cropped scene still"
+    },
+    {
+      "url": "https://twibooru.org/1960072",
+      "label": "Fan-captioned spa screenshot"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T17:02:12.838Z",
+  "updatedAt": "2026-12-29T17:02:12.838Z"
+}
