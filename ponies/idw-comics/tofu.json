@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "tofu",
+  "name": "Tofu",
+  "status": "draft",
+  "profile": "### Tofu\n\nTofu is a comic-only pony associated with Rarity’s rustic-spa adventure in [My Little Pony: Micro-Series #3 (2013)](https://www.comics.org/issue/1106052/?display=list). A [fan index](https://hanna-barberawiki.com/wiki/List_of_pop_culture_references_to_Scooby-Doo) identifies his hairstyle, goatee, and shirt as a visual reference to Shaggy from Scooby-Doo; a [fan comic dub](https://www.youtube.com/watch?v=nZK2zqzJJzc) lists Tofu in its cast. He is not literally Shaggy. The printed name and original dialogue remain unverified.",
+  "aliases": [],
+  "appearance": "Fan-indexed Shaggy-like hair, goatee, and shirt; colors unverified.",
+  "speakingStatus": "Fan dub lists Tofu; no individual official voice credit or verified original comic dialogue.",
+  "appearances": [
+    "My Little Pony: Micro-Series #3 (2013; fan-indexed appearance)"
+  ],
+  "namingHistory": "Fan-indexed comic name; official printed name not independently verified.",
+  "sources": [
+    {
+      "url": "https://hanna-barberawiki.com/wiki/List_of_pop_culture_references_to_Scooby-Doo",
+      "label": "Fan index of Scooby-Doo visual references"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=nZK2zqzJJzc",
+      "label": "Fan comic dub cast; secondary naming evidence"
+    },
+    {
+      "url": "https://comicpreviews.com/series/my-little-pony-micro-series",
+      "label": "IDW solicitation archive for Micro-Series"
+    },
+    {
+      "url": "https://www.comics.org/issue/1106052/?display=list",
+      "label": "Grand Comics Database issue record"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T04:56:03.728Z",
+  "updatedAt": "2026-12-29T04:56:03.728Z"
+}
