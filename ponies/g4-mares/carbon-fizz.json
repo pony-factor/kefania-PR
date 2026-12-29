@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "carbon-fizz",
+  "name": "Carbon Fizz",
+  "status": "draft",
+  "profile": "### Carbon Fizz\n\nCarbon Fizz is a fan-indexed background pony associated with Sire’s Hollow in [The Parent Map](https://twibooru.org/3060654). The [licensed episode](https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) provides the setting for the group scene; individual dialogue and actions have not been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Parent Map"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/3060654",
+      "label": "Fan-indexed Sire’s Hollow ensemble still"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: The Parent Map"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:50:21.617Z",
+  "updatedAt": "2026-12-29T02:50:21.617Z"
+}

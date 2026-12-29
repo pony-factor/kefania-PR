@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "icy-rain",
+  "name": "Icy Rain",
+  "status": "draft",
+  "profile": "### Icy Rain\n\nIcy Rain is a fan-indexed Pegasus in a weather-team vest in [Winter Wrap Up](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The recognition detail comes from [fan-indexed screencap metadata](https://twibooru.org/2881212); no official individual dialogue has been established.",
+  "aliases": [],
+  "appearance": "Fan-indexed Pegasus wearing a weather-team vest.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Winter Wrap Up"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Winter Wrap Up"
+    },
+    {
+      "url": "https://twibooru.org/2881212",
+      "label": "Fan-indexed G4 screencap"
+    },
+    {
+      "url": "https://twibooru.org/1662267",
+      "label": "Fan-indexed G4 screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:51:17.968Z",
+  "updatedAt": "2026-12-29T02:51:17.968Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "jorunn",
+  "name": "Jorunn",
+  "status": "draft",
+  "profile": "### Jorunn\n\nJorunn is a fan-indexed earth pony with a braid in the village scenes of Rockhoof’s legend in [Campfire Tales](https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The recognition detail comes from [fan-indexed screencap metadata](https://twibooru.org/1297650); no official individual dialogue has been established.",
+  "aliases": [],
+  "appearance": "Fan-indexed earth pony with a braid.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Campfire Tales"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Campfire Tales"
+    },
+    {
+      "url": "https://twibooru.org/1297650",
+      "label": "Fan-indexed G4 screencap"
+    },
+    {
+      "url": "https://twibooru.org/2010394",
+      "label": "Fan-indexed G4 screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:51:17.968Z",
+  "updatedAt": "2026-12-29T02:51:17.968Z"
+}

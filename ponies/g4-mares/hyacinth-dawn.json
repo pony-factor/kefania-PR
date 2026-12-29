@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "hyacinth-dawn",
+  "name": "Hyacinth Dawn",
+  "status": "draft",
+  "profile": "### Hyacinth Dawn\n\nHyacinth Dawn is a fan-indexed Pegasus shown in a Wonderbolt trainee uniform in [Top Bolt](https://tv.apple.com/ca/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The recognition detail comes from [fan-indexed screencap metadata](https://twibooru.org/1620839); no official individual dialogue has been established.",
+  "aliases": [],
+  "appearance": "Fan-indexed Pegasus wearing a Wonderbolt trainee uniform.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Top Bolt"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Top Bolt"
+    },
+    {
+      "url": "https://twibooru.org/1620839",
+      "label": "Fan-indexed G4 screencap"
+    },
+    {
+      "url": "https://twibooru.org/1620837",
+      "label": "Fan-indexed G4 screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:51:17.968Z",
+  "updatedAt": "2026-12-29T02:51:17.968Z"
+}
