@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "madcap-mediation",
+  "name": "Madcap Mediation",
+  "status": "draft",
+  "profile": "### Madcap Mediation\n\nMadcap Mediation is a fan-indexed background pony in IDW's *Friends Forever* #12. The [first-page comic panel](https://twibooru.org/909295) shows the character seated on a stool at a market food counter beside Maroon Render. Pale blue pony with brown mane and tail, and a circular colored mark. Fans identify the design as a visual homage to Mako Mankanshoku; the name is not printed in the cited panel, and no dialogue or television voice credit is verified.",
+  "aliases": [],
+  "appearance": "Pale blue pony with brown mane and tail, and a circular colored mark.",
+  "speakingStatus": "No dialogue or television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #12 — first-page market scene (fan-indexed identity)"
+  ],
+  "namingHistory": "Fan-indexed name, not printed in the cited panel.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909295",
+      "label": "Fan-indexed printed comic panel"
+    },
+    {
+      "url": "https://www.neogaf.com/threads/my-little-pony-fim-community-ot3-surely-you-saw-this-coming.819103/page-28",
+      "label": "Contemporary preview discussion of visual homages"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Fan index of comic references"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T06:54:39.780Z",
+  "updatedAt": "2026-12-30T06:54:39.780Z"
+}
