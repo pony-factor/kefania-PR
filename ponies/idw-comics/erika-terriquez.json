@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "erika-terriquez",
+  "name": "Erika Terriquez",
+  "status": "draft",
+  "profile": "### Erika Terriquez\n\nErika Terriquez is a fan-indexed ponified cameo in IDW’s [Friendship Is Magic #8](https://www.comics.org/issue/1120211/). The [indexed comic crop](https://twibooru.org/909665) depicts a cyan-blue pony with a dark mane, bright blue headband, and large eyes. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909665",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1120211/",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T15:57:39.090Z",
+  "updatedAt": "2026-12-30T15:57:39.090Z"
+}

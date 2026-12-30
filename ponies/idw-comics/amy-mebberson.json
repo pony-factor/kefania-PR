@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "amy-mebberson",
+  "name": "Amy Mebberson",
+  "status": "draft",
+  "profile": "### Amy Mebberson\n\nAmy Mebberson is a fan-indexed ponified cameo in IDW’s [Friendship Is Magic #5](https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/5/), an issue she illustrated. The [indexed comic crop](https://twibooru.org/909691) shows a pale-yellow pony with a golden mane and tail sitting at a desk. The character’s printed name and dialogue are not independently verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909691",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/5/",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T15:57:39.090Z",
+  "updatedAt": "2026-12-30T15:57:39.090Z"
+}
