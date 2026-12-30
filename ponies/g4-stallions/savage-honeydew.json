@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "savage-honeydew",
+  "name": "Savage Honeydew",
+  "status": "draft",
+  "profile": "### Savage Honeydew\n\nSavage Honeydew is fan-indexed among the Cajun ponies gathered around pie tables in Somepony to Watch Over Me (S4E17). The group screencap is tagged with this name, but the available evidence does not establish which individual is Savage Honeydew, whether the name is official, or whether the character has dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [
+    "Somepony to Watch Over Me (S4E17; fan-indexed group)"
+  ],
+  "namingHistory": "Fan-indexed name; individual identification and official naming are unverified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/418942",
+      "label": "Fan-indexed group screencap of Cajun ponies"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/somepony-to-watch-over-me/umc.cmc.qfpu5f828smcshyip3o04y6i?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Fan discussion listing Cajun pony names"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T18:55:30.354Z",
+  "updatedAt": "2026-12-30T18:55:30.354Z"
+}
