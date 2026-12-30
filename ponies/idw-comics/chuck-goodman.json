@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "chuck-goodman",
+  "name": "Chuck Goodman",
+  "status": "draft",
+  "profile": "### Chuck Goodman\n\nChuck Goodman is a fan-indexed ponified cameo in IDW’s [Friendship Is Magic #8](https://www.comics.org/issue/1120211/). The [indexed comic crop](https://twibooru.org/909696) depicts a blue winged pony with a bright yellow curly mane, appearing in motion. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A blue winged pony with a bright yellow curly mane, appearing in motion.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #8 — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909696",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1120211/",
+      "label": "Issue #8 bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T13:56:08.460Z",
+  "updatedAt": "2026-12-30T13:56:08.460Z"
+}
