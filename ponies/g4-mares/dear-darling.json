@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/262-Dear-Darling",
+      "label": "MLP Vector Club — Dear Darling fan color guide with cutie mark vector by Fruft"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T22:28:12.778Z",
-  "updatedAt": "2026-11-16T22:28:12.778Z"
+  "updatedAt": "2026-12-30T23:51:59.842Z"
 }
