@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "larissa",
+  "name": "Larissa",
+  "profile": "### Larissa\n\nLarissa is a fan-indexed background pony in the G4 IDW Friendship Is Magic Micro-Series #8, the Princess Celestia story written by Georgia Ball and illustrated by Amy Mebberson. Fan references associate the design with Sailor Neptune and locate the homage on page 12. The [issue solicitation](https://www.equestriadaily.com/2013/06/comic-11-and-celestia-micro-series.html) establishes the comic context, while the [fan design chart](https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html) and [comic-reference index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB) identify the visual reference. This is a visual homage in the pony comic, not the original Sailor Moon character.",
+  "aliases": [],
+  "appearance": "Fan-indexed visual homage to Sailor Neptune; exact panel and colors not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic Micro-Series #8 (IDW; page 12 according to fan reference indexes)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or licensed merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2013/06/comic-11-and-celestia-micro-series.html",
+      "label": "IDW issue solicitation reproduced by Equestria Daily"
+    },
+    {
+      "url": "https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html",
+      "label": "Fan-indexed character design chart"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Fan comic-reference index (indexed excerpt)"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2013/09/comic-review-mlpfim-micro-series-issue.html",
+      "label": "Contemporary issue review (indexed excerpt)"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T21:52:35.526Z",
+  "updatedAt": "2026-12-28T21:52:35.526Z"
+}

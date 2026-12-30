@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "thom-zahler",
+  "name": "Thom Zahler",
+  "status": "draft",
+  "profile": "### Thom Zahler\n\nA green unicorn stallion with a two-toned tan-and-brown mane appears in a [fan-indexed crop](https://twibooru.org/1764870) of IDW’s *Friendship Is Magic* #44, *Ponies of Dark Water*, Part 2. The index identifies the character as a ponified cameo of Thom Zahler, who is credited as the [issue’s writer](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-44), with art by Tony Fleecs. The crop does not establish an in-story name or specific dialogue.",
+  "aliases": [],
+  "appearance": "Green unicorn stallion with a tan-and-brown mane in the indexed comic crop.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #44 — Ponies of Dark Water, Part 2 (fan-indexed cameo)"
+  ],
+  "namingHistory": "Fan-indexed cameo identification, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1764870",
+      "label": "Fan-indexed crop of the printed IDW comic"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-44",
+      "label": "Issue listing and writer/artist credits"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T11:51:57.798Z",
+  "updatedAt": "2026-12-30T11:51:57.798Z"
+}

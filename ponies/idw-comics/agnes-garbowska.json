@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "agnes-garbowska",
+  "name": "Agnes Garbowska",
+  "status": "draft",
+  "profile": "### Agnes Garbowska\n\nA purple unicorn mare with a long blonde mane, blue eyes, and a sun-shaped cutie mark appears in a [fan-indexed comic crop](https://twibooru.org/909708) from IDW’s [Micro-Series #9 (Spike)](https://www.midtowncomics.com/product/1312829). The fan index identifies the pony as a ponified cameo of Agnes Garbowska; no in-story name or specific dialogue is independently established by the crop.",
+  "aliases": [],
+  "appearance": "Purple unicorn mare with a long blonde mane, blue eyes, and a sun-shaped cutie mark.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #9 (Spike) — fan-indexed cameo"
+  ],
+  "namingHistory": "Fan-indexed creator cameo, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909708",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.midtowncomics.com/product/1312829",
+      "label": "Issue #9 cover and credit listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T12:52:23.391Z",
+  "updatedAt": "2026-12-30T12:52:23.391Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "cinnamon-sugar",
+  "name": "Cinnamon Sugar",
+  "status": "draft",
+  "profile": "### Cinnamon Sugar\n\nCinnamon Sugar is a fan-indexed earth-pony filly seen at the Apple family reunion in Apple Family Reunion. A cropped episode still identifies her among the Apple family background characters; specific kinship is unverified. [Episode listing](https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) · [Fan-indexed screencap](https://twibooru.org/805906).",
+  "aliases": [],
+  "appearance": "Fan-indexed earth pony filly; colors unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Apple Family Reunion (S3E8; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed background-pony name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/805906",
+      "label": "Fan-indexed G4 episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/apple-family-reunion/umc.cmc.6v8fw3qa69w1rwnv0fwrcc8cs?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Apple Family Reunion episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T07:51:49.490Z",
+  "updatedAt": "2026-12-29T07:51:49.490Z"
+}

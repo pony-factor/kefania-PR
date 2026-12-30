@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "lorne",
+  "name": "Lorne",
+  "status": "draft",
+  "profile": "### Lorne\n\nLorne is a fan-indexed character in IDW’s [Friendship Is Magic #12](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12). The [indexed comic crop](https://twibooru.org/909675) depicts a yellow-green stallion with a red layered hat, spectacles, a small blond goatee, and a dark garment. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A yellow-green stallion with a red layered hat, spectacles, a small blond goatee, and a dark garment.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #12 — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909675",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-12",
+      "label": "Issue #12 bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T13:56:08.460Z",
+  "updatedAt": "2026-12-30T13:56:08.460Z"
+}

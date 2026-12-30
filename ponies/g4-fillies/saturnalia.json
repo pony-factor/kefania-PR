@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "saturnalia",
+  "name": "Saturnalia",
+  "profile": "### Saturnalia\n\nSaturnalia is the fan-indexed filly associated with the Sailor Saturn visual homage in the G4 comics. A [fan group chart](https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html) places her beside Natural Satellite. The [comic reference index](https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB) identifies the Sailor Saturn and Chibi Moon homages together on page seven of IDW's Princess Celestia Micro-Series issue #8. [Artist Amy Mebberson's interview](https://www.equestriadaily.com/2014/11/equestria-daily-interview-series.html?variant=318122595779) discusses visual cameos in that comic; it does not establish Saturnalia as an official spoken name. She is a pony visual homage, not Sailor Saturn herself.",
+  "aliases": [],
+  "appearance": "Filly comic cameo; fan-identified Sailor Saturn visual homage.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "IDW Micro-Series #8: Princess Celestia, p. 7 (fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twilightsparkle.estranky.cz/clanky/postavy/ponici-z-poniville/pony.html",
+      "label": "Fan group chart"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%B6%89%E5%8F%8A%E5%85%B8%E6%95%85/%E6%BC%AB%E7%94%BB",
+      "label": "Fan comic reference index"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/11/equestria-daily-interview-series.html?variant=318122595779",
+      "label": "Amy Mebberson interview discussing comic cameos"
+    },
+    {
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-225-505-%28-Saturnalia-%29-1166047151",
+      "label": "kazmuun — Saturnalia, Sailor Moon-inspired fan redesign (2025)"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T15:52:42.410Z",
+  "updatedAt": "2026-12-30T00:58:00.716Z"
+}

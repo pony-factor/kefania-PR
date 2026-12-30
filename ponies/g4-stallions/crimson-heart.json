@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "crimson-heart",
+  "name": "Crimson Heart",
+  "profile": "### Crimson Heart\n\nCrimson Heart is a fan-indexed unicorn stallion. A [fan season-six character index](https://www.reddit.com/r/MLPIOS/comments/euuc13) associates him with [Buckball Season](https://tv.apple.com/us/episode/buckball-season/umc.cmc.2ivkxr1n7c0txwr7vgumw7t11?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), while a [fan magic index](https://mlp.huijiwiki.com/wiki/%E9%AD%94%E6%B3%95) lists the name among unicorns with variable magic aura colors. The individual scene, dialogue, and official name are not independently verified.",
+  "aliases": [],
+  "appearance": "Unicorn stallion (fan-indexed).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Buckball Season (S6E18; fan-indexed, exact scene unverified)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan season-six index"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E9%AD%94%E6%B3%95",
+      "label": "Fan unicorn magic index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/buckball-season/umc.cmc.2ivkxr1n7c0txwr7vgumw7t11?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T18:50:41.836Z",
+  "updatedAt": "2026-12-28T18:50:41.836Z"
+}

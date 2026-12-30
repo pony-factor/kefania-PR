@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "queen-trottingham",
+  "name": "Queen Trottingham",
+  "profile": "### Queen Trottingham\n\nThe Queen of Trottingham is a storybook antagonist in IDW's Friendship Is Magic comic continuity, rather than a separately established ruler in the television series. In the Bookworm arc, a magical bookworm disrupts Ponyville by bringing fictional characters out of their books. Rainbow Dash takes the Queen's part while the Mane Six try to act out the stories in issue #15; the fictional Queen is also involved in the conflict in issue #16. She is distinct from Rainbow Dash's performance. The [issue solicitation](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-16), [arc retrospective](https://www.equestriadaily.com/2018/09/lets-review-bookworm-arc.html), and [contemporary issue reviews](https://comicbookroundup.com/comic-books/reviews/idw-publishing/my-little-pony-friendship-is-magic/16) document the comic storyline.",
+  "aliases": [
+    "Queen of Trottingham"
+  ],
+  "appearance": "Storybook queen in the comic; exact individual design details not independently verified.",
+  "speakingStatus": "Named in comic dialogue; no television dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #15–16 (IDW; Bookworm arc; Rainbow Dash plays the Queen in #15)"
+  ],
+  "namingHistory": "Queen of Trottingham is the comic's title; the catalog uses Queen Trottingham. Not a separate television character or Rainbow Dash alias.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-16",
+      "label": "Licensed issue solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/09/lets-review-bookworm-arc.html",
+      "label": "Bookworm arc retrospective"
+    },
+    {
+      "url": "https://comicbookroundup.com/comic-books/reviews/idw-publishing/my-little-pony-friendship-is-magic/16",
+      "label": "Contemporary issue reviews"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T20:59:13.001Z",
+  "updatedAt": "2026-12-28T20:59:13.001Z"
+}

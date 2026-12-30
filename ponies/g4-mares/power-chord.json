@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "power-chord",
+  "name": "Power Chord",
+  "profile": "### Power Chord\n\nPower Chord is a fan-indexed background pony associated with the Las Pegasus arcade crowd in [Grannies Gone Wild](https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-indexed screencap](https://twibooru.org/2904153) identifies the name in that scene, and a [separate fan discussion](https://www.reddit.com/r/mylittlepony/comments/1uc0xrs/favorite_pony_designs/) mentions the design. The episode listing confirms the setting, not the individual name.",
+  "appearances": [
+    "Grannies Gone Wild (S8E5; fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://twibooru.org/2904153",
+      "label": "Fan-indexed arcade scene"
+    },
+    {
+      "url": "https://www.reddit.com/r/mylittlepony/comments/1uc0xrs/favorite_pony_designs/",
+      "label": "Fan design discussion (alternative naming unverified)"
+    }
+  ],
+  "aliases": [],
+  "appearance": "Individual appearance details not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T23:53:40.843Z",
+  "updatedAt": "2026-12-28T23:53:40.843Z"
+}

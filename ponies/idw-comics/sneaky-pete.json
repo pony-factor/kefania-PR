@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sneaky-pete",
+  "name": "Sneaky Pete",
+  "profile": "### Sneaky Pete\n\nSneaky Pete is a wrestler introduced in the opening page of IDW's Friendship is Magic #29. At Manehattan's Madisoat Square Garden championship tournament, the ring announcer introduces him as the underhanded opponent of the popular Mystery Mare. The crowd boos him; the opening match ends in the Mystery Mare's victory later in the preview. [Published iTunes preview](https://www.equestriadaily.com/2015/03/mlp-friendship-is-magic-29itunes-preview.html) · [Issue listing](https://data.mlpmerch.com/comic-covers/issue/29/).",
+  "appearance": "Purple pony with black mane and tail, light-blue eyes, and dark purple wrestling mask and outfit; shown posing with forelegs crossed in the ring.",
+  "speakingStatus": "Named by the ring announcer in print; no individual dialogue or screen voice verified.",
+  "appearances": [
+    "My Little Pony: Friendship is Magic #29 (IDW, 2015)"
+  ],
+  "namingHistory": "Explicitly named in the comic's opening ring announcement.",
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2015/03/mlp-friendship-is-magic-29itunes-preview.html",
+      "label": "IDW comic #29 iTunes preview (pages 1 and 3)"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/29/",
+      "label": "Issue #29 publication and creator listing"
+    }
+  ],
+  "status": "draft",
+  "aliases": [],
+  "artwork": [],
+  "createdAt": "2026-12-29T09:54:30.782Z",
+  "updatedAt": "2026-12-29T09:54:30.782Z"
+}

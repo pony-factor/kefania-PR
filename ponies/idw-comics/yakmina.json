@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "yakmina",
+  "name": "Yakmina",
+  "status": "draft",
+  "profile": "### Yakmina\n\nYakmina is a yak associated with a spa service in the G4 IDW comic Friends Forever #26. In [Prince Blueblood’s Guide to Diplomacy](https://twibooru.org/858648), Blueblood praises her spa service in front of Prince Rutherford, Yakatar, and Leroy, and she responds appreciatively.",
+  "aliases": [],
+  "appearance": "Dark brown fur, tan bangs, horns, and a pale-gold brow ornament.",
+  "speakingStatus": "Speaks in the printed comic; no television voice credit verified.",
+  "appearances": [
+    "Friends Forever #26 (IDW comic; Prince Blueblood’s Guide to Diplomacy)"
+  ],
+  "namingHistory": "Named in the printed comic.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/858648",
+      "label": "Scanned printed Prince Blueblood’s Guide to Diplomacy page (Friends Forever #26; fan-hosted)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/12/exclusive-first-lookmy-little-pony.html",
+      "label": "IDW solicitation context"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friends-forever/26/",
+      "label": "Issue catalog: Friends Forever #26"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T19:56:53.965Z",
+  "updatedAt": "2026-12-29T19:56:53.965Z"
+}

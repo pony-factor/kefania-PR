@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "cathy-weseluck",
+  "name": "Cathy Weseluck",
+  "status": "draft",
+  "profile": "### Cathy Weseluck\n\nCathy Weseluck is a fan-indexed ponified cameo in IDW’s [Friendship Is Magic #7](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-7). The [indexed comic crop](https://twibooru.org/909651) depicts a purple unicorn with curled gray-brown mane and a small blue-lensed head accessory, shown in a crowd. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A purple unicorn with curled gray-brown mane and a small blue-lensed head accessory, shown in a crowd.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #7 — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909651",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-7",
+      "label": "Friendship Is Magic #7 bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T14:52:45.900Z",
+  "updatedAt": "2026-12-30T14:52:45.900Z"
+}

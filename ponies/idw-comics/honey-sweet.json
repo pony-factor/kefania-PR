@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "honey-sweet",
+  "name": "Honey Sweet",
+  "status": "draft",
+  "profile": "### Honey Sweet\n\nHoney Sweet is a unicorn filly in IDW’s G4 My Little Pony Micro-Series #8: Celestia. At the Royal High Tea, her mother enthusiastically describes her role as a tree in an upcoming school play. The [printed panel](https://twibooru.org/307190) names Honey Sweet and gives her dialogue.",
+  "aliases": [],
+  "appearance": "Pale yellow unicorn filly with a curled yellow mane, blue eyes, and a pink bow.",
+  "speakingStatus": "Speaks in the printed comic; no television or voice credit verified.",
+  "appearances": [
+    "My Little Pony Micro-Series #8: Celestia"
+  ],
+  "namingHistory": "Named in the printed comic.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/307190",
+      "label": "Printed comic panel (fan-hosted)"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/205289/comic-review-micro-series-8-princess-celestia",
+      "label": "Contemporary fan issue review"
+    },
+    {
+      "url": "https://popculthq-comics.com/preview-the-one-shot-my-little-pony-best-of-princess-celestia/",
+      "label": "Publisher reprint preview"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T19:57:07.012Z",
+  "updatedAt": "2026-12-29T19:57:07.012Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "mint-tea",
+  "name": "Mint Tea",
+  "profile": "### Mint Tea\n\nMint Tea is the fan-indexed name of a young-looking pony in the village visited by the Mane Six in the G4 [Cutie Map story](https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Two fan-indexed [scene](https://twibooru.org/1426067) and [close](https://twibooru.org/668506) crops show the same pony: a mint-colored face with a long blond mane in the crowd. The precise episode half and personal role are unverified.",
+  "appearance": "Pale mint coat, long yellow-blond mane, golden-yellow visible iris; other traits not visible.",
+  "appearances": [
+    "The Cutie Map story (Season 5, exact episode half unverified)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed listing, The Cutie Map Part 1 (story context only)"
+    },
+    {
+      "url": "https://twibooru.org/1426067",
+      "label": "Fan-indexed Cutie Map crowd scene crop"
+    },
+    {
+      "url": "https://twibooru.org/668506",
+      "label": "Fan-indexed close crop of Mint Tea"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; not verified as spoken or merchandise name.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T15:55:12.627Z",
+  "updatedAt": "2026-12-29T15:55:12.627Z"
+}

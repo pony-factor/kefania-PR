@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "acrylic-paint",
+  "name": "Acrylic Paint",
+  "status": "draft",
+  "profile": "### Acrylic Paint\n\nAcrylic Paint is the fan-indexed name for a vendor pony in [Pinkie Pride](https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [RandoPony episode post](https://www.macintoshandmaud.com/randopony-of-the-week-season-four/2018/8/26/randopony-s4e12-pinkie-pride) pictures him in a red beret holding a painter’s palette at a doorway beside Pinkie Pie.",
+  "aliases": [],
+  "appearance": "Pale coat, blue mane, red beret, and a blue-trimmed patterned collar in the linked still.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Pinkie Pride (S4E12; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://www.macintoshandmaud.com/randopony-of-the-week-season-four/2018/8/26/randopony-s4e12-pinkie-pride",
+      "label": "RandoPony fan-indexed episode post and still"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Pinkie Pride episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T06:54:46.375Z",
+  "updatedAt": "2026-12-29T06:54:46.375Z"
+}

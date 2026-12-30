@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "wooly",
+  "name": "Wooly",
+  "aliases": [],
+  "profile": "### Wooly\n\nWooly works in Ponyville’s Department of Building Management in Friends Forever #15. When the Mayor arrives with Applejack, Wooly objects to Run-Around moving the office’s paper clips. Mayor Mare proposes placing a box in each location and using the first empty box to determine where they belong. [Comic panel](https://twibooru.org/652813) · [Issue solicitation](https://comicpreviews.com/products/my-little-pony-friends-forever-15).",
+  "appearance": "Pink pony with shaggy darker pink mane and tail, blue eyes, and a house/building cutie mark; a small bird is perched on her mane in this scene.",
+  "speakingStatus": "Named and speaking in the printed comic; no voice credit applicable.",
+  "appearances": [
+    "My Little Pony: Friends Forever #15 (IDW, 2015)"
+  ],
+  "namingHistory": "Mayor Mare addresses Wooly by name, and Wooly identifies Run-Around in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/652813",
+      "label": "Comic panel with printed names and dialogue"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-15",
+      "label": "IDW issue solicitation"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/11/lets-review-friends-forever-15.html",
+      "label": "Independent review of the issue"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T14:54:19.091Z",
+  "updatedAt": "2026-12-29T14:54:19.091Z"
+}

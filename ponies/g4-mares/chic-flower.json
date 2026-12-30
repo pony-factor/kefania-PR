@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "chic-flower",
+  "name": "Chic Flower",
+  "profile": "### Chic Flower\n\nChic Flower is the fan-indexed name of a pony shown in [Fake It ‘Til You Make It](https://tv.apple.com/us/episode/fake-it-til-you-make-it/umc.cmc.4wegtuwp67l7nzmysnr097131?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j), the Season 8 episode in which Fluttershy looks after Rarity’s Manehattan boutique. The [individual scene crop](https://twibooru.org/2024811) shows a pale yellow-green pony in a turquoise dress with magenta trim, pink decorative wings, and a high pink ponytail.",
+  "appearance": "Pale yellow-green coat, pink mane and tail, purple eyes, turquoise and magenta costume. Species unverified.",
+  "appearances": [
+    "Fake It ‘Til You Make It (Season 8, Episode 4)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/fake-it-til-you-make-it/umc.cmc.4wegtuwp67l7nzmysnr097131?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing (S8E4)"
+    },
+    {
+      "url": "https://twibooru.org/2024811",
+      "label": "Fan-indexed individual show-still crop (Chic Flower)"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; not verified as spoken or merchandise name.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T15:55:12.627Z",
+  "updatedAt": "2026-12-29T15:55:12.627Z"
+}

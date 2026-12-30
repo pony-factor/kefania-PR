@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/dragonchaser123/art/Dusty-Pages-795751815",
+      "label": "DragonChaser123 — Dusty Pages fan vector based on The Point of No Return (2019)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T19:27:23.442Z",
-  "updatedAt": "2026-10-18T19:27:23.442Z"
+  "updatedAt": "2026-12-30T11:51:34.466Z"
 }

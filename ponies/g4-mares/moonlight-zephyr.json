@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "moonlight-zephyr",
+  "name": "Moonlight Zephyr",
+  "status": "draft",
+  "profile": "### Moonlight Zephyr\n\nMoonlight Zephyr is a fan-indexed background pegasus mare in [*Stranger Than Fan Fiction*](https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (S6E13). A [solo cropped screencap](https://twibooru.org/1620955) is indexed under this fan name. The episode follows Rainbow Dash at a Daring Do convention. Official naming, individual actions, colors, and voice attribution remain unverified.",
+  "aliases": [],
+  "appearance": "Fan-indexed as a pegasus mare; colors not independently verified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic — Stranger Than Fan Fiction (S6E13; fan-indexed identity)"
+  ],
+  "namingHistory": "Fandom label; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1620955",
+      "label": "Solo cropped screencap — fan-indexed metadata"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Stranger Than Fan Fiction — licensed episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T00:58:00.716Z",
+  "updatedAt": "2026-12-30T00:58:00.716Z"
+}

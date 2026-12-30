@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sunset-rain",
+  "name": "Sunset Rain",
+  "profile": "### Sunset Rain\n\nSunset Rain is a fan-indexed background unicorn associated with the Canterlot crowd in Twilight's Kingdom. A [fan-indexed crowd scene](https://twibooru.org/3491474), [solo screencap](https://twibooru.org/668680), and [Season Four fan index](https://www.reddit.com/r/MLPIOS/comments/esj58e) identify the design. The licensed listings for [Part One](https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) and [Part Two](https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) establish the story arc, not the individual identity or exact part.",
+  "appearance": "Unicorn mare (fan-indexed).",
+  "appearances": [
+    "Twilight's Kingdom (S4; exact part unverified, fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3491474",
+      "label": "Fan-indexed Canterlot crowd scene"
+    },
+    {
+      "url": "https://twibooru.org/668680",
+      "label": "Fan-indexed solo screencap"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/esj58e",
+      "label": "Wiki-derived Season Four fan index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-1/umc.cmc.rit0fxs1ei5egv4aw82vdyl3?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing: Part One"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/twilights-kingdom---part-2/umc.cmc.4k23xrsgm2i1erb8ukavi71la?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing: Part Two"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T00:50:29.566Z",
+  "updatedAt": "2026-12-29T00:50:29.566Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "jason-westlake",
+  "name": "Jason Westlake",
+  "status": "draft",
+  "profile": "### Jason Westlake\n\nJason Westlake is a fan-indexed ponified cameo in IDW’s [Friendship Is Magic #29](https://data.mlpmerch.com/comic-covers/issue/29/). The [indexed comic crop](https://twibooru.org/909670) depicts a blue pony with brown facial hair, gray cap, and an open-mouthed expression. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A blue pony with brown facial hair, gray cap, and an open-mouthed expression.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #29 — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909670",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/29/",
+      "label": "Friendship Is Magic #29 bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T14:52:45.900Z",
+  "updatedAt": "2026-12-30T14:52:45.900Z"
+}

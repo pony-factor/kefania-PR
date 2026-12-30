@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "james-silvani",
+  "name": "James Silvani",
+  "status": "draft",
+  "profile": "### James Silvani\n\nA tan-orange horned pony with a dark mane appears in a [fan-indexed comic crop](https://twibooru.org/909669) from IDW’s [Friendship Is Magic #5](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-5). The fan index identifies the pony as a ponified cameo of James Silvani; no in-story name or specific dialogue is independently established by the crop.",
+  "aliases": [],
+  "appearance": "Tan-orange horned pony with a dark mane.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #5 — fan-indexed cameo"
+  ],
+  "namingHistory": "Fan-indexed creator cameo, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909669",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-5",
+      "label": "IDW issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T12:52:23.391Z",
+  "updatedAt": "2026-12-30T12:52:23.391Z"
+}

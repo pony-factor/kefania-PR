@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "smooth-vibes",
+  "name": "Smooth Vibes",
+  "status": "draft",
+  "profile": "### Smooth Vibes\n\nSmooth Vibes is a fan-indexed earth pony stallion in Hard to Say Anything. A [solo episode still](https://twibooru.org/1298069) tags him as a backup dancer wearing a shirt and beanie; [another still](https://twibooru.org/1131215) associates him with eating watermelon. No official name or individual dialogue is verified.",
+  "aliases": [],
+  "appearance": "Earth pony stallion wearing a shirt and beanie, based on fan-indexed still.",
+  "speakingStatus": "No independently verified dialogue or voice credit.",
+  "appearances": [
+    "Hard to Say Anything (S7E8)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1298069",
+      "label": "Fan-indexed solo episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/hard-to-say-anything/umc.cmc.4bp7mc1i8nd0mn4hvbvrjku25",
+      "label": "Licensed episode listing: Hard to Say Anything (S7E8)"
+    },
+    {
+      "url": "https://twibooru.org/1131215",
+      "label": "Additional fan-indexed episode still"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T22:53:36.481Z",
+  "updatedAt": "2026-12-29T22:53:36.481Z"
+}

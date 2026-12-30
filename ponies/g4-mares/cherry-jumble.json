@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cherry-jumble",
+  "name": "Cherry Jumble",
+  "profile": "### Cherry Jumble\n\nCherry Jumble is a fan-indexed background earth pony associated with the Hearth's Warming special [Best Gift Ever](https://tv.apple.com/us/episode/best-gift-ever/umc.cmc.1w4gp4zjj4ee7ff8ihokg02k5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-indexed screencap](https://twibooru.org/1563935) and a [fan character index](https://www.reddit.com/r/MLPIOS/comments/ej98hg) associate her name with the special. The licensed listing confirms the setting, not her individual name.",
+  "appearance": "Earth pony (fan-indexed).",
+  "appearances": [
+    "Best Gift Ever (2018; fan-indexed)"
+  ],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/best-gift-ever/umc.cmc.1w4gp4zjj4ee7ff8ihokg02k5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed special listing"
+    },
+    {
+      "url": "https://twibooru.org/1563935",
+      "label": "Fan-indexed solo screencap"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/ej98hg",
+      "label": "Wiki-derived fan character index"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T00:50:29.566Z",
+  "updatedAt": "2026-12-29T00:50:29.566Z"
+}

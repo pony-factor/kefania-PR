@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "aloha",
+  "name": "Aloha",
+  "status": "draft",
+  "profile": "### Aloha\n\nAloha is a fan-indexed background unicorn in Buckball Season; a cropped episode still identifies her in a jersey using unicorn magic. [Episode listing](https://tv.apple.com/us/episode/buckball-season/umc.cmc.2ivkxr1n7c0txwr7vgumw7t11?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) · [Fan-indexed screencap](https://twibooru.org/1620903).",
+  "aliases": [],
+  "appearance": "Fan-indexed unicorn wearing a jersey; colors unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Buckball Season (S6E18; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed background-pony name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1620903",
+      "label": "Fan-indexed G4 episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/buckball-season/umc.cmc.2ivkxr1n7c0txwr7vgumw7t11?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Buckball Season episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T07:51:49.490Z",
+  "updatedAt": "2026-12-29T07:51:49.490Z"
+}

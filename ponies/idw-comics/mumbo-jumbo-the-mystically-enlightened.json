@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "mumbo-jumbo-the-mystically-enlightened",
+  "name": "Mumbo Jumbo the Mystically Enlightened",
+  "status": "draft",
+  "profile": "### Mumbo Jumbo the Mystically Enlightened\n\nMumbo Jumbo the Mystically Enlightened is a spell author named by Twilight Sparkle in IDW’s G4 Friends Forever #17. Twilight attributes the mindscape manifestation spell to Mumbo Jumbo before entering Big Macintosh’s mind. The [printed comic page](https://twibooru.org/695040) establishes the name and attribution, but not a separately confirmed appearance or speaking role.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No independent speaking role or voice credit confirmed.",
+  "appearances": [
+    "Friends Forever #17 (IDW comic; mentioned)"
+  ],
+  "namingHistory": "Named in Twilight Sparkle’s dialogue in the printed comic.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/695040",
+      "label": "Scanned printed Friends Forever #17 comic page (fan-hosted)"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friends-forever/17/",
+      "label": "Issue catalog: Friends Forever #17"
+    },
+    {
+      "url": "https://nerdspan.com/idw-solicitations-for-june-2015/",
+      "label": "IDW June 2015 solicitations"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T20:55:17.485Z",
+  "updatedAt": "2026-12-29T20:55:17.485Z"
+}

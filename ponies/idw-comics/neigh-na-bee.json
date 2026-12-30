@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "neigh-na-bee",
+  "name": "Neigh-na Bee",
+  "status": "draft",
+  "profile": "### Neigh-na Bee\n\nNeigh-na Bee is a G4 comic character who introduces herself as the host of a weekly top-ten song countdown on PTV in a [printed comic panel](https://twibooru.org/2847171). The companion feature is associated with [*Friendship Is Magic* #12](https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/12/) (2013). The panel depicts a pink pony with a yellow mane, pale cyan eyes, a black top with mesh cuffs, and purple jewelry. No television appearance or voice credit is verified.",
+  "aliases": [],
+  "appearance": "Pink coat, yellow mane, pale cyan eyes, black top with mesh cuffs, purple hoop earrings and beaded necklace; fan-indexed as an earth pony.",
+  "speakingStatus": "Speaks in the printed comic; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #12 — PTV companion feature (2013)"
+  ],
+  "namingHistory": "Explicit self-introduction as Neigh-na Bee in the printed panel.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2847171",
+      "label": "Printed PTV comic feature — named self-introduction and dialogue"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/12/",
+      "label": "Friendship Is Magic #12 — collector catalog"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Neigh_Anything",
+      "label": "Fan-indexed companion feature context"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T04:54:46.799Z",
+  "updatedAt": "2026-12-30T04:54:46.799Z"
+}

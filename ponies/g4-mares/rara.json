@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rara",
+  "name": "Rara",
+  "aliases": [
+    "Countess Coloratura",
+    "Coloratura"
+  ],
+  "profile": "### Rara\n\nRara is Applejack’s childhood friend, who becomes a celebrated singer under the stage name Countess Coloratura. In The Mane Attraction (S5E24), Applejack helps her recognize that her manager does not have her interests at heart. The singer chooses to reconnect with her genuine self rather than maintain a manufactured celebrity persona. Both speaking and singing roles belong to Lena Hall. [Licensed episode listing](https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) · [Contemporary BroadwayWorld coverage](https://www.broadwayworld.com/article/VIDEO-Tony-Winner-Lena-Hall-Makes-Singing-Guest-Appearance-on-MY-LITTLE-PONY-20151124).",
+  "appearance": "Pop performer with an elaborate stage costume; precise colors not independently verified.",
+  "speakingStatus": "Speaking and singing guest role, Lena Hall.",
+  "appearances": [
+    "The Mane Attraction (S5E24)"
+  ],
+  "namingHistory": "Rara and Countess Coloratura are the same character, jointly listed in the episode cast.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-mane-attraction/umc.cmc.41h17n3p1gwkv0u8wnlzhqi6q?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode synopsis"
+    },
+    {
+      "url": "https://www.broadwayworld.com/article/VIDEO-Tony-Winner-Lena-Hall-Makes-Singing-Guest-Appearance-on-MY-LITTLE-PONY-20151124",
+      "label": "Contemporary role and performing credit"
+    },
+    {
+      "url": "https://watch.plex.tv/en-GB/show/my-little-pony-friendship-is-magic/season/5/episode/24",
+      "label": "Episode cast names Countess Coloratura / Rara"
+    },
+    {
+      "url": "https://www.deviantart.com/soulwarri0r/art/Countess-Coloratura-575088755",
+      "label": "SouLWarri0r — Countess Coloratura (2015 fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/cinnamon-stitch/art/MLP-PLUSHIE-COMMISSION-RARA-COLORATURA-782876884",
+      "label": "CINNAMON-STITCH — MLP PLUSHIE COMMISSION RARA/COLORATURA (2019, 16-inch minky commission)"
+    },
+    {
+      "url": "https://www.deviantart.com/galkacrafts/art/MLP-Rara-plush-687340621",
+      "label": "GalkaCrafts — MLP Rara plush (2017, removable dress and wired curls)"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T13:53:39.628Z",
+  "updatedAt": "2026-12-29T14:54:19.091Z"
+}

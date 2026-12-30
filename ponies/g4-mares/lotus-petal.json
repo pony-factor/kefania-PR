@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lotus-petal",
+  "name": "Lotus Petal",
+  "profile": "### Lotus Petal\n\nLotus Petal is a fan-indexed unicorn from the G4 [Shadow Play story](https://tv.apple.com/us/episode/shadow-play-part-i/umc.cmc.1j5unyerzsoa2zd1ij9656mvv?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The [individual scene image](https://twibooru.org/1564353) shows a gray pony with a pink mane tied in a high bun, a purple garment, magenta bow tie, and a pink lotus-flower cutie mark. Her exact episode half and role are unverified.",
+  "appearance": "Gray coat, pink mane and tail, lavender-blue eyes, magenta bow tie, and pink flower cutie mark.",
+  "appearances": [
+    "Shadow Play (Season 7, exact episode half unverified)"
+  ],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1564353",
+      "label": "Fan-indexed individual show-still crop"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-i/umc.cmc.1j5unyerzsoa2zd1ij9656mvv?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing, Shadow Play Part I"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-ii/umc.cmc.3vk26cshfk21nyomf6ov1lywl?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing, Shadow Play Part II"
+    }
+  ],
+  "aliases": [],
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-29T17:02:12.838Z",
+  "updatedAt": "2026-12-29T17:02:12.838Z"
+}

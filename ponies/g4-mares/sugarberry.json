@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "sugarberry",
+  "name": "Sugarberry",
+  "profile": "### Sugarberry\n\nSugarberry is a fan-indexed pale-coated unicorn with a pink mane and blue eyes. A [fan character list](https://secretagentspuffles.weebly.com/unicorn-ponies.html) associates her with the animal team in [Winter Wrap Up](https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j); an [archived fan color index](https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010) also identifies her with that episode. The licensed listing establishes the episode, not her individual name.",
+  "aliases": [],
+  "appearance": "Pale coat, pink mane, blue eyes; unicorn (fan-indexed).",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Winter Wrap Up (S1E11; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://gist.github.com/phantamanta44/08ed9291d3bfdfe0ff8e2a83f427e010",
+      "label": "Archived fan color index"
+    },
+    {
+      "url": "https://secretagentspuffles.weebly.com/unicorn-ponies.html",
+      "label": "Fan character index"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T16:55:03.432Z",
+  "updatedAt": "2026-12-28T16:55:03.432Z"
+}

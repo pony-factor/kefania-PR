@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cranberry-muffin",
+  "name": "Cranberry Muffin",
+  "profile": "### Cranberry Muffin\n\nCranberry Muffin is a fan-indexed pony connected with Las Pegasus. A [season-six fan index](https://www.reddit.com/r/MLPIOS/comments/euuc13) lists her in connection with Viva Las Pegasus, while the [Polish dubbing index](https://dubbingpedia.pl/wiki/My_Little_Pony:_Przyja%C5%BA%C5%84_to_magia) attributes her role in Grannies Gone Wild to Bożena Furczyk. [Filmweb's Polish cast listing](https://www.filmweb.pl/serial/My%2BLittle%2BPony%3A%2BPrzyja%C5%BA%C5%84%2Bto%2Bmagia-2010-619268/cast/dubbing_pl) also lists the character. Her English dialogue, credit, and official name remain unverified.",
+  "aliases": [],
+  "appearance": "G4 pony (fan-indexed); individual markings not independently verified.",
+  "speakingStatus": "Polish dub attributed to Bożena Furczyk in a dubbing index; no verified English dialogue or voice credit.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20; fan-indexed)",
+    "Grannies Gone Wild (S8E5; Polish dubbing index)"
+  ],
+  "namingHistory": "Fan-indexed name; no official spoken or merchandise naming verified. Distinct from similarly named earlier-generation toys.",
+  "sources": [
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Fan season-six index"
+    },
+    {
+      "url": "https://dubbingpedia.pl/wiki/My_Little_Pony:_Przyja%C5%BA%C5%84_to_magia",
+      "label": "Polish dubbing index (secondary)"
+    },
+    {
+      "url": "https://www.filmweb.pl/serial/My%2BLittle%2BPony%3A%2BPrzyja%C5%BA%C5%84%2Bto%2Bmagia-2010-619268/cast/dubbing_pl",
+      "label": "Filmweb Polish cast listing"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    }
+  ],
+  "status": "draft",
+  "artwork": [],
+  "createdAt": "2026-12-28T19:54:48.589Z",
+  "updatedAt": "2026-12-28T19:54:48.589Z"
+}

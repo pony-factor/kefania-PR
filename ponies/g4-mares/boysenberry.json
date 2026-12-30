@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "boysenberry",
+  "name": "Boysenberry",
+  "status": "draft",
+  "profile": "### Boysenberry\n\nBoysenberry is a fan-indexed background pony associated with group scenes in [Fame and Misfortune](https://twibooru.org/1986514) and [Twilight Time](https://twibooru.org/410943). The episode listings establish the G4 settings, but the crowded screencaps do not independently establish an individual design or dialogue.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Fame and Misfortune",
+    "Twilight Time"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1986514",
+      "label": "Fan-indexed Fame and Misfortune ensemble still"
+    },
+    {
+      "url": "https://twibooru.org/410943",
+      "label": "Fan-indexed Twilight Time ensemble still"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/fame-and-misfortune/umc.cmc.vkqdcnsow4kmfi091wrwa49v?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Fame and Misfortune"
+    },
+    {
+      "url": "https://tv.apple.com/ca/episode/twilight-time/umc.cmc.6tjr1rcu4pks0j140l9uklxi4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Twilight Time"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:50:21.617Z",
+  "updatedAt": "2026-12-29T02:50:21.617Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "brian-ward",
+  "name": "Brian Ward",
+  "status": "draft",
+  "profile": "### Brian Ward\n\nBrian Ward is a fan-indexed ponified cameo in IDW’s [Micro-Series #1 (Twilight Sparkle)](https://www.comics.org/issue/1096123/). The [indexed comic crop](https://twibooru.org/909650) depicts a green pony with orange swept mane, blue eyes, and orange tail. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A green pony with orange swept mane, blue eyes, and orange tail.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #1 (Twilight Sparkle) — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909650",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1096123/",
+      "label": "Micro-Series #1 (Twilight Sparkle) bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T14:52:45.900Z",
+  "updatedAt": "2026-12-30T14:52:45.900Z"
+}

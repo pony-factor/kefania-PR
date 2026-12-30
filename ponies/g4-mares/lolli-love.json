@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lolli-love",
+  "name": "Lolli Love",
+  "status": "draft",
+  "profile": "### Lolli Love\n\nLolli Love is a fan-indexed background unicorn nurse in Where the Apple Lies. The [solo episode screencap](https://twibooru.org/1620848) also uses the name Nurse Heartstick. No official name or dialogue is verified.",
+  "aliases": [],
+  "appearance": "Unicorn mare in nurse attire, based on fan-indexed still.",
+  "speakingStatus": "No independently verified dialogue or voice credit.",
+  "appearances": [
+    "Where the Apple Lies (S6E23)"
+  ],
+  "namingHistory": "Fan-indexed name; official naming not independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1620848",
+      "label": "Fan-indexed solo episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Licensed episode listing: Where the Apple Lies (S6E23)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T22:53:36.481Z",
+  "updatedAt": "2026-12-29T22:53:36.481Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "love-sketch",
+  "name": "Love Sketch",
+  "status": "draft",
+  "profile": "### Love Sketch\n\nLove Sketch is a fan-indexed background pony associated with the themed airship cruise in [Once Upon a Zeppelin](https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). Two fan-indexed group screencaps list this name, without establishing individual dialogue or actions.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "Once Upon a Zeppelin"
+  ],
+  "namingHistory": "Fan index name; no official spoken or merchandise naming verified.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/once-upon-a-zeppelin/umc.cmc.58uw8gddds1u67e3gbwryn36l?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode: Once Upon a Zeppelin"
+    },
+    {
+      "url": "https://twibooru.org/3874087",
+      "label": "Fan-indexed G4 group screencap"
+    },
+    {
+      "url": "https://twibooru.org/3859598",
+      "label": "Fan-indexed G4 group screencap"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T02:51:00.858Z",
+  "updatedAt": "2026-12-29T02:51:00.858Z"
+}

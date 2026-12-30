@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ginger-beard",
+  "name": "Ginger Beard",
+  "status": "draft",
+  "profile": "### Ginger Beard\n\nGinger Beard is a fan-indexed background earth pony in Sire’s Hollow in [The Parent Map](https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). A [fan-indexed screencap](https://twibooru.org/2004082) identifies him by his glasses, messy hair, beard, and moustache.",
+  "aliases": [],
+  "appearance": "Fan-indexed glasses, facial hair, and messy mane; colors unverified.",
+  "speakingStatus": "No individual dialogue or voice credit verified.",
+  "appearances": [
+    "The Parent Map (S8E8; fan-indexed)"
+  ],
+  "namingHistory": "Fan-indexed background-pony name; official naming not verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2004082",
+      "label": "Fan-indexed G4 episode screencap"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed The Parent Map episode listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-29T05:54:39.820Z",
+  "updatedAt": "2026-12-29T05:54:39.820Z"
+}
