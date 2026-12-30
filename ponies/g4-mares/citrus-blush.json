@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/selenaede/art/Citrus-Blush-Base-561097075",
+      "label": "SelenaEde — Citrus Blush fan drawing base (creator requests attribution and linkback)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T18:53:11.068Z",
-  "updatedAt": "2026-11-16T18:53:11.068Z"
+  "updatedAt": "2026-12-30T12:50:26.817Z"
 }
