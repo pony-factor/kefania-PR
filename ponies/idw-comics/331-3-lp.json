@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "331-3-lp",
+  "name": "33 1/3-LP",
+  "status": "draft",
+  "profile": "### 33 1/3-LP\n\n33 1/3-LP, also indexed by fans as Long Play, is a unicorn DJ associated with the IDW Neigh Anything story. A [comic panel](https://twibooru.org/335765) depicts him operating a turntable and levitating a record. His pale coat, swept red mane, dark sunglasses, and silver hoop earring distinguish him from the other performers in the [wider panel](https://twibooru.org/2890700). The identity is fan-indexed; the cited scene does not establish his name in dialogue or a television appearance.",
+  "aliases": [],
+  "appearance": "Pale unicorn with swept red mane, dark sunglasses, and silver hoop earring.",
+  "speakingStatus": "No dialogue or television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #12 (2013) — comic scene, fan-indexed identity"
+  ],
+  "namingHistory": "33 1/3-LP and Long Play are fan-indexed names; no printed name independently verified.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/335765",
+      "label": "Fan-indexed printed comic panel — performer and record"
+    },
+    {
+      "url": "https://twibooru.org/2890700",
+      "label": "Wider printed comic panel"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/friendship-is-magic/12/",
+      "label": "Friendship Is Magic #12 collector catalog"
+    },
+    {
+      "url": "https://posmotre.ch/MLP/Background_ponies",
+      "label": "Fan naming discussion"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T05:51:27.132Z",
+  "updatedAt": "2026-12-30T05:51:27.132Z"
+}

@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "can-obeans",
+  "name": "Can O'Beans",
+  "status": "draft",
+  "profile": "### Can O'Beans\n\nCan O'Beans is a fan-indexed traveling pony in Katie Cook's sepia backup story, *How Starswirl Got His Hat*, in IDW's [Friendship Is Magic #17](https://www.comics.org/issue/1189733/). The [illustrated pony](https://twibooru.org/2126961) wears patched clothing, carries a spotted bindle, and replaces a dented bean can worn as a hat with a discarded star-and-moon patterned hat. His spoken reaction is visible, but his personal name is not established in the panel.",
+  "aliases": [],
+  "appearance": "Patched clothing, spotted bindle, bean-can hat; depicted in sepia.",
+  "speakingStatus": "Dialogue appears in the printed comic; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #17 — How Starswirl Got His Hat"
+  ],
+  "namingHistory": "Fan-indexed name, not established in the panel.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/2126961",
+      "label": "Fan-indexed printed sepia comic panel"
+    },
+    {
+      "url": "https://www.comics.org/issue/1189733/",
+      "label": "Grand Comics Database — issue and backup story credits"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E6%98%A0%E8%B1%A1%E5%B9%BB%E9%95%9C",
+      "label": "Fan summary of story context"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T05:53:01.101Z",
+  "updatedAt": "2026-12-30T05:53:01.101Z"
+}
