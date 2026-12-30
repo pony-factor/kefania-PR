@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "aaron-sparrow",
+  "name": "Aaron Sparrow",
+  "status": "draft",
+  "profile": "### Aaron Sparrow\n\nA pale gray-blue unicorn with glasses and a dark mane appears in a [fan-indexed comic crop](https://twibooru.org/909707) from IDW’s [Friendship Is Magic #8](https://comicpreviews.com/products/my-little-pony-friendship-is-magic-8). The fan index identifies the pony as a ponified cameo of Aaron Sparrow; no in-story name or specific dialogue is independently established by the crop.",
+  "aliases": [],
+  "appearance": "Pale gray-blue unicorn with glasses and a dark mane.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #8 — fan-indexed cameo"
+  ],
+  "namingHistory": "Fan-indexed creator cameo, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909707",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friendship-is-magic-8",
+      "label": "IDW issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T12:52:23.391Z",
+  "updatedAt": "2026-12-30T12:52:23.391Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "christina-rice",
+  "name": "Christina Rice",
+  "status": "draft",
+  "profile": "### Christina Rice\n\nA pink mare with dark burgundy wavy mane and glasses, standing beside apple baskets appears in a [fan-indexed comic crop](https://twibooru.org/909653) from IDW’s [Friends Forever #9](https://comicpreviews.com/products/my-little-pony-friends-forever-9). The fan index identifies the pony as a ponified cameo of Christina Rice; no in-story name or specific dialogue is independently established by the crop.",
+  "aliases": [],
+  "appearance": "Pink mare with dark burgundy wavy mane and glasses, standing beside apple baskets.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #9 — fan-indexed cameo"
+  ],
+  "namingHistory": "Fan-indexed creator cameo, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909653",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-9",
+      "label": "IDW issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T12:52:23.391Z",
+  "updatedAt": "2026-12-30T12:52:23.391Z"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "kasey-pierce",
+  "name": "Kasey Pierce",
+  "status": "draft",
+  "profile": "### Kasey Pierce\n\nA lavender-pink pony with tousled black mane, blue eyes, and a pink black-spotted bow appears in a [fan-indexed comic crop](https://twibooru.org/909672) from IDW’s [Friendship Is Magic #29](https://data.mlpmerch.com/comic-covers/issue/29/). The fan index identifies the pony as a ponified cameo of Kasey Pierce; no in-story name or specific dialogue is independently established by the crop.",
+  "aliases": [],
+  "appearance": "Lavender-pink pony with tousled black mane, blue eyes, and a pink black-spotted bow.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #29 — fan-indexed cameo"
+  ],
+  "namingHistory": "Fan-indexed creator cameo, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909672",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://data.mlpmerch.com/comic-covers/issue/29/",
+      "label": "Issue listing and wrestling synopsis"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T12:52:23.391Z",
+  "updatedAt": "2026-12-30T12:52:23.391Z"
+}
