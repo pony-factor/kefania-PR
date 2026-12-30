@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/cirillaq/art/Holly-Dash---official-design-%5B1-3%5D-1164360211",
+      "label": "Cirillaq — Holly Dash show-design fan illustration (creator requests credit)"
+    },
+    {
+      "url": "https://www.deviantart.com/durpy/art/Holly-Dash-vector-258627039",
+      "label": "Durpy — Holly Dash vector based on Swarm of the Century (CC BY-NC-ND 3.0 listed; original character credit princesschuchi)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-16T13:26:46.339Z",
-  "updatedAt": "2026-10-16T13:26:46.339Z"
+  "updatedAt": "2026-12-30T10:55:33.588Z"
 }
