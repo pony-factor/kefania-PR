@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "amy-ratcliffe",
+  "name": "Amy Ratcliffe",
+  "status": "draft",
+  "profile": "### Amy Ratcliffe\n\nAmy Ratcliffe is a fan-indexed ponified cameo in IDW’s [Micro-Series #1 (Twilight Sparkle)](https://www.comics.org/issue/1096123/). The [indexed comic crop](https://twibooru.org/909647) depicts a pale yellow pony with red mane, blue eyes, red flame-like flank emblem, and a raised rear hoof. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A pale yellow pony with red mane, blue eyes, red flame-like flank emblem, and a raised rear hoof.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #1 (Twilight Sparkle) — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909647",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1096123/",
+      "label": "Micro-Series #1 (Twilight Sparkle) bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T14:52:45.900Z",
+  "updatedAt": "2026-12-30T14:52:45.900Z"
+}

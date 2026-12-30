@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "andrea-letamendi",
+  "name": "Andrea Letamendi",
+  "status": "draft",
+  "profile": "### Andrea Letamendi\n\nAndrea Letamendi is a fan-indexed ponified cameo in IDW’s [Micro-Series #1 (Twilight Sparkle)](https://www.comics.org/issue/1096123/). The [indexed comic crop](https://twibooru.org/909649) depicts a pink pony with short navy-blue mane and cyan eyes, standing beside other ponies. The printed name and dialogue have not been independently verified.",
+  "aliases": [],
+  "appearance": "A pink pony with short navy-blue mane and cyan eyes, standing beside other ponies.",
+  "speakingStatus": "Specific dialogue not verified.",
+  "appearances": [
+    "My Little Pony: Micro-Series #1 (Twilight Sparkle) — fan-indexed appearance"
+  ],
+  "namingHistory": "Fan-indexed identity, not independently confirmed in dialogue.",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909649",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1096123/",
+      "label": "Micro-Series #1 (Twilight Sparkle) bibliographic listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T14:52:45.900Z",
+  "updatedAt": "2026-12-30T14:52:45.900Z"
+}
