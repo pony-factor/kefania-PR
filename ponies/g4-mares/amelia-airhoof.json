@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2794295",
+      "label": "faitheverlasting — Amelia Airhoof in the flying ensemble of He's Still Here, part 2 (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T10:04:23.173Z",
-  "updatedAt": "2026-11-25T10:04:23.173Z"
+  "updatedAt": "2026-12-31T09:57:13.642Z"
 }

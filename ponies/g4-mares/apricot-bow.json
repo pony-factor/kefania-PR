@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3710110",
+      "label": "starryshineviolet — Apricot Bow in a dark top hat (credited fan vector archive)"
+    },
+    {
+      "url": "https://twibooru.org/3446231",
+      "label": "backgroundmares — Apricot Bow and another pony in a desert landscape (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-08T11:29:40.218Z",
-  "updatedAt": "2026-11-08T11:29:40.218Z"
+  "updatedAt": "2026-12-31T09:57:13.642Z"
 }

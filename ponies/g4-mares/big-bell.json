@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1996282",
+      "label": "punzil504 — Big Bell and her teammate in Braeburn's Buckball Beauties (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-19T06:45:06.347Z",
-  "updatedAt": "2026-10-19T06:45:06.347Z"
+  "updatedAt": "2026-12-31T09:57:13.642Z"
 }

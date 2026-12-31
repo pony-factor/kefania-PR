@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3147261",
+      "label": "g4bby — Amber Laurel, stylized crystal pony portrait (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T10:20:21.752Z",
-  "updatedAt": "2026-11-25T10:20:21.752Z"
+  "updatedAt": "2026-12-31T09:57:13.642Z"
 }
