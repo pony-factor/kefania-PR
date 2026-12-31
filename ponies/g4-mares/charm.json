@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "charm",
+  "name": "Charm",
+  "status": "draft",
+  "profile": "### Charm\n\n*The Best Night Ever* (S1E26, indexed near 03:49). A fan-indexed pink-lilac unicorn mare with purple curled mane, white layered formal gown and coral scalloped trim. Her eyes are closed in the named crop. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf",
+      "label": "Licensed episode listing — The Best Night Ever"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/02/Charm_ID_S1E26.png/revision/latest/scale-to-width-down/150?cb=20140702210913",
+      "label": "Fan-indexed named episode screenshot — Charm"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

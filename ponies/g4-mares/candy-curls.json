@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "candy-curls",
+  "name": "Candy Curls",
+  "status": "draft",
+  "profile": "### Candy Curls\n\n*A Royal Problem* (S7E10, indexed near 11:51). A fan-indexed luncheon delegate, this blue earth mare has long pink curls bound with yellow bands, a yellow headband, and brown eyes. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-royal-problem/umc.cmc.73oymnmhxftpkrhndzqxqhff4",
+      "label": "Licensed episode listing — A Royal Problem"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/d/d1/Candy_Curls_ID_S7E10.png/revision/latest/scale-to-width-down/150?cb=20170610220017",
+      "label": "Fan-indexed named episode screenshot — Candy Curls"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

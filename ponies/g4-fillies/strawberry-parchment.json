@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "strawberry-parchment",
+  "name": "Strawberry Parchment",
+  "status": "draft",
+  "profile": "### Strawberry Parchment\n\n*Stranger Than Fan Fiction* (S6E13, indexed near 03:29). Fan-indexed as a Daring Do convention attendee cosplaying Dr Caballeron, this pink earth filly has magenta curls, turquoise eyes, gold hair clip, and red dotted scarf. The index associates the alternate name Smiley Fan, not separately verified. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode listing — Stranger Than Fan Fiction"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/3/37/Strawberry_Parchment_ID_S6E13.png/revision/latest/scale-to-width-down/150?cb=20160801032921",
+      "label": "Fan-indexed named episode screenshot — Strawberry Parchment"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

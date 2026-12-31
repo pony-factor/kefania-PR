@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sky-dream",
+  "name": "Sky Dream",
+  "status": "draft",
+  "profile": "### Sky Dream\n\n*The Best Night Ever* (S1E26, indexed near 04:57). A fan-indexed pale blue unicorn stallion with dark blue mane and tail, dark vest with pale collar and gold tie, and a three-star cutie mark. The index also calls him Star Dream and places him outside the Gala; no individual singing credit is verified. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-best-night-ever/umc.cmc.2sahiw6grves1gqiglrt3xfhf",
+      "label": "Licensed episode listing — The Best Night Ever"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/1/17/Star_Dream_ID_S1E26.png/revision/latest/scale-to-width-down/150?cb=20110707121342",
+      "label": "Fan-indexed named episode screenshot — Sky Dream"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}
