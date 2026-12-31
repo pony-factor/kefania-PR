@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rachel-hay",
+  "name": "Rachel Hay",
+  "status": "draft",
+  "profile": "### Rachel Hay\n\nA fan-indexed pink unicorn mare with a dark purple wavy mane, red garment, and a pale food or utensil motif on her flank. She appears as a patron of the Tasty Treat in *Spice Up Your Life* (season 6, episode 12), indexed near 19:35. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/gb/episode/spice-up-your-life/umc.cmc.70tyhuuns3gpb4ichbn39t5h",
+      "label": "Licensed episode listing — Spice Up Your Life"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/a/af/Rachel_Hay_ID_S6E12.png/revision/latest/scale-to-width-down/150?cb=20160611223617",
+      "label": "Fan-indexed named episode screenshot — Rachel Hay"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

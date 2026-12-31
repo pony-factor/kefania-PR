@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "peaceful-flower",
+  "name": "Peaceful Flower",
+  "status": "draft",
+  "profile": "### Peaceful Flower\n\nA fan-indexed unicorn mare identified as Mistmane's mother in Rarity's legend in *Campfire Tales* (season 7, episode 16), indexed near 09:08. The scene shows a pale yellow-green coat, orange mane arranged in an elaborate bun with a floral ornament, red robe, and lotus cutie mark. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q",
+      "label": "Licensed episode listing — Campfire Tales"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/f/f1/Peaceful_Flower_ID_S7E16.png/revision/latest/scale-to-width-down/150?cb=20170828210536",
+      "label": "Fan-indexed named episode screenshot — Peaceful Flower"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}
