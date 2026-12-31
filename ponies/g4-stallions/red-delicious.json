@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/580013",
+      "label": "90Sigma, abydos91, atmospark, DaringDashie, mandydax, and RainbowPlasma — collaborative Apple family vector wallpaper featuring Red Delicious (credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-28T22:42:41.066Z",
-  "updatedAt": "2026-11-28T22:42:41.066Z"
+  "updatedAt": "2026-12-31T07:57:53.499Z"
 }
