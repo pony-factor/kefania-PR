@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/karzahnii/art/Crackle-the-Dragon-290803404",
+      "label": "Karzahnii — Crackle the Dragon (G4 fan illustration, 2012; Dragon Quest pre-episode drawing)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T20:30:47.090Z",
-  "updatedAt": "2026-12-03T20:30:47.090Z"
+  "updatedAt": "2026-12-31T04:51:29.466Z"
 }
