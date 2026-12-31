@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/larsurus/art/Official-Wonderbolts-lineup-PNG-272016831",
+      "label": "Larsurus — Wonderbolts lineup featuring Blaze (fan-vector art, first posted 2011; some eye colors imagined)"
+    },
+    {
+      "url": "https://www.deviantart.com/90sigma/art/Background-Wonderbolts-Ponies-Female-301189071",
+      "label": "90Sigma — Background Wonderbolts mares, including Blaze (2012; CC BY-NC-SA 3.0, artist requests link-back, underlying Hasbro rights retained)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T10:40:58.753Z",
-  "updatedAt": "2026-10-18T10:40:58.753Z"
+  "updatedAt": "2026-12-31T06:52:17.100Z"
 }
