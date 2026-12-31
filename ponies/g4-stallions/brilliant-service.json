@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "brilliant-service",
+  "name": "Brilliant Service",
+  "status": "draft",
+  "profile": "### Brilliant Service\n\n*The Parent Map* (S8E8, indexed near 00:03). A fan-indexed Crystal Empire mail carrier, this pale yellow earth stallion has turquoise mane and tail, blue uniform and cap, red tie, and brown mailbag. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-parent-map/umc.cmc.2hummq0qhvngikn4nak4skto5",
+      "label": "Licensed episode listing — The Parent Map"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/6/60/UCS1_ID_S8E8.png/revision/latest/scale-to-width-down/150?cb=20180505200954",
+      "label": "Fan-indexed named episode screenshot — Brilliant Service"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

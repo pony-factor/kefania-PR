@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "maroon-carrot",
+  "name": "Maroon Carrot",
+  "status": "draft",
+  "profile": "### Maroon Carrot\n\n*Winter Wrap Up* (S1E11, indexed near 06:00). The fan-indexed earth mare has a pink coat, curled lilac mane and tail, a green winter collar, and a carrot cutie mark; the crop shows her eyes closed. The color design is distinct from Golden Harvest. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho",
+      "label": "Licensed episode listing — Winter Wrap Up"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/b/b0/Maroon_Carrot.png/revision/latest/scale-to-width-down/150?cb=20110822222503",
+      "label": "Fan-indexed named episode screenshot — Maroon Carrot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

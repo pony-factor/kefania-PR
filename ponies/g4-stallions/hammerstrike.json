@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hammerstrike",
+  "name": "Hammerstrike",
+  "status": "draft",
+  "profile": "### Hammerstrike\n\n*Campfire Tales* (S7E16, indexed near 04:52). A fan-indexed member of the Mighty Helms in Applejack's legend; the tan earth stallion has blond mane, beard, and tail, silver studded helmet and armor, and a gold ornament. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q",
+      "label": "Licensed episode listing — Campfire Tales"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/5/56/Hammerstrike_ID_S7E16.png/revision/latest/scale-to-width-down/150?cb=20170828210532",
+      "label": "Fan-indexed named episode screenshot — Hammerstrike"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}
