@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "mandopony",
+  "name": "MandoPony",
+  "status": "draft",
+  "profile": "### MandoPony\n\nMandoPony is a fan-identified musician ponysona cameo in an early IDW Friendship Is Magic comic. A [contemporary fan report](https://www.horse-news.org/2014/03/fandom-ocs-appearing-in-show.html) reproduces a comic crop showing a yellow stallion with golden-orange mane and a dark instrument-shaped cutie mark running alongside Wild Fire. The exact issue, printed name, and dialogue have not been independently established; this describes the comic cameo, not an independently confirmed television character.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://www.horse-news.org/2014/03/fandom-ocs-appearing-in-show.html",
+      "label": "Contemporary fan report with comic-panel crop"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T06:53:30.090Z",
+  "updatedAt": "2026-12-31T06:53:30.090Z"
+}
