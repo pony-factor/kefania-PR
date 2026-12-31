@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3080107",
+      "label": "starryshineviolet — Compass Star standing vector based on his Gameloft model-sheet pose (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-20T11:04:35.603Z",
-  "updatedAt": "2026-10-20T11:04:35.603Z"
+  "updatedAt": "2026-12-31T17:55:18.878Z"
 }

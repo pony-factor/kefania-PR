@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3446214",
+      "label": "backgroundmares — Day 13, Coral Shine standing in her runway dress (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3306028",
+      "label": "gabe2252 — Coral Shine backstage by her dressing-room mirror, 3D render (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1813879",
+      "label": "gabe2252 — Coral Shine modeling on the runway, 3D render (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T18:33:57.246Z",
-  "updatedAt": "2026-11-16T18:33:57.246Z"
+  "updatedAt": "2026-12-31T17:55:18.878Z"
 }

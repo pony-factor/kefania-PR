@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3654807",
+      "label": "sythenmcswig — Daily Mare 328, Cultivar standing in profile (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/440390",
+      "label": "rainbow-dosh — Cultivar bandaged, character portrait (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-16T19:03:57.391Z",
-  "updatedAt": "2026-10-16T19:03:57.391Z"
+  "updatedAt": "2026-12-31T17:55:18.878Z"
 }
