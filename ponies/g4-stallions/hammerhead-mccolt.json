@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3072012",
+      "label": "luna_mcboss — Hammerhead McColt portrait featuring his bag-of-hammers cutie mark (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2835438",
+      "label": "Inuhoshi-to-DarkPen — Hammerhead McColt alongside Trouble Shoes and Hoo’Far (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T12:01:27.037Z",
-  "updatedAt": "2026-11-16T12:01:27.037Z"
+  "updatedAt": "2026-12-31T10:54:49.322Z"
 }
