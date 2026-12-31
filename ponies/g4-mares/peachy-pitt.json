@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2011/08/signed-pony-from-fim-animators.html",
+      "label": "Peachy Pitt — signed creator character illustration (Equestria Daily, 2011)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-07T22:45:21.840Z",
-  "updatedAt": "2026-11-07T22:45:21.840Z"
+  "updatedAt": "2026-12-31T22:52:58.939Z"
 }
