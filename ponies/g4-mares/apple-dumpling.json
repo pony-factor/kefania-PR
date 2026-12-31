@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-133-505-%28-Apple-Dumpling-%29-975738910",
+      "label": "kazmuun — Apple Dumpling (G4 fan illustration, 2023)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T03:38:59.052Z",
-  "updatedAt": "2026-11-25T03:38:59.052Z"
+  "updatedAt": "2026-12-31T05:56:28.066Z"
 }

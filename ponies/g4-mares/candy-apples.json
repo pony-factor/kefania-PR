@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/sugar-loop/art/Candy-Apples-Vector-533233801",
+      "label": "Sugar-Loop — Candy Apples fan vector from Appleoosa's Most Wanted (2015; cutie mark by Cider-Crave)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-27T21:46:06.179Z",
-  "updatedAt": "2026-11-27T21:46:06.179Z"
+  "updatedAt": "2026-12-31T05:56:28.066Z"
 }
