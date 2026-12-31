@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3532078",
+      "label": "backgroundmares — Day 164, Raspberry Sorbet and Agua Fresca in lifeguard gear (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3531018",
+      "label": "firlin — Raspberry Sorbet standing vector with cupcake cutie mark (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2914355",
+      "label": "adorkabletwilightandfriends — Pony Unknown, Raspberry Sorbet and Twilight comic (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1573123",
+      "label": "adorkabletwilightandfriends — Way Back When, Raspberry Sorbet and Twilight comic (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T02:29:46.080Z",
-  "updatedAt": "2026-11-25T02:29:46.080Z"
+  "updatedAt": "2026-12-31T13:55:33.166Z"
 }

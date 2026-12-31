@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3845364",
+      "label": "cloudybirb — Regal Candent portrait in black and gold fashion uniform (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/39023",
+      "label": "solusjbj — Regal Candent standing vector in black and gold fashion uniform (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T20:33:10.299Z",
-  "updatedAt": "2026-12-04T20:33:10.299Z"
+  "updatedAt": "2026-12-31T13:55:33.166Z"
 }
