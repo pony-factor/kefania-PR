@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/The-Smooze-624099374",
+      "label": "harwicks-art — The Smooze (FiM fan portrait, 2016; CC BY-NC-SA 3.0)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T18:35:46.787Z",
-  "updatedAt": "2026-11-24T18:35:46.787Z"
+  "updatedAt": "2026-12-31T03:58:03.825Z"
 }
