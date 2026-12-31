@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3740496",
+      "label": "backgroundmares — Day 281, Rosetta holding a pencil at registration desk (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-08T02:18:33.414Z",
-  "updatedAt": "2026-11-08T02:18:33.414Z"
+  "updatedAt": "2026-12-31T14:52:31.952Z"
 }

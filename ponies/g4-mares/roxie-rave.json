@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2832704",
+      "label": "starryoak and selenaede — Roxie Rave in Vinyl Scratch's fan-imagined family lineup (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2723905",
+      "label": "jowybean — Roxie Rave in Photo Finish fashion photo-shoot ensemble (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T19:55:53.758Z",
-  "updatedAt": "2026-10-18T19:55:53.758Z"
+  "updatedAt": "2026-12-31T14:52:31.952Z"
 }
