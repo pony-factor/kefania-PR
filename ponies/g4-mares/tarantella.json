@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "tarantella",
+  "name": "Tarantella",
+  "status": "draft",
+  "profile": "### Tarantella\n\nA fan-indexed earth pony mare among Sapphire Shores' backup dancers in *For Whom the Sweetie Belle Toils* (season 4, episode 19), indexed near 14:29. The screenshot shows a blue coat, purple mane and tail, yellow eyes, and yellow performance costume and headband. Her individual dialogue and official naming are unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/for-whom-the-sweetie-belle-toils/umc.cmc.5hberbgcq81o386cong7j2n9x?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing — For Whom the Sweetie Belle Toils"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/3/30/Tarantella_ID_S4E19.png/revision/latest/scale-to-width-down/150?cb=20140325181658",
+      "label": "Fan-indexed named episode screenshot — Tarantella"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T00:53:25.279Z",
+  "updatedAt": "2026-12-31T00:53:25.279Z"
+}

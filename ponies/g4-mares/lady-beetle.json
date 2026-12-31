@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lady-beetle",
+  "name": "Lady Beetle",
+  "status": "draft",
+  "profile": "### Lady Beetle\n\nA fan-indexed earth pony mare seen in *Somepony to Watch Over Me* (season 4, episode 17), indexed near 20:13. The screenshot shows a light green pony with a wavy pink mane, pink eyes, a white collar, and a teal outfit seated at a table. Her on-screen name and individual dialogue have not been established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/somepony-to-watch-over-me/umc.cmc.qfpu5f828smcshyip3o04y6i?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing — Somepony to Watch Over Me"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/b/b5/Lady_Beetle_ID_S4E17.png/revision/latest/scale-to-width-down/150?cb=20140310211806",
+      "label": "Fan-indexed named episode screenshot — Lady Beetle"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T00:53:25.279Z",
+  "updatedAt": "2026-12-31T00:53:25.279Z"
+}

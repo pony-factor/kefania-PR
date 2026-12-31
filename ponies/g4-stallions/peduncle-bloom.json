@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "peduncle-bloom",
+  "name": "Peduncle Bloom",
+  "status": "draft",
+  "profile": "### Peduncle Bloom\n\nA fan-indexed earth pony stallion seen at the royal rose contest in *A Royal Problem* (season 7, episode 10). The indexed frame near 10:26 shows a blue-gray pony with a pale yellow swept mane and beard, round glasses, and a pot of blue roses beside him. The fan index identifies him as Peduncle Bloom; a spoken name or voice credit is not established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-royal-problem/umc.cmc.73oymnmhxftpkrhndzqxqhff4?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing — A Royal Problem"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/d/d2/Peduncle_Bloom_ID_S7E10.png/revision/latest/scale-to-width-down/150?cb=20170610220020",
+      "label": "Fan-indexed named episode screenshot — Peduncle Bloom"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T00:53:25.279Z",
+  "updatedAt": "2026-12-31T00:53:25.279Z"
+}
