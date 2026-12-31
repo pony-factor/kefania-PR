@@ -12,8 +12,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2021/06/newbie-artist-training-grounds-xi.html",
+      "label": "Sigmath Bits — He Hoo'Far Travels, Newbie Artist Training Grounds XI, Makeup Day 1, artwork #63; credited gallery link"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-21T00:21:00.373Z",
-  "updatedAt": "2026-10-21T00:21:00.373Z"
+  "updatedAt": "2026-12-31T00:52:41.009Z"
 }

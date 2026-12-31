@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/534-Little-Red",
+      "label": "MLP Vector Club — Little Red fan color guide with cutie mark vector by Parcly-Taxel"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-20T11:03:44.207Z",
-  "updatedAt": "2026-10-20T11:03:44.207Z"
+  "updatedAt": "2026-12-31T00:52:41.009Z"
 }
