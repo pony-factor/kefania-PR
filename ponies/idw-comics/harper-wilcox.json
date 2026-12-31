@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "harper-wilcox",
+  "name": "Harper Wilcox",
+  "status": "draft",
+  "profile": "### Harper Wilcox\n\nHarper Wilcox is a fan-indexed earth pony in IDW’s [My Little Pony: Friendship Is Magic #17](https://www.comics.org/issue/1189733/). The sepia [comic crop](https://twibooru.org/1764512) shows a small seated pony with curled mane and tail, wide dark eyes, and an open smiling mouth. The printed name, dialogue, and relationships are unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1764512",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1189733/",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T07:59:08.934Z",
+  "updatedAt": "2026-12-31T07:59:08.934Z"
+}
