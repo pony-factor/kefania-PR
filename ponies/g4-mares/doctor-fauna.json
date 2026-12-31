@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1127689",
+      "label": "CloudyGlow — Doctor Fauna vector (credited safe-rated archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T03:46:12.096Z",
-  "updatedAt": "2026-12-04T03:46:12.096Z"
+  "updatedAt": "2026-12-31T01:57:36.095Z"
 }
