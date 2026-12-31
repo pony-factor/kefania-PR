@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/atryl/art/Power-Ponies---Masked-Matter-Horn-507461413",
+      "label": "atryl — Twilight Sparkle as Masked Matter-Horn (fan illustration, 2015)"
+    },
+    {
+      "url": "https://www.deviantart.com/harwicks-art/art/The-Mighty-Masked-Matterhorn-%28and-Humdrum%29-808786754",
+      "label": "harwicks-art — Masked Matterhorn and Humdrum (fan costume redesign, 2019; CC BY-NC-SA 3.0)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-06T03:27:00.944Z",
-  "updatedAt": "2026-11-06T03:27:00.944Z"
+  "updatedAt": "2026-12-31T03:58:03.825Z"
 }

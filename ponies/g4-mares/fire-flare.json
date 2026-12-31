@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3809036",
+      "label": "BRAVOMEYERS7424 — Fire Flare looking toward the viewer (credited fan vector archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T18:20:10.015Z",
-  "updatedAt": "2026-11-16T18:20:10.015Z"
+  "updatedAt": "2026-12-31T08:55:22.547Z"
 }

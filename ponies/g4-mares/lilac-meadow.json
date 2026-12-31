@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lilac-meadow",
+  "name": "Lilac Meadow",
+  "status": "draft",
+  "profile": "### Lilac Meadow\n\n*A Health of Information* (S7E20, indexed near 12:34). Fan-indexed as Mage Meadowbrook's mother, this lavender-blue earth mare has golden curly mane, purple dress, pink headscarf, and neckwear, and is shown by a cauldron. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-health-of-information/umc.cmc.3jqy2mmjyx584metjmv078ls1",
+      "label": "Licensed episode listing — A Health of Information"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/a/ae/Meadowbrook%27s_Mother_ID_S7E20.png/revision/latest/scale-to-width-down/150?cb=20170923223902",
+      "label": "Fan-indexed named episode screenshot — Lilac Meadow"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

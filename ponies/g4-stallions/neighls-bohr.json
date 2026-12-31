@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3722735",
+      "label": "awessomest29761 (NickPT signature) — Neighls Bohr portrait with atomic cutie mark (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2130063",
+      "label": "tambelon — faceted crystal-style Neighls Bohr portrait (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T17:13:03.821Z",
-  "updatedAt": "2026-11-16T17:13:03.821Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

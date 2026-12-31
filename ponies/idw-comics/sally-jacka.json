@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "sally-jacka",
+  "name": "Sally Jacka",
+  "status": "draft",
+  "profile": "### Sally Jacka\n\nSally Jacka is a fan-indexed, ponified cameo in IDW’s [Friendship Is Magic #8](https://www.comics.org/issue/1120211/). The [printed panel crop](https://twibooru.org/909719) and [matching fan interpretation](https://twibooru.org/1563844) identify the orchid-pink pony with an elaborate orange mane and tail. Her printed name and dialogue are not independently verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909719",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://twibooru.org/1563844",
+      "label": "Matching fan illustration"
+    },
+    {
+      "url": "https://www.comics.org/issue/1120211/",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T17:59:23.608Z",
+  "updatedAt": "2026-12-30T17:59:23.608Z"
+}

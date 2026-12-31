@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "grayson-wilcox",
+  "name": "Grayson Wilcox",
+  "status": "draft",
+  "profile": "### Grayson Wilcox\n\nGrayson Wilcox is a fan-indexed pegasus in IDW’s [My Little Pony: Friendship Is Magic #17](https://www.comics.org/issue/1189733/). The sepia [comic crop](https://twibooru.org/1764511) depicts a pony with a swept dark mane, small wings, freckles, closed eyes, an open smiling mouth, and one foreleg raised. The printed name and individual dialogue are unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/1764511",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1189733/",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T07:59:08.930Z",
+  "updatedAt": "2026-12-31T07:59:08.930Z"
+}

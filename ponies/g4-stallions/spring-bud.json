@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "spring-bud",
+  "name": "Spring Bud",
+  "status": "draft",
+  "profile": "### Spring Bud\n\n*Where the Apple Lies* (S6E23, indexed near 17:54). A fan-indexed earth stallion doctor with pale green coat, dark green mane, purple eyes, blue scrubs and cap, and white surgical mask. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Licensed episode listing — Where the Apple Lies"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/e/e0/Doctor_Spring_Bud_ID_S6E23.png/revision/latest/scale-to-width-down/150?cb=20161010024011",
+      "label": "Fan-indexed named episode screenshot — Spring Bud"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

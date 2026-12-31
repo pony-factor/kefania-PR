@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "muggy-air",
+  "name": "Muggy Air",
+  "status": "draft",
+  "profile": "### Muggy Air\n\nA fan-indexed tan pegasus mare with curled dark gray hair, blue eyes, and a pale blue shoulder ornament. She is pictured in the tribal summit scene in *Hearth's Warming Eve* (season 2, episode 11), indexed near 06:17. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hearths-warming-eve/umc.cmc.7f6mx330pnoqwnu5bfygwkbkh",
+      "label": "Licensed episode listing — Hearth's Warming Eve"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/7/78/Muggy_Air_ID_S2E11.png/revision/latest/scale-to-width-down/130?cb=20130103085048",
+      "label": "Fan-indexed named episode screenshot — Muggy Air"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

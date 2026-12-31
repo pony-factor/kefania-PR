@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "taralicious",
+  "name": "Taralicious",
+  "status": "draft",
+  "profile": "### Taralicious\n\nTaralicious is a fan-indexed ponified cameo of Tara Strong, Twilight Sparkle’s voice actor, in IDW’s [My Little Pony Micro-Series #3: Rarity](https://www.comics.org/issue/1106052/?display=list). The [printed comic crop](https://twibooru.org/909723) shows a pale-yellow unicorn with an elaborate golden mane and a jewel-studded belt. A [contemporary review](https://louderyay.blogspot.com/2013/04/comic-review-mlpfim-micro-series-issue.html) identifies the cameo onstage at Rarity’s fashion show. The name Taralicious is fan-indexed, not independently verified in print, and no individual dialogue or voice is confirmed.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909723",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1106052/?display=list",
+      "label": "Comic issue listing"
+    },
+    {
+      "url": "https://louderyay.blogspot.com/2013/04/comic-review-mlpfim-micro-series-issue.html",
+      "label": "Contemporary issue review"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T16:57:06.366Z",
+  "updatedAt": "2026-12-30T16:57:06.366Z"
+}

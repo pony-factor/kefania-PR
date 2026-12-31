@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "ancient-artifact",
+  "name": "Ancient Artifact",
+  "status": "draft",
+  "profile": "### Ancient Artifact\n\nA fan-indexed pale yellow earth pony stallion dressed as Doctor Caballeron at the Daring Do convention in *Stranger Than Fan Fiction* (season 6, episode 13), indexed near 01:55. He is pictured with swept beige hair, dark angular eyebrows, gray beard, white shirt, and red polka-dot neckerchief. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode listing — Stranger Than Fan Fiction"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/02/Ancient_Artifact_ID_S6E13.png/revision/latest/scale-to-width-down/150?cb=20160801031844",
+      "label": "Fan-indexed named episode screenshot — Ancient Artifact"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

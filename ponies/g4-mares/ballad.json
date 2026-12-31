@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3421066",
+      "label": "yourboimario — sick Ballad, alternate-universe unicorn vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-29T18:36:44.955Z",
-  "updatedAt": "2026-10-29T18:36:44.955Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

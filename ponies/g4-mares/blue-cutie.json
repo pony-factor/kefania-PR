@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3508259",
+      "label": "backgroundmares — Blue Cutie wearing a dance outfit (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T20:19:52.650Z",
-  "updatedAt": "2026-11-25T20:19:52.650Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

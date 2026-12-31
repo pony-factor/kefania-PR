@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "nicole-dubuc",
+  "name": "Nicole Dubuc",
+  "status": "draft",
+  "profile": "### Nicole Dubuc\n\n*Between Dark and Dawn* (S9E13, indexed near 09:20). The fan index identifies this on-screen peach earth mare as a pony cameo associated with producer Nicole Dubuc. The named crop depicts reddish-brown wavy mane and tail, teal eyes, and a pale blue blouse. Attribution is fan-indexed rather than independently established as a credited character name. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/between-dark-and-dawn/umc.cmc.37uvtlww54acuob29ffbd6rv1",
+      "label": "Licensed episode listing — Between Dark and Dawn"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/f/f7/Nicole_Dubuc_OC_ID_S9E13.png/revision/latest/scale-to-width-down/150?cb=20190622173701",
+      "label": "Fan-indexed named episode screenshot — Nicole Dubuc"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

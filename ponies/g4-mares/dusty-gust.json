@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "dusty-gust",
+  "name": "Dusty Gust",
+  "status": "draft",
+  "profile": "### Dusty Gust\n\nDusty Gust is an alternate fan-used name for the background pegasus indexed as Dust Devil in [Hurricane Fluttershy](https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j) (Season 2, Episode 22). The [fan character index](https://scitwi.gitlab.io/color-matcher/) places her late in the episode, around 20:20, and the [named episode crop](https://static.wikia.nocookie.net/mlp/images/b/b1/Dust_Devil_ID_S2E22.png/revision/latest/scale-to-width-down/150?cb=20120326185010) shows her blue-gray coat, sandy gray mane, magenta eyes, and yellow-trimmed goggles. The [archived fan post by mylittlestims](https://www.tumgik.com/tag/mlp%20dust%20devil) explicitly pairs the names Dust Devil and Dusty Gust for the pegasus. Neither name is established as an official spoken name, and no individual dialogue or voice credit has been verified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/hurricane-fluttershy/umc.cmc.4gp44qpj6e47mnahmvdsqvpa7?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed episode listing"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan character-color and scene index (Dust Devil)"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/b/b1/Dust_Devil_ID_S2E22.png/revision/latest/scale-to-width-down/150?cb=20120326185010",
+      "label": "Fan-indexed episode still"
+    },
+    {
+      "url": "https://www.tumgik.com/tag/mlp%20dust%20devil",
+      "label": "Archived mylittlestims post associates Dusty Gust with Dust Devil"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T07:59:08.925Z",
+  "updatedAt": "2026-12-31T07:59:08.925Z"
+}

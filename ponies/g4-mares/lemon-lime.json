@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "lemon-lime",
+  "name": "Lemon Lime",
+  "status": "draft",
+  "profile": "### Lemon Lime\n\nA fan-indexed pegasus mare with a yellow coat, bright green mane and tail, and reddish-brown eyes. She appears at Gladmane's resort in *Viva Las Pegasus* (season 6, episode 20), in the crowd indexed near 00:43. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Licensed episode listing — Viva Las Pegasus"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/e/ec/Lemon_Lime_ID_S6E20.png/revision/latest/scale-to-width-down/150?cb=20160919002056",
+      "label": "Fan-indexed named episode screenshot — Lemon Lime"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

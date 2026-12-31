@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "rogue-ruby",
+  "name": "Rogue Ruby",
+  "status": "draft",
+  "profile": "### Rogue Ruby\n\nA fan-indexed earth pony mare with a gray-brown coat, near-black curled mane, turquoise eyes, maroon polka-dot neckwear, and a costume resembling Doctor Caballeron. She appears among the convention attendees in *Stranger Than Fan Fiction* (season 6, episode 13), indexed near 07:43, rather than being Caballeron himself. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode listing — Stranger Than Fan Fiction"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/b/b2/Rogue_Ruby_ID_S6E13.png/revision/latest/scale-to-width-down/150?cb=20160801031345",
+      "label": "Fan-indexed named episode screenshot — Rogue Ruby"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

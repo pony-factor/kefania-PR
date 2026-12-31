@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2758461",
+      "label": "itstechtock — Big Top in a two-clown fan illustration (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T15:38:57.821Z",
-  "updatedAt": "2026-12-04T15:38:57.821Z"
+  "updatedAt": "2026-12-31T13:55:33.166Z"
 }

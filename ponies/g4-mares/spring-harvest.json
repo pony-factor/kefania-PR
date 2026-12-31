@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "spring-harvest",
+  "name": "Spring Harvest",
+  "status": "draft",
+  "profile": "### Spring Harvest\n\nA fan-indexed earth pony mare with a pale yellow-green coat, light-blue mane and tail, teal eyes, orange neck scarf, and carrot cutie mark. She appears in an Apple family flashback in *The Perfect Pear* (season 7, episode 13), indexed near 04:39. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-perfect-pear/umc.cmc.36avaxlle2m3re2euahgv12rb",
+      "label": "Licensed episode listing — The Perfect Pear"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/3/3f/Spring_Harvest_ID_S7E13.png/revision/latest/scale-to-width-down/150?cb=20170808025224",
+      "label": "Fan-indexed named episode screenshot — Spring Harvest"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

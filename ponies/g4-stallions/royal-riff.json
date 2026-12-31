@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/berrymouse/art/My-little-Pony-Custom-G4-Royal-Riff-756989243",
+      "label": "BerryMouse — G4 Royal Riff custom brushable pony"
+    },
+    {
+      "url": "https://www.deviantart.com/berrymouse/art/My-little-Pony-Custom-Blind-Bag-Royal-Riff-756989630",
+      "label": "BerryMouse — Royal Riff custom blind-bag figure"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T04:58:54.916Z",
-  "updatedAt": "2026-12-04T04:58:54.916Z"
+  "updatedAt": "2026-12-31T01:57:36.095Z"
 }

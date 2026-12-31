@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "ocean-spray",
+  "name": "Ocean Spray",
+  "status": "draft",
+  "profile": "### Ocean Spray\n\nA fan-indexed earth pony mare with a bright magenta coat, swept mint-colored mane, and lavender eyes. She is among the convention attendees in *Stranger Than Fan Fiction* (season 6, episode 13), indexed near 01:14. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode listing — Stranger Than Fan Fiction"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/05/Ocean_Spray_ID_S6E13.png/revision/latest/scale-to-width-down/150?cb=20160801031343",
+      "label": "Fan-indexed named episode screenshot — Ocean Spray"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

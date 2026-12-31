@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mlpvector.club/cg/pony/v/134-Raven-Inkwell",
+      "label": "MLP Vector Club — Raven Inkwell fan color guide with cutie mark vector by Parcly-Taxel"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T02:27:06.366Z",
-  "updatedAt": "2026-11-26T02:27:06.366Z"
+  "updatedAt": "2026-12-31T00:52:41.009Z"
 }

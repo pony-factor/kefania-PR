@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "angie",
+  "name": "Angie",
+  "status": "draft",
+  "profile": "### Angie\n\nAngie is a fan-indexed background pony in IDW’s [My Little Pony Micro-Series #3: Rarity](https://www.comics.org/issue/1106052/?display=list). The [indexed printed crop](https://twibooru.org/909711) depicts a warm tan-orange pony with a swept brown mane, light-blue eyes, a bead necklace, and a turquoise decorative flank mark. The crop is cataloged under Angie; her in-story name, dialogue, and exact role remain unverified.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://twibooru.org/909711",
+      "label": "Fan-indexed printed comic crop"
+    },
+    {
+      "url": "https://www.comics.org/issue/1106052/?display=list",
+      "label": "Comic issue listing"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-30T16:57:06.366Z",
+  "updatedAt": "2026-12-30T16:57:06.366Z"
+}

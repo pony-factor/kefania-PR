@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "cerise-bud",
+  "name": "Cerise Bud",
+  "status": "draft",
+  "profile": "### Cerise Bud\n\n*Pinkie Pride* (S4E12, indexed near 05:55). A fan-indexed pale yellow unicorn filly with magenta mane, green eyes, and a blue cone party hat with stars. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/pinkie-pride/umc.cmc.75q95b9n1egbj7ew0ppwdm431",
+      "label": "Licensed episode listing — Pinkie Pride"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/e/ef/Cerise_Bud_ID_S4E12.png/revision/latest/scale-to-width-down/150?cb=20150131155846",
+      "label": "Fan-indexed named episode screenshot — Cerise Bud"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

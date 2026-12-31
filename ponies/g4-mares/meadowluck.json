@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "meadowluck",
+  "name": "Meadowluck",
+  "status": "draft",
+  "profile": "### Meadowluck\n\nA fan-indexed earth pony mare with a nearly white coat, dark brown-gray hair in a bun, and a pale blue-white collar. She is shown in the crowd at Rarity For You's grand opening in *The Saddle Row Review* (season 6, episode 9), indexed near 20:36. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/saddle-row--rec/umc.cmc.735k67a01cv13cjscxs8xhwz0",
+      "label": "Licensed episode listing — The Saddle Row Review"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/5/5a/Meadowluck_ID_S6E9.png/revision/latest/scale-to-width-down/150?cb=20160521225425",
+      "label": "Fan-indexed named episode screenshot — Meadowluck"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

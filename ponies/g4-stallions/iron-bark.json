@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "iron-bark",
+  "name": "Iron Bark",
+  "status": "draft",
+  "profile": "### Iron Bark\n\nA fan-indexed teal earth pony stallion among the Mighty Helms in Applejack's story in *Campfire Tales* (season 7, episode 16), indexed near 04:52. The screenshot shows an orange tail and beard, a winged silver helmet, and armor. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/campfire-tales/umc.cmc.6dpyi8ugm821r1npybqqf2p5q",
+      "label": "Licensed episode listing — Campfire Tales"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/2/25/Iron_Bark_ID_S7E16.png/revision/latest/scale-to-width-down/150?cb=20170828210533",
+      "label": "Fan-indexed named episode screenshot — Iron Bark"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

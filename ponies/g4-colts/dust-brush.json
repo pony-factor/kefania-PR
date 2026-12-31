@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-colts",
+  "slug": "dust-brush",
+  "name": "Dust Brush",
+  "status": "draft",
+  "profile": "### Dust Brush\n\n*Shadow Play, Part I* (S7E25, indexed near 11:55). A fan-indexed earth colt working at the archaeological dig on Rockhoof's island home. The crop shows a grayish mauve coat, dark red mane and tail, green eyes, a pale yellow neck ruff, green garment, and brown satchel, carrying dark earth or rock. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/shadow-play-part-i/umc.cmc.1j5unyerzsoa2zd1ij9656mvv",
+      "label": "Licensed episode listing — Shadow Play, Part I"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/b/b8/Dust_Brush_ID_S7E25.png/revision/latest/scale-to-width-down/150?cb=20171012052922",
+      "label": "Fan-indexed named episode screenshot — Dust Brush"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

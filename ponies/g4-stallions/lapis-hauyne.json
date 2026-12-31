@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "lapis-hauyne",
+  "name": "Lapis Hauyne",
+  "status": "draft",
+  "profile": "### Lapis Hauyne\n\n*Stranger Than Fan Fiction* (S6E13, indexed near 01:14). A fan-indexed teal earth stallion with black swept mane and amber eyes in the Daring Do convention crowd. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/stranger-than-fan-fiction/umc.cmc.125sl8a51e2f6jj2mv89teafl",
+      "label": "Licensed episode listing — Stranger Than Fan Fiction"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/f/fa/Lapis_Hauyne_ID_S6E13.png/revision/latest?cb=20160801031843",
+      "label": "Fan-indexed named episode screenshot — Lapis Hauyne"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

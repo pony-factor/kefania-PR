@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "beesting",
+  "name": "Beesting",
+  "status": "draft",
+  "profile": "### Beesting\n\n*Top Bolt* (S6E24, indexed near 10:31). A fan-indexed sister of Sky Stinger, this lavender pegasus filly has a teal mane with yellow streaks and visible wings. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry",
+      "label": "Licensed episode listing — Top Bolt"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/7/78/Beesting_ID_S6E24.png/revision/latest/scale-to-width-down/150?cb=20161016010838",
+      "label": "Fan-indexed named episode screenshot — Beesting"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

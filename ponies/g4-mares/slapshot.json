@@ -10,8 +10,29 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3857587",
+      "label": "eberneuspony — Drawing marathon day 14, Slapshot kicking a buckball (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1996282",
+      "label": "punzil504 — Slapshot and her Appleloosa teammate in red uniforms (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3508206",
+      "label": "backgroundmares — Day 32, Slapshot (Eye Black) and Lipstick Vanity (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1966680",
+      "label": "jargon scott — Slapshot aspiring to be number one, cartoon sketch (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1552459",
+      "label": "swasfews — Slapshot with a buckball, expressive digital illustration (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T15:17:20.444Z",
-  "updatedAt": "2026-11-26T15:17:20.444Z"
+  "updatedAt": "2026-12-31T15:56:35.644Z"
 }

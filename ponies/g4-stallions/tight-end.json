@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "tight-end",
+  "name": "Tight End",
+  "status": "draft",
+  "profile": "### Tight End\n\nA fan-indexed blue earth pony stallion with a golden mane and tail, green eyes, and a football cutie mark. He is pictured at the Las Pegasus resort in *Grannies Gone Wild* (season 8, episode 5), indexed near 10:54. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/grannies-gone-wild/umc.cmc.4j747jovc84x5j5ofv4pjqjna",
+      "label": "Licensed episode listing — Grannies Gone Wild"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/2/2f/Tight_End_ID_S8E5.png/revision/latest/scale-to-width-down/150?cb=20180414222433",
+      "label": "Fan-indexed named episode screenshot — Tight End"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/lexiipantz/art/Fizzle-the-Teenaged-Dragon-425356274",
+      "label": "Lexiipantz — Fizzle the Teenaged Dragon (15-inch custom minky fan plush, 2014)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-06T07:58:26.714Z",
-  "updatedAt": "2026-12-06T07:58:26.714Z"
+  "updatedAt": "2026-12-31T04:51:29.466Z"
 }

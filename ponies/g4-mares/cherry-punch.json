@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1999706",
+      "label": "starryoak — Cherry Punch in a fan-imagined Cheerilee family lineup (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-29T21:02:26.547Z",
-  "updatedAt": "2026-11-29T21:02:26.547Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

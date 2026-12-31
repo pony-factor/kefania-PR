@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3564422",
+      "label": "fly over — Log Jam in a plaid winter cap, stylized fan portrait (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T04:59:16.594Z",
-  "updatedAt": "2026-10-23T04:59:16.594Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

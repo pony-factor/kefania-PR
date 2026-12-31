@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "steeplechase",
+  "name": "Steeplechase",
+  "status": "draft",
+  "profile": "### Steeplechase\n\n*Princess Spike* (S5E10, indexed near 04:13). Fan-indexed as a polo player, this tan unicorn stallion has darker gray-brown swept mane and tail, sunglasses, a salmon-colored polo shirt with yellow crossed mallets, and dark hoof feathering. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/princess-spike/umc.cmc.6lgibdkm1kiuwefhlx26o11r3",
+      "label": "Licensed episode listing — Princess Spike"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/d/d7/Steeplechase_ID_S5E10.png/revision/latest/scale-to-width-down/150?cb=20150621001114",
+      "label": "Fan-indexed named episode screenshot — Steeplechase"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

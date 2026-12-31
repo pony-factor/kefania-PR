@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3060468",
+      "label": "jakusi — Raspberry Glaze rodeo sketches with barrel and lasso (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1007611",
+      "label": "ideltavelocity — Raspberry Glaze practicing lasso tricks, digital illustration (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-07T06:25:11.161Z",
-  "updatedAt": "2026-12-07T06:25:11.161Z"
+  "updatedAt": "2026-12-31T13:55:33.165Z"
 }

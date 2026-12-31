@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/4002",
+      "label": "Sibsy — Wild Fire flying self-portrait (credited archive)"
+    },
+    {
+      "url": "https://twibooru.org/4003",
+      "label": "Sibsy — Wild Fire expression sketches (credited archive)"
+    },
+    {
+      "url": "https://www.twibooru.org/4006",
+      "label": "Sibsy — Wild Fire laughing in flight, wearing a jacket (credited archive)"
+    },
+    {
+      "url": "https://twibooru.org/3859",
+      "label": "iraecoal — Wild Fire with flaming mane (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T21:37:16.685Z",
-  "updatedAt": "2026-11-25T21:37:16.685Z"
+  "updatedAt": "2026-12-31T07:57:53.498Z"
 }

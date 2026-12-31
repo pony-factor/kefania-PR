@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "penny-ante",
+  "name": "Penny Ante",
+  "status": "draft",
+  "profile": "### Penny Ante\n\nA fan-indexed earth pony mare with an ivory coat, pink mane, green eyes, broad brown hat, purple neckerchief, and a playing-card cutie mark. She appears at the Appleloosa rodeo in *Appleoosa's Most Wanted* (season 5, episode 6), indexed near 00:24. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Licensed episode listing — Appleoosa's Most Wanted"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/f/fd/Penny_Ante_ID_S5E6.png/revision/latest/scale-to-width-down/150?cb=20150503024428",
+      "label": "Fan-indexed named episode screenshot — Penny Ante"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

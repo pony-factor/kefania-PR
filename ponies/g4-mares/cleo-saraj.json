@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "cleo-saraj",
+  "name": "Cleo Saraj",
+  "status": "draft",
+  "profile": "### Cleo Saraj\n\nA fan-indexed earth pony mare in Somnambula in *Daring Done?* (season 7, episode 18), indexed near 07:43. She has an orange coat, swept maroon mane under a purple headband, purple shawl, and gold earring. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Licensed episode listing — Daring Done?"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/a/a0/Cleo_Saraj_ID_S7E18.png/revision/latest/scale-to-width-down/150?cb=20170905163221",
+      "label": "Fan-indexed named episode screenshot — Cleo Saraj"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

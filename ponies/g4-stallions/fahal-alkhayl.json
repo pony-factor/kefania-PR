@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "fahal-alkhayl",
+  "name": "Fahal Alkhayl",
+  "status": "draft",
+  "profile": "### Fahal Alkhayl\n\nA fan-indexed earth pony stallion in Somnambula in *Daring Done?* (season 7, episode 18), indexed near 06:39. The screenshot shows a golden-yellow coat, reddish-brown curls and beard, teal eyes, blue headband and scarf, and white garment. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Licensed episode listing — Daring Done?"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/d/da/Fahal_Alkhayl_ID_S7E18.png/revision/latest/scale-to-width-down/150?cb=20170905163222",
+      "label": "Fan-indexed named episode screenshot — Fahal Alkhayl"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "redwood-oak",
+  "name": "Redwood Oak",
+  "status": "draft",
+  "profile": "### Redwood Oak\n\n*The Cutie Map, Part 1* (S5E1, indexed near 05:02). A fan-indexed rose-pink pegasus stallion with dark mauve swept mane and golden eyes; the named crop is from *To Where and Back Again, Part 1* (S6E25). The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/ca/episode/the-cutie-map-part-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "Licensed episode listing — The Cutie Map, Part 1"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/4/4c/Redwood_Oak_ID_S6E25.png/revision/latest/scale-to-width-down/150?cb=20161025042659",
+      "label": "Fan-indexed named episode screenshot — Redwood Oak"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/to-where-and-back-again---part-1/umc.cmc.3ibssrhjy4f6yb7ki5nyy9vme",
+      "label": "Licensed episode listing — To Where and Back Again, Part 1"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

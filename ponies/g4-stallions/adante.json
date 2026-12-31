@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "adante",
+  "name": "Adante",
+  "status": "draft",
+  "profile": "### Adante\n\nA fan-indexed tan earth pony stallion with a black mane and tail, green neckwear, and musical-note cutie mark. He appears among the crowd at the Rainbow Falls Traders Exchange in *Trade Ya!* (season 4, episode 22), indexed near 15:27. The character's spoken name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/trade-ya/umc.cmc.2xzi3f82kxotfet84vycu3kij",
+      "label": "Licensed episode listing — Trade Ya!"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/6/61/Adante_ID_S4E22.png/revision/latest/scale-to-width-down/150?cb=20140421220947",
+      "label": "Fan-indexed named episode screenshot — Adante"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T02:56:08.296Z",
+  "updatedAt": "2026-12-31T02:56:08.296Z"
+}

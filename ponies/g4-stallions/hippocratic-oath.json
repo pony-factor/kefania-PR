@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "hippocratic-oath",
+  "name": "Hippocratic Oath",
+  "status": "draft",
+  "profile": "### Hippocratic Oath\n\n*Where the Apple Lies* (S6E23, indexed near 18:01). A fan-indexed unicorn doctor in the hospital scene, with pale yellow coat, ginger mane, blue surgical clothing, cap, mask, and booties. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Licensed episode listing — Where the Apple Lies"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/c/c7/Hippocratic_Oath_ID_S6E23.png/revision/latest/scale-to-width-down/150?cb=20161010024911",
+      "label": "Fan-indexed named episode screenshot — Hippocratic Oath"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T03:58:58.141Z",
+  "updatedAt": "2026-12-31T03:58:58.141Z"
+}

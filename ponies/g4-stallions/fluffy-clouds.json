@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3482864",
+      "label": "Mod Wit — Fluffy Clouds compared with Svengallop in a comic (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T09:36:26.975Z",
-  "updatedAt": "2026-11-25T09:36:26.975Z"
+  "updatedAt": "2026-12-31T10:54:49.322Z"
 }

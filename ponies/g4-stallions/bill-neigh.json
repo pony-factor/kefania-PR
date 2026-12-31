@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1209254",
+      "label": "laberoon — Professor Bill Neigh gesturing with a raised hoof (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1232825",
+      "label": "coffytacotuesday — Professor Bill Neigh pencil portrait surrounded by equations (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2092211",
+      "label": "masem — Professor Bill Neigh vector with physics and calculus textbooks (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2980689",
+      "label": "kazmuun — Professor Bill Neigh in a stylized speckled-coat redesign (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T17:46:47.686Z",
-  "updatedAt": "2026-11-24T17:46:47.686Z"
+  "updatedAt": "2026-12-31T13:55:33.166Z"
 }

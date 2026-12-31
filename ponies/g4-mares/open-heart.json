@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "open-heart",
+  "name": "Open Heart",
+  "status": "draft",
+  "profile": "### Open Heart\n\nA fan-indexed unicorn medical worker in the Ponyville Hospital flashback of *Where the Apple Lies* (season 6, episode 23), indexed near 17:54. The frame shows her pale yellow coat and pink curls beneath a blue surgical cap, mask, and gown. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/where-the-apple-lies/umc.cmc.4htcc5f1z702cklezxhdtz89a",
+      "label": "Licensed episode listing — Where the Apple Lies"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/9/92/Open_Heart_ID_S6E23.png/revision/latest/scale-to-width-down/150?cb=20161010024909",
+      "label": "Fan-indexed named episode screenshot — Open Heart"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

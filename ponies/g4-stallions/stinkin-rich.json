@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/faemoona/art/Apple-Belle-Next-Gen-Family-tree-923127327",
+      "label": "FaeMoona — Apple-Belle Next Gen family tree (Stinkin Rich fan interpretation)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-01T15:59:30.599Z",
-  "updatedAt": "2026-12-01T15:59:30.599Z"
+  "updatedAt": "2026-12-31T02:55:21.241Z"
 }

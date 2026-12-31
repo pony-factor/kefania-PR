@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "pratfall",
+  "name": "Pratfall",
+  "status": "draft",
+  "profile": "### Pratfall\n\n*Appleoosa's Most Wanted* (S5E6, indexed near 17:32). A fan-indexed purple earth stallion rodeo clown wearing a dark purple hat, red round nose, yellow neck scarf, and white facial paint. The index also links the alternate name Clumsy Clownspony to the Gameloft game; that name has not been verified separately. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Licensed episode listing — Appleoosa's Most Wanted"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/07/Pratfall_ID_S5E6.png/revision/latest/scale-to-width-down/150?cb=20150503053807",
+      "label": "Fan-indexed named episode screenshot — Pratfall"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

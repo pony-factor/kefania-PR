@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3618835",
+      "label": "sythenmcswig — Daily Mare 274, Salt Water fishing at the dock (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3532083",
+      "label": "backgroundmares — Day 159, Salt Water standing in profile (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/749550",
+      "label": "illumnious — Salt Water in a standing vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-21T16:02:43.309Z",
-  "updatedAt": "2026-10-21T16:02:43.309Z"
+  "updatedAt": "2026-12-31T15:56:35.643Z"
 }

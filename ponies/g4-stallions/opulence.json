@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2609981",
+      "label": "itstechtock — Comm: I Think She Likes You, Opulence holding a filly with Ginger Tea (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-20T11:06:22.277Z",
-  "updatedAt": "2026-10-20T11:06:22.277Z"
+  "updatedAt": "2026-12-31T15:56:35.644Z"
 }

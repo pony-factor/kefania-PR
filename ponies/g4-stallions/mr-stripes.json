@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/919551",
+      "label": "90Sigma — Mr. Stripes in blue tracksuit with turquoise towel, standing vector (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/936209",
+      "label": "Hendro107 — Rarity and Mr. Stripes facing off in a digital illustration (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/899598",
+      "label": "Calena — Mr. Stripes and Plaid Stripes standing together in a shaded digital illustration (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-09T04:37:35.094Z",
-  "updatedAt": "2026-11-09T04:37:35.094Z"
+  "updatedAt": "2026-12-31T14:52:46.129Z"
 }

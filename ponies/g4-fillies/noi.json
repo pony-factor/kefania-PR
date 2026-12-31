@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/shelmo69/art/Noi-256726223",
+      "label": "Shelmo69 — Noi (FiM fan vector, 2011)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T03:45:48.741Z",
-  "updatedAt": "2026-12-04T03:45:48.741Z"
+  "updatedAt": "2026-12-31T04:51:29.466Z"
 }

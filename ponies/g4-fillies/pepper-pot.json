@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "pepper-pot",
+  "name": "Pepper Pot",
+  "status": "draft",
+  "profile": "### Pepper Pot\n\n*A Matter of Principals* (S8E14, indexed near 10:40). Fan-indexed as a School of Friendship student, this yellow earth filly has magenta mane and reddish brown eyes. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-matter-of-principals/umc.cmc.4cmk9vwi0r8ql7plicqkscdc4",
+      "label": "Licensed episode listing — A Matter of Principals"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/07/Pepper_Pot_ID_S8E14.png/revision/latest?cb=20180808005217",
+      "label": "Fan-indexed named episode screenshot — Pepper Pot"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/580013",
+      "label": "90Sigma, abydos91, atmospark, DaringDashie, mandydax, and RainbowPlasma — collaborative Apple family vector wallpaper featuring Golden Delicious (credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T03:53:54.462Z",
-  "updatedAt": "2026-12-04T03:53:54.462Z"
+  "updatedAt": "2026-12-31T07:57:53.499Z"
 }

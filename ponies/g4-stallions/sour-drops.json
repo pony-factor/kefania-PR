@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "sour-drops",
+  "name": "Sour Drops",
+  "status": "draft",
+  "profile": "### Sour Drops\n\n*Appleoosa's Most Wanted* (S5E6, indexed near 12:26). Fan-indexed as a rodeo spectator, this cream earth stallion has turquoise eyes, wears a black top hat with light gray band and a dark blue shoulder accessory. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Licensed episode listing — Appleoosa's Most Wanted"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/a/a0/Sour_Drops_ID_S5E6.png/revision/latest/scale-to-width-down/150?cb=20150503053745",
+      "label": "Fan-indexed named episode screenshot — Sour Drops"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

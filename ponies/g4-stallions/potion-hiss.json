@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "potion-hiss",
+  "name": "Potion Hiss",
+  "status": "draft",
+  "profile": "### Potion Hiss\n\n*A Rockhoof and a Hard Place* (S8E21, indexed near 12:05). Fan-indexed buying potions from Mage Meadowbrook, this pale mint earth stallion has dark green mane and tail, golden eyes, and a snake cutie mark. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/a-rockhoof-and-a-hard-place/umc.cmc.13b4utg9b9ckrprxic6bcknlp",
+      "label": "Licensed episode listing — A Rockhoof and a Hard Place"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/7/71/Potion_Hiss_ID_S8E21.png/revision/latest/scale-to-width-down/150?cb=20180825174932",
+      "label": "Fan-indexed named episode screenshot — Potion Hiss"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

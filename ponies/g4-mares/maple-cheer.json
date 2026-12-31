@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "maple-cheer",
+  "name": "Maple Cheer",
+  "status": "draft",
+  "profile": "### Maple Cheer\n\nA fan-indexed pale yellow unicorn mare with a braided peach mane and a visible equal-sign cutie mark. She appears among the villagers in *The Cutie Map, Part 1* (season 5, episode 1), indexed near 05:02, in the village where ponies give up their original cutie marks. Her on-screen name and individual dialogue are not independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-map-pt-1/umc.cmc.1kls85gfibcqumlth0hw7w0j9",
+      "label": "Licensed episode listing — The Cutie Map, Part 1"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/a/a8/Maple_Cheer_ID_S5E1.png/revision/latest/scale-to-width-down/150?cb=20150408032953",
+      "label": "Fan-indexed named episode screenshot — Maple Cheer"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T01:58:20.869Z",
+  "updatedAt": "2026-12-31T01:58:20.869Z"
+}

@@ -10,8 +10,29 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3798913",
+      "label": "lubamatusevich — Ruby Splash standing among flowers, colorful hand drawing (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3711765",
+      "label": "humanmuck — Ruby Splash as a kiddie ride, traditional drawing (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3711537",
+      "label": "humanmuck — Ruby Splash standing in profile, colored pencil drawing (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3502963",
+      "label": "sythenmcswig — Daily Mare 112, Ruby Splash (Fruit Pack) holding fruit snacks (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3446220",
+      "label": "backgroundmares — Day 14, Ruby Splash and Happy Khaki traveling (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-29T21:24:08.245Z",
-  "updatedAt": "2026-11-29T21:24:08.245Z"
+  "updatedAt": "2026-12-31T14:52:31.952Z"
 }

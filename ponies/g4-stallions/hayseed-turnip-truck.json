@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/thatrandomuser01/art/PMverse-Hayseed-Turnip-Truck-1281726601",
+      "label": "ThatRandomUser01 — PMverse Hayseed Turnip Truck (base by SelenaEde)"
+    },
+    {
+      "url": "https://www.deviantart.com/immdabeastmassta8/art/Hayseed-Turnip-Truck-1098612747",
+      "label": "Immdabeastmassta8 — Hayseed Turnip Truck fan illustration (CC BY-NC-ND 3.0; Hasbro design)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-30T20:44:59.297Z",
-  "updatedAt": "2026-11-30T20:44:59.297Z"
+  "updatedAt": "2026-12-31T02:55:21.241Z"
 }

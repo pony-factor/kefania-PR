@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/806442",
+      "label": "Brony-Works (FreddieBox) — Pinkie Pie portraying General Firefly in Wonderbolts uniform (credited fan vector archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-28T10:53:57.928Z",
-  "updatedAt": "2026-11-28T10:53:57.928Z"
+  "updatedAt": "2026-12-31T09:57:13.642Z"
 }

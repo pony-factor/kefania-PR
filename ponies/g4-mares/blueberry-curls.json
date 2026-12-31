@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3509582",
+      "label": "backgroundmares — Day 122: Blueberry Curls and Bonnette (paired fan illustration; credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-01T15:48:16.450Z",
-  "updatedAt": "2026-12-01T15:48:16.450Z"
+  "updatedAt": "2026-12-31T06:52:17.100Z"
 }

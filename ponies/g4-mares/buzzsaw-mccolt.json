@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3861007",
+      "label": "Pony Quarantine — Saw Sisters pencil comic, PQ Funnies 579 (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3851506",
+      "label": "poptailss — Buzzsaw McColt and Tree H. Hooffield fan interpretation (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-02T15:08:35.358Z",
-  "updatedAt": "2026-12-02T15:08:35.358Z"
+  "updatedAt": "2026-12-31T10:54:49.321Z"
 }

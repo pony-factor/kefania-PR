@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "spellbound",
+  "name": "Spellbound",
+  "status": "draft",
+  "profile": "### Spellbound\n\n*Viva Las Pegasus* (S6E20, indexed near 00:43). A fan-indexed reddish brown unicorn stallion at Gladmane's resort with bright blue mane and tail and pale blue eyes. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Licensed episode listing — Viva Las Pegasus"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/c/ce/Spellbound_ID_S6E20.png/revision/latest/scale-to-width-down/150?cb=20160919002411",
+      "label": "Fan-indexed named episode screenshot — Spellbound"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

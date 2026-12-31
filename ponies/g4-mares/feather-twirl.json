@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-mares",
+  "slug": "feather-twirl",
+  "name": "Feather Twirl",
+  "status": "draft",
+  "profile": "### Feather Twirl\n\n*Top Bolt* (S6E24, indexed near 01:46). A fan-indexed Wonderbolt Academy trainee, this rose-pink pegasus mare has purple curls, teal eyes, aviator goggles, and blue uniform with yellow lightning. The alternate label Fun-Loving Trainee is not separately verified. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/top-bolt/umc.cmc.4itbfzrrrw7mct2g8wula2cry",
+      "label": "Licensed episode listing — Top Bolt"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/1/10/Feather_Twirl_ID_S6E24.png/revision/latest/scale-to-width-down/150?cb=20161016010833",
+      "label": "Fan-indexed named episode screenshot — Feather Twirl"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T05:57:10.650Z",
+  "updatedAt": "2026-12-31T05:57:10.650Z"
+}

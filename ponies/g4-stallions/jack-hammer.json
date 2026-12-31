@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-64-505-%28-Jack-Hammer-%29-956434575",
+      "label": "kazmuun — Drawing every pony 64/505: Jack Hammer (Drill Bit fan redesign)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-17T18:16:16.955Z",
-  "updatedAt": "2026-11-17T18:16:16.955Z"
+  "updatedAt": "2026-12-30T17:57:21.965Z"
 }

@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-40-505-%28-Peachy-Sweet-%29-942833217",
+      "label": "kazmuun — Peachy Sweet (Apple family fan redesign, 2022)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-03T16:48:05.737Z",
-  "updatedAt": "2026-12-03T16:48:05.737Z"
+  "updatedAt": "2026-12-31T05:56:28.066Z"
 }
