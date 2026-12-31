@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1867976",
+      "label": "vgc2001 — Pulp Fiction pony ensemble featuring Mules Grassfield (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T19:01:41.561Z",
-  "updatedAt": "2026-11-24T19:01:41.561Z"
+  "updatedAt": "2026-12-31T11:57:44.743Z"
 }

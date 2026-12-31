@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3777353",
+      "label": "lilbubblebean — Apple Stars in I Don’t Need Friends (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3748835",
+      "label": "e440rbrony — Apple Stars smiling in a standing vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-07T16:58:21.011Z",
-  "updatedAt": "2026-12-07T16:58:21.011Z"
+  "updatedAt": "2026-12-31T11:57:44.742Z"
 }
