@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/3d4d/art/Cream-Puff-with-Pacifier-365651792",
+      "label": "3D4D — Cream Puff sitting with a pacifier (fan vector edit; original vector credited on post)"
+    },
+    {
+      "url": "https://www.deviantart.com/3d4d/art/CREAM-PUFF-368669622",
+      "label": "3D4D — Cream Puff standing in profile (fan illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/beavernator/art/Wait%2C-Cream-Puff-is-a-GIRL-%21-295482903",
+      "label": "Beavernator — Cream Puff with a purple hair bow (alternate fan design based on Bronyboy’s vector)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-12T23:29:05.945Z",
-  "updatedAt": "2026-12-12T23:29:05.945Z"
+  "updatedAt": "2026-12-31T12:55:21.957Z"
 }

@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2132918",
+      "label": "dmann892 — Backdraft (Vex) in a teenage-dragon group commission (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2004329",
+      "label": "dmann892 — Backdraft (Vex) in a BronyCon dragon group print (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2105075",
+      "label": "dalapony — Backdraft (Vex) in a Wind Waker-inspired teenage-dragon lineup (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T18:19:45.698Z",
-  "updatedAt": "2026-10-23T18:19:45.698Z"
+  "updatedAt": "2026-12-31T12:55:21.957Z"
 }

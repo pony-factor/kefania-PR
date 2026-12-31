@@ -10,8 +10,25 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3539302",
+      "label": "sythenmcswig — Daily Mare 170, Millie resting against a blue background (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3479339",
+      "label": "dusthiel — Comm - Millie, softly shaded portrait (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3446120",
+      "label": "backgroundmares — Day 4, Millie and Burning Passion in winter accessories (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2977668",
+      "label": "thatusualguy06 — Millie raising a hoof, movie-style vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-15T23:08:40.809Z",
-  "updatedAt": "2026-10-15T23:08:40.809Z"
+  "updatedAt": "2026-12-31T12:55:21.956Z"
 }
