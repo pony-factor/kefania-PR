@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-fillies",
+  "slug": "purpleskies",
+  "name": "Purpleskies",
+  "status": "draft",
+  "profile": "### Purpleskies\n\n*The Cutie Mark Chronicles* (S1E23, indexed near 19:33). A fan-indexed lavender pegasus filly with muted purple mane and tail and turquoise eyes, with no cutie mark visible. The index uses both Purpletastic and Purpleskies. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/the-cutie-mark-chronicles/umc.cmc.2omird2fvmbsbfo170qh6lgv3",
+      "label": "Licensed episode listing — The Cutie Mark Chronicles"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/0/02/Purpletastic_ID_S1E23.png/revision/latest?cb=20110825221849",
+      "label": "Fan-indexed named episode screenshot — Purpleskies"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

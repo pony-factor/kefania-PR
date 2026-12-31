@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "turquoise-harp",
+  "name": "Turquoise Harp",
+  "status": "draft",
+  "profile": "### Turquoise Harp\n\n*Appleoosa's Most Wanted* (S5E6, indexed near 12:26). A fan-indexed rodeo spectator, this mint-turquoise earth stallion has a pale mane and a white cowboy hat with navy band. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/appleoosas-most-wanted/umc.cmc.563l8a8nsbtf4axuyat2pclg4",
+      "label": "Licensed episode listing — Appleoosa's Most Wanted"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/3/38/Turquoise_Harp_ID_S5E6.png/revision/latest/scale-to-width-down/150?cb=20150503053744",
+      "label": "Fan-indexed named episode screenshot — Turquoise Harp"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}

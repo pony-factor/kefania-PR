@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "tut-junah",
+  "name": "Tut Junah",
+  "status": "draft",
+  "profile": "### Tut Junah\n\n*Daring Done?* (S7E18, indexed near 06:39). Fan-indexed as a Somnambula resident, this red-pink pegasus stallion has lime mane and tail, green eyes, tan clothing, and brown leggings. The official spoken name, individual dialogue, and voice credit have not been independently established.",
+  "aliases": [],
+  "appearance": "",
+  "speakingStatus": "",
+  "appearances": [],
+  "namingHistory": "",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/daring-done/umc.cmc.647uwp8c2vlu3cz6o1u9h37t4",
+      "label": "Licensed episode listing — Daring Done?"
+    },
+    {
+      "url": "https://scitwi.gitlab.io/color-matcher/",
+      "label": "Fan color matcher — character and episode timestamp index"
+    },
+    {
+      "url": "https://static.wikia.nocookie.net/mlp/images/9/96/Tut_Junah_ID_S7E18.png/revision/latest/scale-to-width-down/150?cb=20170905163225",
+      "label": "Fan-indexed named episode screenshot — Tut Junah"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2026-12-31T04:50:55.817Z",
+  "updatedAt": "2026-12-31T04:50:55.817Z"
+}
