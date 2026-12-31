@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/1229670",
+      "label": "frownfactory — Blank Flanks 3 and 4, Cucumber Seed and Skeedaddle in a two-colt vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-30T18:19:53.751Z",
-  "updatedAt": "2026-10-30T18:19:53.751Z"
+  "updatedAt": "2026-12-31T16:55:01.937Z"
 }

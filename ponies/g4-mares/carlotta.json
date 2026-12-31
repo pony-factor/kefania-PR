@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/331940",
+      "label": "theapathetickat — Carlotta in a formal dress with pearl-decorated orange mane (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T15:59:20.851Z",
-  "updatedAt": "2026-10-23T15:59:20.851Z"
+  "updatedAt": "2026-12-31T16:55:01.948Z"
 }

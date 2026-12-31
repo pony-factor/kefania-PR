@@ -10,8 +10,29 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3516466",
+      "label": "firlin — Bitta Blues raising both forehooves, expressive vector (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3517534",
+      "label": "jakusi — Bitta Blues at a table with another mare, colored sketch (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3528637",
+      "label": "backgroundmares — Day 142, Bitta Blues holding a strawberry (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3515312",
+      "label": "lillslim — Bitta Blues resting in grass, digital painting (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2478057",
+      "label": "ebbysharp — Bitta Blues examining a ladybug with magnifier (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T17:44:03.336Z",
-  "updatedAt": "2026-11-16T17:44:03.336Z"
+  "updatedAt": "2026-12-31T16:55:01.946Z"
 }
