@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3431583",
+      "label": "anonymousandrei — Flashdancer with starry eyes and sweatbands, portrait (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3510094",
+      "label": "not-yet-a-brony — Flashdancer dancing at Feather Bangs birthday party, background ensemble (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-27T13:54:25.655Z",
-  "updatedAt": "2026-10-27T13:54:25.655Z"
+  "updatedAt": "2026-12-31T18:58:44.074Z"
 }

@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2601962",
+      "label": "bronybyexception — Horticultural Pegasus in a snowy town-square tree-trimming fan comic (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2154376",
+      "label": "seer45 — Horticultural Pegasus in safety goggles trimming trees, digital painting (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T05:44:02.470Z",
-  "updatedAt": "2026-11-25T05:44:02.470Z"
+  "updatedAt": "2026-12-31T18:58:44.074Z"
 }
