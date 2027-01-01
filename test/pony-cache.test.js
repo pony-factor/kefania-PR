@@ -181,3 +181,14 @@ test('Frazzle Rock has independent research references and no Pretzel Twist alia
   assert.equal(pretzel.record.name, 'Pretzel Twist');
   assert.deepEqual(pretzel.record.aliases, []);
 });
+
+test('Owloysius uses Hasbro’s spelling as its only cache key and retains the historical name', async () => {
+  const canonical = { packId: 'g4-pets', slug: 'owloysius' };
+  const entry = await readPonyCache(canonical);
+  assert.equal(entry.hit, true);
+  assert.equal(entry.record.name, 'Owloysius');
+  assert.deepEqual(entry.record.aliases, ['Owlowiscious']);
+  assert.match(entry.record.profile, /^### Owloysius\b/);
+  assert(entry.record.sources.some(source => source.url.startsWith('https://www.hasbro.com/') && source.url.endsWith('#page=4')));
+  assert.equal((await readPonyCache({ ...canonical, slug: 'owlowiscious' })).hit, false);
+});
