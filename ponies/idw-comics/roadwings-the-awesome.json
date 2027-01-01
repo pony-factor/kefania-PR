@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "roadwings-the-awesome",
+  "name": "Roadwings the Awesome",
+  "status": "draft",
+  "profile": "### Roadwings the Awesome\n\nRoadwings the Awesome is a pegasus stallion featured as a playable character in Gameloft’s My Little Pony game, added in Update 6.7. His in-game description identifies him as an especially early attendee of the Royal Hearth’s Warming Gala, and he serves as a helper in stage six of The Nightmare Before Hearth’s Warming event. The community game index classifies him as an IDW-derived character, but his exact comic appearance remains unverified.",
+  "aliases": [],
+  "appearance": "Male pegasus; detailed appearance has not been independently verified.",
+  "speakingStatus": "No dialogue or voice credit verified.",
+  "appearances": [
+    "Gameloft My Little Pony game, Update 6.7; The Nightmare Before Hearth’s Warming event"
+  ],
+  "namingHistory": "Roadwings the Awesome is the name recorded in the community index of the licensed game. The comic issue and original naming context have not been independently verified.",
+  "sources": [
+    {
+      "url": "https://mlp-gameloft.fandom.com/wiki/Roadwings_the_Awesome",
+      "label": "Community game index — exact character name, species, update, and event details; IDW category is community attribution"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2020/12/gameloft-pony-game-adds-nightmare.html?m=1",
+      "label": "Equestria Daily — contemporaneous coverage of the Gameloft event update"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2027-01-01T22:54:56.560Z",
+  "updatedAt": "2027-01-01T22:54:56.560Z"
+}

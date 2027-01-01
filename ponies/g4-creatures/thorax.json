@@ -4,13 +4,15 @@
   "slug": "thorax",
   "name": "Thorax",
   "status": "draft",
-  "profile": "### Thorax\n\nThorax is Pharynx’s brother. Starlight Glimmer and Trixie visit him at the changeling hive in To Change a Changeling. Earlier, Spike accidentally invites Thorax and the dragon Ember to Ponyville on the same day.",
+  "profile": "### Thorax\n\nThorax is a changeling who leaves Queen Chrysalis’s hive rather than steal love from others. In The Times They Are a Changeling, Spike befriends him and stands up for him despite the Crystal Empire’s fear of changelings. Thorax later helps Starlight Glimmer, Trixie, and Discord rescue their captured friends from the hive in To Where and Back Again. By sharing rather than hoarding love, he transforms and inspires his fellow changelings to do the same, becoming their new leader. His brother Pharynx initially resists these changes, challenging Thorax to reconcile the hive’s new values with its need for protection. In Triple Threat, Spike accidentally invites both Thorax and Ember to Ponyville on the same day.",
   "aliases": [],
   "appearance": "A changeling.",
   "speakingStatus": "Speaking role.",
   "appearances": [
     "To Change a Changeling (S7E17)",
-    "Triple Threat (S7E15)"
+    "Triple Threat (S7E15)",
+    "The Times They Are a Changeling (S6E16)",
+    "To Where and Back Again, Part 2 (S6E26)"
   ],
   "namingHistory": "The cited episode identifies this character by name.",
   "sources": [
@@ -57,9 +59,21 @@
     {
       "url": "https://www.deviantart.com/evehly/art/King-Thorax-641691564",
       "label": "Evehly — King Thorax (2016 fan redesign)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74204",
+      "label": "The Times They Are a Changeling — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72200",
+      "label": "To Where and Back Again — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68368",
+      "label": "To Change a Changeling — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.153Z",
-  "updatedAt": "2027-01-01T05:56:05.279Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }

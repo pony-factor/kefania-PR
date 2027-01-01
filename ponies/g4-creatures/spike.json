@@ -4,12 +4,18 @@
   "slug": "spike",
   "name": "Spike",
   "status": "draft",
-  "profile": "### Spike\n\nSpike is Twilight Sparkle’s assistant. He sends and receives letters with dragon fire and accompanies Twilight to Ponyville in the series premiere.",
+  "profile": "### Spike\n\nSpike is Twilight Sparkle’s dragon assistant and close companion, hatched by Twilight during her admission test for Princess Celestia’s school. His magical fire sends and receives correspondence, and he accompanies Twilight to Ponyville, where his place among ponies and his dragon heritage both shape his adventures. He becomes a celebrated hero of the Crystal Empire after helping defeat King Sombra and later saves spectators at the Equestria Games. In Gauntlet of Fire and The Times They Are a Changeling, Spike’s friendship with Ember and Thorax helps connect Equestria with other peoples. He gains wings in Molt Down and continues supporting Twilight as she grows into her leadership role.",
   "aliases": [],
-  "appearance": "A small purple dragon with green spines.",
+  "appearance": "A small purple dragon with green spines; he gains wings in Molt Down.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Friendship Is Magic, Part 1 (S1E1)"
+    "Friendship Is Magic, Part 1 (S1E1)",
+    "The Cutie Mark Chronicles (S1E23)",
+    "The Crystal Empire, Part 2 (S3E2)",
+    "Equestria Games (S4E24)",
+    "Gauntlet of Fire (S6E5)",
+    "The Times They Are a Changeling (S6E16)",
+    "Molt Down (S8E11)"
   ],
   "namingHistory": "The cited media documents Spike.",
   "sources": [
@@ -48,9 +54,33 @@
     {
       "url": "https://www.deviantart.com/malortcomics/art/mlp-spike-dragon-and-a-deer-278147326",
       "label": "MalortComics — Spike and a deer (2012 fan illustration)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spike_%28My_Little_Pony%29",
+      "label": "Spike — community-edited character history"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Equestria_Games",
+      "label": "Equestria Games — episode plot summary"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/05/episode-followup-molt-down.html",
+      "label": "Equestria Daily — Molt Down episode scene review"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74204",
+      "label": "The Times They Are a Changeling — community episode transcript"
+    },
+    {
+      "url": "https://www.deviantart.com/lupiarts/art/Like-a-son-1237425888",
+      "label": "LupiArts — Like a son (brushmarker and colored-pencil illustration of Spike hugging Twilight)"
+    },
+    {
+      "url": "https://www.deviantart.com/hawkshadow5000/art/Spike-Sheet-1167237575",
+      "label": "Hawkshadow5000 — Spike Sheet (fan-comic character sheet)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.033Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }

@@ -4,7 +4,7 @@
   "slug": "daring-do",
   "name": "Daring Do",
   "status": "draft",
-  "profile": "### Daring Do\n\nDaring Do is the adventurer in the books Rainbow Dash reads. In Daring Don’t, Rainbow tries to help their author and discovers that the adventures are real. A. K. Yearling is Daring Do’s pen name.\n\nIn Stranger Than Fan Fiction, she appears during a Daring Do convention where Rainbow Dash and Quibble Pants disagree about the books.",
+  "profile": "### Daring Do\n\nDaring Do is an adventurous pegasus who records her own expeditions under the pen name A. K. Yearling. Her adventures are Rainbow Dash’s favorite books, and in Daring Don’t Rainbow discovers that the writer and the heroine are the same pony. Daring’s habit of working alone changes when Rainbow helps her thwart Ahuizotl and recover an ancient ring. In Stranger Than Fan Fiction, she enlists two very different fans during a real expedition, and in Daring Done? she considers retiring after Doctor Caballeron turns public opinion against her. Rainbow and Pinkie help restore her hope and reputation.",
   "aliases": [
     "A. K. Yearling"
   ],
@@ -12,7 +12,8 @@
   "speakingStatus": "Speaking role.",
   "appearances": [
     "Daring Don’t; Daring Doubt",
-    "Stranger Than Fan Fiction (S6E13)"
+    "Stranger Than Fan Fiction (S6E13)",
+    "Daring Done? (S7E18)"
   ],
   "namingHistory": "Documented names: Daring Do; A. K. Yearling.",
   "sources": [
@@ -67,9 +68,21 @@
     {
       "url": "https://www.deviantart.com/aelwyng/art/Daring-Do-732310438",
       "label": "Aelwyng — Daring Do (painterly emerald-lit jungle scene)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e04&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Daring Don’t — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74156",
+      "label": "Stranger Than Fan Fiction — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68369",
+      "label": "Daring Done? — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.550Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }

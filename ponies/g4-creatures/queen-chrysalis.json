@@ -4,13 +4,14 @@
   "slug": "queen-chrysalis",
   "name": "Queen Chrysalis",
   "status": "draft",
-  "profile": "### Queen Chrysalis\n\nQueen Chrysalis is the shape-shifting ruler of the changelings in A Canterlot Wedding. She impersonates Princess Cadance and uses Shining Armor’s position to weaken Canterlot’s defenses. Twilight helps the real Cadance expose the impersonation. Chrysalis later faces Starlight Glimmer and her allies in To Where and Back Again.\n\n### Fandom cosplay\n\n- [Queen Chrysalis cosplay at BronyCon 2016](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_Bronycon_2016.jpg) by Ty Konzak, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, afternoon](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(28517589371).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, morning](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(27975080453).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.",
+  "profile": "### Queen Chrysalis\n\nQueen Chrysalis is the former ruler of the shapeshifting changelings, who feed on love taken from others. In A Canterlot Wedding, she impersonates Princess Cadance, manipulates Shining Armor, and weakens Canterlot’s defenses until Twilight frees the real Cadance and the royal couple repels the invasion. In To Where and Back Again, Chrysalis captures prominent ponies, but her own subjects discover that sharing love can sustain them and transform under Thorax’s leadership. Stripped of her throne, Chrysalis refuses Starlight’s offer of reconciliation. She later joins Tirek and Cozy Glow in a villainous alliance that threatens Equestria in The Ending of the End.\n\n### Fandom cosplay\n\n- [Queen Chrysalis cosplay at BronyCon 2016](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_Bronycon_2016.jpg) by Ty Konzak, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, afternoon](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(28517589371).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.\n- [Queen Chrysalis cosplay photographed July 27, 2016, morning](https://commons.wikimedia.org/wiki/File:Queen_Chrysalis_(27975080453).jpg) by Renee (Monkeystyle3000), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); shown as a resized thumbnail, otherwise unchanged.",
   "aliases": [],
   "appearance": "A dark, insect-like changeling with wings, a jagged horn, and holes through her legs.",
   "speakingStatus": "Speaking role credited to Kathleen Barr. Her dialogue and singing are separate performance credits.",
   "appearances": [
     "A Canterlot Wedding – Part 2 (S2E26)",
-    "To Where and Back Again – Part 2 (S6E26)"
+    "To Where and Back Again – Part 2 (S6E26)",
+    "The Ending of the End (S9E24–25)"
   ],
   "namingHistory": "The cited work identifies the character as Queen Chrysalis.",
   "sources": [
@@ -77,6 +78,18 @@
     {
       "url": "https://www.deviantart.com/acry-artwork/art/Queen-of-the-Swarm-784169774",
       "label": "Acry-Artwork — Queen of the Swarm, fanged emerald-eyed portrait"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72200",
+      "label": "To Where and Back Again — community episode transcript"
+    },
+    {
+      "url": "https://tv.apple.com/us/season/season-9/umc.cmc.1reatg3jzqfsvofm7l2fnz2f9",
+      "label": "Apple TV — licensed season-nine synopsis"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-ending-of-the-end-part-ii/umc.cmc.3yodrmwvbr5gjua15wmrb0xcx",
+      "label": "Apple TV — licensed finale listing"
     }
   ],
   "artwork": [
@@ -100,5 +113,5 @@
     }
   ],
   "createdAt": "2026-12-16T23:54:35.758Z",
-  "updatedAt": "2027-01-01T22:33:00.000Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }

@@ -4,7 +4,7 @@
   "slug": "seabreeze",
   "name": "Seabreeze",
   "status": "draft",
-  "profile": "### Seabreeze\n\nSeabreeze urges the other breezies to resume their journey before the portal home closes. Fluttershy decides to help them leave rather than extend their stay.",
+  "profile": "### Seabreeze\n\nSeabreeze is a determined breezie trying to guide a stranded group home before the portal to their native land closes. In It Ain’t Easy Being Breezies, he becomes frustrated when the others linger at Fluttershy’s cottage, eventually leaving alone and encountering a swarm of bees. Fluttershy rescues him and decides to insist that the group continue its journey rather than prolong their stay. Seabreeze returns home to his family with the other breezies.",
   "aliases": [],
   "appearance": "A breezie.",
   "speakingStatus": "Speaking role.",
@@ -40,9 +40,17 @@
     {
       "url": "https://www.deviantart.com/kp-shadowsquirrel/art/Speedpaint-38---Seabreeze-545588051",
       "label": "KP-ShadowSquirrel — Speedpaint 38: Seabreeze, expressive digital portrait (2015)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e16&tv-show=my-little-pony-friendship-is-magic",
+      "label": "It Ain’t Easy Being Breezies — community episode transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/05/06/cookie-fonster-reviews-every-mlp-episode-part-36-twilight-time-it-aint-easy-being-breezies/",
+      "label": "Cookie Fonster — It Ain’t Easy Being Breezies scene analysis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.526Z",
-  "updatedAt": "2027-01-01T09:26:09.257Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }

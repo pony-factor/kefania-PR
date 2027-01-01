@@ -4,14 +4,15 @@
   "slug": "prince-rutherford",
   "name": "Prince Rutherford",
   "status": "draft",
-  "profile": "### Prince Rutherford\n\nPrince Rutherford leads the visiting delegation from Yakyakistan. Pinkie Pie wins the yaks over by welcoming them to Ponyville instead of trying to recreate their home.",
+  "profile": "### Prince Rutherford\n\nPrince Rutherford is the proud leader of Yakyakistan whose expectations of perfect yak traditions initially strain diplomatic relations with Ponyville in Party Pooped. Pinkie Pie earns his respect by offering a genuine pony welcome rather than an imitation of yak culture. In Not Asking for Trouble, the prince invites her to a yak festival, but refuses outside assistance when an avalanche buries the village. Pinkie eventually arranges for her friends to clear the snow without demanding that the yaks ask for help, strengthening the friendship between their communities.",
   "aliases": [
     "Rutherford"
   ],
   "appearance": "A shaggy brown yak with broad horns and a long fringe.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Party Pooped (S5E11)"
+    "Party Pooped (S5E11)",
+    "Not Asking for Trouble (S7E11)"
   ],
   "namingHistory": "The cited media documents Prince Rutherford.",
   "sources": [
@@ -22,9 +23,17 @@
     {
       "url": "https://www.deviantart.com/azdaracylius/art/Prince-Rutherford-plush-901524707",
       "label": "Azdaracylius — 60 cm Prince Rutherford handmade plush"
+    },
+    {
+      "url": "https://iview.abc.net.au/show/my-little-pony-friendship-is-magic/series/7/video/ZW4155A011S00",
+      "label": "ABC iview — licensed Not Asking for Trouble episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68362",
+      "label": "Not Asking for Trouble — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.046Z",
-  "updatedAt": "2026-12-26T21:56:05.415Z"
+  "updatedAt": "2027-01-01T22:54:56.560Z"
 }
