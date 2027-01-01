@@ -4,7 +4,7 @@
   "slug": "somnambula",
   "name": "Somnambula",
   "status": "draft",
-  "profile": "### Somnambula\n\nThe episode recounts how Somnambula answers a sphinx’s riddle and crosses a bridge blindfolded to rescue Prince Hisan. The village is named for her.",
+  "profile": "### Somnambula\n\nSomnambula is the pegasus Pillar remembered for her compassion and hope. In the legend told in Daring Done?, she shares what little she has with villagers suffering under a sphinx’s demands, inspiring Prince Hisan to promise that no pony should go hungry. When the sphinx captures the prince, Somnambula solves its riddle and crosses a dangerous bridge while blindfolded, guided by his voice. Her perseverance becomes the inspiration for the village’s name and its tradition of glowpaz necklaces as symbols of hope.",
   "aliases": [],
   "appearance": "Pegasus.",
   "speakingStatus": "",
@@ -56,9 +56,17 @@
     {
       "url": "https://www.deviantart.com/gleamydreams/art/Somnambula-837904103",
       "label": "GleamyDreams — Somnambula (signed 2020 expressive head-and-wing portrait with crescent headdress)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68369",
+      "label": "Daring Done? — community episode transcript"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/My_Little_Pony%3A_Friendship_is_Magic_%28season_7%29",
+      "label": "Wikiquote — season-seven episode dialogue"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

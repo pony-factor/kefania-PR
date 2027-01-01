@@ -4,7 +4,7 @@
   "slug": "mage-meadowbrook",
   "name": "Mage Meadowbrook",
   "status": "draft",
-  "profile": "### Mage Meadowbrook\n\nMage Meadowbrook was a healer in the Hayseed Swamp. In a flashback, she discovers that honey from flash bees can cure swamp fever. Fluttershy and Zecora later retrace her work.",
+  "profile": "### Mage Meadowbrook\n\nMage Meadowbrook is an earth pony healer and Pillar from the Hayseed Swamp whose work combines careful observation, herbal remedies, and ingenuity. When swamp fever spreads through her village and threatens her mother, she notices that flash bees are immune to the disease and discovers that their honey can cure it. By using a healer’s mask patterned like the queen bee, she approaches the hive safely. Centuries later, Fluttershy’s search for a cure for Zecora leads her to Meadowbrook’s abandoned home and the records safeguarded by her descendant Cattail, where the old healer’s method proves useful again.",
   "aliases": [],
   "appearance": "Earth pony healer.",
   "speakingStatus": "",
@@ -44,9 +44,13 @@
     {
       "url": "https://www.deviantart.com/swasfews/art/Meadowbrook-in-the-Swamp-1020477560",
       "label": "Swasfews — Meadowbrook in the Swamp (2024 woodland portrait)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68370",
+      "label": "A Health of Information — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T06:27:07.797Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

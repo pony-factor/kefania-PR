@@ -4,7 +4,7 @@
   "slug": "cheese-sandwich",
   "name": "Cheese Sandwich",
   "status": "draft",
-  "profile": "### Cheese Sandwich\n\nCheese Sandwich is a traveling party planner. In Pinkie Pride he offers to organize Rainbow Dash’s party, challenging Pinkie Pie. Later, Pinkie visits him when she is looking for her own purpose.",
+  "profile": "### Cheese Sandwich\n\nCheese Sandwich is a traveling party planner who found his calling after wandering into one of Pinkie Pie’s celebrations as a lonely, shy young pony. In Pinkie Pride, his arrival threatens Pinkie’s confidence as Ponyville’s party expert, but their rivalry ends when they recognize their shared desire to make others happy and plan Rainbow Dash’s celebration together. In The Last Laugh (also listed as That’s a Laugh), Cheese operates a novelty factory where he has lost the ability to laugh. Pinkie helps him realize that seeing others enjoy his jokes matters more to him than producing them in isolation; he leaves the factory in Sans Smirk’s care and returns to traveling.",
   "aliases": [],
   "appearance": "An orange-yellow earth pony with a curly brown mane and an accordion-like sandwich cutie mark.",
   "speakingStatus": "Speaking role.",
@@ -72,9 +72,25 @@
     {
       "url": "https://www.deviantart.com/vindhov/art/Party-ponies-834387054",
       "label": "Vindhov — Party ponies (Cheese Sandwich and Pinkie Pie)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e12&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Pinkie Pride — community episode transcript"
+    },
+    {
+      "url": "https://iview.abc.net.au/show/my-little-pony-friendship-is-magic/series/9/video/ZW4157A014S00",
+      "label": "ABC iview — licensed episode listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/08/followup-last-laugh.html",
+      "label": "Equestria Daily — The Last Laugh episode recap"
+    },
+    {
+      "url": "https://www.deviantart.com/thefizzyflareartz/art/MLPFIW--Pinkie-Celebrating-Hearts-and-Hooves-Day-1021239834",
+      "label": "TheFizzyFlareArtz — Pinkie Celebrating Hearts and Hooves Day (fan-family portrait, not canonical design)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.052Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

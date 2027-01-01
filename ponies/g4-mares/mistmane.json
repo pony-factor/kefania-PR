@@ -4,12 +4,14 @@
   "slug": "mistmane",
   "name": "Mistmane",
   "status": "draft",
-  "profile": "### Mistmane\n\nRarity tells the story of Mistmane and Sable Spirit. Mistmane gives up her own youthful beauty to restore her friend and their village.",
+  "profile": "### Mistmane\n\nMistmane is a unicorn Pillar remembered for choosing generosity over her own beauty. In Rarity’s Campfire Tales story, she returns home from her magical studies to find her childhood friend Sable Spirit has become empress and drained the beauty of their homeland through magic. Mistmane confronts her friend and sacrifices her own youth and beauty to restore the land and Sable Spirit herself. After the Pillars return from limbo, the elderly Mistmane finds a new role helping care for the Crystal Empire.",
   "aliases": [],
   "appearance": "Unicorn shown both young and elderly.",
   "speakingStatus": "",
   "appearances": [
-    "Campfire Tales (S7E16)"
+    "Campfire Tales (S7E16)",
+    "Shadow Play, Parts I–II (S7E25–26)",
+    "A Rockhoof and a Hard Place (S8E21)"
   ],
   "namingHistory": "The cited episode identifies the character as Mistmane.",
   "sources": [
@@ -52,9 +54,17 @@
     {
       "url": "https://www.deviantart.com/marbola/art/Mistmane-775362208",
       "label": "Marbola — Mistmane (2018 stylized illustration with flowing teal mane and curled horn)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68367",
+      "label": "Campfire Tales — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72297",
+      "label": "A Rockhoof and a Hard Place — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

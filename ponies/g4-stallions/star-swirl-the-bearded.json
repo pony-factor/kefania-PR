@@ -4,12 +4,13 @@
   "slug": "star-swirl-the-bearded",
   "name": "Star Swirl the Bearded",
   "status": "draft",
-  "profile": "### Star Swirl the Bearded\n\nStar Swirl is a unicorn wizard and one of the Pillars of Old Equestria. After returning from limbo, he works with the other Pillars and Twilight’s friends to stop the Pony of Shadows.",
+  "profile": "### Star Swirl the Bearded\n\nStar Swirl the Bearded is a legendary unicorn scholar and magician whose writings inspire Twilight Sparkle. One of the Pillars of Old Equestria, he leads the ancient spell that traps the Pony of Shadows and the Pillars themselves in limbo. Over a thousand years later, Twilight restores the Pillars using their relics, inadvertently releasing their former enemy. Star Swirl initially insists on banishing the shadow again, but Twilight’s willingness to listen to Stygian helps him understand that the Pillars’ old judgment was mistaken. He acknowledges the power of friendship and returns to modern Equestria with his companions.",
   "aliases": [],
   "appearance": "Bearded unicorn wizard.",
   "speakingStatus": "",
   "appearances": [
-    "Shadow Play, Part II (S7E26)"
+    "Shadow Play, Part II (S7E26)",
+    "Shadow Play, Part I (S7E25)"
   ],
   "namingHistory": "The cited episode identifies the character as Star Swirl the Bearded.",
   "sources": [
@@ -40,9 +41,29 @@
     {
       "url": "https://www.deviantart.com/sonnatora/art/Star-Swirl-the-Bearded-481614621",
       "label": "sonnatora — Star Swirl the Bearded, fantasy stained-glass illustration (2014)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74213",
+      "label": "Shadow Play, Part I — community transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74214",
+      "label": "Shadow Play, Part II — community transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6574096/quotes/?item=qt3805719",
+      "label": "IMDb — episode closing dialogue"
+    },
+    {
+      "url": "https://www.deviantart.com/crisostomo-ibarra/art/Pillar-of-Sorcery-Star-Swirl-the-Bearded-717575312",
+      "label": "Crisostomo-Ibarra — Pillar of Sorcery: Star Swirl the Bearded (magical levitating book and starry cloak)"
+    },
+    {
+      "url": "https://www.deviantart.com/helenosprime/art/StarSwirl-teaches-Celestia-and-Luna-magic-940760031",
+      "label": "HelenosPrime — StarSwirl teaches Celestia and Luna magic (fan interpretation)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

@@ -4,12 +4,13 @@
   "slug": "stygian",
   "name": "Stygian",
   "status": "draft",
-  "profile": "### Stygian\n\nStygian originally brought the Pillars together. The finale distinguishes him from the shadow that enveloped him: Twilight and her friends save Stygian while the Pillars banish the shadow.",
+  "profile": "### Stygian\n\nStygian is the unicorn scholar who brought the Pillars of Old Equestria together to defend their homeland. Feeling overlooked among his powerful companions, he takes their relics intending to reproduce their magic so that he can help them in battle. The Pillars mistake his actions for betrayal and reject him; his loneliness and resentment make him vulnerable to the dark power that turns him into the Pony of Shadows. In Shadow Play, Twilight and Starlight recognize that Stygian can still be saved, and the Pillars ultimately separate him from the shadow rather than banishing him along with it.",
   "aliases": [],
   "appearance": "Unicorn.",
   "speakingStatus": "",
   "appearances": [
-    "Shadow Play, Part II (S7E26)"
+    "Shadow Play, Part II (S7E26)",
+    "Shadow Play, Part I (S7E25)"
   ],
   "namingHistory": "The cited episode identifies the character as Stygian.",
   "sources": [
@@ -40,9 +41,29 @@
     {
       "url": "https://www.deviantart.com/koviry/art/Pillars-of-Equestria-1177180757",
       "label": "Koviry — Pillars of Equestria (2025 commissioned ensemble album illustration for L-Train)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74213",
+      "label": "Shadow Play, Part I — community transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74214",
+      "label": "Shadow Play, Part II — community transcript"
+    },
+    {
+      "url": "https://www.deviantart.com/heilos/art/Shadow-Lock-and-Stygian-Misunderstanding-1153874159",
+      "label": "Heilos — Shadow Lock and Stygian Misunderstanding (Living Harmony alternate-universe character interaction)"
+    },
+    {
+      "url": "https://www.deviantart.com/heilos/art/Stygian---Character-Exploration-1028168421",
+      "label": "Heilos — Stygian Character Exploration (alternate-universe character studies, redesign credited to Orin)"
+    },
+    {
+      "url": "https://www.deviantart.com/crisostomo-ibarra/art/Founder-of-the-Pillars-Stygian-the-Forsaken-717704127",
+      "label": "Crisostomo-Ibarra — Founder of the Pillars: Stygian the Forsaken (cloaked portrait)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T06:27:07.797Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

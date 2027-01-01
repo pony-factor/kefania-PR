@@ -4,12 +4,14 @@
   "slug": "rockhoof",
   "name": "Rockhoof",
   "status": "draft",
-  "profile": "### Rockhoof\n\nIn Applejack’s campfire story, Rockhoof uses a shovel to dig a trench that diverts lava away from his village. He later appears alongside the other Pillars of Old Equestria.",
+  "profile": "### Rockhoof\n\nRockhoof is the earth pony Pillar renowned for his strength and determination. In Applejack’s Campfire Tales story, he begins as a young pony hoping to join the Mighty Helm guard, and earns a place among them by digging a trench with his shovel that diverts volcanic lava away from his village. After his return from limbo with the other Pillars, he struggles to find a role in an Equestria that no longer requires the kind of warrior he once was. In A Rockhoof and a Hard Place, Yona’s enthusiasm for his stories helps him discover his new vocation preserving Equestria’s history.",
   "aliases": [],
   "appearance": "Earth pony who carries a shovel.",
   "speakingStatus": "",
   "appearances": [
-    "Campfire Tales (S7E16)"
+    "Campfire Tales (S7E16)",
+    "Shadow Play, Parts I–II (S7E25–26)",
+    "A Rockhoof and a Hard Place (S8E21)"
   ],
   "namingHistory": "The cited episode identifies the character as Rockhoof.",
   "sources": [
@@ -60,9 +62,21 @@
     {
       "url": "https://www.deviantart.com/assasinmonkey/art/Guiding-Tales-764162358",
       "label": "AssasinMonkey — Guiding Tales (Rockhoof portrait inspired by A Rockhoof and a Hard Place)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68367",
+      "label": "Campfire Tales — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72297",
+      "label": "A Rockhoof and a Hard Place — community episode transcript"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165169/s08-e21-a-rockhoof-and-a-hard-place",
+      "label": "Tubi — licensed A Rockhoof and a Hard Place episode"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T14:50:25.773Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }

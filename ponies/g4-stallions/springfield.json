@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "springfield",
+  "name": "Sprigfield",
+  "status": "draft",
+  "profile": "### Sprigfield\n\nSprigfield is the community-indexed name of one of the two unicorn stallions who train pink prairie dogs at Gladmane’s Las Pegasus resort in Viva Las Pegasus. He and Roar Horn have performed together throughout Equestria, but Gladmane keeps changing their act and blaming each partner in order to keep the duo at his resort. When his manipulation is revealed, the performers are able to reconcile. The naming catalog’s Springfield spelling appears to refer to this character; the name’s official status is unverified.",
+  "aliases": [],
+  "appearance": "Unicorn stallion and theatrical animal trainer; precise visual details unverified.",
+  "speakingStatus": "Speaking role as one of the prairie dog trainers in Viva Las Pegasus; individual voice credit unverified.",
+  "appearances": [
+    "Viva Las Pegasus (S6E20)"
+  ],
+  "namingHistory": "Community references spell the character Sprigfield, without the second n in the catalog key Springfield. One fan retelling alternates between the two spellings for the same trainer. The catalog mapping is probable, not confirmed by official naming materials; this is not Sweetheart’s cat Springfield from the 1992 My Little Pony Tales series.",
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/viva-las-pegasus/umc.cmc.6k16gh0u5accltmfr40rz4469",
+      "label": "Viva Las Pegasus — licensed episode listing"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%85%B3%E7%B3%BB",
+      "label": "Chinese MLP community index — names Roar Horn and Sprigfield as Gladmane’s employees"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/euuc13",
+      "label": "Community season-six character index — Sprigfield and Roar Horn listed together"
+    },
+    {
+      "url": "https://fimfetch.net/story/1012065878/my-little-pony-friendship-is-magic-mystic-season-2/22",
+      "label": "Fan retelling using both Springfield and Sprigfield for the same character; spelling evidence only"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2027-01-01T23:27:12.860Z",
+  "updatedAt": "2027-01-01T23:27:12.860Z"
+}

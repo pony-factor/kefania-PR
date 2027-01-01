@@ -4,7 +4,7 @@
   "slug": "hoity-toity",
   "name": "Hoity Toity",
   "status": "draft",
-  "profile": "### Hoity Toity\n\nHoity Toity attends Rarity’s first fashion show in Suited for Success. He is unimpressed with the outfits on display there, but praises her original designs at a second showing.",
+  "profile": "### Hoity Toity\n\nHoity Toity is an influential Canterlot fashion authority whose review can make or break a designer’s reputation. In Suited for Success, he attends Rarity’s Ponyville fashion debut, where the dresses she redesigned to accommodate her friends’ incompatible requests earn his harsh criticism. When the friends stage a second show using her original designs, he celebrates their individuality and orders a dozen of each. His reversal helps establish Rarity’s reputation as a designer.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Suited for Success.",
@@ -44,9 +44,17 @@
     {
       "url": "https://www.equestriadaily.com/2013/10/drawfriend-stuff-960.html",
       "label": "Rariedash — Hoity Toity: Representative of the fashion world (#5, stylized fashionable pony against purple geometric backdrop)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51814",
+      "label": "Suited for Success — community episode transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt1836489/characters/nm0222175/",
+      "label": "IMDb — Trevor Devall role credit as Hoity Toity"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.865Z",
-  "updatedAt": "2027-01-01T09:55:35.526Z"
+  "updatedAt": "2027-01-01T23:26:15.279Z"
 }
