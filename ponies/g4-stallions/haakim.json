@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/thecheri/art/Haakim-and-Amira-542434828",
+      "label": "thecheri — Haakim and Amira, cozy fan illustration of the Saddle Arabian delegates"
+    },
+    {
+      "url": "https://www.deviantart.com/retrostarling/art/HAAKIM-and-AMIRA-Cards-485139140",
+      "label": "RetroStarLing — HAAKIM and AMIRA Cards, paired painted trading-card portraits"
+    },
+    {
+      "url": "https://www.deviantart.com/pimpartist101/art/Saddle-Arabians-489592484",
+      "label": "PimpArtist101 — Saddle Arabians, colored-pencil portrait of both delegates"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T05:03:46.317Z",
-  "updatedAt": "2026-11-25T05:03:46.317Z"
+  "updatedAt": "2027-01-01T07:57:14.897Z"
 }
