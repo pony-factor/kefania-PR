@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/omnisimon11/art/Nile-Faras-830517089",
+      "label": "omnisimon11 — Nile Faras (2020 shaded traditional illustration)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-24T19:26:30.461Z",
-  "updatedAt": "2026-11-24T19:26:30.461Z"
+  "updatedAt": "2027-01-01T15:57:00.000Z"
 }
