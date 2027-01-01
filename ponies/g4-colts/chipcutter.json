@@ -10,8 +10,29 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3144339",
+      "label": "malinraf1615 — Chip Cutter commission, colt mixing batter with wooden spoon (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3739053",
+      "label": "nordicgoat — Chipcutter imagined as an older stallion, with colt reference (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3157297",
+      "label": "kazmuun — Chip Cutter commission, standing redesign with goggles and neckerchief (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2701680",
+      "label": "starryshineviolet — Chipcutter standing vector, hammer-and-chisel cutie mark (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2474080",
+      "label": "aquoquoo — Chipcutter lying among clouds with sculpting tools (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-04T15:14:59.297Z",
-  "updatedAt": "2026-12-04T15:14:59.297Z"
+  "updatedAt": "2026-12-31T16:55:01.936Z"
 }

@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-17-505-Foggy-Fleece-907614984",
+      "label": "kazmuun — Foggy Fleece fan redesign (Drawing every pony 17/505)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-04T22:56:26.313Z",
-  "updatedAt": "2026-11-04T22:56:26.313Z"
+  "updatedAt": "2026-12-31T20:56:29.210Z"
 }

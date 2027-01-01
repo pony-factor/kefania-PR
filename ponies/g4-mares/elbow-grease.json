@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/2966181",
+      "label": "kazmuun — Elbow Grease (Paradise) crystal-pony redesign with mane and tail ornaments (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/2003772",
+      "label": "curvesandlines — Elbow Grease standing vector, teal fleur-de-lis cutie mark (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-12-09T11:18:01.360Z",
-  "updatedAt": "2026-12-09T11:18:01.360Z"
+  "updatedAt": "2026-12-31T18:58:44.073Z"
 }

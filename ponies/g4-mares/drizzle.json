@@ -10,8 +10,33 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3735407",
+      "label": "moonlightthegriffon — Drizzle standing with nervous grin, character illustration using a base (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3589597",
+      "label": "jakusi — Drizzle wearing a yellow skirt and flower, signed traditional drawing (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3589596",
+      "label": "mariculture — Drizzle watering flowers in flight (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3587502",
+      "label": "firlin — Drizzle smiling, close-up vector portrait (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3587156",
+      "label": "firlin — Drizzle holding a stack of bits, standing vector (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3508412",
+      "label": "backgroundmares — Drizzle looking back with flower and skirt (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-25T20:13:19.195Z",
-  "updatedAt": "2026-11-25T20:13:19.195Z"
+  "updatedAt": "2026-12-31T18:58:44.073Z"
 }

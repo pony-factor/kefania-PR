@@ -10,8 +10,17 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2011/08/signed-pony-from-fim-animators.html",
+      "label": "Peachy Pitt — signed creator character illustration (Equestria Daily, 2011)"
+    },
+    {
+      "url": "https://twibooru.org/1657242",
+      "label": "skelmach — reclining Peachy Pitt fan illustration (credited archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-07T22:45:21.840Z",
-  "updatedAt": "2026-11-07T22:45:21.840Z"
+  "updatedAt": "2027-01-01T15:57:00.000Z"
 }

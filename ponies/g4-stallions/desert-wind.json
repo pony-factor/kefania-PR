@@ -10,8 +10,21 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3750227",
+      "label": "sythenmcswig — Daily Stallion 10, Desert Wind standing in profile (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3555315",
+      "label": "mushroompone — Desert Wind stylized portrait alongside the G4 show reference (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1489326",
+      "label": "dragonchaser123 — Desert Wind smiling and trotting, vector (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-28T16:53:15.078Z",
-  "updatedAt": "2026-11-28T16:53:15.078Z"
+  "updatedAt": "2026-12-31T18:58:44.074Z"
 }

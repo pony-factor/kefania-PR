@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deviantart.com/sardaukargt/art/Mixed-Berry-810738578",
+      "label": "sardaukargt — Mixed Berry (smoothie portrait)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-18T09:42:29.595Z",
-  "updatedAt": "2026-10-18T09:42:29.595Z"
+  "updatedAt": "2027-01-01T03:57:39.511Z"
 }

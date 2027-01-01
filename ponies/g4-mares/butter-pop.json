@@ -10,8 +10,33 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/3146766",
+      "label": "virtualcanine — Butter Pop in a stylized pink-and-purple digital illustration (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3508279",
+      "label": "backgroundmares — Day 43, Butter Pop holding a drink (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3595615",
+      "label": "starryshineviolet — Butter Pop with her drink, standing vector (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/3614364",
+      "label": "sythenmcswig — Daily Mare 267, Butter Pop sitting on a beanbag reading (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1068704",
+      "label": "pony quarantine — Butter Pop sipping a green bottled soda, signed illustration (credited fan-art archive)"
+    },
+    {
+      "url": "https://twibooru.org/1822092",
+      "label": "sandwichbuns — Butter Pop standing in profile, stylized drawing (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-26T10:58:20.133Z",
-  "updatedAt": "2026-11-26T10:58:20.133Z"
+  "updatedAt": "2026-12-31T16:55:01.948Z"
 }

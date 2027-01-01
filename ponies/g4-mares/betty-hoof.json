@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://twibooru.org/963298",
+      "label": "raikoh — Betty Hoof wearing a vintage red dress, character illustration (credited fan-art archive)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-16T18:29:48.743Z",
-  "updatedAt": "2026-11-16T18:29:48.743Z"
+  "updatedAt": "2026-12-31T16:55:01.944Z"
 }
