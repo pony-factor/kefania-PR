@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "packId": "g4-stallions",
+  "slug": "beachcomber",
+  "name": "Beachcomber",
+  "status": "draft",
+  "profile": "### Beachcomber\n\nBeachcomber is the fan-indexed name for Sandbar’s father, a green earth pony in Friendship Is Magic. In [The Hearth’s Warming Club](https://www.youtube.com/watch?v=p5TVtzawY_4) (S8E15), Sandbar recalls his family placing their Hearth’s Warming dolls on the mantel; a [fan-indexed frame](https://twibooru.org/2010990) identifies the stallion alongside Sandbar, his mother High Tide, and his sister Coral Currents. The family is also indexed in [The Ending of the End](https://twibooru.org/1746622) (season 9). The name is fan-assigned, not a verified spoken or merchandise name. This is a distinct G4 character from the earlier-generation ponies called Beachcomber.",
+  "aliases": [],
+  "appearance": "Mint-green coat, pale cyan-blue striped mane swept back and tied at the nape, and blue eyes in the fan-indexed family frame.",
+  "speakingStatus": "Individual dialogue and voice credit have not been independently verified.",
+  "appearances": [
+    "The Hearth’s Warming Club (S8E15; fan-indexed family scene)",
+    "The Ending of the End (season 9; exact part not independently verified)"
+  ],
+  "namingHistory": "Fan-assigned name in character indexes. Official spoken or merchandise naming not verified.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=p5TVtzawY_4",
+      "label": "Official Hasbro Friendship Is Magic full episode — The Hearth’s Warming Club"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-hearths-warming-club/umc.cmc.1e56698ftszhj7q7r8l4ei1uw?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Licensed Apple TV episode listing"
+    },
+    {
+      "url": "https://twibooru.org/2010990",
+      "label": "Fan-indexed season eight family frame (Hasbro/DHX production)"
+    },
+    {
+      "url": "https://twibooru.org/1746622",
+      "label": "Fan-indexed season nine family frame (Hasbro/DHX production)"
+    },
+    {
+      "url": "https://mlpvector.club/cg/pony/v/535-High-Tide",
+      "label": "Independent fan color guide for High Tide, corroborating family identity"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=186314",
+      "label": "Fan transcript of Sandbar’s Hearth’s Warming family story"
+    }
+  ],
+  "artwork": []
+}
