@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "dj-pon-3",
+  "name": "DJ Pon-3",
+  "status": "draft",
+  "profile": "### DJ Pon-3\n\nDJ Pon-3, also known as Vinyl Scratch, is the white unicorn DJ with spiky blue hair and distinctive purple sunglasses. Andy Price's [Cover B for IDW's Friendship Is Magic #1](https://www.g-mart.com/static/f116101.html) shows her working at a turntable behind Applejack and Winona. The publisher's [2013 San Diego Comic-Con announcement](https://www.bsckids.com/2013/07/my-little-pony-equestria-girls-debut-in-exclusive-idw-book/amp/) identifies her as the subject of a glitter variant cover for issue #9, accompanying Hasbro's collectible figure.",
+  "aliases": [
+    "Vinyl Scratch"
+  ],
+  "appearance": "White unicorn with a spiky two-tone blue mane, purple-lensed sunglasses, and a turntable in the cited IDW cover.",
+  "speakingStatus": "Comic dialogue in the cited issues is unverified; no voice credit is established here.",
+  "appearances": [
+    "My Little Pony: Friendship Is Magic #1 (Cover B)",
+    "My Little Pony: Friendship Is Magic #9 (2013 San Diego Comic-Con variant cover)"
+  ],
+  "namingHistory": "Hasbro merchandise identifies her as DJ Pon-3. At a 2013 convention panel, comic artist Andy Price described Vinyl Scratch as her real name and DJ Pon-3 as her stage name; an officially licensed pin also uses both names.",
+  "sources": [
+    {
+      "url": "https://www.g-mart.com/static/f116101.html",
+      "label": "IDW #1 Cover B by Andy Price (licensed comic retailer cover scan)"
+    },
+    {
+      "url": "https://www.bsckids.com/2013/07/my-little-pony-equestria-girls-debut-in-exclusive-idw-book/amp/",
+      "label": "Reproduced July 2013 IDW/Hasbro press announcement naming DJ Pon-3 on #9 cover"
+    },
+    {
+      "url": "https://consumercare.hasbro.com/en-us/product/my-little-pony-unicorn-sparkle-collection-set-of-5-glittery-toy-pony-3-inch-figures-and-12-surprise-accessories/09C9B28D-0803-4F50-AAEF-7639BB6CDB60",
+      "label": "Hasbro Unicorn Sparkle Collection official product listing"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2013/08/bronycon-panel-writeup-mlp-official.html",
+      "label": "2013 IDW comic panel write-up, Andy Price on the names Vinyl Scratch and DJ-Pon3"
+    },
+    {
+      "url": "https://www.symbiotestudios.com/products/my-little-pony-dj-pon-3-pin",
+      "label": "Licensed DJ Pon-3 pin identifies the Vinyl Scratch alias"
+    },
+    {
+      "url": "https://www.deviantart.com/dawnf1re/art/Vinyl-Scratch-2019-808629310",
+      "label": "Dawnf1re — Vinyl Scratch 2019 (stage-light painting)"
+    },
+    {
+      "url": "https://www.deviantart.com/spindlespice/art/Vinyl-Scratch-755035178",
+      "label": "SpindleSpice — Vinyl Scratch (2018 turntable illustration)"
+    },
+    {
+      "url": "https://www.deviantart.com/margony/art/DJ-Pon-3-802390858",
+      "label": "Margony — DJ Pon-3 (2019 portrait; artist prohibits edits or sale without permission)"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2027-01-01T07:27:02.529Z",
+  "updatedAt": "2027-01-01T07:27:02.529Z"
+}
