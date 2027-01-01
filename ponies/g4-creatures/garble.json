@@ -4,7 +4,7 @@
   "slug": "garble",
   "name": "Garble",
   "status": "draft",
-  "profile": "### Garble\n\nGarble is Smolder’s brother. In Sweet and Smoky, she returns to the Dragon Lands with Spike and Fluttershy to cheer him up. The visit reveals Garble’s interest in poetry.",
+  "profile": "### Garble\n\nGarble is a dragon whose aggressive behavior toward Spike conceals sensitivity and a fear of being mocked by his peers. His sister Smolder brings Spike and Fluttershy to the Dragon Lands in Sweet and Smoky, where Fluttershy discovers his private interest in poetry. Encouraged to reveal his talent, Garble makes the other dragons laugh so intensely that their hot fire hatches the struggling eggs. Dragon Lord Ember recognizes his courage and encourages her subjects to celebrate their differences.",
   "aliases": [],
   "appearance": "A dragon.",
   "speakingStatus": "Speaking role.",
@@ -48,9 +48,17 @@
     {
       "url": "https://www.deviantart.com/pandamoniyum/art/%5BMLP%5D-Dragon-Hugs-603905024",
       "label": "PandamoniYUM — Dragon Hugs (noncanonical Garble and Ember comic)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=My90evb6XR8",
+      "label": "Official Garble poetry clip"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2019/05/episode-followup-sweet-and-smoky.html",
+      "label": "Equestria Daily — Sweet and Smoky episode follow-up"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.518Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-01T22:33:00.000Z"
 }

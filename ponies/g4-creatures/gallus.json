@@ -4,7 +4,7 @@
   "slug": "gallus",
   "name": "Gallus",
   "status": "draft",
-  "profile": "### Gallus\n\nGallus attends the School of Friendship. In What Lies Beneath, he encourages Silverstream to stand up to the frightening shadows beneath the school.",
+  "profile": "### Gallus\n\nGallus is a griffon from Griffonstone whose sarcasm and apparent independence mask loneliness. In The Hearth’s Warming Club, he admits sabotaging the school holiday decorations because he has no family to return to and wanted his classmates to remain together. His friends offer to stay with him, giving him a sense of belonging at the School of Friendship. In What Lies Beneath, he confronts his fear of enclosed spaces and helps Silverstream challenge an illusion of the Storm King.",
   "aliases": [],
   "appearance": "A griffon.",
   "speakingStatus": "Speaking role.",
@@ -72,9 +72,17 @@
     {
       "url": "https://www.deviantart.com/setharu/art/%5BCOMMISSION%5D-Student-Six-739780839",
       "label": "Setharu — Student Six (2018 commissioned ensemble)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/08/the-hearths-warming-club-episode.html?hl=en",
+      "label": "Equestria Daily — The Hearth’s Warming Club episode follow-up"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72298",
+      "label": "What Lies Beneath episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.501Z",
-  "updatedAt": "2027-01-01T06:27:07.797Z"
+  "updatedAt": "2027-01-01T22:33:00.000Z"
 }

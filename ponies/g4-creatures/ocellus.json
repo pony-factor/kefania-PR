@@ -4,7 +4,7 @@
   "slug": "ocellus",
   "name": "Ocellus",
   "status": "draft",
-  "profile": "### Ocellus\n\nOcellus is a School of Friendship student. She explores the cavern beneath the school with her classmates in What Lies Beneath. She reads about Hearth’s Warming traditions in The Hearth’s Warming Club.",
+  "profile": "### Ocellus\n\nOcellus is a studious, gentle reformed changeling at the School of Friendship who takes a keen interest in learning about other creatures’ traditions, including reading about Hearth’s Warming in The Hearth’s Warming Club. Her shapeshifting ability is central to her fears in What Lies Beneath: the Tree of Harmony’s test leaves her resembling Chrysalis, and she worries that the changelings’ former cruelty may still be part of her. Smolder helps her recognize that she is no longer defined by the past. Her classmates’ acceptance helps her confront those fears.",
   "aliases": [],
   "appearance": "A changeling.",
   "speakingStatus": "Speaking role.",
@@ -64,9 +64,17 @@
     {
       "url": "https://www.deviantart.com/darksly-z/art/Ocelbar-Picnic-%5BCommission%5D-1124523573",
       "label": "Darksly-z — Ocelbar Picnic (2024 commissioned Storm Kingdom fan-AU illustration)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72298",
+      "label": "What Lies Beneath episode transcript"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2018/09/what-lies-beneath-episode-followup-tree.html",
+      "label": "Equestria Daily — What Lies Beneath episode follow-up"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.506Z",
-  "updatedAt": "2027-01-01T06:27:07.797Z"
+  "updatedAt": "2027-01-01T22:33:00.000Z"
 }

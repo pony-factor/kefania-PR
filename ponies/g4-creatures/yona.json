@@ -4,12 +4,13 @@
   "slug": "yona",
   "name": "Yona",
   "status": "draft",
-  "profile": "### Yona\n\nYona attends the School of Friendship. When Sandbar invites her to a dance, she asks Rarity and her friends to help her fit in. At the Amity Ball she asks Sandbar to dance.",
+  "profile": "### Yona\n\nYona is a proud young yak from Yakyakistan and a student at the School of Friendship. Her friendship with Sandbar leads her to accept his invitation to the school’s Amity Ball, but she mistakenly believes she must look and act like a pony. She asks Rarity and her friends to help her fit in. Her makeover ends in a disastrous dance, after which Sandbar reassures her that he invited her because he likes her as she is. She also confronts her fear of spiders in What Lies Beneath, befriending a spider named Spindle and asking the spiders to help locate her classmates.",
   "aliases": [],
   "appearance": "A yak.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "She’s All Yak (S9E7)"
+    "She’s All Yak (S9E7)",
+    "What Lies Beneath (S8E22)"
   ],
   "namingHistory": "The cited episode identifies this character by name.",
   "sources": [
@@ -64,9 +65,21 @@
     {
       "url": "https://www.deviantart.com/jacksykes/art/Yona-1370431985",
       "label": "JackSykes — expressive pencil portrait of Yona, with horns and distinctive twin braids"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/She%27s_All_Yak",
+      "label": "She’s All Yak episode recap"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72298",
+      "label": "What Lies Beneath episode transcript"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=8mZuWYVTyGs",
+      "label": "Official She’s All Yak episode"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.188Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-01T22:33:00.000Z"
 }

@@ -4,12 +4,13 @@
   "slug": "gilda",
   "name": "Gilda",
   "status": "draft",
-  "profile": "### Gilda\n\nGilda is an old friend of Rainbow Dash. When she visits Ponyville in Griffon the Brush-Off, Rainbow spends time with her and Pinkie Pie feels left out.",
+  "profile": "### Gilda\n\nGilda first met Rainbow Dash at Junior Speedsters Flight Camp, where Rainbow helped the nervous young griffon gain confidence. Her later visit to Ponyville in Griffon the Brush-Off leaves Pinkie Pie feeling excluded and ends badly when Gilda’s hostility alienates Rainbow. In The Lost Treasure of Griffonstone, she sells scones while saving to leave her hometown. Pinkie helps improve her recipe and recognizes her underlying generosity; Gilda sets aside her resentment to rescue Rainbow Dash from the Abysmal Abyss instead of recovering the lost Idol of Boreas. The former friends reconcile.",
   "aliases": [],
   "appearance": "A griffon.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Griffon the Brush-Off (S1E5)"
+    "Griffon the Brush-Off (S1E5)",
+    "The Lost Treasure of Griffonstone (S5E8)"
   ],
   "namingHistory": "The cited episode identifies this character by name.",
   "sources": [
@@ -52,9 +53,17 @@
     {
       "url": "https://www.deviantart.com/assasinmonkey/art/You-DWEEBS-846724388",
       "label": "AssasinMonkey — You DWEEBS! (signed expressive painterly griffon)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-lost-treasure-of-griffonstone/umc.cmc.6vxe27zy3aznodn5tou9467lm",
+      "label": "The Lost Treasure of Griffonstone — licensed episode listing"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64434",
+      "label": "The Lost Treasure of Griffonstone episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.173Z",
-  "updatedAt": "2027-01-01T08:26:23.159Z"
+  "updatedAt": "2027-01-01T22:33:00.000Z"
 }
