@@ -10,8 +10,13 @@
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.equestriadaily.com/2016/05/comic-all-well-that-pays-well-nyxs.html",
+      "label": "Edowaado — All Well That Pays Well (fan comic, Equestria Daily feature linking original artist post)"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-11-11T19:05:40.659Z",
-  "updatedAt": "2026-11-11T19:05:40.659Z"
+  "updatedAt": "2027-01-01T04:31:55Z"
 }
