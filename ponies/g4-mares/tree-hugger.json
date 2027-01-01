@@ -4,7 +4,7 @@
   "slug": "tree-hugger",
   "name": "Tree Hugger",
   "status": "draft",
-  "profile": "### Tree Hugger\n\nTree Hugger is Fluttershy’s friend and guest at the Grand Galloping Gala. Discord feels left out when he learns Fluttershy invited her; Tree Hugger stays relaxed around some of the gala’s more unusual arrivals.",
+  "profile": "### Tree Hugger\n\nTree Hugger is a mellow earth pony who shares Fluttershy’s interest in unusual creatures. Fluttershy invites her to the Grand Galloping Gala in Make New Friends but Keep Discord, and Tree Hugger’s relaxed, meditative outlook sharply contrasts with Discord’s jealousy. When the Smooze overwhelms the gala with its green slime, she recognizes that the creature responds to soothing vibrations and calms it without magic. Discord eventually apologizes to her after Fluttershy explains that a pony can have different friends for different interests.",
   "aliases": [],
   "appearance": "A green earth pony with a long red-orange mane.",
   "speakingStatus": "Speaking role.",
@@ -60,9 +60,17 @@
     {
       "url": "https://www.deviantart.com/scorpion-89/art/Tree-Hugger-and-Zephyr-Breeze-613859003",
       "label": "Scorpion-89 — Tree Hugger and Zephyr Breeze, fan illustration"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64433",
+      "label": "Make New Friends but Keep Discord — community episode transcript"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e07&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Make New Friends but Keep Discord — alternate community transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.210Z",
-  "updatedAt": "2027-01-01T07:26:05.392Z"
+  "updatedAt": "2027-01-01T23:55:48.898Z"
 }

@@ -4,12 +4,13 @@
   "slug": "photo-finish",
   "name": "Photo Finish",
   "status": "draft",
-  "profile": "### Photo Finish\n\nPhoto Finish is a fashion photographer. In Green Isn’t Your Color, a visit to Rarity’s boutique turns Fluttershy into a fashion model.",
+  "profile": "### Photo Finish\n\nPhoto Finish is a famous fashion photographer with a commanding personality and an eye for unusual models. In Green Isn’t Your Color, she visits Rarity’s boutique but becomes captivated by the shy Fluttershy rather than by the clothing itself. Photo Finish turns Fluttershy’s reluctance into a fashionable pose, managing a sudden modeling career that draws widespread public attention until Fluttershy decides to quit. In Honest Apple, she joins Hoity Toity and Applejack as a judge of Rarity’s fashion contest and favors the avant-garde designs of Starstreak.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Green Isn’t Your Color.",
   "appearances": [
-    "Green Isn’t Your Color"
+    "Green Isn’t Your Color",
+    "Honest Apple (S7E9)"
   ],
   "namingHistory": "",
   "sources": [
@@ -60,9 +61,21 @@
     {
       "url": "https://www.deviantart.com/xsatanielx/art/Photo-Finish-%28art%29-861356230",
       "label": "xSatanielx — Photo Finish (art), signed portrait with raised sunglasses"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e20&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Green Isn’t Your Color — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68360",
+      "label": "Honest Apple — community episode transcript"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Photo_Finish",
+      "label": "My Little Wiki — character and merchandise reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.862Z",
-  "updatedAt": "2027-01-01T07:26:05.381Z"
+  "updatedAt": "2027-01-01T23:55:48.898Z"
 }

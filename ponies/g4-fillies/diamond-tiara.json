@@ -4,7 +4,7 @@
   "slug": "diamond-tiara",
   "name": "Diamond Tiara",
   "status": "draft",
-  "profile": "### Diamond Tiara\n\nDiamond Tiara is a Ponyville school filly who often belittles the Cutie Mark Crusaders. After losing a school election in Crusaders of the Lost Mark, she reveals more of the pressure she feels at home. The Crusaders help her reconsider how she treats her classmates.",
+  "profile": "### Diamond Tiara\n\nDiamond Tiara is the socially ambitious daughter of Filthy Rich and Spoiled Rich, known at Ponyville’s school for mocking classmates who have not earned their cutie marks. Her pursuit of popularity is shaped by her mother’s insistence that she associate only with ponies of high status. In Crusaders of the Lost Mark, she loses a student election to Pipsqueak and alienates her closest friend Silver Spoon. The Cutie Mark Crusaders recognize her insecurity and help her discover that her influence can be used to help others. She stands up to her mother, obtains her father’s support for new playground equipment, and accepts the Crusaders as friends.",
   "aliases": [],
   "appearance": "A pink earth pony filly with a two-tone mane and a tiara.",
   "speakingStatus": "Speaking role.",
@@ -44,9 +44,21 @@
     {
       "url": "https://www.deviantart.com/vanillaghosties/art/Reformation-Buddies-570088310",
       "label": "VanillaGhosties — Reformation Buddies, pony-form fan illustration with Sunset Shimmer"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e18&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Crusaders of the Lost Mark — community episode transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/09/23/cookie-fonster-reviews-every-mlp-episode-part-54-crusaders-of-the-lost-mark/",
+      "label": "Cookie Fonster — Crusaders of the Lost Mark episode scene analysis"
+    },
+    {
+      "url": "https://www.deviantart.com/pearlie-pie/art/Commission%3A-diamond-tiara-318433023",
+      "label": "Pearlie-pie — Diamond Tiara commission (playful glowing crown and other fillies)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.229Z",
-  "updatedAt": "2027-01-01T08:55:36.869Z"
+  "updatedAt": "2027-01-01T23:55:48.898Z"
 }

@@ -4,7 +4,7 @@
   "slug": "lightning-dust",
   "name": "Lightning Dust",
   "status": "draft",
-  "profile": "### Lightning Dust\n\nLightning Dust trains with Rainbow Dash at the Wonderbolts Academy. They both enjoy flying fast, but Lightning Dust takes risks that endanger Rainbow’s friends. She later leads the team in The Washouts.",
+  "profile": "### Lightning Dust\n\nLightning Dust is a daring, highly competitive pegasus who enters the Wonderbolts Academy alongside Rainbow Dash. Their instructor Spitfire pairs them, naming Lightning Dust the lead pony because of her willingness to push beyond expected limits. Her reckless maneuvers put fellow cadets and Rainbow’s friends in danger, costing her place at the academy. In The Washouts, she leads a stunt-flying team of former Wonderbolt trainees whose disregard for safety attracts Scootaloo. When a dangerous stunt threatens the filly, Rainbow Dash intervenes, exposing the difference between fearless flying and responsibility for others.",
   "aliases": [],
   "appearance": "A teal pegasus with a yellow-orange mane.",
   "speakingStatus": "Speaking role.",
@@ -57,9 +57,29 @@
     {
       "url": "https://www.deviantart.com/ravio-li/art/Lightning-Dust-Watercolor-732232918",
       "label": "Ravio-li — Lightning Dust Watercolor (traditional watercolor portrait of green pegasus in flight)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63938",
+      "label": "Wonderbolts Academy — community episode transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=72296",
+      "label": "The Washouts — community episode transcript"
+    },
+    {
+      "url": "https://www.deviantart.com/sushiwacky/art/lightning-splash-831619280",
+      "label": "sushiwacky (formerly MirtaSH) — lightning splash (signed lightning-ring aerial poster)"
+    },
+    {
+      "url": "https://www.deviantart.com/mercurial64/art/Lightning-Dust-802533972",
+      "label": "Mercurial64 — Lightning Dust (shaded soaring portrait)"
+    },
+    {
+      "url": "https://www.deviantart.com/dragonataxia/art/To-the-sky-593672107",
+      "label": "DragonAtaxia — To the sky (sunset and cloud flight painting)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.225Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-01T23:55:48.898Z"
 }

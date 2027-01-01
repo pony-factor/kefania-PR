@@ -4,12 +4,13 @@
   "slug": "sapphire-shores",
   "name": "Sapphire Shores",
   "status": "draft",
-  "profile": "### Sapphire Shores\n\nSapphire Shores is a performer who visits Rarity’s boutique in A Dog and Pony Show. She tries on a gem-decorated outfit and asks Rarity for more stage costumes.",
+  "profile": "### Sapphire Shores\n\nSapphire Shores is a celebrated singer and stage performer who follows fashion magazines to discover promising designers. In A Dog and Pony Show, she commissions multiple gem-covered costumes from Rarity for her Equestria-wide Zigfilly Follies tour, setting off Rarity’s search for more gemstones. In For Whom the Sweetie Belle Toils, her next wardrobe becomes the focus of Sweetie Belle’s jealousy toward her sister, but Sweetie Belle ultimately helps salvage the costume presentation. Sapphire’s enthusiasm for a dolphin motif, her lucky animal, helps turn the performance outfits into a success.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in A Dog and Pony Show.",
   "appearances": [
-    "A Dog and Pony Show"
+    "A Dog and Pony Show",
+    "For Whom the Sweetie Belle Toils (S4E19)"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +49,17 @@
     {
       "url": "https://www.deviantart.com/mewball/art/Saphire-Shores-477023828",
       "label": "Mewball — Saphire Shores (2014 colorful performer illustration)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51818",
+      "label": "A Dog and Pony Show — community episode transcript"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e19&tv-show=my-little-pony-friendship-is-magic",
+      "label": "For Whom the Sweetie Belle Toils — community episode transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.863Z",
-  "updatedAt": "2027-01-01T07:26:05.386Z"
+  "updatedAt": "2027-01-01T23:55:48.898Z"
 }
