@@ -4,12 +4,14 @@
   "slug": "doctor-caballeron",
   "name": "Doctor Caballeron",
   "status": "draft",
-  "profile": "### Doctor Caballeron\n\nDoctor Caballeron is Daring Do’s rival. In Daring Doubt, he enlists Fluttershy by telling her his side of their dispute.",
+  "profile": "### Doctor Caballeron\n\nDoctor Caballeron is a treasure hunter and longtime rival of Daring Do who pursues ancient artifacts for profit. In Daring Don’t, he attempts to take a powerful ring and sell it to Ahuizotl; in Stranger Than Fan Fiction, he captures Rainbow Dash and Quibble Pants to lure Daring Do into a trap. Writing his own account of their adventures in Daring Doubt, he earns Fluttershy’s sympathy until a magical truth talisman reveals his motives. Her willingness to help encourages him to reconsider his behavior, and the rivals acknowledge Ahuizotl’s role in protecting his homeland’s treasures.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Daring Doubt"
+    "Daring Doubt",
+    "Daring Don't (S4E4)",
+    "Stranger Than Fan Fiction (S6E13)"
   ],
   "namingHistory": "",
   "sources": [
@@ -36,9 +38,25 @@
     {
       "url": "https://www.deviantart.com/vinylbecks/art/Daring-Do-and-the-Golden-Dragon-Claw-803995136",
       "label": "VinylBecks — Daring Do and the Golden Dragon Claw, Skyrim-inspired adventure fan illustration (2019)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/daring-dont/umc.cmc.ebh4f6bpj9s84awp5p8ehkbt",
+      "label": "Apple TV — licensed Daring Don't"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e04&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Daring Don't — fan transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74156",
+      "label": "Stranger Than Fan Fiction — fan transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74216",
+      "label": "Daring Doubt — fan transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.313Z",
-  "updatedAt": "2027-01-01T07:57:14.905Z"
+  "updatedAt": "2027-01-01T21:56:02.485Z"
 }

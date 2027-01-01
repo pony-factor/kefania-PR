@@ -4,7 +4,7 @@
   "slug": "zephyr-breeze",
   "name": "Zephyr Breeze",
   "status": "draft",
-  "profile": "### Zephyr Breeze\n\nZephyr Breeze is Fluttershy’s brother. After she encourages him to leave their parents’ home he moves in with her. She sets limits while helping him confront his fear of failure.",
+  "profile": "### Zephyr Breeze\n\nZephyr Breeze is Fluttershy’s younger brother, a talkative pegasus who leaves mane-therapy school and relies on his indulgent parents. In Flutter Brutter, Fluttershy insists that he support himself. After giving up on several jobs, he admits that his apparent laziness masks a fear of failure. Encouraged by Fluttershy and Rainbow Dash, he works through his doubts and returns to his training, eventually graduating.",
   "aliases": [],
   "appearance": "A pale aquamarine pegasus with a pale blond mane that he wears tied up.",
   "speakingStatus": "Speaking role.",
@@ -44,9 +44,17 @@
     {
       "url": "https://www.deviantart.com/cyanlightning/art/Fluttershy-and-Zephyr-Breeze-Sleeping-806230189",
       "label": "CyanLightning — Fluttershy and Zephyr Breeze - Sleeping, sibling illustration (2019)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64764",
+      "label": "Flutter Brutter — fan transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2023/02/10/cookie-fonster-reviews-every-mlp-episode-part-66-applejacks-day-off-flutter-brutter/",
+      "label": "Cookie Fonster — community episode analysis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.059Z",
-  "updatedAt": "2027-01-01T07:26:05.392Z"
+  "updatedAt": "2027-01-01T21:56:02.481Z"
 }

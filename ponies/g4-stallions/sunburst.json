@@ -4,7 +4,7 @@
   "slug": "sunburst",
   "name": "Sunburst",
   "status": "draft",
-  "profile": "### Sunburst\n\nSunburst is Starlight Glimmer’s childhood friend. When they reunite in The Crystalling, he admits that he did not become the successful wizard she expected.",
+  "profile": "### Sunburst\n\nSunburst is Starlight Glimmer’s childhood friend, whose departure for Princess Celestia’s magic school leaves her afraid of losing friends. Their reunion in The Crystalling reveals that his impressive knowledge of magical theory has not translated into powerful spellcasting. When Flurry Heart shatters the Crystal Heart, he uses that knowledge to devise a way to repair it and temper her extraordinary magic through the Crystalling ceremony. Cadance and Shining Armor choose him as Flurry Heart’s crystaller, and he and Starlight reconnect after sharing their insecurities.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
@@ -76,9 +76,21 @@
     {
       "url": "https://www.deviantart.com/ratlovera/art/Sunburst-812936174",
       "label": "Ratlovera — Sunburst reading, stylized illustration (2019)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s06e01&tv-show=my-little-pony-friendship-is-magic",
+      "label": "The Crystalling — fan transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64755",
+      "label": "The Crystalling — fan transcript"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/the-crystalling---part-2/umc.cmc.sccfe7puscm67w1hzhfwa0kp",
+      "label": "Apple TV — licensed The Crystalling Part 2"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T09:51:06.212Z",
-  "updatedAt": "2027-01-01T07:26:05.391Z"
+  "updatedAt": "2027-01-01T21:56:02.481Z"
 }

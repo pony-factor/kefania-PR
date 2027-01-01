@@ -4,7 +4,7 @@
   "slug": "maud-pie",
   "name": "Maud Pie",
   "status": "draft",
-  "profile": "### Maud Pie\n\nMaud Pie is Pinkie Pie’s sister. When Maud visits Ponyville, Pinkie hopes Maud and her friends will get along. In Rock Solid Friendship, Pinkie tries to show her that Ponyville offers more than rocks.",
+  "profile": "### Maud Pie\n\nMaud Pie is Pinkie Pie’s stoic sister, a rock specialist whose affection is evident in her literal sense of humor and the sisters’ tradition of making rock-candy necklaces. Her beloved pet is a stone named Boulder. After earning her rocktorate in Rock Solid Friendship, she considers settling in Ponyville. Pinkie struggles to find her friends, but Maud naturally connects with Starlight Glimmer and eventually chooses a home near town. The sisters’ different temperaments belie their enduring devotion to one another.",
   "aliases": [
     "Maud"
   ],
@@ -98,9 +98,21 @@
     {
       "url": "https://www.deviantart.com/nemo2d/art/Draw-Me-Like-One-of-Your-French-Rocks-720250570",
       "label": "Nemo2D — Draw Me Like One of Your French Rocks (2017 painterly humorous pose in a room with rock paintings)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64024",
+      "label": "Maud Pie — fan transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=68351",
+      "label": "Rock Solid Friendship — fan transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2023/10/27/cookie-fonster-reviews-every-mlp-episode-part-78-a-flurry-of-emotions-rock-solid-friendship/",
+      "label": "Cookie Fonster — community episode analysis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.532Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-01T21:56:02.481Z"
 }

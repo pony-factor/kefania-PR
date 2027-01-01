@@ -4,14 +4,14 @@
   "slug": "clear-sky",
   "name": "Clear Sky",
   "status": "draft",
-  "profile": "### Clear Sky\n\nClear Sky is the G4 pony a [fan scene index](https://ponerpics.org/images/2033850) identifies alongside Quibble Pants and Rainbow Dash in [Common Ground](https://tv.apple.com/fi/episode/common-ground/umc.cmc.12kppblfghqf2ytao7atsrt40?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j). The licensed episode listing supplies the episode context, while the scene index supplies the character name.",
+  "profile": "### Clear Sky\n\nClear Sky is Wind Sprint’s mother and Quibble Pants’s partner. In Common Ground, the three visit a buckball tournament, and Clear Sky recognizes the strain caused by Quibble’s attempts to seem athletic. She encourages him to be himself and supports their effort to connect without replacing Wind Sprint’s father. Clear Sky is voiced by Meredith Salenger, whose husband Patton Oswalt and daughter Alice Oswalt play Quibble and Wind Sprint.",
   "aliases": [],
   "appearance": "",
-  "speakingStatus": "",
+  "speakingStatus": "Speaking role, voiced by Meredith Salenger.",
   "appearances": [
     "Common Ground (fan-indexed scene)"
   ],
-  "namingHistory": "The catalog and fan scene index use Clear Sky; the licensed listing does not credit that name.",
+  "namingHistory": "Named in episode cast credits and fan scene indexes.",
   "sources": [
     {
       "url": "https://ponerpics.org/images/2033850",
@@ -28,9 +28,17 @@
     {
       "url": "https://www.deviantart.com/julunis14/art/Memories-2-Season-9-C-mon-dad-let-s-play-796418556",
       "label": "Julunis14 — Memories #2: C'mon dad, let's play! (Clear Sky, Quibble Pants, and Wind Sprint family portrait)"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt10084444/fullcredits/",
+      "label": "Common Ground — episode cast listing"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Common_Ground",
+      "label": "My Little Wiki — episode synopsis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T12:54:28.787Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-01T21:56:02.481Z"
 }

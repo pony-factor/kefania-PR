@@ -4,12 +4,13 @@
   "slug": "cranky-doodle-donkey",
   "name": "Cranky Doodle Donkey",
   "status": "draft",
-  "profile": "### Cranky Doodle Donkey\n\nCranky Doodle Donkey moves to Ponyville and wants to be left alone. Pinkie Pie keeps trying to befriend him, then learns he has been looking for Matilda and helps reunite them.",
+  "profile": "### Cranky Doodle Donkey\n\nCranky Doodle Donkey arrives in Ponyville hoping to settle down after years of searching for Matilda, whom he met at a Grand Galloping Gala. Pinkie Pie’s relentless efforts overwhelm him, especially after she accidentally destroys his scrapbook, but they lead her to realize that Matilda already lives nearby. The reunion restores his spirits and earns Pinkie’s friendship. In Slice of Life, a misprinted invitation forces the couple to hold their wedding a day early, bringing together many of Ponyville’s usually background characters.",
   "aliases": [],
   "appearance": "Donkey.",
   "speakingStatus": "Speaking role in “A Friend in Deed.”",
   "appearances": [
-    "A Friend in Deed"
+    "A Friend in Deed",
+    "Slice of Life (S5E9)"
   ],
   "namingHistory": "",
   "sources": [
@@ -32,9 +33,17 @@
     {
       "url": "https://www.deviantart.com/3d4d/art/Cranky-Doodle-and-Matilda-528741895",
       "label": "3D4D — Cranky Doodle Donkey and Matilda fan artwork"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/slice-of-life/umc.cmc.2h2dvz0h82a2nkwv70lefix78",
+      "label": "Apple TV — licensed Slice of Life"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e09&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Slice of Life — fan transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T21:50:49.466Z",
-  "updatedAt": "2026-12-17T21:50:49.466Z"
+  "updatedAt": "2027-01-01T21:56:02.482Z"
 }

@@ -4,7 +4,7 @@
   "slug": "fancy-pants",
   "name": "Fancy Pants",
   "status": "draft",
-  "profile": "### Fancy Pants\n\nFancy Pants is a well-connected Canterlot pony. In Sweet and Elite, he invites Rarity to the Wonderbolts Derby and later praises the dress she made for Twilight Sparkle.",
+  "profile": "### Fancy Pants\n\nFancy Pants is an influential Canterlot socialite whose approval can shape the city’s fashionable circles. In Sweet and Elite, a chance meeting with Rarity leads him to invite her to the Wonderbolts Derby and introduces her to high society. Whereas some acquaintances look down on her Ponyville origins, Fancy Pants appreciates her friends’ warmth and admires the simple birthday dress she designed for Twilight. His reception of Rarity shows that social standing need not come at the expense of genuine talent or friendship.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
@@ -44,9 +44,17 @@
     {
       "url": "https://www.deviantart.com/little-broy-peep/art/MLP-Fancy-Pants-Plush-(commission)-1411782001",
       "label": "Little-Broy-Peep — handmade Fancy Pants minky plush in evening jacket, with monocle and embroidered crown mark"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63915",
+      "label": "Sweet and Elite — fan transcript"
+    },
+    {
+      "url": "https://animesuperhero.com/mlp-friendship-is-magic-sweet-and-elite-recap/",
+      "label": "Anime Superhero — contemporary episode review"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.305Z",
-  "updatedAt": "2027-01-01T10:25:33.190Z"
+  "updatedAt": "2027-01-01T21:56:02.485Z"
 }

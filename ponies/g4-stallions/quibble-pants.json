@@ -4,7 +4,7 @@
   "slug": "quibble-pants",
   "name": "Quibble Pants",
   "status": "draft",
-  "profile": "### Quibble Pants\n\nQuibble Pants meets Rainbow Dash at a Daring Do convention. Their preference for different parts of the series brings them into conflict. He later asks Rainbow Dash to help him connect with his partner’s sports-loving daughter.",
+  "profile": "### Quibble Pants\n\nQuibble Pants is an analytical Daring Do fan who prefers the puzzle-solving adventures of the original trilogy to the later action-oriented books. He and Rainbow Dash argue over their preferences at a Daring Do convention in Stranger Than Fan Fiction, then discover that they can enjoy different aspects of the same stories without sacrificing their friendship. In Common Ground, he struggles to impress his partner Clear Sky’s athletic daughter Wind Sprint, eventually learning that he can share her enthusiasm without pretending to be an athlete or replacing her father.",
   "aliases": [],
   "appearance": "A tan earth pony with a dark, gray-striped mane.",
   "speakingStatus": "Speaking role.",
@@ -40,9 +40,21 @@
     {
       "url": "https://www.deviantart.com/pfeffarooart/art/Quibble-Pants-859587395",
       "label": "pfeffarooart — Quibble Pants reading comics with Daring Do plush (2020)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=74156",
+      "label": "Stranger Than Fan Fiction — fan transcript"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/07/extended-synopsis-for-mlp-episode.html",
+      "label": "Equestria Daily — network episode synopsis and cast"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Common_Ground",
+      "label": "My Little Wiki — Common Ground episode synopsis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.058Z",
-  "updatedAt": "2027-01-01T07:57:14.904Z"
+  "updatedAt": "2027-01-01T21:56:02.480Z"
 }
