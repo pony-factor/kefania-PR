@@ -4,10 +4,10 @@
   "slug": "toe-tapper",
   "name": "Toe Tapper",
   "status": "draft",
-  "profile": "### Toe Tapper\n\nFan scene indexes identify Toe Tapper in an animated group scene in Filli Vanilli. The cited material does not establish a speaking role.",
+  "profile": "### Toe Tapper\n\nToe Tapper is the blue earth pony who sings tenor in the Pony Tones, a quartet with Rarity, Big Macintosh, and Torch Song. When Big Mac loses his voice before their animal-shelter benefit, Fluttershy sings the bass part from backstage; the group later makes room for her to sing openly. The episode credits and licensed Equestrian Odysseys card identify Toe Tapper by name.",
   "aliases": [],
   "appearance": "",
-  "speakingStatus": "",
+  "speakingStatus": "Named Pony Tones singer; individual spoken dialogue not verified.",
   "appearances": [
     "Filli Vanilli"
   ],
@@ -20,9 +20,21 @@
     {
       "url": "https://twibooru.org/405975",
       "label": "Fan scene index for Filli Vanilli"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/02/filli-vanilli-episode-followup.html",
+      "label": "Equestria Daily — episode follow-up and cast credits"
+    },
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/eo101/",
+      "label": "MLP Merch — Equestrian Odysseys licensed collectible card #101"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64020",
+      "label": "Filli Vanilli — fan transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-19T22:53:01.000Z",
-  "updatedAt": "2026-12-19T22:53:01.000Z"
+  "updatedAt": "2027-01-01T21:26:50.945Z"
 }

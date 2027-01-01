@@ -4,14 +4,15 @@
   "slug": "sea-breezie",
   "name": "Sea Breezie",
   "status": "draft",
-  "profile": "### Sea Breezie\n\nSea Breezie is an individually named G4 Breezie collectible in Hasbro's blind-bag toy line. The shared Breezie mold alone does not identify a character from the television series.",
+  "profile": "### Sea Breezie\n\nSea Breezie is Fluttershy’s tiny fairy-like companion in Hasbro’s Rainbow Power two-figure playset. The miniature is designed to fit inside a wearable locket supplied with a key, letting children carry the Breezie along with Fluttershy. Hasbro lists the pair in its fall 2014 and spring 2015 toy assortments. This is a merchandise identity, not the episode character Sea Breeze.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "No on-screen speaking role verified.",
   "appearances": [
-    "Hasbro G4 blind-bag merchandise"
+    "Rainbow Power Breezie Pack with Fluttershy (2014)",
+    "Cutie Mark Magic Breezie Pack with Fluttershy (2015)"
   ],
-  "namingHistory": "",
+  "namingHistory": "Hasbro’s product descriptions name her Sea Breezie.",
   "sources": [
     {
       "url": "https://data.mlpmerch.com/blind-bag-cards/pony/breezie/",
@@ -20,9 +21,21 @@
     {
       "url": "https://data.mlpmerch.com/blind-bags/body/breezie/",
       "label": "Hasbro Breezie figure index"
+    },
+    {
+      "url": "https://investor.hasbro.com/static-files/ec47cd5a-e967-4c4a-b58d-3032c76a196a#page=3",
+      "label": "Hasbro — fall 2014 multicharacter pack description"
+    },
+    {
+      "url": "https://investor.hasbro.com/static-files/496dcd25-a61b-4780-9451-132ea5508364#page=3",
+      "label": "Hasbro — spring 2015 multicharacter pack description"
+    },
+    {
+      "url": "https://toywiz.com/my-little-pony-friendship-is-magic-rainbow-power-fluttershy-sea-breezie-figure-2-pack/",
+      "label": "ToyWiz — photographed Fluttershy and Sea Breezie set"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T12:52:27.928Z",
-  "updatedAt": "2026-12-17T12:52:27.928Z"
+  "updatedAt": "2027-01-01T21:26:05.227Z"
 }

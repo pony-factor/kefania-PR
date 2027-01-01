@@ -4,14 +4,15 @@
   "slug": "cloudia-breezie",
   "name": "Cloudia Breezie",
   "status": "draft",
-  "profile": "### Cloudia Breezie\n\nCloudia Breezie is an individually named G4 Breezie collectible in Hasbro's blind-bag toy line. The shared Breezie mold alone does not identify a character from the television series.",
+  "profile": "### Cloudia Breezie\n\nCloudia Breezie is one of three fairy-like Breezies introduced in Hasbro’s 2014 Wave 11 blind-bag assortment alongside Sunny and Lilac Breezie. Collectors can identify her original figure by bag code AX; the UK Wave 11A edition uses AL. Her collector card establishes the merchandise name, but not an individual television appearance.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "No on-screen speaking role verified.",
   "appearances": [
-    "Hasbro G4 blind-bag merchandise"
+    "Hasbro Wave 11 (2014)",
+    "Hasbro Wave 11A (UK, 2014)"
   ],
-  "namingHistory": "",
+  "namingHistory": "Named on Hasbro’s 2014 collector card.",
   "sources": [
     {
       "url": "https://data.mlpmerch.com/blind-bag-cards/pony/breezie/",
@@ -20,9 +21,17 @@
     {
       "url": "https://data.mlpmerch.com/blind-bags/body/breezie/",
       "label": "Hasbro Breezie figure index"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/details/11w22/",
+      "label": "MLP Merch — named Wave 11 Cloudia Breezie collectible"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-11a/",
+      "label": "MLP Merch — UK Wave 11A releases and codes"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T12:52:27.925Z",
-  "updatedAt": "2026-12-17T12:52:27.925Z"
+  "updatedAt": "2027-01-01T21:26:05.226Z"
 }

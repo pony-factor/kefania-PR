@@ -4,7 +4,7 @@
   "slug": "trenderhoof",
   "name": "Trenderhoof",
   "status": "draft",
-  "profile": "### Trenderhoof\n\nTrenderhoof is a travel writer. Rarity hopes to impress him at Ponyville Days in Simple Ways, but he becomes interested in Applejack instead.",
+  "profile": "### Trenderhoof\n\nTrenderhoof is a celebrated travel writer who looks for novelty in overlooked everyday details. Rarity invites him to see her Ponyville Days preparations, hoping to win his affection, but the fashionable unicorn becomes infatuated with Applejack and the life at Sweet Apple Acres. His eagerness to give up writing for farming mirrors Rarity’s attempt to change herself to attract him. She ultimately reminds him that affection should not require becoming someone else.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Simple Ways.",
@@ -32,9 +32,17 @@
     {
       "url": "https://www.deviantart.com/arainmorn/art/Trenderhoof-451559413",
       "label": "ArainMorn — painterly Trenderhoof headshot"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2014/01/season-4-episode-13-simple-ways-press.html",
+      "label": "Equestria Daily — archived network episode announcement"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s04e13&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Simple Ways — fan transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.870Z",
-  "updatedAt": "2026-12-25T19:56:09.840Z"
+  "updatedAt": "2027-01-01T21:26:50.946Z"
 }

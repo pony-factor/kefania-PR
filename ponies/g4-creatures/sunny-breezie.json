@@ -4,14 +4,15 @@
   "slug": "sunny-breezie",
   "name": "Sunny Breezie",
   "status": "draft",
-  "profile": "### Sunny Breezie\n\nSunny Breezie is an individually named G4 Breezie collectible in Hasbro's blind-bag toy line. The shared Breezie mold alone does not identify a character from the television series.",
+  "profile": "### Sunny Breezie\n\nSunny Breezie joins Cloudia and Lilac Breezie in the miniature Wave 11 assortment of 2014. Her bag code is AY in the original wave and AM in the UK Wave 11A release. Collector cards from the US, EU, and UK identify her by name, but a distinct television role remains unverified.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "No on-screen speaking role verified.",
   "appearances": [
-    "Hasbro G4 blind-bag merchandise"
+    "Hasbro Wave 11 (2014)",
+    "Hasbro Wave 11A (UK, 2014)"
   ],
-  "namingHistory": "",
+  "namingHistory": "Named on Hasbro’s collector cards.",
   "sources": [
     {
       "url": "https://data.mlpmerch.com/blind-bag-cards/pony/breezie/",
@@ -20,9 +21,21 @@
     {
       "url": "https://data.mlpmerch.com/blind-bags/body/breezie/",
       "label": "Hasbro Breezie figure index"
+    },
+    {
+      "url": "https://www.mlpmerch.com/2014/08/mlp-wave-11-blind-bag-codes-wave-11.html",
+      "label": "MLP Merch — contemporary report of named Wave 11 figures and codes"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bags/release/wave-11a/",
+      "label": "MLP Merch — UK Wave 11A releases and codes"
+    },
+    {
+      "url": "https://data.mlpmerch.com/blind-bag-cards/pony/sunny-breezie/",
+      "label": "MLP Merch — Sunny Breezie collector-card archive"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T12:52:27.926Z",
-  "updatedAt": "2026-12-17T12:52:27.926Z"
+  "updatedAt": "2027-01-01T21:26:05.226Z"
 }
