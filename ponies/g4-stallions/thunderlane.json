@@ -4,12 +4,13 @@
   "slug": "thunderlane",
   "name": "Thunderlane",
   "status": "draft",
-  "profile": "### Thunderlane\n\nThunderlane is a Wonderbolt and Rumble’s older brother. When Rumble worries that a cutie mark will limit what he can do, Thunderlane shows him that being a flyer hasn’t stopped him from enjoying cooking.",
+  "profile": "### Thunderlane\n\nThunderlane is a swift pegasus and Wonderbolt who looks after his younger brother Rumble. In Hurricane Fluttershy, he participates in Ponyville’s preparations for its water-lifting tornado, but falls ill with feather flu and must miss the actual attempt. By Marks and Recreation he has become Rumble’s idol; worried that his brother imitates him to the exclusion of all other interests, he visits the Crusaders’ summer camp. A ground-based version of a Wonderbolt obstacle course tempts Rumble back, while Thunderlane explains that taking turns cooking at Wonderbolt headquarters has uncovered another interest. His storm-cloud-and-lightning cutie mark also appears on toys such as the Soaring Pegasus Set.",
   "aliases": [],
   "appearance": "Pegasus.",
   "speakingStatus": "Speaking character.",
   "appearances": [
-    "Marks and Recreation (S7E21)"
+    "Marks and Recreation (S7E21)",
+    "Hurricane Fluttershy"
   ],
   "namingHistory": "",
   "sources": [
@@ -72,9 +73,21 @@
     {
       "url": "https://www.equestriadaily.com/2015/09/drawfriend-stuff-1659-frugal-horse.html",
       "label": "BuizelCream — Best Brothers (Thunderlane and Rumble) (featured artwork #10; brothers flying together)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63927",
+      "label": "Hurricane Fluttershy — dialogue transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=186223",
+      "label": "Marks and Recreation — dialogue transcript"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Thunderlane",
+      "label": "Collector reference — Thunderlane"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T18:02:34.227Z",
-  "updatedAt": "2027-01-01T06:56:08.726Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

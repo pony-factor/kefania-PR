@@ -4,7 +4,7 @@
   "slug": "berry-punch",
   "name": "Berry Punch",
   "status": "draft",
-  "profile": "### Berry Punch\n\nBerry Punch is the plum-pink background pony with a berry-themed cutie mark in this [illustrated color guide](https://mlpvector.club/cg/pony/v/358-Berry-Punch). Fan indexes identify her in the [Ponyville crowd](https://twibooru.org/3417873) in *The Cutie Mark Chronicles* and the [audience](https://twibooru.org/2629182) in *On Your Marks*.",
+  "profile": "### Berry Punch\n\nBerry Punch is the plum-pink background pony with a berry-themed cutie mark, shown in this [illustrated color guide](https://mlpvector.club/cg/pony/v/358-Berry-Punch). She is recognizable in groups of Ponyville residents, including the [crowd in The Cutie Mark Chronicles](https://twibooru.org/3417873) and [audience in On Your Marks](https://twibooru.org/2629182). Her fan-familiar name also appears on a Series 2 trading card and a Crystal Games collectible card; the related merchandise pony Berryshine resembles her, but the collector index distinguishes the two names after Berry Punch’s named trading-card release.",
   "aliases": [],
   "appearance": "Plum-pink show pony with a berry-themed cutie mark (illustrated fan color guide).",
   "speakingStatus": "",
@@ -61,9 +61,21 @@
     {
       "url": "https://www.deviantart.com/sparkytopia/art/Hello-from-Berry-Punch-1330861317",
       "label": "sparkytopia — Hello from Berry Punch (2026 fan illustration)"
+    },
+    {
+      "url": "https://data.mlpmerch.com/tc/details/s237/",
+      "label": "Berry Punch — Series 2 trading card"
+    },
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/tcg33/",
+      "label": "Berry Punch — Crystal Games collectible card"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Berryshine",
+      "label": "Collector reference — Berryshine and Berry Punch"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T04:23:24.539Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

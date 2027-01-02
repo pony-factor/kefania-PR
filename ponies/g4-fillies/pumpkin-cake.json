@@ -4,7 +4,7 @@
   "slug": "pumpkin-cake",
   "name": "Pumpkin Cake",
   "status": "draft",
-  "profile": "### Pumpkin Cake\n\nPumpkin Cake is a unicorn foal and the daughter of Mr. and Mrs. Cake. In “Baby Cakes,” Pinkie Pie volunteers to watch Pumpkin and her twin brother, Pound Cake, and learns how much work caring for two foals can be.",
+  "profile": "### Pumpkin Cake\n\nPumpkin Cake is the unicorn daughter of Cup Cake and Carrot Cake and the twin sister of the pegasus Pound Cake. In Baby Cakes, Pinkie Pie offers to watch the twins, expecting that caring for them will be as easy as playing with them. Pumpkin has a habit of chewing objects and, as Rarity warns, infant unicorns can experience unpredictable bursts of magic. The combination of Pumpkin’s magic and Pound’s flight leaves Pinkie exhausted. When the Cakes return, Pinkie has finally managed the twins’ care and accepts their offer to babysit again.",
   "aliases": [],
   "appearance": "Unicorn foal.",
   "speakingStatus": "Infant vocalizations in “Baby Cakes”; no spoken dialogue claimed.",
@@ -40,9 +40,17 @@
     {
       "url": "https://www.deviantart.com/akirmijaanit/art/MLP-next-gen-Grown-up-Pound-and-Pumpkin-Cake-679688648",
       "label": "AkirmiJaanit — Grown-up Pound and Pumpkin Cake, alternate adult fan designs (2017)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e13&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Baby Cakes — dialogue transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2148355/characters/nm0508877/",
+      "label": "Pumpkin Cake — cast and dialogue reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T20:56:14.140Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

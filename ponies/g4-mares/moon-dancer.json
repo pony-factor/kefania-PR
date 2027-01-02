@@ -4,7 +4,7 @@
   "slug": "moon-dancer",
   "name": "Moon Dancer",
   "status": "draft",
-  "profile": "### Moon Dancer\n\nMoon Dancer is one of Twilight’s old friends in Canterlot. In Amending Fences she is initially reluctant to talk when Twilight returns, but the visit helps her reconnect with others.",
+  "profile": "### Moon Dancer\n\nMoon Dancer is a bookish unicorn who grew up studying alongside Twilight Sparkle and introduced her to classic works of magic. She was becoming more outgoing before Twilight ignored her invitation to a party and moved to Ponyville. In Amending Fences, she has become so withdrawn that she rarely leaves home except for the library. Twilight bonds with her again over a magical study method devised by Haycartes, then enlists Pinkie Pie to organize a second party. Moon Dancer explains how deeply the original rejection hurt her; Twilight’s sincere apology and the presence of her old friends, sister, librarian, and bookseller help her open up again.",
   "aliases": [],
   "appearance": "A cream unicorn with round glasses and a red mane with purple streaks.",
   "speakingStatus": "Speaking role.",
@@ -60,9 +60,17 @@
     {
       "url": "https://www.deviantart.com/darksly-z/art/Moon-Dancer-%5BComm-Reward%5D-781934677",
       "label": "Darksly-z — Moon Dancer (glasses, sweater, and library portrait)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e12&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Amending Fences — dialogue transcript"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Amending_Fences",
+      "label": "Episode synopsis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T03:53:53.535Z",
-  "updatedAt": "2027-01-01T20:52:35.055Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

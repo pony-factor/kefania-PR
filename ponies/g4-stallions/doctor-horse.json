@@ -4,14 +4,14 @@
   "slug": "doctor-horse",
   "name": "Doctor Horse",
   "status": "draft",
-  "profile": "### Doctor Horse\n\nAt Ponyville Hospital, Doctor Horse treats Rainbow Dash after she breaks a wing and tells her she will need to stay for a few days. When she tries to get readmitted to finish a book, he recognizes that her wing is fine.",
+  "profile": "### Doctor Horse\n\nAt Ponyville Hospital, Doctor Horse treats Rainbow Dash after she breaks a wing and tells her she will need to stay for a few days. When she tries to get readmitted to finish a book, he recognizes that her wing is fine.\n\nA community comic-character index associates a differently designed earth-pony physician in IDW’s Friendship Is Magic #81 (page 5), Dr. Greymare, with Doctor Horse. It also identifies the doctor who treats Granny Smith’s hip in Friends Forever #27. This is a cross-media community identification; the different designs should not be treated as proof of two distinct characters.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking character.",
   "appearances": [
     "Read It and Weep (S2E16)"
   ],
-  "namingHistory": "",
+  "namingHistory": "Doctor Horse is the hospital doctor; the community comic-character index identifies the Dr. Greymare name with his comic appearance.",
   "sources": [
     {
       "label": "Read It and Weep (S2E16) — licensed episode",
@@ -24,9 +24,13 @@
     {
       "url": "https://www.deviantart.com/kazmuun/art/Drawing-every-pony-130-505-%28-Doctor-Horse-%29-975131519",
       "label": "kazmuun — Drawing every pony 130/505: Doctor Horse (earth pony fan redesign)"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/Doctor_Horse",
+      "label": "Community character and comic appearance index"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T18:54:44.793Z",
-  "updatedAt": "2026-12-30T17:57:21.965Z"
+  "updatedAt": "2027-01-02T02:24:55.045Z"
 }

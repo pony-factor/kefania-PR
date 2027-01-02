@@ -4,8 +4,10 @@
   "slug": "fleur-de-lis",
   "name": "Fleur de Lis",
   "status": "draft",
-  "profile": "### Fleur de Lis\n\nFleur de Lis is the tall unicorn who accompanies Fancy Pants when he meets Rarity in Canterlot.",
-  "aliases": [],
+  "profile": "### Fleur de Lis\n\nFleur de Lis is the tall, slender unicorn who accompanies Fancy Pants when Rarity meets him in Sweet and Elite. She appears comfortable amid the fashionable social circles of Canterlot, commenting on Rarity’s expensive tastes and striking elegant poses as the conversation unfolds. She is recognizable by her white coat, pale-pink mane, and stylized fleur-de-lis cutie mark. Licensed merchandise uses the name Fleur Dis Lee, for example on a Friends Forever collectible card featuring her as a spectator.",
+  "aliases": [
+    "Fleur Dis Lee"
+  ],
   "appearance": "",
   "speakingStatus": "",
   "appearances": [
@@ -68,9 +70,21 @@
     {
       "url": "https://www.deviantart.com/horsewithacoat/art/Fleur-1329730727",
       "label": "HorseWithACoat — Fleur in an original graceful full-body digital silhouette with lavender-pink backdrop"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63915",
+      "label": "Sweet and Elite — dialogue transcript"
+    },
+    {
+      "url": "https://data.mlpmerch.com/ccg/details/ff41/",
+      "label": "Licensed Fleur Dis Lee collectible card"
+    },
+    {
+      "url": "https://archive.baltosource.org/little_pony/en/chars/52839.html",
+      "label": "Community character design and naming reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.306Z",
-  "updatedAt": "2027-01-01T08:55:36.907Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

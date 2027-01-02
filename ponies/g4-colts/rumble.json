@@ -4,12 +4,13 @@
   "slug": "rumble",
   "name": "Rumble",
   "status": "draft",
-  "profile": "### Rumble\n\nIn Marks and Recreation, Rumble attends the Cutie Mark Crusaders’ day camp but pushes back against earning a mark. He worries that it will lock him into a single activity. His older brother Thunderlane helps show him that a special talent need not rule out other interests.",
+  "profile": "### Rumble\n\nRumble is the younger brother of Thunderlane and hopes to become an accomplished flyer like him. In Hurricane Fluttershy, he reports that Thunderlane is hospitalized with feather flu when Ponyville’s pegasi assemble to lift water to Cloudsdale. In Marks and Recreation, he deliberately performs poorly at activities at the Cutie Mark Crusaders’ camp, fearing that another special talent might obstruct his ambition to become a Wonderbolt. He starts a rival camp for ponies without marks, but their refusal to risk discovering their talents leaves them bored. Thunderlane shows him that even a Wonderbolt can enjoy cooking, and Rumble decides to try it rather than restrict himself to flying.",
   "aliases": [],
   "appearance": "A light-gray pegasus colt with a dark mane.",
   "speakingStatus": "Speaks and sings in Marks and Recreation.",
   "appearances": [
-    "Marks and Recreation (S7E21)"
+    "Marks and Recreation (S7E21)",
+    "Hurricane Fluttershy"
   ],
   "namingHistory": "",
   "sources": [
@@ -52,9 +53,21 @@
     {
       "url": "https://www.deviantart.com/seriousdog/art/100-episodes-of-MLP%21-540013239",
       "label": "seriousdog — 100 episodes of MLP! (2015 party ensemble; roster #29)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63927",
+      "label": "Hurricane Fluttershy — dialogue transcript"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=186223",
+      "label": "Marks and Recreation — dialogue transcript"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Thunderlane",
+      "label": "Collector reference — Thunderlane"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T05:49:45.306Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }

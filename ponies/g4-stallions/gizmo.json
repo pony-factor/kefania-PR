@@ -4,14 +4,14 @@
   "slug": "gizmo",
   "name": "Gizmo",
   "status": "draft",
-  "profile": "### Gizmo\n\nGizmo is the white stallion with a bow tie, glasses, buck teeth, and a small moustache whom Rarity persuades to give Fluttershy his asparagus in [_Putting Your Hoof Down_](https://tv.apple.com/us/episode/putting-your-hoof-down/umc.cmc.4qnymhj7uhdbqc3zfl4wdcp5z), according to [his fan profile](https://archive.baltosource.org/little_pony/en/chars/52843.html). The same profile says the name is not spoken in the episode.",
+  "profile": "### Gizmo\n\nGizmo is the white stallion with a bow tie, glasses, buck teeth, and a small moustache whom Rarity persuades to give Fluttershy his asparagus in [_Putting Your Hoof Down_](https://tv.apple.com/us/episode/putting-your-hoof-down/umc.cmc.4qnymhj7uhdbqc3zfl4wdcp5z), according to [his fan profile](https://archive.baltosource.org/little_pony/en/chars/52843.html). The same profile says the name is not spoken in the episode.\n\nComic character indexing also identifies Gizmo, known to fans as Poindexter or Gyro, as a player in the Oubliettes & Ogres game in IDW’s Friendship Is Magic #11. Lejandar Gygax is the game persona rather than a second everyday pony.",
   "aliases": [],
   "appearance": "White coat, brown-rimmed glasses, green bow tie, small moustache, and buck teeth, according to the fan profile.",
   "speakingStatus": "Individual dialogue and voice credit not verified.",
   "appearances": [
     "Putting Your Hoof Down"
   ],
-  "namingHistory": "Gizmo is used by the fan profile; its claim of a comic appearance is not independently verified.",
+  "namingHistory": "Gizmo is a fan-index name. Lejandar Gygax is identified as his in-game comic persona by the community comic index.",
   "sources": [
     {
       "url": "https://tv.apple.com/us/episode/putting-your-hoof-down/umc.cmc.4qnymhj7uhdbqc3zfl4wdcp5z",
@@ -20,9 +20,17 @@
     {
       "url": "https://archive.baltosource.org/little_pony/en/chars/52843.html",
       "label": "Fan character profile and visual description"
+    },
+    {
+      "url": "https://mlp.huijiwiki.com/wiki/%E5%BE%B7%E5%85%8B%E6%96%AF%E7%89%B9",
+      "label": "Community index — comic game role and character aliases"
+    },
+    {
+      "url": "https://www.goodreads.com/book/show/18660450-my-little-pony",
+      "label": "Reader review of the comic issue"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-24T01:54:33.610Z",
-  "updatedAt": "2026-12-24T01:54:33.610Z"
+  "updatedAt": "2027-01-02T02:24:55.045Z"
 }

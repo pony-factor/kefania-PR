@@ -4,13 +4,15 @@
   "slug": "twinkleshine",
   "name": "Twinkleshine",
   "status": "draft",
-  "profile": "### Twinkleshine\n\nTwinkleshine is the pale unicorn with pink curls in the [trio with Minuette and Lemon Hearts](https://twibooru.org/2274629) when Twilight reconnects with her old Canterlot friends in *Amending Fences*. An illustrated [Twinkleshine guide](https://mlpvector.club/cg/pony/v/16-Twinkleshine) helps pick her out; a fan index also identifies her in a [crowd in The Cutie Pox](https://twibooru.org/128122).",
+  "profile": "### Twinkleshine\n\nTwinkleshine is the pale unicorn with pink curls in the [trio with Minuette and Lemon Hearts](https://twibooru.org/2274629) when Twilight reconnects with her old Canterlot friends in Amending Fences. She initially invites Twilight to Moon Dancer’s party in the series premiere; years later, she helps Twilight locate the withdrawn Moon Dancer near the stadium. She is also one of Cadance’s original bridesmaids in A Canterlot Wedding. The name appears on a 2011 toy and is used in the season-five reunion. An [illustrated color guide](https://mlpvector.club/cg/pony/v/16-Twinkleshine) helps distinguish her; a fan index identifies her in a [crowd in The Cutie Pox](https://twibooru.org/128122).",
   "aliases": [],
   "appearance": "Pale unicorn with a curled pink mane, as shown in the indexed trio and illustrated fan guide.",
   "speakingStatus": "",
   "appearances": [
     "Amending Fences",
-    "The Cutie Pox"
+    "The Cutie Pox",
+    "Friendship Is Magic (series premiere)",
+    "A Canterlot Wedding"
   ],
   "namingHistory": "The catalog and the fan scene index identify this portrayal as Twinkleshine.",
   "sources": [
@@ -61,9 +63,21 @@
     {
       "url": "https://www.deviantart.com/cloudyglow/art/Elegant-Twinkleshine-873011376",
       "label": "CloudyGlow — Elegant Twinkleshine (2021 fan vector traced from S2E9)"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/Twinkleshine",
+      "label": "Collector reference — Twinkleshine"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e12&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Amending Fences — dialogue transcript"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/07/amending-fences-episode-followup.html",
+      "label": "Contemporary episode recap"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T04:23:24.539Z",
-  "updatedAt": "2026-12-29T12:54:45.067Z"
+  "updatedAt": "2027-01-02T02:25:21.261Z"
 }
