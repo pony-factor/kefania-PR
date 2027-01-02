@@ -4,14 +4,23 @@
   "slug": "blue-emerald",
   "name": "blue-emerald",
   "status": "draft",
-  "profile": "## Blue Emerald — G4 background Pegasus\n\n**Who she is:** A pale mint-green Pegasus mare with a blue mane and tail and brown eyes, glimpsed in a blue weather-team vest alongside Rainbow Dash's flyers during *Winter Wrap Up* (season 1, episode 11, approximately 15:59). She shares the Sassaflash/Parasol-style model, so her colors distinguish her from similar background mares.\n\n**Name and continuity:** She appears in the official *Friendship Is Magic* episode, but **“Blue Emerald” is a fan/wiki identification**, not a name spoken onscreen or verified from official merchandise. An archived screencap is also tagged “Meadow Rain”; that tag alone does not establish an official alias or alter ego. A palette-matching Gameloft texture has been reported, but does not establish a named playable appearance.\n\n**Voice and appearances:** *Winter Wrap Up* is her documented TV appearance. No individual dialogue, credited voice actor, or distinct singing part is verified.\n\n**Images and credits:** [Blue Emerald identification still (episode screenshot; My Little Pony Wiki file page)](https://mlp.fandom.com/wiki/File:Blue_Emerald_ID_S1E11.png) · [Cropped episode still tagged “Blue Emerald” and “Meadow Rain” (Ponerpics post)](https://ponerpics.org/images/2222525). These are show frames, not independently attributed fan illustrations; the archives are hosts, not the animation's creators. No reliably attributable standalone fan artwork or verified direct image file URL was found.\n\n**References:** [MLP Wiki's Pegasus list](https://mlp.fandom.com/wiki/List_of_ponies/Pegasus_ponies?page=6) · [Winter Wrap Up's weather-team list](https://mlp.fandom.com/wiki/Winter_Wrap_Up_%28event%29) · [Episode transcript](https://mlp.fandom.com/wiki/Transcripts/Winter_Wrap_Up).",
+  "profile": "## Blue Emerald\n\nA pale mint-green Pegasus mare with blue hair and brown eyes, Blue Emerald is cataloged in Rainbow Dash’s weather team during *Winter Wrap Up*; her blue vest marks her role. She resembles Sassaflash and Parasol, but her colors distinguish her.\n\n**Name and continuity:** She appears in the official *Friendship Is Magic* episode, but **“Blue Emerald” is a fan/wiki identification**, not a name spoken onscreen or verified from official merchandise. An archived screencap is also tagged “Meadow Rain”; that tag alone does not establish an official alias or alter ego. A palette-matching Gameloft texture has been reported, but does not establish a named playable appearance.\n\n**Voice and appearances:** *Winter Wrap Up* is her documented TV appearance. No individual dialogue, credited voice actor, or distinct singing part is verified.\n\n**Images and credits:** [Blue Emerald identification still (episode screenshot; My Little Pony Wiki file page)](https://mlp.fandom.com/wiki/File:Blue_Emerald_ID_S1E11.png) · [Cropped episode still tagged “Blue Emerald” and “Meadow Rain” (Ponerpics post)](https://ponerpics.org/images/2222525). These are show frames, not independently attributed fan illustrations; the archives are hosts, not the animation's creators. No reliably attributable standalone fan artwork or verified direct image file URL was found.\n\n**References:** [MLP Wiki's Pegasus list](https://mlp.fandom.com/wiki/List_of_ponies/Pegasus_ponies?page=6) · [Winter Wrap Up's weather-team list](https://mlp.fandom.com/wiki/Winter_Wrap_Up_%28event%29) · [Episode transcript](https://mlp.fandom.com/wiki/Transcripts/Winter_Wrap_Up).",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "",
   "appearances": [],
   "namingHistory": "",
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://tv.apple.com/us/episode/winter-wrap-up/umc.cmc.hb50azmtx0mr8jprf0i8v0ho?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j",
+      "label": "Winter Wrap Up — licensed episode context"
+    },
+    {
+      "url": "https://www.reddit.com/r/MLPIOS/comments/epfzrl",
+      "label": "Community episode-name index"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-23T18:28:11.849Z",
-  "updatedAt": "2026-10-23T18:28:11.849Z"
+  "updatedAt": "2027-01-02T02:56:25.713Z"
 }
