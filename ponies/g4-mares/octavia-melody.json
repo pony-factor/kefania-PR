@@ -4,12 +4,13 @@
   "slug": "octavia-melody",
   "name": "Octavia Melody",
   "status": "draft",
-  "profile": "### Octavia Melody\n\nOctavia plays the cello. In Slice of Life, she and DJ Pon-3 collaborate on music for Cranky and Matilda’s wedding.",
+  "profile": "### Octavia Melody\n\nOctavia Melody is an earth pony cellist first seen performing at the Grand Galloping Gala in The Best Night Ever. In Slice of Life, she rehearses for Cranky and Matilda’s wedding but finds the customary wedding music too ordinary. DJ Pon-3 helps blend her cello with electronic rhythms, creating an unconventional arrangement and a lively ride to the ceremony. Their contrasting musical tastes make them a memorable Ponyville duo.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Slice of Life.",
   "appearances": [
-    "Slice of Life"
+    "Slice of Life",
+    "The Best Night Ever (S1E26)"
   ],
   "namingHistory": "",
   "sources": [
@@ -80,9 +81,25 @@
     {
       "url": "https://www.deviantart.com/jorobro/art/Octavia-and-Master-398006545",
       "label": "JoRoBro — Octavia and Master (humorous crossover training illustration)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony%3A_Friendship_Is_Magic_characters",
+      "label": "Character and credit index"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=MsZvx0uU_rQ",
+      "label": "Official Slice of Life episode"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/08/05/cookie-fonster-reviews-every-mlp-episode-part-47-slice-of-life/",
+      "label": "Community episode discussion — wedding music and teamwork"
+    },
+    {
+      "url": "https://www.deviantart.com/dragoncookies/art/Hoof-Language-828224905",
+      "label": "DragonCookies — Hoof Language (fan-imagined sign-language lesson with Vinyl)"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.861Z",
-  "updatedAt": "2027-01-01T21:59:11.757Z"
+  "updatedAt": "2027-01-02T00:55:59.988Z"
 }

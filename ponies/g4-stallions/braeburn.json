@@ -4,12 +4,13 @@
   "slug": "braeburn",
   "name": "Braeburn",
   "status": "draft",
-  "profile": "### Braeburn\n\nBraeburn is Applejack’s cousin. In Over a Barrel, he welcomes the group to Appleloosa and shows them the orchard at the center of the dispute.",
+  "profile": "### Braeburn\n\nBraeburn is Applejack’s enthusiastic cousin and a settler of Appleloosa. In Over a Barrel, he proudly shows his relatives the new town and orchard, at the center of a dispute over the buffalo’s traditional stampeding grounds. The communities eventually agree to preserve a route for the buffalo and share the harvest. In Buckball Season, Braeburn’s Appleloosa team challenges Applejack’s Ponyville team, prompting a friendly competition that reveals unexpected athletic talents.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Over a Barrel"
+    "Over a Barrel",
+    "Buckball Season (S6E18)"
   ],
   "namingHistory": "",
   "sources": [
@@ -64,9 +65,17 @@
     {
       "url": "https://www.deviantart.com/scarlet-eclipse/art/Braeburn-576033712",
       "label": "Scarlet-Eclipse — Braeburn (orchard portrait)"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Over_a_Barrel/Transcript",
+      "label": "Community episode transcript — Appleloosa and the orchard dispute"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=188227",
+      "label": "Community Buckball Season transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T10:58:38.300Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

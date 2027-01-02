@@ -4,12 +4,13 @@
   "slug": "snips",
   "name": "Snips",
   "status": "draft",
-  "profile": "### Snips\n\nIn Boast Busters, Snips and Snails take Trixie’s boast about defeating an Ursa Major literally. They bring an Ursa into Ponyville expecting to see her defeat it; Twilight must calm the creature and return it to its cave.",
+  "profile": "### Snips\n\nSnips is a short unicorn school colt who usually accompanies his taller friend Snails. The two admire Trixie’s stage performances so much that in Boast Busters they bring an Ursa into Ponyville hoping to see her defeat it, instead endangering the town until Twilight intervenes and takes the creature back to its cave. In Ponyville Confidential, another mishap leaves the pair stuck together with chewing gum and becomes a sensational story in the Crusaders’ Gabby Gums gossip column. These incidents establish their recurring role as well-meaning but gullible school companions.",
   "aliases": [],
   "appearance": "A short light-blue unicorn colt with an orange mane.",
   "speakingStatus": "Speaks in Boast Busters.",
   "appearances": [
-    "Boast Busters (S1E6)"
+    "Boast Busters (S1E6)",
+    "Ponyville Confidential (S2E23)"
   ],
   "namingHistory": "",
   "sources": [
@@ -36,9 +37,17 @@
     {
       "url": "https://twibooru.org/1144051",
       "label": "Tsitra360 — Stallions of All Sizes (2017 credited character lineup; original post unavailable)"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Ponyville_Confidential/Transcript",
+      "label": "Community Ponyville Confidential transcript"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2284601/plotsummary/",
+      "label": "Episode plot index"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T05:49:45.279Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

@@ -4,12 +4,14 @@
   "slug": "spitfire",
   "name": "Spitfire",
   "status": "draft",
-  "profile": "### Spitfire\n\nSpitfire supervises trainee flyers at Wonderbolt Academy. She pairs Rainbow Dash with Lightning Dust and makes Rainbow Dash the wingpony.",
+  "profile": "### Spitfire\n\nSpitfire is the disciplined leader and instructor of the Wonderbolts. In Wonderbolts Academy she initially pairs Rainbow Dash with Lightning Dust as wingpony, rewarding Lightning Dust’s willingness to push limits, but recognizes that reckless flying endangers others and promotes Rainbow to lead pony. In Rainbow Falls, her drive to field the strongest relay team leads her to sideline an injured Soarin, whom Rainbow persuades the Wonderbolts to restore to the team. In Rarity Investigates!, Spitfire is tricked into leaving before an important show; once Rarity exposes Wind Rider’s attempt to frame Rainbow Dash, Spitfire dismisses him.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Wonderbolts Academy.",
   "appearances": [
-    "Wonderbolts Academy"
+    "Wonderbolts Academy",
+    "Rainbow Falls (S4E10)",
+    "Rarity Investigates! (S5E15)"
   ],
   "namingHistory": "",
   "sources": [
@@ -84,9 +86,21 @@
     {
       "url": "https://www.deviantart.com/harwicks-art/art/Future-Captains-of-Equestria-479825331",
       "label": "harwicks-art — Future Captains of Equestria (Spitfire and Shining Armor, historical-fantasy interpretation; CC BY-NC-SA 3.0)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63938",
+      "label": "Community Wonderbolts Academy transcript"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Falls_%28My_Little_Pony%3A_Friendship_Is_Magic%29",
+      "label": "Rainbow Falls episode summary"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64643",
+      "label": "Community Rarity Investigates! transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.857Z",
-  "updatedAt": "2027-01-01T21:59:11.757Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

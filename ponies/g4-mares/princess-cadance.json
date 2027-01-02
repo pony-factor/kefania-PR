@@ -4,12 +4,14 @@
   "slug": "princess-cadance",
   "name": "Princess Cadance",
   "status": "draft",
-  "profile": "### Princess Cadance\n\nPrincess Cadance and Shining Armor welcome their daughter Flurry Heart in the Crystal Empire. In The Crystalling, Part 1, the newborn’s uncontrolled magic shatters the Crystal Heart.",
+  "profile": "### Princess Cadance\n\nPrincess Cadance, formally Princess Mi Amore Cadenza, is an alicorn whose bond with Twilight began when she was Twilight’s childhood foalsitter. In A Canterlot Wedding, Queen Chrysalis imprisons and impersonates Cadance; Twilight rescues the real Cadance, whose love with Shining Armor helps repel the changeling invasion. They later protect and rule the Crystal Empire. When their newborn Flurry Heart shatters the Crystal Heart in The Crystalling, Cadance works with the other princesses and Sunburst to restore it and perform the ceremony that calms the baby’s magic.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "The Crystalling, Part 1"
+    "The Crystalling, Part 1",
+    "A Canterlot Wedding, Parts 1–2 (S2E25–26)",
+    "The Crystalling, Part 2 (S6E2)"
   ],
   "namingHistory": "",
   "sources": [
@@ -72,9 +74,21 @@
     {
       "url": "https://www.deviantart.com/maximustimaeus/art/Princess-Cadance-of-the-Crystal-Empire-830686365",
       "label": "MaximusTimaeus — Princess Cadance of the Crystal Empire (colored-pencil landscape, DashieSparkle vector basis credited)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63930",
+      "label": "Community transcript — A Canterlot Wedding, Part 1"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=63931",
+      "label": "Community transcript — A Canterlot Wedding, Part 2"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64755",
+      "label": "Community transcript — The Crystalling"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T07:51:32.275Z",
-  "updatedAt": "2027-01-01T21:27:00.441Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

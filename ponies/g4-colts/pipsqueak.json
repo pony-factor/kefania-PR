@@ -4,12 +4,13 @@
   "slug": "pipsqueak",
   "name": "Pipsqueak",
   "status": "draft",
-  "profile": "### Pipsqueak\n\nPipsqueak dresses as a pirate for Nightmare Night in Luna Eclipsed. He is frightened when Princess Luna first appears, but later asks her to come back and scare the foals again, helping her see that they can enjoy a playful scare.",
+  "profile": "### Pipsqueak\n\nPipsqueak is a small Ponyville school colt from Trottingham who celebrates his first Nightmare Night dressed as a pirate. In Luna Eclipsed, he is initially frightened by Princess Luna but eventually asks her to come back and playfully scare the children again, helping her feel accepted. In Crusaders of the Lost Mark, Pipsqueak runs for student pony president with the Cutie Mark Crusaders as campaign managers, hoping to repair the damaged playground. He wins against Diamond Tiara, who later helps obtain funding from her father.",
   "aliases": [],
   "appearance": "A small light-colored colt with prominent brown patches.",
   "speakingStatus": "Speaks in Luna Eclipsed.",
   "appearances": [
-    "Luna Eclipsed (S2E4)"
+    "Luna Eclipsed (S2E4)",
+    "Crusaders of the Lost Mark (S5E18)"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +49,17 @@
     {
       "url": "https://www.deviantart.com/seriousdog/art/100-episodes-of-MLP%21-540013239",
       "label": "seriousdog — 100 episodes of MLP! (2015 party ensemble; roster #98)"
+    },
+    {
+      "url": "https://tv.apple.com/us/episode/crusaders-of-the-lost-mark/umc.cmc.2u2q1ok8pm5edgwjmrul7k3s1",
+      "label": "Licensed episode: Crusaders of the Lost Mark"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e18&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Community transcript — election and playground equipment"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T05:49:45.250Z",
-  "updatedAt": "2027-01-01T14:56:00.000Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

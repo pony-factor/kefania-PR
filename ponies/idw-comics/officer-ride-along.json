@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "packId": "idw-comics",
+  "slug": "officer-ride-along",
+  "name": "Officer Ride Along",
+  "status": "draft",
+  "profile": "### Officer Ride Along\n\nRide Along is a Fillydelphia police pony who appears in Friends Forever #14 (2015), written by Jeremy Whitley and illustrated by Agnes Garbowska. A fellow officer explains that Ride Along graduated at the top of his police academy class but wanted to serve as a police siren, so he accompanies the officers and imitates the sound of one. His enthusiastic siren noises add a running comic beat to the investigation.",
+  "aliases": [],
+  "appearance": "Light-blue stallion with curled reddish mane and blue police uniform.",
+  "speakingStatus": "Comic dialogue balloons contain siren sound effects; no television voice credit verified.",
+  "appearances": [
+    "My Little Pony: Friends Forever #14 (2015)"
+  ],
+  "namingHistory": "Ride Along is named in the comic; Officer Ride Along is the catalog designation.",
+  "sources": [
+    {
+      "url": "https://comicpreviews.com/products/my-little-pony-friends-forever-14",
+      "label": "Licensed issue retailer listing — Friends Forever #14"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2015/05/equestria-daily-interview.html",
+      "label": "Writer Jeremy Whitley interview — issue context"
+    },
+    {
+      "url": "https://www.17thshard.com/forums/topic/45867-question-16/?comment=349089&do=findComment",
+      "label": "Contemporary community character discussion — Ride Along"
+    }
+  ],
+  "artwork": [],
+  "createdAt": "2027-01-02T00:55:46.773Z",
+  "updatedAt": "2027-01-02T00:55:46.773Z"
+}

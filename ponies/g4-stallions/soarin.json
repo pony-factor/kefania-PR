@@ -4,12 +4,13 @@
   "slug": "soarin",
   "name": "Soarin",
   "status": "draft",
-  "profile": "### Soarin\n\nSoarin injures a wing during the Equestria Games trials in Rainbow Falls. Rainbow Dash saves him from a fall, and he returns to the Wonderbolts for the qualifier.",
+  "profile": "### Soarin\n\nSoarin is a pegasus Wonderbolt who attends the Grand Galloping Gala, where he buys an apple pie from Applejack and Rainbow Dash catches it before it falls. In Rainbow Falls, he competes alongside Spitfire and Fleetfoot for Cloudsdale’s Equestria Games relay team until a wing injury interrupts his training. Rainbow Dash rescues him and later learns that his teammates are considering replacing him even though he has recovered. Her insistence on loyalty helps restore his place on the team.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaks in Rainbow Falls.",
   "appearances": [
-    "Rainbow Falls"
+    "Rainbow Falls",
+    "The Best Night Ever (S1E26)"
   ],
   "namingHistory": "",
   "sources": [
@@ -68,9 +69,21 @@
     {
       "url": "https://www.deviantart.com/underpable/art/Soaring-Soarin%27-525109892",
       "label": "Underpable — Soaring Soarin’ (uniformed flight through storm clouds)"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Soarin",
+      "label": "Community character and merchandise index"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rainbow_Falls_%28My_Little_Pony%3A_Friendship_Is_Magic%29",
+      "label": "Rainbow Falls episode summary"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Wonderbolts",
+      "label": "Community Wonderbolts character reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T06:56:06.859Z",
-  "updatedAt": "2027-01-01T23:55:48.898Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }

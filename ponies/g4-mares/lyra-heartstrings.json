@@ -4,13 +4,15 @@
   "slug": "lyra-heartstrings",
   "name": "Lyra Heartstrings",
   "status": "draft",
-  "profile": "### Lyra Heartstrings\n\nFan scene indexes identify Lyra Heartstrings in a background group in The Cutie Pox and a two-pony scene with Bon Bon in Slice of Life.",
+  "profile": "### Lyra Heartstrings\n\nLyra Heartstrings is a mint-green unicorn frequently seen with Bon Bon, also known as Sweetie Drops; fan scene indexes identify her in a background group in The Cutie Pox. In Slice of Life, their friendship is tested when Bon Bon reveals that she was once an undercover agent and had concealed her identity after a bugbear escaped from Tartarus. Lyra is hurt by the secret, but they reconcile after openly acknowledging their own past deceptions. Their relationship, a longtime fan favorite, becomes explicitly romantic in the final season: The Big Mac Question shows their mutual proposals in the background, and a newspaper wedding photograph in The Last Problem confirms their marriage.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "",
   "appearances": [
     "The Cutie Pox",
-    "Slice of Life"
+    "Slice of Life",
+    "The Big Mac Question (S9E23)",
+    "The Last Problem (S9E26)"
   ],
   "namingHistory": "The G4 catalog and fan scene indexes use Lyra Heartstrings.",
   "sources": [
@@ -77,9 +79,21 @@
     {
       "url": "https://www.deviantart.com/pledus/art/Lyra-walks-901213777",
       "label": "Pledus — Lyra walks (signed full-body illustration)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_My_Little_Pony%3A_Friendship_Is_Magic_characters",
+      "label": "Character and relationship index"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Slice_of_Life_%28My_Little_Pony%3A_Friendship_Is_Magic%29",
+      "label": "Slice of Life episode summary"
+    },
+    {
+      "url": "https://www.fimfiction.net/blog/880210/finally-i-shall-rate-the-lyrabon-appearances-in-season-nine",
+      "label": "Community scene-by-scene review of Lyra and Bon Bon in season nine"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T02:53:01.000Z",
-  "updatedAt": "2027-01-01T22:54:56.560Z"
+  "updatedAt": "2027-01-02T00:55:46.773Z"
 }
