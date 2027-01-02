@@ -4,7 +4,7 @@
   "slug": "aunt-orange",
   "name": "Aunt Orange",
   "status": "draft",
-  "profile": "### Aunt Orange\n\nAunt Orange is one of the Manehattan relatives young Applejack stays with while trying city life in The Cutie Mark Chronicles.",
+  "profile": "### Aunt Orange\n\nAunt Orange is Applejack’s sophisticated relative in Manehattan, where young Applejack stays while trying to leave her farm upbringing behind. In The Cutie Mark Chronicles, Aunt Orange hosts a formal dinner and praises Applejack’s efforts to speak and behave like the city’s upper-class ponies. The unfamiliar food and conversation nevertheless leave Applejack feeling homesick, and the experience helps her understand that she belongs at Sweet Apple Acres.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
@@ -32,9 +32,17 @@
     {
       "url": "https://www.deviantart.com/kp-shadowsquirrel/art/Speedpaint-60---The-Oranges-550660227",
       "label": "KP-ShadowSquirrel — Speedpaint 60: The Oranges (signed city-park duo with fruit cutie marks)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51822",
+      "label": "Community The Cutie Mark Chronicles transcript"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/The_Cutie_Mark_Chronicles/Transcript",
+      "label": "Community transcription — Manehattan visit"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T08:51:40.775Z",
-  "updatedAt": "2027-01-01T09:26:09.271Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }

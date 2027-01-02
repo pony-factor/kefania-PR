@@ -4,12 +4,14 @@
   "slug": "granny-smith",
   "name": "Granny Smith",
   "status": "draft",
-  "profile": "### Granny Smith\n\nGranny Smith is Applejack’s grandmother. In Apple Family Reunion, she lets Applejack plan the family gathering and helps her see why spending time together matters.",
+  "profile": "### Granny Smith\n\nGranny Smith is the elder of Sweet Apple Acres and grandmother of Applejack, Big McIntosh, and Apple Bloom. In Family Appreciation Day, she recalls how Princess Celestia granted her pioneering family land near the Everfree Forest, and how she discovered the peculiar harvest and preparation rituals of the Zap Apples. Her family’s jam attracted customers and helped establish Ponyville. In Apple Family Reunion, she gives Applejack responsibility for planning the celebration and helps her recognize that time spent together matters more than an elaborate schedule. The Perfect Pear reveals Granny’s longstanding rivalry with Grand Pear and their eventual reconciliation through their grandchildren.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Apple Family Reunion"
+    "Apple Family Reunion",
+    "Family Appreciation Day (S2E12)",
+    "The Perfect Pear (S7E13)"
   ],
   "namingHistory": "",
   "sources": [
@@ -44,9 +46,17 @@
     {
       "url": "https://www.deviantart.com/zephyrthedestroyer/art/Drawing-every-pony-18---Granny-Smith-947132141",
       "label": "Zephyrthedestroyer — Drawing every pony 18: Granny Smith (stylized original portrait with patterned neckerchief and expressive eyes)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e12&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Community Family Appreciation Day transcript"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Perfect_Pear",
+      "label": "The Perfect Pear episode synopsis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T08:51:40.773Z",
-  "updatedAt": "2027-01-01T15:26:00.000Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }

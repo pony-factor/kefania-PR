@@ -4,15 +4,19 @@
   "slug": "amethyst-star",
   "name": "Amethyst Star",
   "status": "draft",
-  "profile": "### Amethyst Star\n\nFan scene indexes identify Amethyst Star in a background group in The Cutie Pox and a Ponyville group with Derpy and Matilda in Slice of Life.",
-  "aliases": [],
-  "appearance": "",
-  "speakingStatus": "",
+  "profile": "### Amethyst Star\n\nAmethyst Star is a purplish unicorn who appears in crowd scenes around Ponyville, including The Cutie Pox. In Winter Wrap Up, she leads the animal team and also helps the weather team clear the ice. In The Mysterious Mare Do Well, she grows impatient when Rainbow Dash turns opening a peanut-butter jar into a display of her own importance. During the bugbear attack in Slice of Life, Amethyst takes charge of nearby ponies and recalls once being Ponyville’s best organizer before Twilight arrived. She later helps Matilda prepare for the wedding.",
+  "aliases": [
+    "Sparkler"
+  ],
+  "appearance": "Purple-toned unicorn mare with a three-diamond cutie mark.",
+  "speakingStatus": "Speaking role in The Mysterious Mare Do Well and Slice of Life.",
   "appearances": [
     "The Cutie Pox",
-    "Slice of Life"
+    "Slice of Life",
+    "Winter Wrap Up (S1E11)",
+    "The Mysterious Mare Do Well (S2E8)"
   ],
-  "namingHistory": "The G4 catalog and fan scene indexes use Amethyst Star.",
+  "namingHistory": "Amethyst Star is the catalog name; Sparkler is her longtime community alias. This is distinct from the earlier-generation toy also named Sparkler.",
   "sources": [
     {
       "url": "https://tubitv.com/tv-shows/200198936/s02-e06-the-cutie-pox",
@@ -57,9 +61,13 @@
     {
       "url": "https://www.deviantart.com/goatanimedatingsim/art/Amethyst-Star-280032597",
       "label": "GoatAnimeDatingSim — Amethyst Star (Sparkler) fan artwork (2012; CC BY-NC-SA 3.0)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/02/pony-spotlight-5-amethyst-star.html",
+      "label": "Community spotlight — Sparkler alias, character appearances and speaking roles"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T02:53:01.000Z",
-  "updatedAt": "2026-12-30T02:51:55.116Z"
+  "updatedAt": "2027-01-02T01:23:10.360Z"
 }

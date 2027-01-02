@@ -4,12 +4,13 @@
   "slug": "sheriff-silverstar",
   "name": "Sheriff Silverstar",
   "status": "draft",
-  "profile": "### Sheriff Silverstar\n\nSheriff Silverstar is Appleloosa’s sheriff. He speaks for the settlers during their dispute with the buffalo over the orchard, and the dispute ends with an agreement that lets the buffalo stampede through the orchard.",
+  "profile": "### Sheriff Silverstar\n\nSheriff Silverstar is Appleloosa’s lawkeeper and a representative of the settler ponies during the dispute over an apple orchard in Over a Barrel. His determination to defend the town gives way to an agreement with Chief Thunderhooves that allows the buffalo to use their stampeding trail and share its fruit. In Appleoosa’s Most Wanted, Silverstar investigates a series of rodeo accidents attributed to Trouble Shoes and arrests him when he finds him with the missing Crusaders. Their explanation and Trouble Shoes’s success as a rodeo clown reveal that his apparent crimes stemmed from clumsiness rather than deliberate wrongdoing.",
   "aliases": [],
   "appearance": "Earth pony stallion.",
   "speakingStatus": "Speaking role in “Over a Barrel.”",
   "appearances": [
-    "Over a Barrel"
+    "Over a Barrel",
+    "Appleoosa’s Most Wanted (S5E6)"
   ],
   "namingHistory": "",
   "sources": [
@@ -28,9 +29,17 @@
     {
       "url": "https://twibooru.org/3798509",
       "label": "Kelkessel — Sheriff Silverstar portrait for the Equestria at War fan mod (credited archive)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51820",
+      "label": "Community Over a Barrel transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/07/22/cookie-fonster-reviews-every-mlp-episode-part-45-tanks-for-the-memories-appleoosas-most-wanted/",
+      "label": "Community episode analysis — Appleoosa’s Most Wanted"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T22:59:03.176Z",
-  "updatedAt": "2026-12-29T02:51:00.858Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }

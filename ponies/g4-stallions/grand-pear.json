@@ -4,7 +4,7 @@
   "slug": "grand-pear",
   "name": "Grand Pear",
   "status": "draft",
-  "profile": "### Grand Pear\n\nGrand Pear is Pear Butter’s father. He opposes her relationship with Bright Mac in the flashback in The Perfect Pear, then reconnects with the Apples years later.",
+  "profile": "### Grand Pear\n\nGrand Pear is Pear Butter’s father and the maternal grandfather of Applejack, Big McIntosh, and Apple Bloom. His fierce rivalry with Granny Smith once placed the neighboring Apple and Pear farms at odds. When he decides to relocate his business to Vanhoover, he refuses to accept his daughter’s marriage to Bright Mac and leaves without her. Years later, in The Perfect Pear, he returns to Ponyville and meets Apple Bloom at his pear stall, regretting the time he lost with his daughter and grandchildren. The siblings help him reconcile with Granny Smith beneath their parents’ intertwined apple-and-pear tree.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
@@ -32,9 +32,17 @@
     {
       "url": "https://www.deviantart.com/cyber-murph/art/Grand-Pear-779066570",
       "label": "Cyber-murph — Grand Pear, solo character illustration"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6240452/characters/nm0000638/",
+      "label": "Character dialogue and William Shatner credit"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/The_Perfect_Pear",
+      "label": "The Perfect Pear episode synopsis"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T08:51:40.765Z",
-  "updatedAt": "2026-12-22T22:54:41.136Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }

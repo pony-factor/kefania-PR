@@ -4,7 +4,7 @@
   "slug": "uncle-orange",
   "name": "Uncle Orange",
   "status": "draft",
-  "profile": "### Uncle Orange\n\nUncle Orange hosts young Applejack alongside Aunt Orange. Their formal dinner in The Cutie Mark Chronicles contrasts with the farm life Applejack misses.",
+  "profile": "### Uncle Orange\n\nUncle Orange and Aunt Orange introduce their young niece Applejack to the sophisticated social life of Manehattan when she leaves Sweet Apple Acres to try her luck in the city. At a formal meal in The Cutie Mark Chronicles, he joins the guests in refined conversation that Applejack struggles to understand. Although she tries to imitate their manners, the visit leaves her longing for the farm and her family; a rainbow guides her home and toward her cutie mark.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
@@ -24,9 +24,17 @@
     {
       "url": "https://www.deviantart.com/kp-shadowsquirrel/art/Speedpaint-60---The-Oranges-550660227",
       "label": "KP-ShadowSquirrel — Speedpaint 60: The Oranges (signed city-park duo with fruit cutie marks)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=51822",
+      "label": "Community The Cutie Mark Chronicles transcript"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/The_Cutie_Mark_Chronicles/Transcript",
+      "label": "Community transcription — Manehattan visit"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T08:51:40.776Z",
-  "updatedAt": "2027-01-01T09:26:09.289Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }

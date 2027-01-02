@@ -4,14 +4,18 @@
   "slug": "twist",
   "name": "Twist",
   "status": "draft",
-  "profile": "### Twist\n\nTwist is Apple Bloom’s schoolfriend and makes candy. She shows Apple Bloom her candy-cane cutie mark before Diamond Tiara’s party in Call of the Cutie.",
-  "aliases": [],
-  "appearance": "",
-  "speakingStatus": "Speaking role.",
-  "appearances": [
-    "Call of the Cutie"
+  "profile": "### Twist\n\nTwist is Apple Bloom’s bespectacled schoolfriend and an enthusiastic candy maker. In Call of the Cutie, both are among the few children who have not discovered their talents yet. When Twist earns a heart-shaped candy-cane cutie mark, she cheerfully offers Apple Bloom peppermint sticks and invites her to Diamond Tiara’s party. Twist continues to appear around Ponyville, including as an enthusiastic listener during the Pony Tones performances in Filli Vanilli.",
+  "aliases": [
+    "Twist-a-loo",
+    "Peppermint Twist"
   ],
-  "namingHistory": "",
+  "appearance": "Beige earth-pony filly with a curly red mane, pink eyes, glasses, and a heart made of two candy canes as her cutie mark.",
+  "speakingStatus": "Speaking role, voiced by Alexandra Carter.",
+  "appearances": [
+    "Call of the Cutie",
+    "Filli Vanilli (S4E14)"
+  ],
+  "namingHistory": "Twist is her on-screen name. Hasbro merchandise uses Twist-a-loo, and Peppermint Twist is a community alias.",
   "sources": [
     {
       "url": "https://tv.apple.com/us/episode/call-of-the-cutie/umc.cmc.2j8cagj0fears6pat1xdj9tsk",
@@ -40,9 +44,21 @@
     {
       "url": "https://www.deviantart.com/lambibelle/art/Twist-886799425",
       "label": "LambiBelle — Twist (2021 expressive candy-themed full-body fan interpretation)"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2016/02/pony-spotlight-8-twist-with-alexandra.html",
+      "label": "Community character spotlight and interview with voice actress Alexandra Carter"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/G4_Twist",
+      "label": "Collector reference — Twist-a-loo merchandise, packaging, and appearance"
+    },
+    {
+      "url": "https://strawberryreef.com/Index/Name/twistalooFIM.html",
+      "label": "Collector catalog — Hasbro Cutie Mark Crusaders & Friends Collection"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T09:51:06.209Z",
-  "updatedAt": "2027-01-01T06:56:08.726Z"
+  "updatedAt": "2027-01-02T01:23:10.360Z"
 }

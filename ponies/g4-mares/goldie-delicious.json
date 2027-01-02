@@ -4,12 +4,13 @@
   "slug": "goldie-delicious",
   "name": "Goldie Delicious",
   "status": "draft",
-  "profile": "### Goldie Delicious\n\nGoldie Delicious keeps Apple family records. In Pinkie Apple Pie, she consults them to help Pinkie and the Apples investigate whether they are related, but the answer remains uncertain.",
+  "profile": "### Goldie Delicious\n\nGoldie Delicious is an elderly keeper of Apple family history, surrounded in her cabin by family heirlooms, books, and cats. The Apples visit her in Pinkie Apple Pie to investigate a possible distant connection between Pinkie and their family, but the relevant records are too smudged to settle the question. In The Perfect Pear, Goldie helps Apple Bloom and her siblings uncover the history of the Apple–Pear feud and identifies their mother as Pear Butter, known to the Apples as Buttercup. Her recollections help the younger generation understand a family history that Granny Smith finds painful to discuss.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "Pinkie Apple Pie"
+    "Pinkie Apple Pie",
+    "The Perfect Pear (S7E13)"
   ],
   "namingHistory": "",
   "sources": [
@@ -48,9 +49,21 @@
     {
       "url": "https://twibooru.org/2723922",
       "label": "jowybean’s traditional Apple family artwork, archived at Twibooru"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=64015",
+      "label": "Community Pinkie Apple Pie transcript"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165201/s07-e13-the-perfect-pear",
+      "label": "Licensed episode: The Perfect Pear"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/08/a-perfect-pear-episode-followup.html",
+      "label": "Equestria Daily episode follow-up"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T08:51:40.763Z",
-  "updatedAt": "2026-12-22T23:52:17.029Z"
+  "updatedAt": "2027-01-02T01:23:44.016Z"
 }
