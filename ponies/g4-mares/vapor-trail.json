@@ -4,7 +4,7 @@
   "slug": "vapor-trail",
   "name": "Vapor Trail",
   "status": "draft",
-  "profile": "### Vapor Trail\n\nVapor Trail attends the Wonderbolt Academy with her longtime friend Sky Stinger. She creates an updraft that makes his flying look stronger than it is. Rainbow Dash and Twilight help them practice independently so that both can succeed without hiding who is doing the work.",
+  "profile": "### Vapor Trail\n\nVapor Trail is a soft-spoken pegasus and the longtime wingpony of Sky Stinger. Their friendship began in childhood when Sky, one of many siblings, sought attention, and Vapor, an only child, disliked being in the spotlight. Her hidden assistance with his aerial maneuvers creates a dependency, leaving her own talents unnoticed. In Top Bolt, Rainbow Dash and Twilight help the pair practice separately and speak honestly about their abilities. They remain friends while learning that success at Wonderbolts Academy requires both flyers to develop confidence in their own skills.",
   "aliases": [],
   "appearance": "Pegasus.",
   "speakingStatus": "Speaking character.",
@@ -44,9 +44,13 @@
     {
       "url": "https://www.deviantart.com/lilclim/art/Vapor-Trail-and-Sky-Stinger-829410501",
       "label": "LilCliM — Vapor Trail and Sky Stinger, sunset flight illustration (2020)"
+    },
+    {
+      "url": "https://transcripts.foreverdreaming.org/viewtopic.php?p=188230",
+      "label": "Top Bolt — episode dialogue transcript"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T18:02:34.227Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }

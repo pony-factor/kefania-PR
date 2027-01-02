@@ -4,14 +4,15 @@
   "slug": "shining-armor",
   "name": "Shining Armor",
   "status": "draft",
-  "profile": "### Shining Armor\n\nShining Armor is Twilight Sparkle’s older brother and captain of the Canterlot Royal Guard when he is set to marry Princess Cadance. During the wedding, Chrysalis compromises his protective shield to gain access to the city.",
+  "profile": "### Shining Armor\n\nShining Armor is Twilight Sparkle’s protective older brother and captain of the Canterlot Royal Guard. His shield magic protects the city during his wedding preparations, but Chrysalis disguises herself as his bride Cadance and drains his strength until Twilight exposes her deception. Reunited with Cadance, he helps drive the changelings from Canterlot, and the couple goes on to rule the Crystal Empire and raise Flurry Heart. In Sparkle’s Seven, he rekindles his childhood rivalry with Twilight by challenging her to overcome new castle security and claim their old Sibling Supreme crown. Both ultimately recognize Spike as their younger brother when he outwits them.",
   "aliases": [
     "Shining Armour"
   ],
   "appearance": "A white unicorn with a blue-striped mane.",
   "speakingStatus": "Speaking role.",
   "appearances": [
-    "A Canterlot Wedding (S2E25–26)"
+    "A Canterlot Wedding (S2E25–26)",
+    "Sparkle’s Seven (S9E4)"
   ],
   "namingHistory": "Shining Armour is a localized spelling, not a separate character.",
   "sources": [
@@ -78,9 +79,21 @@
     {
       "url": "https://www.deviantart.com/harmonieprincess/art/Cadance-and-Shining-Armor-906613577",
       "label": "HarmoniePrincess — Cadance and Shining Armor (illuminated magical-heart illustration)"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Shining_Armor",
+      "label": "Character reference"
+    },
+    {
+      "url": "https://www.mylittlewiki.org/wiki/Sparkle%27s_Seven",
+      "label": "Sparkle’s Seven — episode reference"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt10084432/characters/nm0290075/",
+      "label": "Sparkle’s Seven — cast reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T04:19:41.061Z",
-  "updatedAt": "2027-01-01T22:54:56.560Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }

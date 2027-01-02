@@ -4,7 +4,7 @@
   "slug": "prim-hemline",
   "name": "Prim Hemline",
   "status": "draft",
-  "profile": "### Prim Hemline\n\nPrim Hemline is the Fashion Week host who greets Rarity when she arrives late for the Manehattan competition. The [licensed storybook adaptation](https://playdatedigital.com/my-little-pony-rarity-takes-manehattan/) also names her, separately from her appearance in the [television episode](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
+  "profile": "### Prim Hemline\n\nPrim Hemline oversees the Manehattan Fashion Week competition in Rarity Takes Manehattan. She keeps the designers to a tight timetable, and Rarity’s late arrival nearly costs her the opportunity to compete. When Suri Polomare appropriates Rarity’s fabric, Rarity hastily creates a new collection and ultimately wins. The [licensed storybook adaptation](https://playdatedigital.com/my-little-pony-rarity-takes-manehattan/) names Prim Hemline as the competition’s host, separately confirming the identity from the [television episode](https://tv.apple.com/us/episode/rarity-takes-manehattan/umc.cmc.19hbeixned0u2h7rxgszikyjo?showId=umc.cmc.3ujevsytv3nqn8uolyrrgws8j).",
   "aliases": [],
   "appearance": "Recognizable as the host at the competition check-in.",
   "speakingStatus": "Speaking role; no individual voice credit verified.",
@@ -36,8 +36,16 @@
     {
       "url": "https://www.deviantart.com/eunos/art/Draw-an-MLP-Character-300-of-366%3A-Prim-Hemline-859300304",
       "label": "Eunos — Prim Hemline in a pale pink jacket, Draw an MLP Character 300 of 366"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=qmTRlJeYhG0",
+      "label": "Rarity Takes Manehattan — official full episode"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Rarity_Takes_Manehattan",
+      "label": "Rarity Takes Manehattan — plot summary"
     }
   ],
   "artwork": [],
-  "updatedAt": "2027-01-01T08:55:36.857Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }

@@ -4,14 +4,15 @@
   "slug": "daisy",
   "name": "Daisy",
   "status": "draft",
-  "profile": "### Daisy\n\nFan scene indexes identify Daisy in a background group in The Cutie Pox, a flower-trio scene in Slice of Life, and a group scene with Rarity in It Isn’t the Mane Thing About You.",
+  "profile": "### Daisy\n\nDaisy is part of Ponyville’s flower-pony trio with Lily Valley and Rose. The friends are known for their dramatic reactions to threats to their gardens, including the stampede of frightened rabbits in Applebuck Season. They appear together throughout the series and continue selling flowers at the market in It Isn’t the Mane Thing About You. Fan character references distinguish the show name Daisy from Flower Wishes, used in the toy line. Fan scene indexes also identify Daisy in The Cutie Pox and Slice of Life.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "",
   "appearances": [
     "The Cutie Pox",
     "Slice of Life",
-    "It Isn’t the Mane Thing About You"
+    "It Isn’t the Mane Thing About You",
+    "Applebuck Season (S1E4)"
   ],
   "namingHistory": "The G4 catalog and fan scene indexes use Daisy.",
   "sources": [
@@ -50,9 +51,17 @@
     {
       "url": "https://www.deviantart.com/the-smiling-pony/art/Daisy-cutie-mark-217753917",
       "label": "The-Smiling-Pony — Daisy / Flower Wishes (fan recreation of her cutie mark)"
+    },
+    {
+      "url": "https://a.osmarks.net/content/allthetropes_en_all_maxi_2020-06/A/My_Little_Pony%3A_Friendship_Is_Magic/Characters/Background_Ponies",
+      "label": "Community character naming reference"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/09/it-isnt-mane-thing-about-you-episode.html",
+      "label": "It Isn’t the Mane Thing About You — episode recap"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T02:53:01.000Z",
-  "updatedAt": "2026-12-27T23:51:06.873Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }

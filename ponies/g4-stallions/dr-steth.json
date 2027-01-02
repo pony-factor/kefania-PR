@@ -2,16 +2,36 @@
   "version": 2,
   "packId": "g4-stallions",
   "slug": "dr-steth",
-  "name": "dr-steth",
+  "name": "Dr. Steth",
   "status": "draft",
   "profile": "### Dr. Steth — Ponyville hospital doctor\n\n**Who is he?** A pale mint-green unicorn stallion with a spiky purple mane and tail, vivid green eyes, a teal-collared white medical coat, and a stethoscope cutie mark. Recognize him examining elderly Mr. Waddle with a magically held stethoscope in *On Your Marks*. He is a separate character from Dr. Horse and Doctor Horse.\n\n**Appearances:** *Friendship is Magic* — “On Your Marks” (S6E4, with Mr. Waddle), “Where the Apple Lies” (S6E23, Ponyville hospital), and “A Flurry of Emotions” (S7E3, hospital). He appears as a background doctor; no identifiable spoken line or voice actor was verified. [Episode/character index](https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies).\n\n**Name and continuity:** “Dr Steth” was used as an unofficial background-pony identification; the pun refers to his stethoscope. Importantly, the licensed 2024 *My Little Pony Roleplaying Game: Story of the Seasons* **explicitly calls him “Dr. Steth”** and names him, Dr. Horse and Nurse Redheart as Ponyville Hospital staff (p. 14). That establishes **licensed RPG usage**, not an on-screen introduction or a speaking role. [Publisher](https://renegadegamestudios.com/my-little-pony-roleplaying-game-story-of-the-seasons-adventure-sourcebook/) · [Book text](https://www.scribd.com/document/884578036/Adventure-Sourcebook-MLP-RPG-Story-of-the-Seasons-kbT3op).\n\n**Verified show stills** (TV artwork by the *Friendship is Magic* production; reposts, **not** original fan illustrations):\n\n[![Dr. Steth examining Mr. Waddle](https://cdn.twibooru.org/img/2020/7/17/1017962/medium.png)](https://twibooru.org/1017962)\n\n*On Your Marks* scene; Twibooru uploader “Anonymous #759E,” original Derpibooru post credited as source; no separate fan artist claimed.\n\n[![Dr. Steth close-up](https://static.manebooru.art/img/2020/8/20/2026096/medium.png)](https://manebooru.art/images/2026096)\n\nClose-up; Manebooru uploader `booruimporter`, credited source is the *MLP* wiki character image; no separate fan artist claimed.",
-  "aliases": [],
-  "appearance": "",
-  "speakingStatus": "",
-  "appearances": [],
-  "namingHistory": "",
-  "sources": [],
+  "aliases": [
+    "Doctor Steth"
+  ],
+  "appearance": "Pale mint-green unicorn stallion with a spiky purple mane and tail, green eyes, and a stethoscope cutie mark.",
+  "speakingStatus": "No independently verified individual television dialogue or voice credit.",
+  "appearances": [
+    "On Your Marks (S6E4)",
+    "Where the Apple Lies (S6E23; fan-indexed)",
+    "A Flurry of Emotions (S7E3; fan-indexed)",
+    "Story of the Seasons (licensed tabletop RPG, 2024)"
+  ],
+  "namingHistory": "The licensed 2024 Story of the Seasons names Dr. Steth alongside Dr. Horse and Nurse Redheart; the name is not independently established as spoken television dialogue. Doctor Steth is a spelling variant, not a second physician.",
+  "sources": [
+    {
+      "url": "https://renegadegamestudios.com/my-little-pony-roleplaying-game-story-of-the-seasons-adventure-sourcebook/",
+      "label": "Licensed tabletop RPG adventure sourcebook"
+    },
+    {
+      "url": "https://tubitv.com/tv-shows/200165234/s06-e04-on-your-marks",
+      "label": "On Your Marks — licensed episode"
+    },
+    {
+      "url": "https://mlp.fandom.com/wiki/List_of_ponies/Unicorn_ponies",
+      "label": "Community unicorn character and appearance index"
+    }
+  ],
   "artwork": [],
   "createdAt": "2026-10-21T08:57:09.592Z",
-  "updatedAt": "2026-10-21T08:57:09.592Z"
+  "updatedAt": "2027-01-02T01:54:22.524Z"
 }

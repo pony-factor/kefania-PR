@@ -4,7 +4,7 @@
   "slug": "sassy-saddles",
   "name": "Sassy Saddles",
   "status": "draft",
-  "profile": "### Sassy Saddles\n\nSassy Saddles manages Rarity’s Canterlot Carousel boutique. At the opening, she focuses on the success of one popular dress, while Rarity wants to make distinct designs. Sassy remains at the boutique once the two agree on a different way to run it.",
+  "profile": "### Sassy Saddles\n\nSassy Saddles is an ambitious boutique manager whom Rarity hires to run Canterlot Carousel. Concerned that the shop might fail, she promotes one popular Princess Dress and accepts a large number of orders before consulting Rarity. The resulting repetition makes Rarity miserable despite the boutique’s commercial success. Sassy eventually realizes that the strategy has neglected the rest of the collection and Rarity’s commitment to individuality. Once they agree to offer varied designs and personalized service, Rarity entrusts her with the boutique while returning to Ponyville.",
   "aliases": [],
   "appearance": "A tall, light-blue unicorn with a warm-colored mane.",
   "speakingStatus": "Speaking role.",
@@ -68,9 +68,17 @@
     {
       "url": "https://www.deviantart.com/lunabri/art/Sassy-Saddles-560146342",
       "label": "LunaBri — Sassy Saddles (2015 stylized close-up portrait with dramatic orange mane and makeup)"
+    },
+    {
+      "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s05e14&tv-show=my-little-pony-friendship-is-magic",
+      "label": "Canterlot Boutique — dialogue transcript"
+    },
+    {
+      "url": "https://cookiefonster.com/2022/08/26/cookie-fonster-reviews-every-mlp-episode-part-50-do-princesses-dream-of-magic-sheep-canterlot-boutique/",
+      "label": "Canterlot Boutique — episode review"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-17T02:50:57.218Z",
-  "updatedAt": "2027-01-01T15:57:00.000Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }

@@ -4,14 +4,15 @@
   "slug": "lily-valley",
   "name": "Lily Valley",
   "status": "draft",
-  "profile": "### Lily Valley\n\nFan scene indexes identify Lily Valley in a background group in The Cutie Pox, a flower-trio scene in Slice of Life, and a group scene with Rarity in It Isn’t the Mane Thing About You.",
+  "profile": "### Lily Valley\n\nLily Valley is one of Ponyville’s flower ponies alongside Rose and Daisy. She appears in Applebuck Season when the frightened rabbits devour the town’s flowers, and the trio’s alarm at small disasters becomes a recurring comic feature. The three continue to work together at a flower stand in It Isn’t the Mane Thing About You. Lily Valley is also a name used on a 2013 crystalline blind-bag figure, rather than an identification based solely on fan scene tags. Fan scene indexes also identify her in The Cutie Pox and Slice of Life.",
   "aliases": [],
   "appearance": "",
   "speakingStatus": "",
   "appearances": [
     "The Cutie Pox",
     "Slice of Life",
-    "It Isn’t the Mane Thing About You"
+    "It Isn’t the Mane Thing About You",
+    "Applebuck Season (S1E4)"
   ],
   "namingHistory": "The G4 catalog and fan scene indexes use Lily Valley.",
   "sources": [
@@ -58,9 +59,25 @@
     {
       "url": "https://www.deviantart.com/digital-cybunny-love/art/Lily-Valley-1305513881",
       "label": "Digital-Cybunny-Love — Lily Valley, flower pony digital portrait with lily hair ornament"
+    },
+    {
+      "url": "https://mylittlewiki.org/wiki/Lily_Valley",
+      "label": "Collector reference — Lily Valley merchandise"
+    },
+    {
+      "url": "https://mylittlepony.neoseeker.com/wiki/Applebuck_Season/Transcript",
+      "label": "Applebuck Season — dialogue transcript"
+    },
+    {
+      "url": "https://www.equestriadaily.com/2017/09/it-isnt-mane-thing-about-you-episode.html",
+      "label": "It Isn’t the Mane Thing About You — episode recap"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt6574082/",
+      "label": "It Isn’t the Mane Thing About You — cast reference"
     }
   ],
   "artwork": [],
   "createdAt": "2026-12-20T02:53:01.000Z",
-  "updatedAt": "2027-01-01T11:26:16.038Z"
+  "updatedAt": "2027-01-02T01:55:02.262Z"
 }
